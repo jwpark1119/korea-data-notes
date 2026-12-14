@@ -1,0 +1,2833 @@
+{
+"source": "planning.data.gov.uk brownfield-land, article-4-direction-area, organisation (snapshots 2026-12-11)",
+"sites": 28496,
+"a4_areas": 7532,
+"a4_scope_areas": {
+"hmo": 63,
+"other": 7006,
+"to_resi": 463
+},
+"councils_with_sites": 306,
+"councils_publishing_a4": 116,
+"councils_with_sites_and_a4": 116,
+"inside": 6729,
+"share_all": 0.2361,
+"coverage_sites": 14534,
+"coverage_inside": 6692,
+"share_in_publishing_councils": 0.4604,
+"inside_by_scope": {
+"hmo": 3818,
+"other": 3033,
+"to_resi": 770
+},
+"status_inside": {
+"permissioned": 4361,
+"not-permissioned": 1782,
+"pending-decision": 135,
+"other/blank": 451
+},
+"status_all": {
+"permissioned": 17137,
+"not-permissioned": 8754,
+"pending-decision": 688,
+"other/blank": 1917
+},
+"dwellings": {
+"all": {
+"n": 26171,
+"sum": 1574529,
+"median": 11,
+"p90": 120,
+"max": 10800,
+"top10_share_of_sum": 0.042
+},
+"in": {
+"n": 5970,
+"sum": 531710,
+"median": 10.0,
+"p90": 200,
+"max": 10800,
+"top10_share_of_sum": 0.092
+},
+"in_hmo": {
+"n": 3382,
+"sum": 366748,
+"median": 14.0,
+"p90": 250,
+"max": 10800,
+"top10_share_of_sum": 0.13
+},
+"in_other": {
+"n": 2656,
+"sum": 171485,
+"median": 9.0,
+"p90": 131,
+"max": 4200,
+"top10_share_of_sum": 0.148
+},
+"in_to_resi": {
+"n": 698,
+"sum": 57446,
+"median": 5.0,
+"p90": 181,
+"max": 4200,
+"top10_share_of_sum": 0.345
+}
+},
+"councils": [
+{
+"org": "Birmingham City Council",
+"sites": 908,
+"in": 905,
+"share": 0.997,
+"in_hmo": 905,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Hackney",
+"sites": 1292,
+"in": 626,
+"share": 0.485,
+"in_hmo": 290,
+"in_to_resi": 89,
+"publishes_a4": true
+},
+{
+"org": "Salford City Council",
+"sites": 525,
+"in": 465,
+"share": 0.886,
+"in_hmo": 465,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Southwark",
+"sites": 773,
+"in": 416,
+"share": 0.538,
+"in_hmo": 0,
+"in_to_resi": 405,
+"publishes_a4": true
+},
+{
+"org": "Thanet District Council",
+"sites": 310,
+"in": 309,
+"share": 0.997,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Bristol City Council",
+"sites": 426,
+"in": 283,
+"share": 0.664,
+"in_hmo": 283,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Leeds City Council",
+"sites": 496,
+"in": 280,
+"share": 0.565,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "City of Westminster",
+"sites": 257,
+"in": 257,
+"share": 1.0,
+"in_hmo": 0,
+"in_to_resi": 84,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Barnet",
+"sites": 235,
+"in": 235,
+"share": 1.0,
+"in_hmo": 235,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Lewisham",
+"sites": 219,
+"in": 218,
+"share": 0.995,
+"in_hmo": 218,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Hillingdon",
+"sites": 198,
+"in": 197,
+"share": 0.995,
+"in_hmo": 27,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Waltham Forest",
+"sites": 180,
+"in": 180,
+"share": 1.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Hounslow",
+"sites": 173,
+"in": 170,
+"share": 0.983,
+"in_hmo": 168,
+"in_to_resi": 37,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Camden",
+"sites": 151,
+"in": 151,
+"share": 1.0,
+"in_hmo": 0,
+"in_to_resi": 55,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Brent",
+"sites": 184,
+"in": 134,
+"share": 0.728,
+"in_hmo": 111,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Harlow District Council",
+"sites": 106,
+"in": 106,
+"share": 1.0,
+"in_hmo": 106,
+"in_to_resi": 3,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Bexley",
+"sites": 101,
+"in": 100,
+"share": 0.99,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Milton Keynes City Council",
+"sites": 94,
+"in": 93,
+"share": 0.989,
+"in_hmo": 93,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Barking and Dagenham",
+"sites": 80,
+"in": 80,
+"share": 1.0,
+"in_hmo": 80,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Doncaster Metropolitan Borough Council",
+"sites": 221,
+"in": 79,
+"share": 0.357,
+"in_hmo": 79,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Oxford City Council",
+"sites": 79,
+"in": 77,
+"share": 0.975,
+"in_hmo": 77,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Bury Metropolitan Borough Council",
+"sites": 76,
+"in": 76,
+"share": 1.0,
+"in_hmo": 76,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Buckinghamshire Council",
+"sites": 196,
+"in": 72,
+"share": 0.367,
+"in_hmo": 0,
+"in_to_resi": 2,
+"publishes_a4": true
+},
+{
+"org": "Luton Borough Council",
+"sites": 128,
+"in": 71,
+"share": 0.555,
+"in_hmo": 0,
+"in_to_resi": 71,
+"publishes_a4": true
+},
+{
+"org": "Plymouth City Council",
+"sites": 126,
+"in": 69,
+"share": 0.548,
+"in_hmo": 69,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Royal Borough of Kensington and Chelsea",
+"sites": 61,
+"in": 61,
+"share": 1.0,
+"in_hmo": 0,
+"in_to_resi": 15,
+"publishes_a4": true
+},
+{
+"org": "City of York Council",
+"sites": 59,
+"in": 55,
+"share": 0.932,
+"in_hmo": 55,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Dartford Borough Council",
+"sites": 60,
+"in": 55,
+"share": 0.917,
+"in_hmo": 55,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Basingstoke and Deane Borough Council",
+"sites": 114,
+"in": 51,
+"share": 0.447,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Blackpool Borough Council",
+"sites": 50,
+"in": 50,
+"share": 1.0,
+"in_hmo": 50,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Tandridge District Council",
+"sites": 172,
+"in": 50,
+"share": 0.291,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Coventry City Council",
+"sites": 57,
+"in": 46,
+"share": 0.807,
+"in_hmo": 46,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Medway Council",
+"sites": 58,
+"in": 40,
+"share": 0.69,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Havant Borough Council",
+"sites": 63,
+"in": 38,
+"share": 0.603,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Southampton City Council",
+"sites": 36,
+"in": 36,
+"share": 1.0,
+"in_hmo": 36,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Ipswich Borough Council",
+"sites": 86,
+"in": 34,
+"share": 0.395,
+"in_hmo": 34,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Rossendale Borough Council",
+"sites": 34,
+"in": 34,
+"share": 1.0,
+"in_hmo": 34,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Bournemouth, Christchurch and Poole Council",
+"sites": 254,
+"in": 31,
+"share": 0.122,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "North Warwickshire Borough Council",
+"sites": 31,
+"in": 30,
+"share": 0.968,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Canterbury City Council",
+"sites": 46,
+"in": 29,
+"share": 0.63,
+"in_hmo": 24,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Enfield",
+"sites": 27,
+"in": 27,
+"share": 1.0,
+"in_hmo": 27,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Great Yarmouth Borough Council",
+"sites": 27,
+"in": 26,
+"share": 0.963,
+"in_hmo": 26,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Stoke-on-Trent City Council",
+"sites": 258,
+"in": 25,
+"share": 0.097,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Burnley Borough Council",
+"sites": 28,
+"in": 24,
+"share": 0.857,
+"in_hmo": 24,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Sefton Metropolitan Borough Council",
+"sites": 66,
+"in": 22,
+"share": 0.333,
+"in_hmo": 21,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Exeter City Council",
+"sites": 66,
+"in": 21,
+"share": 0.318,
+"in_hmo": 21,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "New Forest National Park Authority",
+"sites": 20,
+"in": 20,
+"share": 1.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Leicester City Council",
+"sites": 66,
+"in": 19,
+"share": 0.288,
+"in_hmo": 16,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "New Forest District Council",
+"sites": 35,
+"in": 18,
+"share": 0.514,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Newcastle City Council",
+"sites": 188,
+"in": 16,
+"share": 0.085,
+"in_hmo": 15,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Stevenage Borough Council",
+"sites": 16,
+"in": 16,
+"share": 1.0,
+"in_hmo": 16,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Rother District Council",
+"sites": 39,
+"in": 15,
+"share": 0.385,
+"in_hmo": 8,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Halton Borough Council",
+"sites": 32,
+"in": 14,
+"share": 0.438,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Liverpool City Council",
+"sites": 25,
+"in": 14,
+"share": 0.56,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Fenland District Council",
+"sites": 41,
+"in": 12,
+"share": 0.293,
+"in_hmo": 12,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "North Somerset Council",
+"sites": 51,
+"in": 12,
+"share": 0.235,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Borough Council of King's Lynn and West Norfolk",
+"sites": 79,
+"in": 11,
+"share": 0.139,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Haringey",
+"sites": 200,
+"in": 11,
+"share": 0.055,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Lambeth",
+"sites": 44,
+"in": 11,
+"share": 0.25,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Gravesham Borough Council",
+"sites": 90,
+"in": 10,
+"share": 0.111,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "London Borough of Tower Hamlets",
+"sites": 26,
+"in": 9,
+"share": 0.346,
+"in_hmo": 0,
+"in_to_resi": 9,
+"publishes_a4": true
+},
+{
+"org": "City of Bradford Metropolitan District Council",
+"sites": 356,
+"in": 8,
+"share": 0.022,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Northumberland County Council",
+"sites": 195,
+"in": 8,
+"share": 0.041,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Lake District National Park Authority",
+"sites": 7,
+"in": 7,
+"share": 1.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Cheltenham Borough Council",
+"sites": 54,
+"in": 6,
+"share": 0.111,
+"in_hmo": 6,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Peterborough City Council",
+"sites": 72,
+"in": 6,
+"share": 0.083,
+"in_hmo": 6,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Dover District Council",
+"sites": 69,
+"in": 5,
+"share": 0.072,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "North Lincolnshire Council",
+"sites": 76,
+"in": 5,
+"share": 0.066,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Maidstone Borough Council",
+"sites": 158,
+"in": 4,
+"share": 0.025,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "St Albans City and District Council",
+"sites": 20,
+"in": 4,
+"share": 0.2,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Ashford Borough Council",
+"sites": 28,
+"in": 3,
+"share": 0.107,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Epsom and Ewell Borough Council",
+"sites": 26,
+"in": 3,
+"share": 0.115,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Bolton Metropolitan Borough Council",
+"sites": 220,
+"in": 2,
+"share": 0.009,
+"in_hmo": 2,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Castle Point Borough Council",
+"sites": 54,
+"in": 2,
+"share": 0.037,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Chelmsford City Council",
+"sites": 276,
+"in": 2,
+"share": 0.007,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Council of the Isles of Scilly",
+"sites": 2,
+"in": 2,
+"share": 1.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "East Cambridgeshire District Council",
+"sites": 112,
+"in": 2,
+"share": 0.018,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Hart District Council",
+"sites": 61,
+"in": 2,
+"share": 0.033,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "South Gloucestershire Council",
+"sites": 77,
+"in": 2,
+"share": 0.026,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Waverley Borough Council",
+"sites": 83,
+"in": 2,
+"share": 0.024,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Broads Authority",
+"sites": 25,
+"in": 1,
+"share": 0.04,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Cambridge City Council",
+"sites": 83,
+"in": 1,
+"share": 0.012,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Cotswold District Council",
+"sites": 56,
+"in": 1,
+"share": 0.018,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Dorset Council",
+"sites": 82,
+"in": 1,
+"share": 0.012,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Fylde Borough Council",
+"sites": 47,
+"in": 1,
+"share": 0.021,
+"in_hmo": 1,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Hertsmere Borough Council",
+"sites": 82,
+"in": 1,
+"share": 0.012,
+"in_hmo": 1,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Newcastle-under-Lyme Borough Council",
+"sites": 69,
+"in": 1,
+"share": 0.014,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "North Norfolk District Council",
+"sites": 16,
+"in": 1,
+"share": 0.062,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "North Tyneside Council",
+"sites": 97,
+"in": 1,
+"share": 0.01,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Reigate and Banstead Borough Council",
+"sites": 80,
+"in": 1,
+"share": 0.013,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Stockport Metropolitan Borough Council",
+"sites": 102,
+"in": 1,
+"share": 0.01,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Swale Borough Council",
+"sites": 58,
+"in": 1,
+"share": 0.017,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "",
+"sites": 1,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Adur District Council",
+"sites": 23,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Amber Valley Borough Council",
+"sites": 89,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Arun District Council",
+"sites": 37,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Ashfield District Council",
+"sites": 37,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Babergh District Council",
+"sites": 15,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Barnsley Metropolitan Borough Council",
+"sites": 60,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Basildon Borough Council",
+"sites": 84,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Bassetlaw District Council",
+"sites": 58,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Bath and North East Somerset Council",
+"sites": 54,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Bedford Borough Council",
+"sites": 83,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Blaby District Council",
+"sites": 16,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Blackburn with Darwen Borough Council",
+"sites": 23,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Bolsover District Council",
+"sites": 86,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Boston Borough Council",
+"sites": 46,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Bracknell Forest Council",
+"sites": 53,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Braintree District Council",
+"sites": 26,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Breckland District Council",
+"sites": 25,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Brentwood Borough Council",
+"sites": 76,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Brighton and Hove City Council",
+"sites": 152,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Broadland District Council",
+"sites": 23,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Bromsgrove District Council",
+"sites": 14,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Broxbourne Borough Council",
+"sites": 35,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Broxtowe Borough Council",
+"sites": 23,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Calderdale Metropolitan Borough Council",
+"sites": 229,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Cannock Chase District Council",
+"sites": 97,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Central Bedfordshire Council",
+"sites": 90,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Charnwood Borough Council",
+"sites": 103,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Cherwell District Council",
+"sites": 133,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Cheshire East Council",
+"sites": 61,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Cheshire West and Chester Council",
+"sites": 147,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Chesterfield Borough Council",
+"sites": 50,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Chichester District Council",
+"sites": 13,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Chorley Borough Council",
+"sites": 30,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "City of London Corporation",
+"sites": 2,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "City of Wolverhampton Council",
+"sites": 507,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Colchester City Council",
+"sites": 33,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Cornwall Council",
+"sites": 110,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Crawley Borough Council",
+"sites": 41,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Cumberland Council",
+"sites": 64,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Dacorum Borough Council",
+"sites": 35,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Darlington Borough Council",
+"sites": 29,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Dartmoor National Park Authority",
+"sites": 7,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Derby City Council",
+"sites": 45,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Derbyshire Dales District Council",
+"sites": 37,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Dudley Metropolitan Borough Council",
+"sites": 130,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Durham County Council",
+"sites": 68,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "East Devon District Council",
+"sites": 39,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "East Hampshire District Council",
+"sites": 11,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "East Hertfordshire District Council",
+"sites": 28,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "East Riding of Yorkshire Council",
+"sites": 199,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "East Staffordshire Borough Council",
+"sites": 53,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "East Suffolk Council",
+"sites": 67,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Eastbourne Borough Council",
+"sites": 63,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Eastleigh Borough Council",
+"sites": 24,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Elmbridge Borough Council",
+"sites": 199,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Epping Forest District Council",
+"sites": 128,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Erewash Borough Council",
+"sites": 73,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Exmoor National Park Authority",
+"sites": 3,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Fareham Borough Council",
+"sites": 75,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Forest of Dean District Council",
+"sites": 45,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Gateshead Metropolitan Borough Council",
+"sites": 105,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Gedling Borough Council",
+"sites": 36,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Gloucester City Council",
+"sites": 48,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Gosport Borough Council",
+"sites": 14,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Guildford Borough Council",
+"sites": 46,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Harborough District Council",
+"sites": 23,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Hartlepool Borough Council",
+"sites": 39,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Hastings Borough Council",
+"sites": 28,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Herefordshire Council",
+"sites": 66,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "High Peak Borough Council",
+"sites": 33,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Hinckley and Bosworth Borough Council",
+"sites": 10,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Horsham District Council",
+"sites": 22,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Hull City Council",
+"sites": 83,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Huntingdonshire District Council",
+"sites": 16,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Hyndburn Borough Council",
+"sites": 38,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Isle of Wight Council",
+"sites": 88,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Kirklees Council",
+"sites": 95,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Knowsley Metropolitan Borough Council",
+"sites": 119,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Lancaster City Council",
+"sites": 63,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Lewes District Council",
+"sites": 40,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Lichfield District Council",
+"sites": 36,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Bromley",
+"sites": 87,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Croydon",
+"sites": 483,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Ealing",
+"sites": 70,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Hammersmith & Fulham",
+"sites": 23,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Harrow",
+"sites": 100,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Havering",
+"sites": 105,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Islington",
+"sites": 58,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Merton",
+"sites": 180,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Newham",
+"sites": 109,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Redbridge",
+"sites": 186,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Richmond upon Thames",
+"sites": 54,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Sutton",
+"sites": 103,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Borough of Wandsworth",
+"sites": 162,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "London Legacy Development Corporation",
+"sites": 3,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Maldon District Council",
+"sites": 9,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Malvern Hills District Council",
+"sites": 17,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Manchester City Council",
+"sites": 584,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Mansfield District Council",
+"sites": 18,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Melton Borough Council",
+"sites": 41,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Mendip District Council",
+"sites": 2,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Mid Devon District Council",
+"sites": 21,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Mid Suffolk District Council",
+"sites": 30,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Mid Sussex District Council",
+"sites": 43,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Middlesbrough Borough Council",
+"sites": 38,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Mole Valley District Council",
+"sites": 57,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Newark and Sherwood District Council",
+"sites": 43,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "North Devon District Council",
+"sites": 62,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "North East Derbyshire District Council",
+"sites": 36,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "North East Lincolnshire Council",
+"sites": 45,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "North Hertfordshire District Council",
+"sites": 57,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "North Kesteven District Council",
+"sites": 7,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "North Northamptonshire Council",
+"sites": 18,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "North West Leicestershire District Council",
+"sites": 29,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "North York Moors National Park Authority",
+"sites": 4,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "North Yorkshire Council",
+"sites": 286,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Northumberland National Park Authority",
+"sites": 1,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Norwich City Council",
+"sites": 144,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Nottingham City Council",
+"sites": 75,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Nuneaton and Bedworth Borough Council",
+"sites": 56,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Oadby and Wigston Borough Council",
+"sites": 22,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Old Oak and Park Royal Development Corporation",
+"sites": 54,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Oldham Metropolitan Borough Council",
+"sites": 131,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Peak District National Park Authority",
+"sites": 2,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Pendle Borough Council",
+"sites": 48,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Preston City Council",
+"sites": 30,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Reading Borough Council",
+"sites": 164,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Redcar and Cleveland Borough Council",
+"sites": 41,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Redditch Borough Council",
+"sites": 18,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Ribble Valley Borough Council",
+"sites": 20,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Rochdale Metropolitan Borough Council",
+"sites": 127,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Rochford District Council",
+"sites": 31,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Rotherham Metropolitan Borough Council",
+"sites": 71,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Royal Borough of Greenwich",
+"sites": 66,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Royal Borough of Kingston upon Thames",
+"sites": 2,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Royal Borough of Windsor and Maidenhead",
+"sites": 67,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Rugby Borough Council",
+"sites": 17,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Runnymede Borough Council",
+"sites": 184,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Rushcliffe Borough Council",
+"sites": 17,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Rushmoor Borough Council",
+"sites": 14,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Rutland County Council",
+"sites": 6,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Sandwell Metropolitan Borough Council",
+"sites": 351,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Sevenoaks District Council",
+"sites": 150,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Sheffield City Council",
+"sites": 665,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Shropshire Council",
+"sites": 117,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Slough Borough Council",
+"sites": 109,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Solihull Metropolitan Borough Council",
+"sites": 91,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Somerset Council",
+"sites": 236,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "South Cambridgeshire District Council",
+"sites": 145,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "South Derbyshire District Council",
+"sites": 22,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "South Downs National Park Authority",
+"sites": 78,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "South Hams District Council",
+"sites": 13,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "South Holland District Council",
+"sites": 41,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "South Kesteven District Council",
+"sites": 12,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "South Norfolk District Council",
+"sites": 67,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "South Oxfordshire District Council",
+"sites": 88,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "South Ribble Borough Council",
+"sites": 25,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "South Staffordshire Council",
+"sites": 63,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "South Tyneside Council",
+"sites": 68,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Southend-on-Sea Borough Council",
+"sites": 55,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Spelthorne Borough Council",
+"sites": 56,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "St Helens Council",
+"sites": 130,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Stafford Borough Council",
+"sites": 31,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Staffordshire Moorlands District Council",
+"sites": 38,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Stockton-on-Tees Borough Council",
+"sites": 16,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Stratford-on-Avon District Council",
+"sites": 98,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Stroud District Council",
+"sites": 66,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Sunderland City Council",
+"sites": 59,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Surrey Heath Borough Council",
+"sites": 50,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Swindon Borough Council",
+"sites": 167,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Tameside Metropolitan Borough Council",
+"sites": 96,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Tamworth Borough Council",
+"sites": 38,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Teignbridge District Council",
+"sites": 20,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Telford & Wrekin Council",
+"sites": 55,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Tendring District Council",
+"sites": 65,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Test Valley Borough Council",
+"sites": 16,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Tewkesbury Borough Council",
+"sites": 15,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Three Rivers District Council",
+"sites": 58,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Thurrock Council",
+"sites": 66,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Tonbridge and Malling Borough Council",
+"sites": 17,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Torbay Council",
+"sites": 82,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Torridge District Council",
+"sites": 31,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Trafford Metropolitan Borough Council",
+"sites": 59,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Tunbridge Wells Borough Council",
+"sites": 119,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Uttlesford District Council",
+"sites": 29,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Vale of White Horse District Council",
+"sites": 64,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Wakefield Metropolitan District Council",
+"sites": 209,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Walsall Metropolitan Borough Council",
+"sites": 83,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Warrington Borough Council",
+"sites": 163,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Warwick District Council",
+"sites": 29,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Watford Borough Council",
+"sites": 82,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Wealden District Council",
+"sites": 40,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Welwyn Hatfield Borough Council",
+"sites": 71,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "West Berkshire Council",
+"sites": 47,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "West Devon Borough Council",
+"sites": 4,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "West Lancashire Borough Council",
+"sites": 39,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "West Lindsey District Council",
+"sites": 58,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "West Northamptonshire Council",
+"sites": 83,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "West Oxfordshire District Council",
+"sites": 27,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "West Suffolk Council",
+"sites": 27,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Westmorland and Furness Council",
+"sites": 59,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Wigan Metropolitan Borough Council",
+"sites": 137,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Wiltshire Council",
+"sites": 156,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Winchester City Council",
+"sites": 91,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Wirral Borough Council",
+"sites": 165,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Woking Borough Council",
+"sites": 9,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Wokingham Borough Council",
+"sites": 72,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Worcester City Council",
+"sites": 61,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Worthing Borough Council",
+"sites": 24,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": true
+},
+{
+"org": "Wychavon District Council",
+"sites": 14,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Wyre Borough Council",
+"sites": 43,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Wyre Forest District Council",
+"sites": 40,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+},
+{
+"org": "Yorkshire Dales National Park Authority",
+"sites": 11,
+"in": 0,
+"share": 0.0,
+"in_hmo": 0,
+"in_to_resi": 0,
+"publishes_a4": false
+}
+]
+}

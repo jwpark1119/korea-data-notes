@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>英国のブラウンフィールド用地、Article 4の地図を公開する自治体では46%が規制区域内</title>
+<meta name="description">We overlaid England's 28,496 brownfield register sites on 7,532 Article 4 direction areas. In the 116 councils that publish both, 46% of sites fall inside an Article 4 area, mostly because of city-wide HMO directions. Council table and limits.">
+<style>
+/* VOICE: data desk — finding, then the catch, then the table
+   IDEA: one headline number that changes once you control for who publishes the maps
+   COLOUR: white / deep navy at night; accent #0b6e4f (planning green); ink near-black
+   TYPE: IBM Plex Sans KR + system CJK; LAYOUT: single 820px column, searchable table */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#0b6e4f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card);font-size:13px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+#q{min-height:44px;flex:1 1 220px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+.chip{min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+#n{color:var(--mute);font-size:14px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;max-height:620px;overflow-y:auto}
+.sub{color:var(--mute);font-size:13px}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://korea-data-notes.vercel.app/ja/articles/uk-brownfield-article4/"><link rel="alternate" hreflang="en" href="https://korea-data-notes.vercel.app/en/articles/uk-brownfield-article4/"><link rel="alternate" hreflang="ko" href="https://korea-data-notes.vercel.app/ko/articles/uk-brownfield-article4/"><link rel="alternate" hreflang="ja" href="https://korea-data-notes.vercel.app/ja/articles/uk-brownfield-article4/"><link rel="alternate" hreflang="zh-Hans" href="https://korea-data-notes.vercel.app/zh/articles/uk-brownfield-article4/"><link rel="alternate" hreflang="x-default" href="https://korea-data-notes.vercel.app/en/articles/uk-brownfield-article4/"><meta property="og:type" content="article"><meta property="og:url" content="https://korea-data-notes.vercel.app/ja/articles/uk-brownfield-article4/"><meta property="og:title" content="英国のブラウンフィールド用地、Article 4の地図を公開する自治体では46%が規制区域内"><meta property="og:description" content="ブラウンフィールド28,496か所×Article 4区域7,532：全国23.6%、両方を公開する自治体では46%。市全体のHMO規制が大半で、オフィス・商業→住宅の規制区域内は770か所。"><meta property="og:site_name" content="韓国データノート"><meta property="article:published_time" content="2026-12-14"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "英国のブラウンフィールド用地、Article 4の地図を公開する自治体では46%が規制区域内", "datePublished": "2026-12-14", "url": "https://korea-data-notes.vercel.app/ja/articles/uk-brownfield-article4/", "inLanguage": "ja", "publisher": {"@type": "Organization", "name": "Korea Data Notes"}}</script><script>window.__LANG="ja"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style></head>
+<body><nav class="sitebar" style="border-bottom:1px solid rgba(128,128,128,.25);font:14px/1.4 system-ui,sans-serif"><div style="max-width:820px;margin:0 auto;padding:10px 20px;display:flex;gap:16px;flex-wrap:wrap"><a href="../../../ja/" style="color:inherit;text-decoration:none"><b>韓国データノート</b></a><a href="../../../ja/about.html" style="color:inherit">このサイトについて</a></div></nav>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/uk-brownfield-article4/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/uk-brownfield-article4/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../ja/articles/uk-brownfield-article4/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">日本語</a><a href="../../../zh/articles/uk-brownfield-article4/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+
+<div data-l="ja" class="on" lang="ja">
+<h1>英国のブラウンフィールド用地、Article 4の地図を公開する自治体では46%が規制区域内</h1>
+<p class="meta">分析｜2026年12月14日｜英国政府 planning.data.gov.uk「brownfield-land」「article-4-direction-area」（2026年12月11日取得）</p>
+<p class="big">イングランドの自治体は、住宅を建てられる既開発地を「ブラウンフィールド登録簿」として公開しています。その28,496か所をArticle 4区域の地図に重ねると、6,729か所（23.6%）が区域内にありました。Article 4区域は、許可なしでできる特定の開発を自治体が止めている区域です。ただしこの数字は実態より低めです。用地がある306自治体のうち190自治体は、Article 4区域をまったく登録していないためです。両方のデータを公開している116自治体に絞ると、46%（14,534か所中6,692か所）になります。</p>
+<div class="kpi">
+<div><b>46%</b><span>両データを公開する116自治体での区域内の割合</span></div>
+<div><b>23.6%</b><span>データのない自治体も含めた全国の割合</span></div>
+<div><b>28 対 53</b><span>用地の9割以上が区域内の自治体と、1割未満の自治体</span></div>
+<div><b>3,818か所</b><span>HMO（シェアハウス型住宅）規制区域内の用地。種類が分かる中で最多</span></div>
+</div>
+<h2>「ほぼ全部」か「ほとんどなし」か</h2>
+<p>自治体ごとの差は極端です。28自治体では用地の9割以上が区域内にあり、そのうち16自治体は100%です。一方、53自治体は1割未満でした。自治体の中央値は17%で、全国平均はどの地域の実態にも当てはまりません。割合が高いのは市全体を対象にした規制がある自治体です。バーミンガムは908か所中905か所、サルフォードは525か所中465か所、バーネットは235か所すべて、ルイシャムは219か所中218か所が区域内で、いずれもHMO規制です。</p>
+<h2>重なりよりも「何を止めているか」が大事です</h2>
+<div class="rule">
+<p>Article 4は特定の「許可不要の開発」を止め、その変更に計画許可の申請を求める仕組みです。ブラウンフィールドに新築する場合はもともと許可が必要なので、多くの用地では重なっていても大きな違いはありません。影響が大きいのは用途変更です。HMO規制は一般住宅を小規模シェアハウスに変えることを、オフィス・商業規制はそれらの建物を許可なく住宅に変えるルートを止めます。</p>
+<p>7,532区域のうち、名称や説明に対象が書かれているのは526区域（7%）だけです。区域内の用地のうち3,818か所はHMOに触れた区域、770か所はオフィス・商業から住宅への転用に触れた区域にあります。後者はサザーク（405）、ハックニー（89）、ウェストミンスター（84）、ルートン（71）、カムデン（55）に集中しています。残る3,033か所は、データからは規制の範囲がわかりません。</p>
+</div>
+<h2>そのほかにわかったこと</h2>
+<ul>
+<li>許可状況の差は小さく、区域内の用地の64.8%が「許可済み」で、全体（60.1%）とあまり変わりません。</li>
+<li>区域内の用地の最低住宅数は合計531,710戸です。1か所あたりの中央値は10戸で、上位10か所で9%を占めます。</li>
+<li>許可状況の値は統一されておらず、「Submitted」「Started」や誤記「pemrissioned」が混ざっています。</li>
+</ul>
+<h2>自治体別の一覧</h2>
+</div>
+
+<div class="ctl"><input id="q" type="search" autocomplete="off"><button class="chip" id="fi" aria-pressed="false"></button><span id="n" aria-live="polite"></span></div>
+<div class="tw"><table><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div>
+
+
+<div data-l="ja" class="on" lang="ja">
+<h2>方法と限界</h2>
+<p>ブラウンフィールドは終了日がなく座標のある現行の登録を使い、位置と住宅数が同じ重複は整理しました。Article 4は境界のある現行の区域です。用地の代表点が区域内に入れば「区域内」と数え、用地の境界は使っていません。規制の範囲は区域の名称・説明・メモの語（HMO、オフィス・商業などから住宅）で判断しました。多くの区域は地名しか書かれていないため、ここでは範囲「不明」としており、規制がないという意味ではありません。自治体名はプラットフォームの組織一覧によります。プラットフォームにArticle 4のデータがない自治体にも、実際には規制がある場合があります。</p>
+</div>
+
+</article>
+<footer>
+
+
+<p data-l="ja" class="on" lang="ja">出典：英国住宅・コミュニティ・地方自治省 planning.data.gov.uk のデータセット brownfield-land、article-4-direction-area、organisation（files.planning.data.gov.uk、2026年12月11日・14日取得、Open Government Licence）。</p>
+
+</footer>
+</main>
+<script>
+{
+const T={en:{q:'Search a council',fi:'Councils that publish Article 4',n:(a,b)=>`${a} of ${b} councils`,h:['Council','Brownfield sites','Inside Article 4','Share','HMO area','Office/commercial → homes'],no:'no Article 4 data'},
+ko:{q:'지자체 찾기 (영문)',fi:'Article 4 공개 지자체만',n:(a,b)=>`${b}곳 중 ${a}곳`,h:['지자체','브라운필드 부지','Article 4 구역 안','비율','HMO 구역','사무실·상업→주거'],no:'Article 4 자료 없음'},
+ja:{q:'自治体名で検索（英語）',fi:'Article 4公開自治体のみ',n:(a,b)=>`${b}自治体中 ${a}`,h:['自治体','用地数','区域内','割合','HMO区域','オフィス・商業→住宅'],no:'Article 4データなし'},
+zh:{q:'搜索地方政府（英文）',fi:'只看公布Article 4的',n:(a,b)=>`共${b}个，显示${a}个`,h:['地方政府','棕地数','Article 4区内','比例','HMO区','办公/商业→住宅'],no:'无Article 4数据'}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D=[],only=true;
+const $=id=>document.getElementById(id);
+function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
+ $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('fi').textContent=T[l].fi;$('fi').setAttribute('aria-pressed',only);$('th').innerHTML=T[l].h.map((h,i)=>`<th${i?' class="n"':''}>${esc(h)}</th>`).join('');draw()}
+function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
+ for(const r of D){if(only&&!r.publishes_a4)continue;if(q&&!r.org.toLowerCase().includes(q))continue;n++;
+  o+=`<tr><td>${esc(r.org)}${r.publishes_a4?'':`<div class="sub">${esc(t.no)}</div>`}</td><td class="n">${r.sites.toLocaleString('en')}</td><td class="n">${r.in.toLocaleString('en')}</td><td class="n">${r.publishes_a4?Math.round(r.share*100)+'%':'—'}</td><td class="n">${r.in_hmo||''}</td><td class="n">${r.in_to_resi||''}</td></tr>`}
+ $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+$('q').addEventListener('input',draw);$('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};
+fetch('councils.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the table. Please reload.'});
+lang(L);
+}
+</script>
+</body>
+</html>
