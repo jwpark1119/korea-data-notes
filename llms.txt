@@ -15,3 +15,8 @@
 - [Seoul's last subway: about 00:45 on weekdays, an hour earlier at weekends](https://korea-data-notes.vercel.app/en/articles/seoul-last-trains/): From Seoul Metro's timetable: median last train 00:44 on weekdays, 23:54 at weekends; the last train often stops short (Hongdae's 00:49 runs only to Euljiro 1-ga). Search any station; night buses N13–N75 and airport N6000s. (2026-12-14)
 - [Which countries' recalls does Korea copy, and how fast? US in about 4 days, UK in batches](https://korea-data-notes.vercel.app/en/articles/kr-overseas-recalls-by-country/): Exact link matching of US CPSC, UK GOV.UK and Health Canada notices against Korea's overseas-recall list: 75% of 2026 US recalls found, median 4 days; UK 74% in 2025 but a backlog since June 2026; Canada 43%. (2026-12-14)
 - [Overseas-bought products failed Korea's safety tests 3.5 times as often as products sold in Korea](https://korea-data-notes.vercel.app/en/articles/direct-purchase-vs-domestic/): Korea tested 1,200 overseas-bought products in 2026: 17.5% failed vs about 5% for products sold in Korea. Children's clothing, pool floats, chargers and LED lights failed most; chemical failures exceeded limits by similar margins (median 5.5× vs 6.3×). (2026-12-14)
+
+## Data (CSV, free to reuse with attribution)
+- [last_trains.csv](https://korea-data-notes.vercel.app/data/last_trains.csv): 서울교통공사 열차운행시각표 (data.go.kr 15098251, file 2026-09-01)
+- [station_toilets.csv](https://korea-data-notes.vercel.app/data/station_toilets.csv): 서울교통공사 역사 화장실 (data.go.kr 15044453) + 서울시메트로9호선 2·3단계 (15120811); names: 서울교통공사 역명다국어표기 (OA-2751)
+- [station_names.csv](https://korea-data-notes.vercel.app/data/station_names.csv): 서울교통공사 역명다국어표기 (OA-2751); 전국 도시철도 역사정보 표준데이터; 국가철도공단 RAFIS 역 정보 (15132601)
