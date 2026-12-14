@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>韩国产品召回4,330起：九成是政府责令，儿童用品近八成因有害物质</title>
+<meta name="description">An analysis of every domestic product recall on Korea's SafetyKorea list, 2012–2026: who orders them, what fails (phthalates, lead, overheating), where the products are made, and how that compares with the recalls Korea lists from abroad.">
+<style>
+/* VOICE: data desk — the three numbers first, then the split by product type, then the trend
+   IDEA: Korea's recalls are government-ordered and chemical; abroad they are mostly voluntary
+   COLOUR: white / deep navy at night; accent #c2255c; ink near-black
+   TYPE: IBM Plex Sans KR + system CJK; LAYOUT: single 820px column, two tables */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#c2255c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card);font-size:13px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://korea-data-notes.vercel.app/zh/articles/kr-product-recalls/"><link rel="alternate" hreflang="en" href="https://korea-data-notes.vercel.app/en/articles/kr-product-recalls/"><link rel="alternate" hreflang="ko" href="https://korea-data-notes.vercel.app/ko/articles/kr-product-recalls/"><link rel="alternate" hreflang="ja" href="https://korea-data-notes.vercel.app/ja/articles/kr-product-recalls/"><link rel="alternate" hreflang="zh-Hans" href="https://korea-data-notes.vercel.app/zh/articles/kr-product-recalls/"><link rel="alternate" hreflang="x-default" href="https://korea-data-notes.vercel.app/en/articles/kr-product-recalls/"><meta property="og:type" content="article"><meta property="og:url" content="https://korea-data-notes.vercel.app/zh/articles/kr-product-recalls/"><meta property="og:title" content="韩国产品召回4,330起：九成是政府责令，儿童用品近八成因有害物质"><meta property="og:description" content="韩国全部国内召回（2012–2026）：89%为责令召回（海外64%为主动）；儿童用品多因邻苯和铅，电器多因过热；中国制造占比升至61%。"><meta property="og:site_name" content="韩国数据笔记"><meta property="article:published_time" content="2026-12-14"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "韩国产品召回4,330起：九成是政府责令，儿童用品近八成因有害物质", "datePublished": "2026-12-14", "url": "https://korea-data-notes.vercel.app/zh/articles/kr-product-recalls/", "inLanguage": "zh-Hans", "publisher": {"@type": "Organization", "name": "Korea Data Notes"}}</script><script>window.__LANG="zh"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style></head>
+<body><nav class="sitebar" style="border-bottom:1px solid rgba(128,128,128,.25);font:14px/1.4 system-ui,sans-serif"><div style="max-width:820px;margin:0 auto;padding:10px 20px;display:flex;gap:16px;flex-wrap:wrap"><a href="../../../zh/" style="color:inherit;text-decoration:none"><b>韩国数据笔记</b></a><a href="../../../zh/about.html" style="color:inherit">关于</a></div></nav>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/kr-product-recalls/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/kr-product-recalls/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../ja/articles/kr-product-recalls/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../zh/articles/kr-product-recalls/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">中文</a></nav>
+<article>
+
+
+
+<div data-l="zh" class="on" lang="zh-Hans">
+<h1>韩国产品召回4,330起：九成是政府责令，儿童用品近八成因有害物质</h1>
+<p class="meta">分析｜2026年12月14日｜韩国国家技术标准院产品安全信息中心全部国内召回（2012年–2026年12月14日）</p>
+<p class="big">韩国的产品召回大多是政府责令的，而不是企业主动的。2012年以来4,330起消费品召回中，3,862起（89%）是责令召回，主动召回只有423起（10%）。同一机构整理的海外召回则正好相反，64%记为主动召回。</p>
+<div class="kpi">
+<div><b>89%</b><span>政府责令的召回（4,330起中3,862起）</span></div>
+<div><b>78%</b><span>儿童用品召回中因邻苯二甲酸酯、铅、镉等有害物质的比例（2,083起中1,628起）</span></div>
+<div><b>72%</b><span>电器召回中因过热、绝缘、触电的比例（1,389起中994起）</span></div>
+<div><b>51%</b><span>中国制造的产品（2,211起），韩国本土生产占38%（1,644起）</span></div>
+</div>
+<h2>出口韩国的工厂和卖家要注意：儿童用品主要栽在有害物质上</h2>
+<p>召回里将近一半（2,083起）是儿童用品，其中每五起就有四起是因为有害物质。总体看，邻苯二甲酸酯类增塑剂848起、铅629起、镉199起，一件产品同时查出几种的情况也不少。儿童用品召回中中国制造有1,311起，远多于韩国本土的541起。做韩国市场的儿童箱包、玩具、服装，出货前务必按部件做好有害物质检测，并保存KC认证相关报告。</p>
+<h2>电器反而是韩国本土产品多</h2>
+<p>电器召回（1,389起）以过热、触电等电气问题为主，也是唯一韩国本土生产（807起）多于中国制造（500起）的品类。召回主体中进口商占58%（2,523起），制造商占38%（1,625起）。</p>
+<h2>召回总数下降，但中国制造和有害物质的占比上升</h2>
+<p>召回在2015年达到484起的高峰，2022年起每年约250起。同期中国制造的占比从2015年的44%升到2025年的55%，2026年（截至目前）为61%；因有害物质的召回从32%升到50%。</p>
+<div class="rule"><p><b>国内召回与海外召回对比。</b>韩国整理的34,343条海外召回中，已知产地的产品81%是中国制造；国内召回中这一比例是54%。海外名单以欧盟预警为主，欧盟通常由企业主动下架，这大概就是主动与责令比例相反的原因（推测）。数据里没有记录责令的理由。</p></div>
+</div>
+<div class="tw"><table><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div>
+
+
+
+<div data-l="zh" class="on" lang="zh-Hans">
+<h2>方法和局限</h2>
+<p>4,330条国内召回记录全部于2026年12月14日通过产品安全信息中心OpenAPI获取。2012年只有7条，所以年度表从2013年开始。品类、召回类型、产地和召回主体均按记录原文。原因按"产品缺陷"字段的关键词分类：有害物质包括邻苯二甲酸酯、铅、镉、甲醛、硼、pH、镍、防腐剂等；电气包括火灾、过热、绝缘、触电；机械危险包括绳带、窒息等。一起召回可能同时属于多类，没用这些词描述的原因没有计入。海外对比使用同一API的34,343条国外召回，产地比例已剔除产地不明的记录。</p>
+</div>
+</article>
+<footer>
+
+
+
+<p data-l="zh" class="on" lang="zh-Hans">来源：韩国国家技术标准院产品安全信息中心OpenAPI国内召回信息、国外召回信息（safetykorea.kr，2026年12月14日获取）。</p>
+</footer>
+</main>
+<script>
+{
+const T={en:{h:['Year','Recalls','Ordered','Made in China','Cites a chemical'],p:'so far'},ko:{h:['연도','리콜','명령 리콜','중국산','유해물질 원인'],p:'지금까지'},ja:{h:['年','リコール','命令','中国製','化学物質が原因'],p:'現時点'},zh:{h:['年份','召回数','责令召回','中国制造','因有害物质'],p:'截至目前'}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),S=null;
+const $=id=>document.getElementById(id);
+const pc=(a,b)=>b?Math.round(a/b*100)+'%':'—';
+function draw(){if(!S)return;const t=T[L];$('th').innerHTML=t.h.map((h,i)=>`<th${i?' class="n"':''}>${esc(h)}</th>`).join('');
+ $('tb').innerHTML=Object.entries(S.by_year).filter(([y])=>y>'2012').map(([y,v])=>`<tr><td>${y}${y==='2026'?` <span style="color:var(--mute);font-size:13px">(${esc(t.p)})</span>`:''}</td><td class="n">${v.n}</td><td class="n">${pc(v.ordered,v.n)}</td><td class="n">${pc(v.china,v.n)}</td><td class="n">${pc(v.chem,v.n)}</td></tr>`).join('')}
+function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));draw()}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+fetch('stats.json').then(r=>r.json()).then(j=>{S=j;draw()}).catch(()=>{$('tb').innerHTML='<tr><td>Could not load the table. Please reload.</td></tr>'});
+lang(L);
+}
+</script>
+</body>
+</html>
