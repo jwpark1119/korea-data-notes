@@ -1,0 +1,7 @@
+# Korea Data Notes (한국 데이터 노트)
+
+> Original analysis built from official open data — Korean travel and cross-border product safety.
+
+## Articles
+- [Seoul subway station names in English, Japanese and Chinese — and the 41 that are not romanized](https://jwpark1119.github.io/korea-data-notes/articles/seoul-station-names/): Official names for 315 stations on lines 1–9. 41 of 247 Seoul Metro stations have translated English names, such as Hongik Univ. for 홍대입구. (2026-12-14)
+- [How fast did overseas recalls reach Korea's overseas-recall list? 22,202 EU alerts matched by barcode](https://jwpark1119.github.io/korea-data-notes/articles/overseas-recalls-korea/): In 277 barcode-linked pairs the Korean listing came a median 2 days after the EU alert; only 27% of barcoded EU alerts appeared in the Korean list (2019–2021 file). (2026-12-14)
