@@ -1,0 +1,1755 @@
+[
+{
+"key": "myeongdong",
+"ko": "명동",
+"lat": 37.5636,
+"lon": 126.9858,
+"point": "Myeongdong-gil centre",
+"visitors": 100910,
+"n300": 3,
+"pub300": 1,
+"open300": 2,
+"allday500": 3,
+"acc300": 2,
+"nearest_m": 162,
+"stations": [
+{
+"ko": "명동",
+"en": "Myeongdong",
+"ja": "ミョンドン",
+"zh": "明洞",
+"m": 298,
+"lines": [
+"4"
+],
+"toilets": [
+[
+"4",
+"in",
+"B1",
+"5"
+]
+]
+},
+{
+"ko": "을지로입구",
+"en": "Euljiro 1(il)ga",
+"ja": "ウルチロイック",
+"zh": "乙支路入口",
+"m": 390,
+"lines": [
+"2"
+],
+"toilets": [
+[
+"2",
+"out",
+"B1",
+"4"
+]
+]
+},
+{
+"ko": "을지로3가",
+"en": "Euljiro 3(sam)ga",
+"ja": "ウルチロサムガ",
+"zh": "乙支路三街",
+"m": 538,
+"lines": [
+"2",
+"3"
+],
+"toilets": [
+[
+"2",
+"out",
+"B1",
+"2"
+],
+[
+"3",
+"in",
+"B2",
+"3"
+]
+]
+}
+],
+"top": [
+{
+"ko": "명동파출소",
+"en": "Myeongdong Police Box",
+"m": 162,
+"type": "o",
+"h": [
+"9:00–18:00",
+"9:00~18:00",
+"9:00–18:00",
+"9:00–18:00"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "남대문세무서",
+"en": "Namdaemunsemuseo",
+"m": 263,
+"type": "p",
+"h": [
+"(09:00–18:00)",
+"정시(09:00~18:00)",
+"(09:00–18:00)",
+"(09:00–18:00)"
+],
+"allday": false,
+"acc": true,
+"diaper": false
+},
+{
+"ko": "한국전력공사 서울본부",
+"en": "Hangukjeollyeokgongsa Seoulbonbu",
+"m": 284,
+"type": "o",
+"h": [
+"09:00–18:00",
+"09:00~18:00",
+"09:00–18:00",
+"09:00–18:00"
+],
+"allday": false,
+"acc": true,
+"diaper": false
+},
+{
+"ko": "시청B 지하상가",
+"en": "SicheongB Jihasangga",
+"m": 307,
+"type": "p",
+"h": [
+"05:00–24:00",
+"05:00~24:00",
+"05:00–24:00",
+"05:00–24:00"
+],
+"allday": false,
+"acc": false,
+"diaper": true
+}
+],
+"name": [
+"Myeongdong",
+"明洞（ミョンドン）",
+"明洞"
+]
+},
+{
+"key": "nseoultower",
+"ko": "N서울타워",
+"lat": 37.55117,
+"lon": 126.98823,
+"point": "tower",
+"visitors": 57370,
+"n300": 2,
+"pub300": 2,
+"open300": 0,
+"allday500": 4,
+"acc300": 0,
+"nearest_m": 253,
+"stations": [
+{
+"ko": "명동",
+"en": "Myeongdong",
+"ja": "ミョンドン",
+"zh": "明洞",
+"m": 1101,
+"lines": [
+"4"
+],
+"toilets": [
+[
+"4",
+"in",
+"B1",
+"5"
+]
+]
+},
+{
+"ko": "회현",
+"en": "Hoehyeon (Namdaemun Market)",
+"ja": "フェヒョン",
+"zh": "会贤(南大门市场)",
+"m": 1208,
+"lines": [
+"4"
+],
+"toilets": [
+[
+"4",
+"in",
+"B2",
+"3"
+]
+]
+},
+{
+"ko": "충무로",
+"en": "Chungmuro",
+"ja": "チュンムロ",
+"zh": "忠武路",
+"m": 1250,
+"lines": [
+"3",
+"4"
+],
+"toilets": [
+[
+"4",
+"in",
+"B2",
+"3"
+]
+]
+}
+],
+"top": [
+{
+"ko": "남측순환로 출구 화장실",
+"en": "Namcheuksunhwallo Chulgu Toilet",
+"m": 253,
+"type": "p",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": false,
+"diaper": true
+},
+{
+"ko": "검표소 화장실",
+"en": "Geompyoso Toilet",
+"m": 253,
+"type": "p",
+"h": [
+"24 hours a day",
+"24시간",
+"1日24時間",
+"每天24小时"
+],
+"allday": true,
+"acc": false,
+"diaper": true
+},
+{
+"ko": "수복천 입구",
+"en": "Subokcheon Entrance",
+"m": 307,
+"type": "p",
+"h": [
+"24 hours a day",
+"24시간",
+"1日24時間",
+"每天24小时"
+],
+"allday": true,
+"acc": false,
+"diaper": true
+},
+{
+"ko": "잠두체육회화장실",
+"en": "Jamducheyukhoe Toilet",
+"m": 485,
+"type": "o",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": true,
+"diaper": true
+}
+],
+"name": [
+"N Seoul Tower",
+"Nソウルタワー",
+"N首尔塔"
+]
+},
+{
+"key": "coex",
+"ko": "삼성역·코엑스",
+"lat": 37.51169,
+"lon": 127.05914,
+"point": "KTO: COEX",
+"visitors": 46813,
+"n300": 2,
+"pub300": 0,
+"open300": 2,
+"allday500": 0,
+"acc300": 0,
+"nearest_m": 38,
+"stations": [
+{
+"ko": "봉은사",
+"en": "Bongeunsa",
+"ja": "ポンウンサ",
+"zh": "奉恩寺",
+"m": 298,
+"lines": [
+"9"
+],
+"toilets": [
+[
+"9",
+"out",
+"B1",
+"3"
+]
+]
+},
+{
+"ko": "삼성",
+"en": "Samseong (World Trade Center Seoul)",
+"ja": "サムソン(三成)",
+"zh": "三成(会展中心)",
+"m": 479,
+"lines": [
+"2"
+],
+"toilets": [
+[
+"2",
+"out",
+"B1",
+"3"
+]
+]
+},
+{
+"ko": "삼성중앙",
+"en": "Samseong Jungang",
+"ja": "サムソン・チュンアン",
+"zh": "三成中央",
+"m": 537,
+"lines": [
+"9"
+],
+"toilets": [
+[
+"9",
+"out",
+"B1",
+"5"
+]
+]
+}
+],
+"top": [
+{
+"ko": "힐링센터(코엑스)",
+"en": "Hillingsenteo (Koekseu)",
+"m": 38,
+"type": "o",
+"h": [
+"09:00–18:00",
+"09:00~18:00",
+"09:00–18:00",
+"09:00–18:00"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "심스빌딩",
+"en": "Simseubilding",
+"m": 199,
+"type": "o",
+"h": [
+"06:00–21:00",
+"06:00~21:00",
+"06:00–21:00",
+"06:00–21:00"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "(주)서영제이앤에스",
+"en": "Seoyeongjeiaeneseu",
+"m": 343,
+"type": "o",
+"h": [
+"9:00–18:00",
+"9:00~18:00",
+"9:00–18:00",
+"9:00–18:00"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "삼성1파출소",
+"en": "Samseong 1 Police Box",
+"m": 371,
+"type": "p",
+"h": [
+"09:00–18:00",
+"9시~18시",
+"09:00–18:00",
+"09:00–18:00"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+}
+],
+"name": [
+"Samseong Station & COEX",
+"三成（サムソン）駅・COEX",
+"三成站·COEX"
+]
+},
+{
+"key": "gangnam",
+"ko": "강남역",
+"lat": 37.49805,
+"lon": 127.02795,
+"point": "station",
+"visitors": 41210,
+"n300": 3,
+"pub300": 0,
+"open300": 3,
+"allday500": 5,
+"acc300": 2,
+"nearest_m": 169,
+"stations": [
+{
+"ko": "강남",
+"en": "Gangnam",
+"ja": "カンナム",
+"zh": "江南",
+"m": 0,
+"lines": [
+"2"
+],
+"toilets": [
+[
+"2",
+"in",
+"B1",
+"12"
+]
+]
+},
+{
+"ko": "신논현",
+"en": "Sinnonhyeon",
+"ja": "",
+"zh": "",
+"m": 776,
+"lines": [
+"9"
+],
+"toilets": []
+},
+{
+"ko": "역삼",
+"en": "Yeoksam",
+"ja": "ヨッサム",
+"zh": "驿三",
+"m": 802,
+"lines": [
+"2"
+],
+"toilets": [
+[
+"2",
+"out",
+"B2",
+"3"
+]
+]
+}
+],
+"top": [
+{
+"ko": "케이스퀘어강남",
+"en": "Keiseukweeogangnam",
+"m": 169,
+"type": "o",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "대우벨라체",
+"en": "Daeubellache",
+"m": 292,
+"type": "o",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": true,
+"diaper": false
+},
+{
+"ko": "그레이츠 강남",
+"en": "Geureicheu Gangnam",
+"m": 296,
+"type": "o",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": true,
+"diaper": false
+},
+{
+"ko": "역삼문화공원 제1호 공영주차장",
+"en": "Yeoksammunhwa Park Je 1 Ho Public Parking",
+"m": 353,
+"type": "p",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": false,
+"diaper": false
+}
+],
+"name": [
+"Gangnam Station",
+"江南（カンナム）駅",
+"江南站"
+]
+},
+{
+"key": "hongdae",
+"ko": "홍대 일대",
+"lat": 37.555999,
+"lon": 126.924307,
+"point": "KTO: Hongdae pedestrian street",
+"visitors": 40213,
+"n300": 2,
+"pub300": 1,
+"open300": 1,
+"allday500": 0,
+"acc300": 1,
+"nearest_m": 85,
+"stations": [
+{
+"ko": "홍대입구",
+"en": "Hongik Univ.",
+"ja": "ホンデイック",
+"zh": "弘益大学",
+"m": 102,
+"lines": [
+"2"
+],
+"toilets": [
+[
+"2",
+"out",
+"B1",
+"2"
+]
+]
+},
+{
+"ko": "상수",
+"en": "Sangsu",
+"ja": "サンス",
+"zh": "上水",
+"m": 931,
+"lines": [
+"6"
+],
+"toilets": [
+[
+"6",
+"out",
+"B2",
+"1 또는2 또는3 또는4"
+]
+]
+},
+{
+"ko": "합정",
+"en": "Hapjeong",
+"ja": "ハプチョン",
+"zh": "合井",
+"m": 1086,
+"lines": [
+"2",
+"6"
+],
+"toilets": [
+[
+"2",
+"in",
+"B1",
+"1"
+],
+[
+"6",
+"out",
+"B1",
+"8"
+]
+]
+}
+],
+"top": [
+{
+"ko": "오렌즈 비젼센터",
+"en": "Orenjeu Bijyeonsenteo",
+"m": 85,
+"type": "o",
+"h": [
+"11:00–21:00",
+"11~21",
+"11:00–21:00",
+"11:00–21:00"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "윗잔다리어린이공원화장실",
+"en": "Witjan Bridge Children's Park Toilet",
+"m": 165,
+"type": "p",
+"h": [
+"24 hours a day",
+"00~24",
+"1日24時間",
+"每天24小时"
+],
+"allday": false,
+"acc": true,
+"diaper": true
+},
+{
+"ko": "애프터눈커피 화장실",
+"en": "Aepeuteonunkeopi Toilet",
+"m": 325,
+"type": "o",
+"h": [
+"11:00–21:00",
+"11~21",
+"11:00–21:00",
+"11:00–21:00"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "동교치안센터 화장실",
+"en": "Donggyochiansenteo Toilet",
+"m": 407,
+"type": "o",
+"h": [
+"09:00–18:00",
+"09~18",
+"09:00–18:00",
+"09:00–18:00"
+],
+"allday": false,
+"acc": true,
+"diaper": true
+}
+],
+"name": [
+"Hongdae area",
+"弘大（ホンデ）エリア",
+"弘大一带"
+]
+},
+{
+"key": "namdaemun",
+"ko": "남대문시장",
+"lat": 37.55919,
+"lon": 126.97765,
+"point": "KTO",
+"visitors": null,
+"n300": 4,
+"pub300": 1,
+"open300": 3,
+"allday500": 2,
+"acc300": 1,
+"nearest_m": 113,
+"stations": [
+{
+"ko": "회현",
+"en": "Hoehyeon (Namdaemun Market)",
+"ja": "フェヒョン",
+"zh": "会贤(南大门市场)",
+"m": 82,
+"lines": [
+"4"
+],
+"toilets": [
+[
+"4",
+"in",
+"B2",
+"3"
+]
+]
+},
+{
+"ko": "서울",
+"en": "Seoul",
+"ja": "ソウル",
+"zh": "首尔",
+"m": 614,
+"lines": [
+"1",
+"4"
+],
+"toilets": [
+[
+"1",
+"out",
+"B1",
+"2"
+],
+[
+"4",
+"out",
+"B1",
+"11"
+]
+]
+},
+{
+"ko": "시청",
+"en": "City Hall",
+"ja": "シチョン",
+"zh": "市厅",
+"m": 671,
+"lines": [
+"1",
+"2"
+],
+"toilets": [
+[
+"1",
+"out",
+"B1",
+"5"
+],
+[
+"2",
+"in",
+"B1",
+"10"
+],
+[
+"2",
+"out",
+"B2",
+"11"
+]
+]
+}
+],
+"top": [
+{
+"ko": "남대문파출소",
+"en": "Namdaemun Police Box",
+"m": 113,
+"type": "o",
+"h": [
+"9:00–18:00",
+"9:00~18:00",
+"9:00–18:00",
+"9:00–18:00"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "남대문시장 공중화장실",
+"en": "Namdaemun Market Public Toilet",
+"m": 113,
+"type": "p",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": true,
+"diaper": true
+},
+{
+"ko": "회현파출소",
+"en": "Hoehyeon Police Box",
+"m": 125,
+"type": "o",
+"h": [
+"9:00–18:00",
+"9:00~18:00",
+"9:00–18:00",
+"9:00–18:00"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "회현동주민센터",
+"en": "Hoehyeondong Community Center",
+"m": 260,
+"type": "o",
+"h": [
+"Weekdays 7:00–20:00, Sat 8:00–17:00",
+"평일 7:00~20:00, 토요일 8:00~17:00",
+"平日 7:00–20:00, 土 8:00–17:00",
+"工作日 7:00–20:00, 周六 8:00–17:00"
+],
+"allday": false,
+"acc": false,
+"diaper": true
+}
+],
+"name": [
+"Namdaemun Market",
+"南大門市場",
+"南大门市场"
+]
+},
+{
+"key": "ddp",
+"ko": "동대문디자인플라자(DDP)",
+"lat": 37.56605,
+"lon": 127.00955,
+"point": "KTO",
+"visitors": null,
+"n300": 6,
+"pub300": 5,
+"open300": 1,
+"allday500": 11,
+"acc300": 5,
+"nearest_m": 230,
+"stations": [
+{
+"ko": "동대문역사문화공원",
+"en": "Dongdaemun History & Culture Park(DDP)",
+"ja": "トンデムンヨクサムンファゴンウォン(DDP)",
+"zh": "东大门历史文化公园(DDP)",
+"m": 64,
+"lines": [
+"2",
+"4",
+"5"
+],
+"toilets": [
+[
+"2",
+"in",
+"B1",
+"1"
+],
+[
+"4",
+"out",
+"B1",
+"8"
+],
+[
+"4",
+"in",
+"B2",
+"8"
+],
+[
+"5",
+"out",
+"B1",
+"7"
+]
+]
+},
+{
+"ko": "동대문",
+"en": "Dongdaemun",
+"ja": "トンデムン",
+"zh": "东大门",
+"m": 631,
+"lines": [
+"1",
+"4"
+],
+"toilets": [
+[
+"1",
+"out",
+"B1",
+"4"
+],
+[
+"4",
+"in",
+"B2",
+"9"
+]
+]
+},
+{
+"ko": "청구",
+"en": "Cheonggu",
+"ja": "チョング",
+"zh": "青丘",
+"m": 746,
+"lines": [
+"5",
+"6"
+],
+"toilets": [
+[
+"6",
+"out",
+"B1",
+"1"
+]
+]
+}
+],
+"top": [
+{
+"ko": "을지로119안전센터",
+"en": "Euljiro 119 Anjeonsenteo",
+"m": 230,
+"type": "o",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "동대문지상상가 1층",
+"en": "Dongdaemunjisangsangga 1 Cheung",
+"m": 266,
+"type": "p",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": true,
+"diaper": false
+},
+{
+"ko": "동대문지상상가 B1층",
+"en": "Dongdaemunjisangsangga B1 Cheung",
+"m": 266,
+"type": "p",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": true,
+"diaper": false
+},
+{
+"ko": "동대문지상상가 3층",
+"en": "Dongdaemunjisangsangga 3 Cheung",
+"m": 266,
+"type": "p",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": true,
+"diaper": false
+}
+],
+"name": [
+"Dongdaemun Design Plaza (DDP)",
+"東大門デザインプラザ（DDP）",
+"东大门设计广场（DDP）"
+]
+},
+{
+"key": "naksan",
+"ko": "낙산공원",
+"lat": 37.58052,
+"lon": 127.0065,
+"point": "KTO",
+"visitors": null,
+"n300": 4,
+"pub300": 2,
+"open300": 2,
+"allday500": 2,
+"acc300": 3,
+"nearest_m": 70,
+"stations": [
+{
+"ko": "혜화",
+"en": "Hyehwa",
+"ja": "ヘファ",
+"zh": "惠化",
+"m": 440,
+"lines": [
+"4"
+],
+"toilets": [
+[
+"4",
+"out",
+"B1",
+"3"
+]
+]
+},
+{
+"ko": "창신",
+"en": "Changsin",
+"ja": "チャンシン",
+"zh": "昌信",
+"m": 776,
+"lines": [
+"6"
+],
+"toilets": [
+[
+"6",
+"in",
+"B1",
+"3 또는4"
+]
+]
+},
+{
+"ko": "한성대입구",
+"en": "Hansung Univ. (Samseongyo)",
+"ja": "ハンソンデイック",
+"zh": "汉城大学(三仙桥)",
+"m": 875,
+"lines": [
+"4"
+],
+"toilets": [
+[
+"4",
+"out",
+"B1",
+"7"
+]
+]
+}
+],
+"top": [
+{
+"ko": "낙산공원 중앙광장",
+"en": "Naksan Park Jungang Plaza",
+"m": 70,
+"type": "o",
+"h": [
+"24 hours a day",
+"00~24",
+"1日24時間",
+"每天24小时"
+],
+"allday": false,
+"acc": true,
+"diaper": true
+},
+{
+"ko": "낙산공원 정상",
+"en": "Naksan Park Jeongsang",
+"m": 172,
+"type": "o",
+"h": [
+"24 hours a day",
+"00~24",
+"1日24時間",
+"每天24小时"
+],
+"allday": false,
+"acc": true,
+"diaper": false
+},
+{
+"ko": "창이놀이터",
+"en": "Changinoriteo",
+"m": 256,
+"type": "p",
+"h": [
+"09:00-16:00/Mon–Fri",
+"09:00-16:00/월~금",
+"09:00-16:00/月–金",
+"09:00-16:00/周一–周五"
+],
+"allday": false,
+"acc": false,
+"diaper": true
+},
+{
+"ko": "삼선어린이공원 공중화장실",
+"en": "Samseon Children's Park Public Toilet",
+"m": 277,
+"type": "p",
+"h": [
+"24 hours a day",
+"24시간",
+"1日24時間",
+"每天24小时"
+],
+"allday": true,
+"acc": true,
+"diaper": true
+}
+],
+"name": [
+"Naksan Park",
+"駱山公園",
+"骆山公园"
+]
+},
+{
+"key": "gwangjang",
+"ko": "광장시장",
+"lat": 37.57012,
+"lon": 126.9998,
+"point": "KTO",
+"visitors": null,
+"n300": 15,
+"pub300": 4,
+"open300": 11,
+"allday500": 4,
+"acc300": 3,
+"nearest_m": 0,
+"stations": [
+{
+"ko": "종로5가",
+"en": "Jongno 5(o)ga",
+"ja": "チョンノオガ",
+"zh": "钟路五街",
+"m": 208,
+"lines": [
+"1"
+],
+"toilets": [
+[
+"1",
+"out",
+"B1",
+"8"
+]
+]
+},
+{
+"ko": "을지로4가",
+"en": "Euljiro 4(sa)ga",
+"ja": "ウルチロサガ",
+"zh": "乙支路四街",
+"m": 435,
+"lines": [
+"2",
+"5"
+],
+"toilets": [
+[
+"2",
+"out",
+"B1",
+"2"
+],
+[
+"5",
+"out",
+"B1",
+"1 또는2"
+]
+]
+},
+{
+"ko": "종로3가",
+"en": "Jongno 3(sam)ga",
+"ja": "チョンノサムガ",
+"zh": "钟路三街",
+"m": 680,
+"lines": [
+"1",
+"3",
+"5"
+],
+"toilets": [
+[
+"1",
+"out",
+"B1",
+"1"
+],
+[
+"1",
+"in",
+"B1",
+"11"
+],
+[
+"3",
+"in",
+"B3",
+"7"
+],
+[
+"5",
+"in",
+"B1",
+"5"
+]
+]
+}
+],
+"top": [
+{
+"ko": "광장시장 3층 광장직물부",
+"en": "Plaza Market 3 Cheung Gwangjangjingmulbu",
+"m": 0,
+"type": "o",
+"h": [
+"08:00-19:00; Sun closed",
+"08:00-19:00+일요일폐쇄",
+"08:00-19:00; 日閉鎖",
+"08:00-19:00; 周日关闭"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "광장시장 3층 별관포목부",
+"en": "Plaza Market 3 Cheung Byeolgwanpomokbu",
+"m": 0,
+"type": "o",
+"h": [
+"08:00-19:00; Sun closed",
+"08:00-19:00+일요일폐쇄",
+"08:00-19:00; 日閉鎖",
+"08:00-19:00; 周日关闭"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "광장시장 3층 동관부",
+"en": "Plaza Market 3 Cheung Donggwanbu",
+"m": 0,
+"type": "o",
+"h": [
+"08:00-19:00; Sun closed",
+"08:00-19:00+일요일폐쇄",
+"08:00-19:00; 日閉鎖",
+"08:00-19:00; 周日关闭"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "광장시장 1층 청과부",
+"en": "Plaza Market 1 Cheung Cheonggwabu",
+"m": 0,
+"type": "o",
+"h": [
+"08:00-21:30",
+"08:00-21:30",
+"08:00-21:30",
+"08:00-21:30"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+}
+],
+"name": [
+"Gwangjang Market",
+"広蔵市場",
+"广藏市场"
+]
+},
+{
+"key": "bukchon",
+"ko": "북촌한옥마을",
+"lat": 37.579,
+"lon": 126.98669,
+"point": "KTO",
+"visitors": null,
+"n300": 7,
+"pub300": 3,
+"open300": 4,
+"allday500": 2,
+"acc300": 2,
+"nearest_m": 29,
+"stations": [
+{
+"ko": "안국",
+"en": "Anguk",
+"ja": "アングク",
+"zh": "安国",
+"m": 292,
+"lines": [
+"3"
+],
+"toilets": [
+[
+"3",
+"out",
+"B3",
+"4"
+]
+]
+},
+{
+"ko": "종각",
+"en": "Jonggak",
+"ja": "チョンガク",
+"zh": "钟阁",
+"m": 1028,
+"lines": [
+"1"
+],
+"toilets": [
+[
+"1",
+"out",
+"B1",
+"1"
+],
+[
+"1",
+"out",
+"B1",
+"4"
+]
+]
+},
+{
+"ko": "종로3가",
+"en": "Jongno 3(sam)ga",
+"ja": "チョンノサムガ",
+"zh": "钟路三街",
+"m": 1066,
+"lines": [
+"1",
+"3",
+"5"
+],
+"toilets": [
+[
+"1",
+"out",
+"B1",
+"1"
+],
+[
+"1",
+"in",
+"B1",
+"11"
+],
+[
+"3",
+"in",
+"B3",
+"7"
+],
+[
+"5",
+"in",
+"B1",
+"5"
+]
+]
+}
+],
+"top": [
+{
+"ko": "북촌문화센터",
+"en": "Bukchonmunhwasenteo",
+"m": 29,
+"type": "o",
+"h": [
+"Tue-Fri(09:00–18:00), Sat-Sun(09:00–17:00), Mon closed",
+"화-금(09:00~18:00), 토-일(09:00~17:00), 월 휴관",
+"火-金(09:00–18:00), 土-日(09:00–17:00), 月 休館",
+"周二-周五(09:00–18:00), 周六-周日(09:00–17:00), 周一 闭馆"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "원서공원",
+"en": "Wonseo Park",
+"m": 187,
+"type": "p",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "가회동 주민센터화장실",
+"en": "Gahoedong Community Center Toilet",
+"m": 204,
+"type": "o",
+"h": [
+"09:00–18:00",
+"09:00~18:00",
+"09:00–18:00",
+"09:00–18:00"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "홍염장 공방",
+"en": "Hongyeomjang Gongbang",
+"m": 217,
+"type": "o",
+"h": [
+"10:00–17:00",
+"10:00~17:00",
+"10:00–17:00",
+"10:00–17:00"
+],
+"allday": false,
+"acc": true,
+"diaper": false
+}
+],
+"name": [
+"Bukchon Hanok Village",
+"北村韓屋村",
+"北村韩屋村"
+]
+},
+{
+"key": "gyeongbokgung",
+"ko": "경복궁",
+"lat": 37.57603,
+"lon": 126.97672,
+"point": "KTO",
+"visitors": null,
+"n300": 2,
+"pub300": 1,
+"open300": 1,
+"allday500": 2,
+"acc300": 0,
+"nearest_m": 276,
+"stations": [
+{
+"ko": "경복궁",
+"en": "Gyeongbokgung (Government Complex-Seoul)",
+"ja": "キョンボックン",
+"zh": "景福宫(政府首尔厅舍)",
+"m": 278,
+"lines": [
+"3"
+],
+"toilets": [
+[
+"3",
+"in",
+"B2",
+"3"
+]
+]
+},
+{
+"ko": "광화문",
+"en": "Gwanghwamun(Sejong Center for the Performing Arts)",
+"ja": "クァンファムン",
+"zh": "光化门(世宗文化会馆)",
+"m": 488,
+"lines": [
+"5"
+],
+"toilets": [
+[
+"5",
+"out",
+"B1",
+"7 또는8"
+]
+]
+},
+{
+"ko": "안국",
+"en": "Anguk",
+"ja": "アングク",
+"zh": "安国",
+"m": 773,
+"lines": [
+"3"
+],
+"toilets": [
+[
+"3",
+"out",
+"B3",
+"4"
+]
+]
+}
+],
+"top": [
+{
+"ko": "주식회사 대양씨앤씨 경복궁주유소",
+"en": "Daeyangssiaenssi Gyeongbokgung Gas Station",
+"m": 276,
+"type": "p",
+"h": [
+"Open 24 hours",
+"상시",
+"24時間",
+"24小时"
+],
+"allday": true,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "세종로공영주차장",
+"en": "Sejongno Public Parking",
+"m": 287,
+"type": "o",
+"h": [
+"24 hours a day",
+"00~24",
+"1日24時間",
+"每天24小时"
+],
+"allday": false,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "경복궁역(3)",
+"en": "Gyeongbokgung Station (3)",
+"m": 311,
+"type": "p",
+"h": [
+"05:00–24:00",
+"05~24",
+"05:00–24:00",
+"05:00–24:00"
+],
+"allday": false,
+"acc": false,
+"diaper": true
+},
+{
+"ko": "세종문화회관 화장실",
+"en": "Sejongmunhwahoegwan Toilet",
+"m": 396,
+"type": "o",
+"h": [
+"08:00–22:00",
+"08~22",
+"08:00–22:00",
+"08:00–22:00"
+],
+"allday": false,
+"acc": false,
+"diaper": true
+}
+],
+"name": [
+"Gyeongbokgung Palace",
+"景福宮",
+"景福宫"
+]
+},
+{
+"key": "seoulforest",
+"ko": "서울숲",
+"lat": 37.54307,
+"lon": 127.0418,
+"point": "KTO",
+"visitors": null,
+"n300": 14,
+"pub300": 0,
+"open300": 14,
+"allday500": 14,
+"acc300": 8,
+"nearest_m": 0,
+"stations": [
+{
+"ko": "뚝섬",
+"en": "Ttukseom",
+"ja": "トゥッソム",
+"zh": "纛岛",
+"m": 673,
+"lines": [
+"2"
+],
+"toilets": [
+[
+"2",
+"out",
+"2F",
+"6"
+]
+]
+},
+{
+"ko": "성수",
+"en": "Seongsu",
+"ja": "ソンス",
+"zh": "圣水",
+"m": 1262,
+"lines": [
+"2"
+],
+"toilets": [
+[
+"2",
+"out",
+"2F",
+"2"
+]
+]
+},
+{
+"ko": "한양대",
+"en": "Hanyang Univ.",
+"ja": "ハニャンデ",
+"zh": "汉阳大学",
+"m": 1421,
+"lines": [
+"2"
+],
+"toilets": [
+[
+"2",
+"out",
+"2F",
+"2"
+]
+]
+}
+],
+"top": [
+{
+"ko": "서울숲 수변휴게실 화장실",
+"en": "Seoulsup Subyeonhyugesil Toilet",
+"m": 0,
+"type": "o",
+"h": [
+"24 hours a day",
+"00:00~24:00",
+"1日24時間",
+"每天24小时"
+],
+"allday": true,
+"acc": true,
+"diaper": true
+},
+{
+"ko": "서울숲 커뮤니티센터(1층) 화장실",
+"en": "Seoulsup Keomyunitisenteo (1 Cheung) Toilet",
+"m": 0,
+"type": "o",
+"h": [
+"24 hours a day",
+"00:00~24:00",
+"1日24時間",
+"每天24小时"
+],
+"allday": true,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "서울숲 커뮤니티센터(2층) 화장실",
+"en": "Seoulsup Keomyunitisenteo (2 Cheung) Toilet",
+"m": 0,
+"type": "o",
+"h": [
+"24 hours a day",
+"00:00~24:00",
+"1日24時間",
+"每天24小时"
+],
+"allday": true,
+"acc": false,
+"diaper": false
+},
+{
+"ko": "서울숲 곤충식물원(내부) 화장실",
+"en": "Seoulsup Gonchungsingmurwon (Naebu) Toilet",
+"m": 0,
+"type": "o",
+"h": [
+"08:00–17:00",
+"08:00~17:00",
+"08:00–17:00",
+"08:00–17:00"
+],
+"allday": true,
+"acc": false,
+"diaper": false
+}
+],
+"name": [
+"Seoul Forest",
+"ソウルの森",
+"首尔林"
+]
+}
+]
