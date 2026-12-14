@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>越境ECで買った製品、韓国の安全基準不適合は国内流通品の3.5倍</title>
+<meta name="description">Korea tested 1,200 products bought from overseas shopping platforms in 2026 and 210 failed (17.5%), against about 5% for products sold in Korea. What failed, why, and how far over the limit compared with Korean recalls.">
+<style>
+/* VOICE: consumer-facing analysis — the comparison first, then what to watch for, then the detail
+   IDEA: overseas-bought fails more often; but when anything fails, it fails by similar margins
+   COLOUR: white / deep navy at night; accent #e03131; ink near-black
+   TYPE: IBM Plex Sans KR + system CJK; LAYOUT: single 820px column, two small tables */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#e03131}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card);font-size:13px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://korea-data-notes.vercel.app/ja/articles/direct-purchase-vs-domestic/"><link rel="alternate" hreflang="en" href="https://korea-data-notes.vercel.app/en/articles/direct-purchase-vs-domestic/"><link rel="alternate" hreflang="ko" href="https://korea-data-notes.vercel.app/ko/articles/direct-purchase-vs-domestic/"><link rel="alternate" hreflang="ja" href="https://korea-data-notes.vercel.app/ja/articles/direct-purchase-vs-domestic/"><link rel="alternate" hreflang="zh-Hans" href="https://korea-data-notes.vercel.app/zh/articles/direct-purchase-vs-domestic/"><link rel="alternate" hreflang="x-default" href="https://korea-data-notes.vercel.app/en/articles/direct-purchase-vs-domestic/"><meta property="og:type" content="article"><meta property="og:url" content="https://korea-data-notes.vercel.app/ja/articles/direct-purchase-vs-domestic/"><meta property="og:title" content="越境ECで買った製品、韓国の安全基準不適合は国内流通品の3.5倍"><meta property="og:description" content="2026年に越境EC製品1,200点を試験し17.5%が不適合、韓国国内流通品は平均約5%。子ども服・浮き輪・充電器・LEDが多く、化学物質の超過倍率は国内リコールと同程度（中央値5.5倍 vs 6.3倍）。"><meta property="og:site_name" content="韓国データノート"><meta property="article:published_time" content="2026-12-14"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "越境ECで買った製品、韓国の安全基準不適合は国内流通品の3.5倍", "datePublished": "2026-12-14", "url": "https://korea-data-notes.vercel.app/ja/articles/direct-purchase-vs-domestic/", "inLanguage": "ja", "publisher": {"@type": "Organization", "name": "Korea Data Notes"}}</script><script>window.__LANG="ja"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style></head>
+<body><nav class="sitebar" style="border-bottom:1px solid rgba(128,128,128,.25);font:14px/1.4 system-ui,sans-serif"><div style="max-width:820px;margin:0 auto;padding:10px 20px;display:flex;gap:16px;flex-wrap:wrap"><a href="../../../ja/" style="color:inherit;text-decoration:none"><b>韓国データノート</b></a><a href="../../../ja/about.html" style="color:inherit">このサイトについて</a></div></nav>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/direct-purchase-vs-domestic/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/direct-purchase-vs-domestic/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../ja/articles/direct-purchase-vs-domestic/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">日本語</a><a href="../../../zh/articles/direct-purchase-vs-domestic/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+
+<div data-l="ja" class="on" lang="ja">
+<h1>越境ECで買った製品、韓国の安全基準不適合は国内流通品の3.5倍</h1>
+<p class="meta">分析｜2026年12月14日｜韓国国家技術標準院（KATS）の2026年「海外直購入」安全性調査3回分と、韓国国内リコールの比較</p>
+<p class="big">韓国の国家技術標準院は2026年、海外のオンラインプラットフォームで購入した製品1,200点を3回に分けて韓国の安全基準で試験し、210点（17.5%）が不適合でした。国内流通品の平均不適合率は約5%とされています。一方、化学物質の基準を超えた製品だけで比べると、超過の程度は越境ECと国内リコールで大差なく、中央値はいずれも5〜6倍でした。</p>
+<div class="kpi">
+<div><b>17.5%</b><span>越境EC製品の不適合率（2026年、1,200点中210点）</span></div>
+<div><b>約5%</b><span>韓国国内流通品の平均不適合率（KATS発表）</span></div>
+<div><b>10点中6点</b><span>不適合品のうち子ども用品（210点中少なくとも125点、各回の発表ベース）</span></div>
+<div><b>5.5倍 対 6.3倍</b><span>化学物質の基準超過倍率の中央値：越境EC vs 韓国リコール（2024〜26年）</span></div>
+</div>
+<h2>日本で越境ECを使う方にも参考になる点</h2>
+<p>不適合が多かったのは子ども服（48点）で、フタル酸エステル・鉛・カドミウム・ホルムアルデヒド・ノニルフェノールなどの化学物質が主な原因です。次いで浮き輪・プール用品（36点）が、素材の厚さ不足で不適合になっています。電気製品ではLED照明（19点）や電源アダプター・充電器（18点）、電気毛布が、絶縁不良や温度上昇で不適合でした。4月の調査では、試験した子ども用自転車がすべて不適合でした。基準は国ごとに違いますが、どの品目が問題になりやすいかは日本で購入する際にも目安になります。</p>
+<h2>越境EC vs 韓国国内リコール</h2>
+</div>
+
+<div class="tw"><table><thead><tr id="th1"></tr></thead><tbody id="tb1"></tbody></table></div>
+
+
+<div data-l="ja" class="on" lang="ja">
+<div class="rule"><p><b>超過倍率が似ている理由。</b>2つのリストは性格が異なります。越境ECのリストは政府が購入して試験した製品で、国内リコールは主に重点調査の結果リコールされた製品です。確実に言えるのは「頻度」で、越境EC製品は韓国の基準に不適合となる頻度がずっと高いということです。ただ、不適合品同士で比べると、越境ECだから基準を大きく超えるわけではありませんでした。</p></div>
+<h2>調査回別</h2>
+</div>
+
+<div class="tw"><table><thead><tr id="th2"></tr></thead><tbody id="tb2"></tbody></table></div>
+
+
+<div data-l="ja" class="on" lang="ja">
+<h2>分析方法と限界</h2>
+<p>不適合品は製品安全情報センター「海外直購入安全性調査結果」の210件すべてです（2026年12月14日、OpenAPI）。2026年の3回の調査（85・94・31件）と一致します。試験数（431・484・285点）と国内平均5%は各回のKATS報道資料によります。国内リコールは同サイトの2024〜2026年の国内リコール712件です。原因は欠陥説明の語で分類し、超過倍率は「基準値のN倍超過」と書かれたものだけを数えました。越境EC調査は季節品・子ども用品を中心に選ばれており、オンラインで売られる製品全体を代表するものではありません。</p>
+</div>
+
+</article>
+<footer>
+
+
+<p data-l="ja" class="on" lang="ja">出典：韓国国家技術標準院 製品安全情報センターOpenAPI「海外直購入安全性調査結果」「国内リコール情報」（safetykorea.kr、2026年12月14日取得）、国家技術標準院 報道資料（海外直購入調査2026年4月28日・8月6日・11月26日、国内安全性調査2026年2月26日・7月23日・10月29日）。</p>
+
+</footer>
+</main>
+<script>
+{
+const T={en:{h1:['','Overseas-bought (2026)','Korean recalls (2024–26)'],r1:['Failed products','Reason: chemical','Reason: physical (thickness, strength, small parts)','Reason: electrical (heat, insulation)','Median times over a chemical limit','10 times the limit or more','100 times or more'],h2:['Round','Tested','Failed','Failure rate'],m:['April','August','November']},
+ko:{h1:['','해외직구(2026)','국내 리콜(2024~26)'],r1:['부적합 제품','원인: 유해물질','원인: 물리적(두께·강도·작은 부품)','원인: 전기(온도상승·절연)','유해물질 기준치 초과 배수 중간값','기준치 10배 이상','100배 이상'],h2:['회차','시험','부적합','부적합률'],m:['4월','8월','11월']},
+ja:{h1:['','越境EC（2026年）','韓国国内リコール（2024〜26年）'],r1:['不適合品','原因：化学物質','原因：物理的（厚さ・強度・小部品）','原因：電気（温度上昇・絶縁）','化学物質の基準超過倍率（中央値）','基準の10倍以上','100倍以上'],h2:['回','試験数','不適合','不適合率'],m:['4月','8月','11月']},
+zh:{h1:['','海外直购（2026年）','韩国国内召回（2024–26年）'],r1:['不合格产品','原因：有害物质','原因：物理（厚度、强度、小零件）','原因：电气（温升、绝缘）','化学物质超标倍数中位数','超过限值10倍以上','100倍以上'],h2:['轮次','抽检','不合格','不合格率'],m:['4月','8月','11月']}};
+const A=[[210,712],[100,353],[72,126],[48,156],['5.5×','6.3×'],['22 / 64','92 / 211'],['14 / 64','51 / 211']];
+const RD=[[431,85],[484,94],[285,31]];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en');
+const $=id=>document.getElementById(id);
+const pc=(a,b)=>typeof a==='number'&&b?` <span style="color:var(--mute);font-size:13px">(${Math.round(a/b*100)}%)</span>`:'';
+function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));const t=T[l];
+ $('th1').innerHTML=t.h1.map((h,i)=>`<th${i?' class="n"':''}>${esc(h)}</th>`).join('');
+ $('tb1').innerHTML=A.map((r,i)=>`<tr><td>${esc(t.r1[i])}</td><td class="n">${r[0]}${i&&i<4?pc(r[0],210):''}</td><td class="n">${r[1]}${i&&i<4?pc(r[1],712):''}</td></tr>`).join('');
+ $('th2').innerHTML=t.h2.map((h,i)=>`<th${i?' class="n"':''}>${esc(h)}</th>`).join('');
+ $('tb2').innerHTML=RD.map((r,i)=>`<tr><td>${esc(t.m[i])}</td><td class="n">${r[0]}</td><td class="n">${r[1]}</td><td class="n">${(r[1]/r[0]*100).toFixed(1)}%</td></tr>`).join('')}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+lang(L);
+}
+</script>
+</body>
+</html>
