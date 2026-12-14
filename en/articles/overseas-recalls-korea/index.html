@@ -3,95 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>How fast did overseas recalls reach Korea&#x27;s overseas-recall list? 22,202 EU alerts matched by barcode</title>
-<meta name="description" content="In 277 barcode-linked pairs the Korean listing came a median 2 days after the EU alert; only 27% of barcoded EU alerts appeared in the Korean list (2019–2021 file).">
-
+<title>EU product alerts reach Korea&#x27;s overseas-recall list in about 12 days — except cosmetics and chemicals</title>
+<meta name="description">We matched 2026's EU Safety Gate alerts to Korea's full overseas-recall list (34,343 records via the KATS OpenAPI) by barcode. Toys and electrical goods: 81–87% appear in Korea, a median 12 days after the EU. Cosmetics: 1 of 521. Updated analysis.">
 <style>
-/* VOICE: 실무자용 분석 노트 — 숫자 먼저, 관찰과 해석을 나눠 쓴다
-   IDEA: "한국 목록만 보면 놓치는 것"을 바코드 하나로 보여 준다
-   COLOUR: 흰 종이 / 밤에는 짙은 남색, 강조색은 경고 주황 #e8590c 하나
-   TYPE: IBM Plex Sans KR; LAYOUT: 760px 한 단, 핵심 숫자 4칸 */
+/* VOICE: data desk — finding, then the exception, then the correction note
+   IDEA: two dates per product (EU published, Korea listed) and the categories Korea never lists
+   COLOUR: white / deep navy at night; one accent, warning orange #e8590c
+   TYPE: IBM Plex Sans KR + system CJK; LAYOUT: single 820px column, two small tables */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#e8590c}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:780px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
-h1{font-size:clamp(27px,4.2vw,40px);line-height:1.18;margin:0 0 12px;text-wrap:balance}
-h2{font-size:22px;margin:38px 0 8px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
 .meta{color:var(--mute);font-size:14px;margin:0 0 22px}
 .big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
-.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:18px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
 .kpi div{background:var(--card);border-radius:12px;padding:14px}
 .kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
 .kpi span{font-size:14px;color:var(--mute)}
-table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
-th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--mute);font-size:13px;font-weight:600}
-td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.note{background:var(--card);border-radius:12px;padding:12px 16px;font-size:15px}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+.note{border:1px dashed var(--acc);border-radius:12px;padding:12px 16px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card);font-size:13px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.lo{color:var(--acc);font-weight:700}
 footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
-footer li{margin-bottom:6px}
-.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
-.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600;font:inherit;color:inherit}
-.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 [data-l]{display:none}[data-l].on{display:revert}
 </style>
-<link rel="canonical" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="en" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ko" href="https://korea-data-notes.vercel.app/ko/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ja" href="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="zh-Hans" href="https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="x-default" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><meta property="og:type" content="article"><meta property="og:url" content="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><meta property="og:title" content="How fast did overseas recalls reach Korea&#x27;s overseas-recall list? 22,202 EU alerts matched by barcode"><meta property="og:description" content="In 277 barcode-linked pairs the Korean listing came a median 2 days after the EU alert; only 27% of barcoded EU alerts appeared in the Korean list (2019–2021 file)."><meta property="og:site_name" content="Korea Data Notes"><meta property="article:published_time" content="2026-12-14"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How fast did overseas recalls reach Korea's overseas-recall list? 22,202 EU alerts matched by barcode", "datePublished": "2026-12-14", "url": "https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Korea Data Notes"}}</script><script>window.__LANG="en"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style></head>
+<link rel="canonical" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="en" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ko" href="https://korea-data-notes.vercel.app/ko/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ja" href="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="zh-Hans" href="https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="x-default" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><meta property="og:type" content="article"><meta property="og:url" content="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><meta property="og:title" content="EU product alerts reach Korea&#x27;s overseas-recall list in about 12 days — except cosmetics and chemicals"><meta property="og:description" content="1,659 barcoded EU alerts from 2026 vs Korea&#x27;s full overseas-recall list (34,343 records): toys 87%, electrical 81% found, median 12 days later; cosmetics 1 of 521. Updated, with a correction."><meta property="og:site_name" content="Korea Data Notes"><meta property="article:published_time" content="2026-12-14"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "EU product alerts reach Korea's overseas-recall list in about 12 days — except cosmetics and chemicals", "datePublished": "2026-12-14", "url": "https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Korea Data Notes"}}</script><script>window.__LANG="en"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style></head>
 <body><nav class="sitebar" style="border-bottom:1px solid rgba(128,128,128,.25);font:14px/1.4 system-ui,sans-serif"><div style="max-width:820px;margin:0 auto;padding:10px 20px;display:flex;gap:16px;flex-wrap:wrap"><a href="../../../en/" style="color:inherit;text-decoration:none"><b>Korea Data Notes</b></a><a href="../../../en/about.html" style="color:inherit">About</a></div></nav>
 <main class="wrap">
 <nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/overseas-recalls-korea/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">English</a><a href="../../../ko/articles/overseas-recalls-korea/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../ja/articles/overseas-recalls-korea/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../zh/articles/overseas-recalls-korea/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
 <article>
-<div data-l="en" class="on"><h1>How fast did overseas recalls reach Korea's overseas-recall list?</h1>
-<p class="meta">22,202 EU product-safety alerts matched by barcode against Korea's KATS overseas-recall list · written 14 December 2026 · the Korean list covers October 2019 – July 2021</p>
-<p class="big">For products linked by the same barcode, the Korean list usually carried them within two days of the EU alert. But nearly three in four barcoded EU alerts never appeared in the Korean list.</p>
+<div data-l="en" class="on">
+<h1>EU product alerts reach Korea's overseas-recall list in about 12 days — except cosmetics and chemicals</h1>
+<p class="meta">Analysis, updated 14 December 2026 · EU Safety Gate alerts × Korea KATS overseas-recall list (full list via the SafetyKorea OpenAPI)</p>
+<p class="big">Korea's product-safety agency, KATS, keeps a public list of products recalled abroad. We matched all 1,659 EU Safety Gate alerts from 2026 that carry a barcode against that list. For toys, electrical goods, clothing and lighting, 81–91% of the EU alerts appear in the Korean list, typically 12 days after the EU published them. Cosmetics and chemical products almost never appear: 1 of 521 cosmetics alerts and none of 83 chemical-product alerts.</p>
 <div class="kpi">
-<div><b>2 days</b><span>Korean listing date − EU publication date, median (277 pairs, interquartile 2–8 days)</span></div>
-<div><b>27%</b><span>of 985 barcoded EU alerts in the same period that appear in the Korean list (264)</span></div>
-<div><b>28/30</b><span>random pairs judged to be the same product in a separate check</span></div>
-<div><b>8%</b><span>of US CPSC recalls that carry a barcode (181 of 2,360)</span></div>
+<div><b>818 / 1,659</b><span>barcoded EU alerts from 2026 found in Korea's list (49%)</span></div>
+<div><b>12 days</b><span>median from EU publication to Korean listing (half within 8–15 days)</span></div>
+<div><b>87%</b><span>of toy alerts found (304 of 349); electrical goods 81%</span></div>
+<div><b>1 of 521</b><span>cosmetics alerts found; chemical products 0 of 83</span></div>
 </div>
-<h2>What was compared</h2>
-<table>
-<thead><tr><th>Source</th><th>Period</th><th class="n">Records</th></tr></thead>
-<tbody>
-<tr><td>EU Safety Gate weekly alerts</td><td>2020–2026</td><td class="n">22,202 (barcode 10,816)</td></tr>
-<tr><td>Korea KATS overseas-recall list (data.go.kr 15040707)</td><td>2019-10 – 2021-07</td><td class="n">2,566 (barcode 494)</td></tr>
-<tr><td>Health Canada consumer product recalls</td><td>2020–</td><td class="n">1,662 (barcode 541)</td></tr>
-<tr><td>US CPSC recalls</td><td>2020–2026</td><td class="n">2,360 (barcode 181)</td></tr>
-</tbody>
-</table>
-<p>The link key is a barcode (GTIN/EAN/UPC) with a valid check digit. Model numbers were also matched, but only barcode-linked pairs were used for the date comparison.</p>
-<h2>Observations</h2>
-<ul>
-<li>Of the 2,566 rows in the Korean list, 392 link to an EU alert by barcode or model number.</li>
-<li>In the 277 barcode-linked pairs, the Korean listing came a <b>median 2 days</b> after the EU publication (interquartile range 2–8 days).</li>
-<li>Of the 985 barcoded EU alerts in the same period, only <b>264 (27%)</b> appear in the Korean list with the same barcode.</li>
-<li>30 randomly drawn pairs were checked separately after the linking rules were frozen: 28 were the same product, 1 was a different product, 1 could not be judged. All 20 barcode-linked pairs were the same product.</li>
-<li>Of the 541 barcoded Canadian recalls, 15 link to the Korean list and 3 to EU alerts.</li>
-<li>US CPSC notices rarely carry barcodes (8%). No US recall links to an EU alert by barcode.</li>
-</ul>
-<h2>Interpretation (inference)</h2>
-<ul>
-<li>The short two-day gap suggests the Korean list was compiled by quickly copying EU alerts. For the Canadian links, the Korean date and the Canadian date were mostly the same.</li>
-<li>The 27% share means the Korean list selected some EU alerts rather than carrying all of them. The data does not say how they were chosen.</li>
-<li>A business importing or selling foreign products in Korea therefore cannot rely on the Korean list alone. Checking EU alerts directly by barcode catches more.</li>
-<li>US products rarely have barcodes in recall notices, so they need to be checked by brand and model.</li>
-</ul>
-<div class="note"><b>Limits.</b> The Korean overseas-recall file on the public data portal stops in July 2021, so these figures describe 2019–2021 and need to be re-measured with current data. A link means the barcode is the same; it was not checked whether it is the same recall action. The 30-pair check was judged by a separate reviewer (an AI model), not by an independent human. The Canadian data only gives a "last updated" date, so Korea's delay could not be measured.</div>
-<h2>Next</h2>
-<p>Re-measure 2022 onward with current Korean recall data from the Product Safety Information Center. The same method linked UK notices to EU alerts (417 by barcode or model number); that result will be written up separately.</p>
+<h2>By product type, 2026</h2>
+</div>
+
+
+
+<div class="tw"><table><thead><tr id="th1"></tr></thead><tbody id="tb1"></tbody></table></div>
+<div data-l="en" class="on">
+<h2>Why we only count 2026 here</h2>
+<p>Korea kept adding about 1,000–2,000 EU-sourced records a year from 2021 to 2024, but most of them were entered without a barcode, so barcode matching cannot tell whether a product was listed in those years. The share of EU alerts we can match by barcode is 49% for 2020 and 2026, but under 7% for 2021–2025. Read that dip as a change in how records were entered, not as Korea listing fewer products.</p>
+</div>
+
+
+
+<div class="tw"><table><thead><tr id="th2"></tr></thead><tbody id="tb2"></tbody></table></div>
+<div data-l="en" class="on">
+<div class="note"><b>Correction to the earlier version.</b> The first version of this article (14 December 2026, using a 2019–2021 file of the Korean list) said Korea listed EU products within a median of 2 days, and that 27% of barcoded EU alerts appeared. Both came from the old file. The 2-day figure used the Korean record's "publication date" field, which repeats the foreign publication date (here a median 3 days after the EU date). The date the product was actually entered in the Korean list is the "registration date", a median 12 days after the EU. The 27% figure came from the partial old file; the full list gives 49% for 2020.</div>
+<h2>Method</h2>
+<p>EU: all Safety Gate alerts published 2020–2026 (22,202), with barcodes from the alert's barcode field. Korea: the full KATS overseas-recall list, fetched through the SafetyKorea OpenAPI on 14 December 2026 (34,343 records, 2009–2026), with barcodes taken from the model and description text. Only 8-, 12-, 13- and 14-digit numbers with a valid check digit count, and date-like 8-digit numbers are excluded. Each EU alert is paired with its earliest Korean record. A match means the same barcode, not a checked same product. The same method links 91 of 541 barcoded Health Canada consumer recalls (2020 onwards) to the Korean list.</p>
 </div>
 
 
 
 </article>
 <footer>
-<div data-l="en" class="on"><ul>
-<li>EU Safety Gate weekly report XML (European Commission, ec.europa.eu, 2020–2026, downloaded 2026-12-11), reused with attribution under Commission Decision 2011/833/EU.</li>
-<li>Korea Ministry of Trade, Industry and Energy, KATS overseas-recall product information (data.go.kr 15040707, 2019-10 – 2021-07).</li>
-<li>Health Canada Recalls and safety alerts (recalls-rappels.canada.ca, consumer products 2020–, collected 2026-12).</li>
-<li>U.S. CPSC Recalls API (saferproducts.gov, 2020–2026).</li>
-<li>All figures are counted directly from these sources. Only 8-, 12-, 13- and 14-digit numbers with a valid check digit were used as barcodes.</li>
-</ul></div>
+<p data-l="en" class="on">Sources: European Commission, Safety Gate weekly reports (ec.europa.eu, 2020–2026, downloaded 11 December 2026), reused with attribution under Commission Decision 2011/833/EU; Korean Agency for Technology and Standards, SafetyKorea OpenAPI overseas-recall information (safetykorea.kr, fetched 14 December 2026); Health Canada, Recalls and safety alerts (consumer products, 2020 onwards).</p>
 
 
 
@@ -99,9 +85,24 @@ footer li{margin-bottom:6px}
 </main>
 <script>
 {
-let L=window.__LANG||(()=>{try{return localStorage.getItem('rec_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en');
-function lang(l){L=l;try{localStorage.setItem('rec_lang',l)}catch(e){}document.documentElement.lang=l==='zh'?'zh-Hans':l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l))}
-document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));lang(L);
+const CAT=[["Toys",349,304],["Electrical appliances and equipment",311,253],["Clothing, textiles and fashion items",67,57],["Lighting chains",56,51],["Lighting equipment",33,29],["Childcare articles and children's equipment",27,23],["Protective equipment",39,18],["Hobby/sports equipment",23,12],["Cosmetics",521,1],["Chemical products",83,0]];
+const YR=[["2020",659,323,12],["2021",650,12,3],["2022",889,16,null],["2023",1835,18,null],["2024",2525,33,null],["2025",2583,169,11],["2026",1659,818,12]];
+const CN={"Toys":["완구","玩具","玩具"],"Electrical appliances and equipment":["전기용품","電気製品","电器"],"Clothing, textiles and fashion items":["의류·섬유","衣料品・繊維","服装纺织"],"Lighting chains":["장식 조명","イルミネーション","灯串"],"Lighting equipment":["조명기구","照明器具","灯具"],"Childcare articles and children's equipment":["유아용품","育児用品","婴童用品"],"Protective equipment":["보호장비","保護具","防护用品"],"Hobby/sports equipment":["취미·스포츠용품","趣味・スポーツ用品","文体用品"],"Cosmetics":["화장품","化粧品","化妆品"],"Chemical products":["화학제품","化学製品","化学品"]};
+const T={en:{h1:['Product type','EU alerts with barcode','Found in Korea','Share'],h2:['EU year','EU alerts with barcode','Found by barcode','Share','Median days to Korean listing'],i:-1,na:'—'},
+ko:{h1:['품목','바코드 있는 EU 경보','한국 목록에 있음','비율'],h2:['EU 연도','바코드 있는 EU 경보','바코드로 찾음','비율','한국 등록까지 중앙값(일)'],i:0,na:'—'},
+ja:{h1:['品目','バーコード付きEU警報','韓国リストに掲載','割合'],h2:['EU年','バーコード付きEU警報','バーコードで発見','割合','韓国掲載までの中央値（日）'],i:1,na:'—'},
+zh:{h1:['品类','带条码的欧盟预警','韩国名单中有','比例'],h2:['欧盟年份','带条码的欧盟预警','按条码找到','比例','到韩国登记的中位数（天）'],i:2,na:'—'}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en');
+const $=id=>document.getElementById(id);
+const pct=(a,b)=>Math.round(a/b*100)+'%';
+function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));const t=T[l];
+ $('th1').innerHTML=t.h1.map((h,i)=>`<th${i?' class="n"':''}>${esc(h)}</th>`).join('');
+ $('tb1').innerHTML=CAT.map(r=>`<tr><td>${esc(t.i<0?r[0]:CN[r[0]][t.i])}</td><td class="n">${r[1].toLocaleString('en')}</td><td class="n">${r[2].toLocaleString('en')}</td><td class="n${r[2]/r[1]<.05?' lo':''}">${pct(r[2],r[1])}</td></tr>`).join('');
+ $('th2').innerHTML=t.h2.map((h,i)=>`<th${i?' class="n"':''}>${esc(h)}</th>`).join('');
+ $('tb2').innerHTML=YR.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1].toLocaleString('en')}</td><td class="n">${r[2].toLocaleString('en')}</td><td class="n">${pct(r[2],r[1])}</td><td class="n">${r[3]==null||r[2]<50?t.na:r[3]}</td></tr>`).join('')}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+lang(L);
 }
 </script>
 </body>

@@ -3,39 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>EUでリコールされた製品の半数は、2日以内に韓国の「国外リコール」リストに載っていた</title>
-<meta name="description" content="韓国向け輸出・越境EC担当者向け。EU警報2.2万件と韓国リストをバーコードで照合：掲載は中央値2日後、掲載率は27%（2019〜2021年分）。">
-
+<title>EUのリコール警報、韓国の「国外リコール」リストには約12日後に掲載：化粧品と化学製品はほぼ対象外</title>
+<meta name="description">We matched 2026's EU Safety Gate alerts to Korea's full overseas-recall list (34,343 records via the KATS OpenAPI) by barcode. Toys and electrical goods: 81–87% appear in Korea, a median 12 days after the EU. Cosmetics: 1 of 521. Updated analysis.">
 <style>
-/* VOICE: 실무자용 분석 노트 — 숫자 먼저, 관찰과 해석을 나눠 쓴다
-   IDEA: "한국 목록만 보면 놓치는 것"을 바코드 하나로 보여 준다
-   COLOUR: 흰 종이 / 밤에는 짙은 남색, 강조색은 경고 주황 #e8590c 하나
-   TYPE: IBM Plex Sans KR; LAYOUT: 760px 한 단, 핵심 숫자 4칸 */
+/* VOICE: data desk — finding, then the exception, then the correction note
+   IDEA: two dates per product (EU published, Korea listed) and the categories Korea never lists
+   COLOUR: white / deep navy at night; one accent, warning orange #e8590c
+   TYPE: IBM Plex Sans KR + system CJK; LAYOUT: single 820px column, two small tables */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#e8590c}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:780px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
-h1{font-size:clamp(27px,4.2vw,40px);line-height:1.18;margin:0 0 12px;text-wrap:balance}
-h2{font-size:22px;margin:38px 0 8px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
 .meta{color:var(--mute);font-size:14px;margin:0 0 22px}
 .big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
-.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:18px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
 .kpi div{background:var(--card);border-radius:12px;padding:14px}
 .kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
 .kpi span{font-size:14px;color:var(--mute)}
-table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
-th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--mute);font-size:13px;font-weight:600}
-td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.note{background:var(--card);border-radius:12px;padding:12px 16px;font-size:15px}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+.note{border:1px dashed var(--acc);border-radius:12px;padding:12px 16px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card);font-size:13px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.lo{color:var(--acc);font-weight:700}
 footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
-footer li{margin-bottom:6px}
-.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
-.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600;font:inherit;color:inherit}
-.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 [data-l]{display:none}[data-l].on{display:revert}
 </style>
-<link rel="canonical" href="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="en" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ko" href="https://korea-data-notes.vercel.app/ko/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ja" href="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="zh-Hans" href="https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="x-default" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><meta property="og:type" content="article"><meta property="og:url" content="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><meta property="og:title" content="EUでリコールされた製品の半数は、2日以内に韓国の「国外リコール」リストに載っていた"><meta property="og:description" content="韓国向け輸出・越境EC担当者向け。EU警報2.2万件と韓国リストをバーコードで照合：掲載は中央値2日後、掲載率は27%（2019〜2021年分）。"><meta property="og:site_name" content="韓国データノート"><meta property="article:published_time" content="2026-12-14"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "EUでリコールされた製品の半数は、2日以内に韓国の「国外リコール」リストに載っていた", "datePublished": "2026-12-14", "url": "https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/", "inLanguage": "ja", "publisher": {"@type": "Organization", "name": "Korea Data Notes"}}</script><script>window.__LANG="ja"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style></head>
+<link rel="canonical" href="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="en" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ko" href="https://korea-data-notes.vercel.app/ko/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ja" href="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="zh-Hans" href="https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="x-default" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><meta property="og:type" content="article"><meta property="og:url" content="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><meta property="og:title" content="EUのリコール警報、韓国の「国外リコール」リストには約12日後に掲載：化粧品と化学製品はほぼ対象外"><meta property="og:description" content="2026年のバーコード付きEU警報1,659件×韓国国外リコール全34,343件：玩具87%・電気製品81%が掲載、中央値12日後。化粧品は521件中1件。訂正を含む更新版。"><meta property="og:site_name" content="韓国データノート"><meta property="article:published_time" content="2026-12-14"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "EUのリコール警報、韓国の「国外リコール」リストには約12日後に掲載：化粧品と化学製品はほぼ対象外", "datePublished": "2026-12-14", "url": "https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/", "inLanguage": "ja", "publisher": {"@type": "Organization", "name": "Korea Data Notes"}}</script><script>window.__LANG="ja"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style></head>
 <body><nav class="sitebar" style="border-bottom:1px solid rgba(128,128,128,.25);font:14px/1.4 system-ui,sans-serif"><div style="max-width:820px;margin:0 auto;padding:10px 20px;display:flex;gap:16px;flex-wrap:wrap"><a href="../../../ja/" style="color:inherit;text-decoration:none"><b>韓国データノート</b></a><a href="../../../ja/about.html" style="color:inherit">このサイトについて</a></div></nav>
 <main class="wrap">
 <nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/overseas-recalls-korea/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/overseas-recalls-korea/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../ja/articles/overseas-recalls-korea/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">日本語</a><a href="../../../zh/articles/overseas-recalls-korea/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
@@ -43,66 +46,65 @@ footer li{margin-bottom:6px}
 
 
 <div data-l="ja" class="on" lang="ja">
-<h1>EUでリコールされた製品の半数は、2日以内に韓国の「国外リコール」リストに載っていた — 韓国向け輸出・越境EC担当者が知っておきたいこと</h1>
-<p class="meta">EU危険製品警報 22,202件と韓国 国家技術標準院の国外リコールリストをバーコードで照合（2026年12月14日作成）｜韓国リストは2019年10月〜2021年7月分</p>
-<p class="big">要点は3つです。① EUで警報が出た製品は、韓国のリストにも中央値2日で載っていた。② ただし、バーコード付きのEU警報で韓国リストに載ったのは27%だけ。③ 米国のリコールはバーコードがほとんど公開されず、機械的な照合が難しい。</p>
+<h1>EUのリコール警報、韓国の「国外リコール」リストには約12日後に掲載：化粧品と化学製品はほぼ対象外</h1>
+<p class="meta">分析｜2026年12月14日更新｜EU Safety Gate × 韓国国家技術標準院（KATS）国外リコールリスト（製品安全情報センターOpenAPIで全件取得）</p>
+<p class="big">韓国の国家技術標準院は、海外でリコールされた製品を「国外リコール」リストとして公開しています。2026年のEU Safety Gate警報のうち、バーコードのある1,659件をこのリストとバーコードで照合しました。玩具・電気製品・衣料品・照明では、EU警報の81〜91%が韓国のリストにも掲載され、掲載はEU公表の12日後が標準的でした。一方、化粧品は521件中1件、化学製品は83件中0件でした。</p>
 <div class="kpi">
-<div><b>2日</b><span>EU公表から韓国掲載までの中央値（277組、四分位2〜8日）</span></div>
-<div><b>27%</b><span>同時期のバーコード付きEU警報985件のうち、韓国リストに載った割合（264件）</span></div>
-<div><b>28 / 30</b><span>無作為に選んだ30組のうち、同じ製品と判定された組</span></div>
-<div><b>8%</b><span>米国CPSCのリコールでバーコードが公開されている割合（2,360件中181件）</span></div>
+<div><b>818 / 1,659</b><span>2026年のバーコード付きEU警報のうち韓国リストで見つかったもの（49%）</span></div>
+<div><b>12日</b><span>EU公表から韓国掲載までの中央値（半数が8〜15日）</span></div>
+<div><b>87%</b><span>玩具の警報の掲載率（349件中304件）、電気製品は81%</span></div>
+<div><b>521件中1件</b><span>化粧品の警報で掲載されたもの、化学製品は83件中0件</span></div>
 </div>
-<h2>何と何を照合したか</h2>
-<table>
-<thead><tr><th>データ</th><th>期間</th><th class="n">件数</th></tr></thead>
-<tbody>
-<tr><td>EU Safety Gate（週次の危険製品警報）</td><td>2020〜2026年</td><td class="n">22,202（バーコードあり 10,816）</td></tr>
-<tr><td>韓国 国家技術標準院「国外リコール製品情報」（公共データポータル 15040707）</td><td>2019年10月〜2021年7月</td><td class="n">2,566（バーコードあり 494）</td></tr>
-<tr><td>カナダ保健省 消費者製品リコール</td><td>2020年〜</td><td class="n">1,662（バーコードあり 541）</td></tr>
-<tr><td>米国 CPSC リコール</td><td>2020〜2026年</td><td class="n">2,360（バーコードあり 181）</td></tr>
-</tbody>
-</table>
-<p>照合には、チェックディジットが正しいJAN/EAN・UPC（GTIN）を使いました。型番でも照合していますが、日数の比較はバーコードで一致した組だけで計算しています。</p>
-<h2>データからわかったこと</h2>
-<ul>
-<li>韓国リスト2,566行のうち392行が、バーコードか型番でEU警報と一致しました。</li>
-<li>バーコードで一致した277組では、韓国の掲載はEUの公表から<b>中央値で2日後</b>（四分位範囲2〜8日）でした。</li>
-<li>同じ時期のバーコード付きEU警報985件のうち、同じバーコードで韓国リストに載ったのは<b>264件（27%）</b>です。</li>
-<li>照合ルールを固定してから30組を無作為に選んで確認したところ、28組が同じ製品、1組が別の製品、1組は判断できませんでした。バーコードで一致した20組はすべて同じ製品でした。</li>
-<li>カナダのリコール（バーコードあり541件）のうち、韓国リストと一致したのは15件、EU警報と一致したのは3件です。</li>
-<li>米国CPSCはリコール告知にバーコードをほとんど載せておらず（8%）、EU警報とバーコードで一致した件は0件でした。</li>
-</ul>
-<h2>実務へのヒント（推論を含みます）</h2>
-<ul>
-<li>掲載まで2日という短さから、韓国のリストはEUの警報を素早く取り込む形で作られていたとみられます。カナダと一致した件も、韓国の掲載日とカナダ側の日付がほぼ同じでした。</li>
-<li>一方で掲載率は27%。韓国リストは海外の警報を「すべて」ではなく「選んで」載せていたことになります。選定基準はデータからはわかりません。</li>
-<li>韓国向けに製品を出している場合、韓国のリストだけを見るのでは足りず、EUの警報を自社製品のJANコードで直接確認するほうが漏れを減らせます。</li>
-<li>米国でのリコールは、ブランド名と型番での確認が欠かせません。</li>
-</ul>
-<div class="note"><b>注意点。</b>公共データポータルで公開されている韓国の国外リコールファイルは2021年7月で更新が止まっています。上の数字は2019〜2021年の状況で、現在も同じかどうかは最新データでの確認が必要です。「一致」はバーコードが同じという意味で、同じリコール措置であることまでは確かめていません。30組の確認は、この分析とは別の検討者（AIモデル）による判定で、第三者の人による検証ではありません。カナダのデータには「最終更新日」しかないため、韓国側の遅れは測れていません。</div>
-<h2>今後の予定</h2>
-<p>韓国 製品安全情報センターの最新データで、2022年以降をあらためて測ります。同じ方法で英国の製品安全告知とEU警報も照合しており（バーコード・型番で417件）、こちらは別の記事でまとめます。</p>
+<h2>韓国へ輸出・越境ECをする事業者の方へ</h2>
+<p>EUで玩具や電気製品がリコールされると、多くの場合2週間ほどで韓国の国外リコールリストにも載ります。韓国の取引先や消費者が同じ製品を見つけやすくなるということです。ただし化粧品と化学製品は、このリストではほとんど扱われていません。韓国では管轄が別の省庁にあるためと考えられます（推定）。</p>
+<h2>品目別（2026年）</h2>
+</div>
+
+<div class="tw"><table><thead><tr id="th1"></tr></thead><tbody id="tb1"></tbody></table></div>
+
+
+<div data-l="ja" class="on" lang="ja">
+<h2>2026年だけを数えた理由</h2>
+<p>2021〜2024年も、韓国のリストにはEU由来の記録が毎年約1,000〜2,000件追加されています。しかし多くがバーコードなしで入力されているため、バーコード照合ではその年の掲載有無がわかりません。バーコードで見つかった割合は2020年と2026年が49%、2021〜2025年は7%未満です。これは掲載が減ったのではなく、入力方法が変わったことによる差とみるべきです。</p>
+</div>
+
+<div class="tw"><table><thead><tr id="th2"></tr></thead><tbody id="tb2"></tbody></table></div>
+
+
+<div data-l="ja" class="on" lang="ja">
+<div class="note"><b>前の版の訂正。</b>この記事の初版（2026年12月14日、韓国リストの2019〜2021年ファイルを使用）では「EU公表から中央値2日で韓国リストに掲載、バーコード付きEU警報の27%が掲載」としていました。2日は韓国の記録の「公表日」欄で測った値ですが、この欄には海外の公表日がそのまま入っています（今回のデータではEUの日付より中央値3日後）。実際に韓国リストへ登録された日は「登録日」欄で、EUより中央値12日後です。27%は一部しか含まない旧ファイルによる値で、全件で数え直すと2020年は49%です。</div>
+<h2>分析方法</h2>
+<p>EU側は2020〜2026年のSafety Gate警報すべて（22,202件）で、バーコードは警報のバーコード欄から取りました。韓国側は製品安全情報センターOpenAPIで2026年12月14日に取得した国外リコール全件（34,343件、2009〜2026年）で、バーコードはモデル名・説明文から抽出しました。チェックデジットが合う8・12・13・14桁の数字のみを使い、日付に見える8桁は除外しています。各EU警報を最も早い韓国の記録と対応させました。「見つかった」は同じバーコードという意味で、同一製品かを1件ずつ確認したものではありません。同じ方法で、カナダの消費者製品リコール（2020年以降）のうちバーコード付き541件中91件も韓国リストと一致しました。</p>
 </div>
 
 </article>
 <footer>
 
 
-<div data-l="ja" class="on" lang="ja"><ul>
-<li>EU Safety Gate 週次レポートXML（欧州委員会、ec.europa.eu、2020〜2026年、2026年12月11日取得）。欧州委員会の文書再利用規則（2011/833/EU）に基づき、出典を明記して利用。</li>
-<li>韓国 産業通商資源部 国家技術標準院「国外リコール製品情報」（公共データポータル 15040707、2019年10月〜2021年7月）。</li>
-<li>Health Canada「Recalls and safety alerts」（recalls-rappels.canada.ca、2020年以降の消費者製品、2026年12月収集）。</li>
-<li>U.S. CPSC Recalls API（saferproducts.gov、2020〜2026年）。</li>
-<li>数字はすべて上記データから直接数えたものです。バーコードは、チェックディジットが正しい8・12・13・14桁の番号だけを使っています。</li>
-</ul></div>
+<p data-l="ja" class="on" lang="ja">出典：欧州委員会 Safety Gate 週報（ec.europa.eu、2020〜2026年、2026年12月11日取得、委員会決定2011/833/EUに基づき出典を明記して利用）、韓国国家技術標準院 製品安全情報センターOpenAPI 国外リコール情報（safetykorea.kr、2026年12月14日取得）、カナダ保健省 リコール・安全警報（消費者製品、2020年以降）。</p>
 
 </footer>
 </main>
 <script>
 {
-let L=window.__LANG||(()=>{try{return localStorage.getItem('rec_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en');
-function lang(l){L=l;try{localStorage.setItem('rec_lang',l)}catch(e){}document.documentElement.lang=l==='zh'?'zh-Hans':l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l))}
-document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));lang(L);
+const CAT=[["Toys",349,304],["Electrical appliances and equipment",311,253],["Clothing, textiles and fashion items",67,57],["Lighting chains",56,51],["Lighting equipment",33,29],["Childcare articles and children's equipment",27,23],["Protective equipment",39,18],["Hobby/sports equipment",23,12],["Cosmetics",521,1],["Chemical products",83,0]];
+const YR=[["2020",659,323,12],["2021",650,12,3],["2022",889,16,null],["2023",1835,18,null],["2024",2525,33,null],["2025",2583,169,11],["2026",1659,818,12]];
+const CN={"Toys":["완구","玩具","玩具"],"Electrical appliances and equipment":["전기용품","電気製品","电器"],"Clothing, textiles and fashion items":["의류·섬유","衣料品・繊維","服装纺织"],"Lighting chains":["장식 조명","イルミネーション","灯串"],"Lighting equipment":["조명기구","照明器具","灯具"],"Childcare articles and children's equipment":["유아용품","育児用品","婴童用品"],"Protective equipment":["보호장비","保護具","防护用品"],"Hobby/sports equipment":["취미·스포츠용품","趣味・スポーツ用品","文体用品"],"Cosmetics":["화장품","化粧品","化妆品"],"Chemical products":["화학제품","化学製品","化学品"]};
+const T={en:{h1:['Product type','EU alerts with barcode','Found in Korea','Share'],h2:['EU year','EU alerts with barcode','Found by barcode','Share','Median days to Korean listing'],i:-1,na:'—'},
+ko:{h1:['품목','바코드 있는 EU 경보','한국 목록에 있음','비율'],h2:['EU 연도','바코드 있는 EU 경보','바코드로 찾음','비율','한국 등록까지 중앙값(일)'],i:0,na:'—'},
+ja:{h1:['品目','バーコード付きEU警報','韓国リストに掲載','割合'],h2:['EU年','バーコード付きEU警報','バーコードで発見','割合','韓国掲載までの中央値（日）'],i:1,na:'—'},
+zh:{h1:['品类','带条码的欧盟预警','韩国名单中有','比例'],h2:['欧盟年份','带条码的欧盟预警','按条码找到','比例','到韩国登记的中位数（天）'],i:2,na:'—'}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en');
+const $=id=>document.getElementById(id);
+const pct=(a,b)=>Math.round(a/b*100)+'%';
+function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));const t=T[l];
+ $('th1').innerHTML=t.h1.map((h,i)=>`<th${i?' class="n"':''}>${esc(h)}</th>`).join('');
+ $('tb1').innerHTML=CAT.map(r=>`<tr><td>${esc(t.i<0?r[0]:CN[r[0]][t.i])}</td><td class="n">${r[1].toLocaleString('en')}</td><td class="n">${r[2].toLocaleString('en')}</td><td class="n${r[2]/r[1]<.05?' lo':''}">${pct(r[2],r[1])}</td></tr>`).join('');
+ $('th2').innerHTML=t.h2.map((h,i)=>`<th${i?' class="n"':''}>${esc(h)}</th>`).join('');
+ $('tb2').innerHTML=YR.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1].toLocaleString('en')}</td><td class="n">${r[2].toLocaleString('en')}</td><td class="n">${pct(r[2],r[1])}</td><td class="n">${r[3]==null||r[2]<50?t.na:r[3]}</td></tr>`).join('')}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+lang(L);
 }
 </script>
 </body>

@@ -3,39 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>卖家注意：欧盟召回的商品，一半在两天内就上了韩国&quot;国外召回&quot;名单</title>
-<meta name="description" content="写给做韩国市场的跨境卖家：2.2万条欧盟警报与韩国名单条码比对，收录中位数晚2天，收录率仅27%（2019–2021年数据）。">
-
+<title>欧盟召回预警约12天后进入韩国&quot;国外召回&quot;名单——化妆品和化学品几乎不在其中</title>
+<meta name="description">We matched 2026's EU Safety Gate alerts to Korea's full overseas-recall list (34,343 records via the KATS OpenAPI) by barcode. Toys and electrical goods: 81–87% appear in Korea, a median 12 days after the EU. Cosmetics: 1 of 521. Updated analysis.">
 <style>
-/* VOICE: 실무자용 분석 노트 — 숫자 먼저, 관찰과 해석을 나눠 쓴다
-   IDEA: "한국 목록만 보면 놓치는 것"을 바코드 하나로 보여 준다
-   COLOUR: 흰 종이 / 밤에는 짙은 남색, 강조색은 경고 주황 #e8590c 하나
-   TYPE: IBM Plex Sans KR; LAYOUT: 760px 한 단, 핵심 숫자 4칸 */
+/* VOICE: data desk — finding, then the exception, then the correction note
+   IDEA: two dates per product (EU published, Korea listed) and the categories Korea never lists
+   COLOUR: white / deep navy at night; one accent, warning orange #e8590c
+   TYPE: IBM Plex Sans KR + system CJK; LAYOUT: single 820px column, two small tables */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#e8590c}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:780px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
-h1{font-size:clamp(27px,4.2vw,40px);line-height:1.18;margin:0 0 12px;text-wrap:balance}
-h2{font-size:22px;margin:38px 0 8px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
 .meta{color:var(--mute);font-size:14px;margin:0 0 22px}
 .big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
-.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:18px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
 .kpi div{background:var(--card);border-radius:12px;padding:14px}
 .kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
 .kpi span{font-size:14px;color:var(--mute)}
-table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
-th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--mute);font-size:13px;font-weight:600}
-td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.note{background:var(--card);border-radius:12px;padding:12px 16px;font-size:15px}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+.note{border:1px dashed var(--acc);border-radius:12px;padding:12px 16px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card);font-size:13px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.lo{color:var(--acc);font-weight:700}
 footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
-footer li{margin-bottom:6px}
-.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
-.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600;font:inherit;color:inherit}
-.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 [data-l]{display:none}[data-l].on{display:revert}
 </style>
-<link rel="canonical" href="https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="en" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ko" href="https://korea-data-notes.vercel.app/ko/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ja" href="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="zh-Hans" href="https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="x-default" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><meta property="og:type" content="article"><meta property="og:url" content="https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/"><meta property="og:title" content="卖家注意：欧盟召回的商品，一半在两天内就上了韩国&quot;国外召回&quot;名单"><meta property="og:description" content="写给做韩国市场的跨境卖家：2.2万条欧盟警报与韩国名单条码比对，收录中位数晚2天，收录率仅27%（2019–2021年数据）。"><meta property="og:site_name" content="韩国数据笔记"><meta property="article:published_time" content="2026-12-14"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "卖家注意：欧盟召回的商品，一半在两天内就上了韩国\"国外召回\"名单", "datePublished": "2026-12-14", "url": "https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/", "inLanguage": "zh-Hans", "publisher": {"@type": "Organization", "name": "Korea Data Notes"}}</script><script>window.__LANG="zh"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style></head>
+<link rel="canonical" href="https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="en" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ko" href="https://korea-data-notes.vercel.app/ko/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ja" href="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="zh-Hans" href="https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="x-default" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><meta property="og:type" content="article"><meta property="og:url" content="https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/"><meta property="og:title" content="欧盟召回预警约12天后进入韩国&quot;国外召回&quot;名单——化妆品和化学品几乎不在其中"><meta property="og:description" content="2026年带条码的欧盟预警1,659条×韩国国外召回全部34,343条：玩具87%、电器81%被收录，中位数12天后登记；化妆品521条中仅1条。含更正的更新版。"><meta property="og:site_name" content="韩国数据笔记"><meta property="article:published_time" content="2026-12-14"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "欧盟召回预警约12天后进入韩国\"国外召回\"名单——化妆品和化学品几乎不在其中", "datePublished": "2026-12-14", "url": "https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/", "inLanguage": "zh-Hans", "publisher": {"@type": "Organization", "name": "Korea Data Notes"}}</script><script>window.__LANG="zh"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style></head>
 <body><nav class="sitebar" style="border-bottom:1px solid rgba(128,128,128,.25);font:14px/1.4 system-ui,sans-serif"><div style="max-width:820px;margin:0 auto;padding:10px 20px;display:flex;gap:16px;flex-wrap:wrap"><a href="../../../zh/" style="color:inherit;text-decoration:none"><b>韩国数据笔记</b></a><a href="../../../zh/about.html" style="color:inherit">关于</a></div></nav>
 <main class="wrap">
 <nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/overseas-recalls-korea/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/overseas-recalls-korea/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../ja/articles/overseas-recalls-korea/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../zh/articles/overseas-recalls-korea/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">中文</a></nav>
@@ -44,65 +47,64 @@ footer li{margin-bottom:6px}
 
 
 <div data-l="zh" class="on" lang="zh-Hans">
-<h1>卖家注意：欧盟召回的商品，一半在两天内就上了韩国"国外召回"名单</h1>
-<p class="meta">用条形码比对2.2万条欧盟危险产品警报与韩国国家技术标准院国外召回名单（2026年12月14日）｜韩国名单为2019年10月—2021年7月数据</p>
-<p class="big">做韩国市场的跨境卖家，先记住三点：①欧盟发出警报的商品，韩国名单中位数两天就跟进收录；②但带条形码的欧盟警报，只有27%出现在韩国名单上；③美国召回几乎不公布条形码，没法靠条码自动比对。</p>
+<h1>欧盟召回预警约12天后进入韩国"国外召回"名单——化妆品和化学品几乎不在其中</h1>
+<p class="meta">分析｜2026年12月14日更新｜欧盟Safety Gate × 韩国国家技术标准院（KATS）国外召回名单（通过产品安全信息中心OpenAPI获取全部记录）</p>
+<p class="big">韩国国家技术标准院会把海外召回的产品公布在"国外召回"名单里。我们把2026年欧盟Safety Gate里带条码的1,659条预警，和这份名单按条码逐条比对。玩具、电器、服装、灯具类有81–91%的欧盟预警也出现在韩国名单里，一般在欧盟公布后12天左右。化妆品只有521条中的1条，化学品83条一条都没有。</p>
 <div class="kpi">
-<div><b>2天</b><span>从欧盟公布到韩国收录的中位数（277对，四分位2–8天）</span></div>
-<div><b>27%</b><span>同期985条带条码的欧盟警报中，被韩国名单收录的比例（264条）</span></div>
-<div><b>28 / 30</b><span>随机抽查30对中，判定为同一商品的数量</span></div>
-<div><b>8%</b><span>美国CPSC召回中公布条形码的比例（2,360条里181条）</span></div>
+<div><b>818 / 1,659</b><span>2026年带条码的欧盟预警中在韩国名单里找到的（49%）</span></div>
+<div><b>12天</b><span>从欧盟公布到韩国登记的中位数（一半在8–15天之间）</span></div>
+<div><b>87%</b><span>玩具预警出现在韩国名单的比例（349条中304条），电器81%</span></div>
+<div><b>521条中1条</b><span>化妆品预警出现在韩国名单的数量，化学品83条中0条</span></div>
 </div>
-<h2>比对了哪些数据</h2>
-<table>
-<thead><tr><th>数据</th><th>时间范围</th><th class="n">条数</th></tr></thead>
-<tbody>
-<tr><td>欧盟 Safety Gate（每周危险产品警报）</td><td>2020–2026年</td><td class="n">22,202（带条码 10,816）</td></tr>
-<tr><td>韩国国家技术标准院"国外召回产品信息"（公共数据门户 15040707）</td><td>2019年10月—2021年7月</td><td class="n">2,566（带条码 494）</td></tr>
-<tr><td>加拿大卫生部消费品召回</td><td>2020年起</td><td class="n">1,662（带条码 541）</td></tr>
-<tr><td>美国 CPSC 召回</td><td>2020–2026年</td><td class="n">2,360（带条码 181）</td></tr>
-</tbody>
-</table>
-<p>比对用的是校验位正确的商品条码（GTIN/EAN/UPC）。型号也做了比对，但天数统计只用条码对上的配对。</p>
-<h2>数据告诉我们什么</h2>
-<ul>
-<li>韩国名单2,566行里，有392行能通过条码或型号对上欧盟警报。</li>
-<li>条码对上的277对中，韩国收录时间比欧盟公布<b>晚中位数2天</b>（四分位区间2–8天）。</li>
-<li>同期985条带条码的欧盟警报，只有<b>264条（27%）</b>以相同条码出现在韩国名单上。</li>
-<li>固定比对规则后随机抽查30对：28对是同一商品，1对不是，1对无法判断；其中条码对上的20对全部是同一商品。</li>
-<li>加拿大带条码的541条召回里，对上韩国名单的有15条，对上欧盟警报的只有3条。</li>
-<li>美国CPSC的召回公告几乎不写条码（8%），和欧盟警报用条码对上的是0条。</li>
-</ul>
-<h2>给卖家的自查建议（含推断）</h2>
-<ul>
-<li>两天这么快，说明韩国名单很可能是直接跟进转载欧盟警报。和加拿大对上的条目，韩国收录日期也基本和加拿大一致。</li>
-<li>但收录率只有27%，说明韩国名单是"挑着收"，不是全收。挑选标准数据里没有写。</li>
-<li>所以卖到韩国的商品，光盯韩国名单不够；用自家商品条码直接查一遍欧盟警报，漏掉的会少得多。</li>
-<li>美国召回基本没条码，要用品牌名加型号去查。</li>
-</ul>
-<div class="note"><b>注意。</b>公共数据门户上的韩国国外召回文件停在2021年7月，以上数字反映的是2019–2021年的情况，现在是否一样，需要用最新数据再核对。"对上"只代表条码相同，没有核实是不是同一次召回行动。30对抽查由本分析之外的另一位审核者（AI模型）判定，不是第三方人工核验。加拿大数据只有"最后更新日期"，所以没法测韩国的滞后天数。</div>
-<h2>接下来</h2>
-<p>会用韩国产品安全信息中心的最新数据，重新测量2022年以后的情况。同样的方法也比对了英国产品安全公告和欧盟警报（按条码、型号对上417条），会另写一篇。</p>
+<h2>跨境卖家注意：欧盟召回两周左右就会出现在韩国名单</h2>
+<p>同一件玩具或电器在欧盟被召回后，通常两周内就会进入韩国的国外召回名单，韩国的平台、进口商和消费者都查得到。如果你也在韩国卖同款，最好在欧盟出预警时就同步处理韩国渠道。化妆品和化学品则基本不在这份名单里，在韩国它们归别的部门管（推测），需要另外关注。</p>
+<h2>按品类（2026年）</h2>
+</div>
+<div class="tw"><table><thead><tr id="th1"></tr></thead><tbody id="tb1"></tbody></table></div>
+
+
+
+<div data-l="zh" class="on" lang="zh-Hans">
+<h2>为什么只统计2026年</h2>
+<p>2021–2024年，韩国名单每年也新增约1,000–2,000条来自欧盟的记录，但大多没有录入条码，按条码比对无法判断那几年是否收录。按条码能找到的比例在2020年和2026年是49%，2021–2025年不到7%。这应理解为录入方式变化，而不是韩国收录得少了。</p>
+</div>
+<div class="tw"><table><thead><tr id="th2"></tr></thead><tbody id="tb2"></tbody></table></div>
+
+
+
+<div data-l="zh" class="on" lang="zh-Hans">
+<div class="note"><b>更正说明。</b>本文初版（2026年12月14日，使用韩国名单2019–2021年的文件）写的是"欧盟公布后中位数2天进入韩国名单，带条码的欧盟预警有27%出现"。2天是用韩国记录里的"公布日"字段算的，而这个字段填的是海外公布日期（本次数据中比欧盟日期晚中位数3天）。真正登记进韩国名单的日期是"登记日"字段，比欧盟晚中位数12天。27%来自只含部分记录的旧文件，按全部名单重新统计，2020年为49%。</div>
+<h2>分析方法</h2>
+<p>欧盟方面为2020–2026年全部Safety Gate预警（22,202条），条码取自预警的条码字段。韩国方面为2026年12月14日通过产品安全信息中心OpenAPI获取的全部国外召回记录（34,343条，2009–2026年），条码从型号和说明文字中提取。只使用校验位正确的8、12、13、14位数字，排除像日期的8位数。每条欧盟预警与最早的韩国记录配对。"找到"指条码相同，并未逐条核实是否同一产品。用同样方法，加拿大消费品召回（2020年起）中带条码的541条里有91条也能在韩国名单中找到。</p>
 </div>
 </article>
 <footer>
 
 
 
-<div data-l="zh" class="on" lang="zh-Hans"><ul>
-<li>欧盟 Safety Gate 每周报告XML（欧盟委员会，ec.europa.eu，2020–2026年，2026年12月11日下载），依据欧盟委员会文件再利用规定（2011/833/EU）注明出处使用。</li>
-<li>韩国产业通商资源部国家技术标准院"国外召回产品信息"（公共数据门户 15040707，2019年10月—2021年7月）。</li>
-<li>Health Canada "Recalls and safety alerts"（recalls-rappels.canada.ca，2020年起消费品，2026年12月采集）。</li>
-<li>U.S. CPSC Recalls API（saferproducts.gov，2020–2026年）。</li>
-<li>所有数字均直接从上述数据统计；条码只采用校验位正确的8、12、13、14位编号。</li>
-</ul></div>
+<p data-l="zh" class="on" lang="zh-Hans">来源：欧盟委员会Safety Gate周报（ec.europa.eu，2020–2026年，2026年12月11日获取，依据委员会决定2011/833/EU注明出处使用）；韩国国家技术标准院产品安全信息中心OpenAPI国外召回信息（safetykorea.kr，2026年12月14日获取）；加拿大卫生部召回与安全警报（消费品，2020年起）。</p>
 </footer>
 </main>
 <script>
 {
-let L=window.__LANG||(()=>{try{return localStorage.getItem('rec_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en');
-function lang(l){L=l;try{localStorage.setItem('rec_lang',l)}catch(e){}document.documentElement.lang=l==='zh'?'zh-Hans':l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l))}
-document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));lang(L);
+const CAT=[["Toys",349,304],["Electrical appliances and equipment",311,253],["Clothing, textiles and fashion items",67,57],["Lighting chains",56,51],["Lighting equipment",33,29],["Childcare articles and children's equipment",27,23],["Protective equipment",39,18],["Hobby/sports equipment",23,12],["Cosmetics",521,1],["Chemical products",83,0]];
+const YR=[["2020",659,323,12],["2021",650,12,3],["2022",889,16,null],["2023",1835,18,null],["2024",2525,33,null],["2025",2583,169,11],["2026",1659,818,12]];
+const CN={"Toys":["완구","玩具","玩具"],"Electrical appliances and equipment":["전기용품","電気製品","电器"],"Clothing, textiles and fashion items":["의류·섬유","衣料品・繊維","服装纺织"],"Lighting chains":["장식 조명","イルミネーション","灯串"],"Lighting equipment":["조명기구","照明器具","灯具"],"Childcare articles and children's equipment":["유아용품","育児用品","婴童用品"],"Protective equipment":["보호장비","保護具","防护用品"],"Hobby/sports equipment":["취미·스포츠용품","趣味・スポーツ用品","文体用品"],"Cosmetics":["화장품","化粧品","化妆品"],"Chemical products":["화학제품","化学製品","化学品"]};
+const T={en:{h1:['Product type','EU alerts with barcode','Found in Korea','Share'],h2:['EU year','EU alerts with barcode','Found by barcode','Share','Median days to Korean listing'],i:-1,na:'—'},
+ko:{h1:['품목','바코드 있는 EU 경보','한국 목록에 있음','비율'],h2:['EU 연도','바코드 있는 EU 경보','바코드로 찾음','비율','한국 등록까지 중앙값(일)'],i:0,na:'—'},
+ja:{h1:['品目','バーコード付きEU警報','韓国リストに掲載','割合'],h2:['EU年','バーコード付きEU警報','バーコードで発見','割合','韓国掲載までの中央値（日）'],i:1,na:'—'},
+zh:{h1:['品类','带条码的欧盟预警','韩国名单中有','比例'],h2:['欧盟年份','带条码的欧盟预警','按条码找到','比例','到韩国登记的中位数（天）'],i:2,na:'—'}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en');
+const $=id=>document.getElementById(id);
+const pct=(a,b)=>Math.round(a/b*100)+'%';
+function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));const t=T[l];
+ $('th1').innerHTML=t.h1.map((h,i)=>`<th${i?' class="n"':''}>${esc(h)}</th>`).join('');
+ $('tb1').innerHTML=CAT.map(r=>`<tr><td>${esc(t.i<0?r[0]:CN[r[0]][t.i])}</td><td class="n">${r[1].toLocaleString('en')}</td><td class="n">${r[2].toLocaleString('en')}</td><td class="n${r[2]/r[1]<.05?' lo':''}">${pct(r[2],r[1])}</td></tr>`).join('');
+ $('th2').innerHTML=t.h2.map((h,i)=>`<th${i?' class="n"':''}>${esc(h)}</th>`).join('');
+ $('tb2').innerHTML=YR.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1].toLocaleString('en')}</td><td class="n">${r[2].toLocaleString('en')}</td><td class="n">${pct(r[2],r[1])}</td><td class="n">${r[3]==null||r[2]<50?t.na:r[3]}</td></tr>`).join('')}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+lang(L);
 }
 </script>
 </body>
