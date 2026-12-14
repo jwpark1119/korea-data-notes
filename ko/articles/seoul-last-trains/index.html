@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>서울 지하철 막차, 평일은 0시 45분 안팎 — 주말은 1시간 빠르고 행선지도 봐야 한다</title>
+<meta name="description">Last subway departures for every Seoul Metro station, from the official timetable: the median last train leaves at 00:44 on weekdays and 23:54 on Saturdays, Sundays and holidays, and the last train often stops short of the end of the line. Searchable by station, plus night buses.">
+<style>
+/* VOICE: practical traveller's reference — the rule, the trap, then the lookup
+   IDEA: time AND destination of the last three trains, because the very last one often stops short
+   COLOUR: white / night navy; accent moon yellow #f2c94c used for "after midnight"
+   TYPE: IBM Plex Sans KR + system CJK; LAYOUT: single 820px column, search + cards */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#f2c94c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+#q{min-height:44px;flex:1 1 240px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+#n{color:var(--mute);font-size:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.card h3{margin:0 0 6px;font-size:18px}
+.ln{display:inline-block;min-width:22px;padding:0 6px;border-radius:10px;color:#fff;font-size:13px;font-weight:700;text-align:center;margin-right:6px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+.t{font-variant-numeric:tabular-nums;font-weight:700}
+.mid{background:var(--acc);color:#111;border-radius:6px;padding:0 4px}
+.sub{color:var(--mute);font-size:13px}
+.tw{overflow-x:auto}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://korea-data-notes.vercel.app/ko/articles/seoul-last-trains/"><link rel="alternate" hreflang="en" href="https://korea-data-notes.vercel.app/en/articles/seoul-last-trains/"><link rel="alternate" hreflang="ko" href="https://korea-data-notes.vercel.app/ko/articles/seoul-last-trains/"><link rel="alternate" hreflang="ja" href="https://korea-data-notes.vercel.app/ja/articles/seoul-last-trains/"><link rel="alternate" hreflang="zh-Hans" href="https://korea-data-notes.vercel.app/zh/articles/seoul-last-trains/"><link rel="alternate" hreflang="x-default" href="https://korea-data-notes.vercel.app/en/articles/seoul-last-trains/"><meta property="og:type" content="article"><meta property="og:url" content="https://korea-data-notes.vercel.app/ko/articles/seoul-last-trains/"><meta property="og:title" content="서울 지하철 막차, 평일은 0시 45분 안팎 — 주말은 1시간 빠르고 행선지도 봐야 한다"><meta property="og:description" content="서울교통공사 시간표: 막차 중간값 평일 0시 44분, 주말 23시 54분. 막차는 종점까지 안 가는 경우가 많다(홍대입구 0시 49분은 을지로입구행). 역별 막차 검색, 심야버스 안내."><meta property="og:site_name" content="한국 데이터 노트"><meta property="article:published_time" content="2026-12-14"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "서울 지하철 막차, 평일은 0시 45분 안팎 — 주말은 1시간 빠르고 행선지도 봐야 한다", "datePublished": "2026-12-14", "url": "https://korea-data-notes.vercel.app/ko/articles/seoul-last-trains/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "Korea Data Notes"}}</script><script>window.__LANG="ko"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style></head>
+<body><nav class="sitebar" style="border-bottom:1px solid rgba(128,128,128,.25);font:14px/1.4 system-ui,sans-serif"><div style="max-width:820px;margin:0 auto;padding:10px 20px;display:flex;gap:16px;flex-wrap:wrap"><a href="../../../ko/" style="color:inherit;text-decoration:none"><b>한국 데이터 노트</b></a><a href="../../../ko/about.html" style="color:inherit">소개</a></div></nav>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/seoul-last-trains/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/seoul-last-trains/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">한국어</a><a href="../../../ja/articles/seoul-last-trains/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../zh/articles/seoul-last-trains/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+<div data-l="ko" class="on" lang="ko">
+<h1>서울 지하철 막차, 평일은 0시 45분 안팎 — 주말은 1시간 빠르고 행선지도 봐야 한다</h1>
+<p class="meta">2026년 12월 14일, 서울교통공사 공식 시간표(2026년 9월 1일 자 파일)로 정리</p>
+<p class="big">평일 서울교통공사 역의 막차는 중간값으로 0시 44분에 떠납니다. 토요일·일요일·공휴일은 한 시간쯤 빠른 23시 54분입니다. 게다가 마지막 열차는 종점까지 가지 않는 경우가 많아서, 시간뿐 아니라 어디까지 가는지도 확인해야 합니다.</p>
+<div class="kpi">
+<div><b>00:44</b><span>평일 막차 출발 시각 중간값</span></div>
+<div><b>23:54</b><span>토·일·공휴일 막차 출발 시각 중간값</span></div>
+<div><b>94% vs 27%</b><span>막차가 자정 넘어 있는 역 비율, 평일 vs 주말</span></div>
+<div><b>14개</b><span>서울 심야버스(N번) 노선, 인천공항 심야버스 4개 별도</span></div>
+</div>
+<h2>함정: 막차가 내가 가는 곳까지 안 갈 수 있다</h2>
+<p>홍대입구역(2호선)에서 신촌 방향 평일 막차는 0시 49분이지만 을지로입구까지만 갑니다. 합정 방향 막차는 0시 50분에 떠나 신도림에서 끝납니다. 명동역(4호선)의 0시 50분·0시 57분 막차도 각각 한성대입구, 서울역까지만 갑니다. 아래에서 방향마다 마지막 세 열차와 행선지를 볼 수 있으니, 마지막 열차가 우리 집 역까지 안 가면 그 앞 열차를 타야 합니다. 주말 약속은 평일보다 한 시간 일찍 막차를 챙기세요.</p>
+<div class="rule"><p><b>막차를 놓쳤다면?</b> 심야버스는 노선 번호가 N으로 시작합니다. 서울 시내 노선 14개가 대략 23시부터 새벽 4시까지, 노선에 따라 20~40분 간격으로 다닙니다. 인천공항과 서울을 오가는 심야버스도 N6000·N6002·N6701·N6703 네 개가 있습니다.</p></div>
+<h2>역 찾기</h2>
+<p>역 이름을 한글·영어·일어·중국어로 찾을 수 있습니다. 자정이 넘는 시각은 노란색으로 표시했습니다.</p>
+</div>
+
+
+<div class="ctl"><input id="q" type="search" autocomplete="off"><span id="n" aria-live="polite"></span></div>
+<div id="cards"></div>
+
+<div data-l="ko" class="on" lang="ko">
+<h2>만든 방법</h2>
+<p>서울교통공사 열차 운행 시각표(공공데이터포털 15098251, 2026년 9월 1일 자 파일)를 썼습니다. 이 자료에는 공개된 모든 역의 평일·토요일·일요일(공휴일) 출발 시각이 들어 있고, 직결 운행 구간을 포함한 1~9호선이 담겨 있습니다. 역·호선·방향마다 마지막 세 열차와 각 열차의 종착역을 보여 줍니다. 그 역에서 운행을 끝내는 열차는 출발로 세지 않았습니다. 심야버스는 서울시 버스노선 정보(공공데이터포털 15000193, 2026-12-14)입니다. 시간표는 바뀔 수 있고, 연말·행사 때의 연장 운행은 이 파일에 없으니 당일 역 안내를 확인하세요.</p>
+</div>
+
+
+</article>
+<footer>
+
+<p data-l="ko" class="on" lang="ko">출처: 서울교통공사 열차 운행 시각표(공공데이터포털 15098251, 2026-09-01 파일), 서울특별시 버스노선 정보(공공데이터포털 15000193, 2026-12-14 수집), 역명: 서울교통공사 역명다국어표기(OA-2751, 공공누리 제1유형), 그 밖의 역은 자동 로마자.</p>
+
+
+</footer>
+</main>
+<script>
+{
+const COL={"1":"#0052A4","2":"#00A84D","3":"#EF7C1C","4":"#00A5DE","5":"#996CAC","6":"#CD7C2F","7":"#747F00","8":"#E6186C","9":"#BDB092"};
+const T={en:{q:'Search: Hongdae, Gangnam, 홍대, ホンデ…',n:(a,b)=>`${a} of ${b} station-lines`,more:'Type a station name to see its last trains.',day:'Weekdays',sat:'Saturday',end:'Sun & holidays',to:'to',tow:'next stop'},
+ko:{q:'역 찾기: 홍대입구, 강남, Hongdae…',n:(a,b)=>`${b}개 중 ${a}개`,more:'역 이름을 입력하면 막차가 나옵니다.',day:'평일',sat:'토요일',end:'일요일·공휴일',to:'행',tow:'다음 역'},
+ja:{q:'駅名で検索：ホンデ、カンナム、明洞…',n:(a,b)=>`${b}件中 ${a}件`,more:'駅名を入力すると終電が表示されます。',day:'平日',sat:'土曜',end:'日曜・祝日',to:'行き',tow:'次の駅'},
+zh:{q:'搜站名：弘大、江南、明洞…',n:(a,b)=>`共${b}个，显示${a}个`,more:'输入站名即可查看末班车。',day:'工作日',sat:'周六',end:'周日·节假日',to:'开往',tow:'下一站'}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D=null;
+const $=id=>document.getElementById(id);
+const tm=s=>{const h=+s.slice(0,2);const t=(h>=24?String(h-24).padStart(2,'0'):s.slice(0,2))+s.slice(2);return h>=24?`<span class="mid">${t}</span>`:t};
+function dn(k){if(L==='ko')return k;const m=L==='ja'?D.dest_ja:L==='zh'?D.dest_zh:null;return (m&&m[k])||D.dest_names[k]||k}
+function sn(s){return L==='ko'?s.ko:L==='ja'&&s.ja?s.ja:L==='zh'&&s.zh?s.zh:s.en}
+function draw(){if(!D)return;const t=T[L],q=$('q').value.trim().toLowerCase();
+ if(!q){$('cards').innerHTML=`<p class="sub">${esc(t.more)}</p>`;$('n').textContent='';return}
+ const M=D.stations.filter(s=>[s.ko,s.en,s.ja,s.zh].some(x=>x&&x.toLowerCase().includes(q))).slice(0,30);
+ $('n').textContent=t.n(M.length,D.stations.length);
+ $('cards').innerHTML=M.map(s=>`<div class="card"><h3><span class="ln" style="background:${COL[s.line]||'#777'}">${esc(s.line)}</span>${esc(sn(s))}${L!=='ko'?` <span class="sub" lang="ko">${esc(s.ko)}</span>`:''}</h3><div class="tw"><table><thead><tr><th></th><th>${esc(t.day)}</th><th>${esc(t.sat)}</th><th>${esc(t.end)}</th></tr></thead><tbody>${Object.entries(s.dirs).map(([d,v])=>`<tr><td class="sub">${esc(t.tow)}<br><b>${esc(dn(v.next||''))}</b></td>${['DAY','SAT','END'].map(k=>`<td>${(v[k]||[]).map(x=>`<div><span class="t">${tm(x[0])}</span> <span class="sub">${L==='en'||L==='zh'?esc(t.to)+' '+esc(dn(x[1])):esc(dn(x[1]))+' '+esc(t.to)}</span></div>`).join('')}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`).join('')}
+function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));$('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);draw()}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+$('q').addEventListener('input',draw);
+fetch('last.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('cards').textContent='Could not load the data. Please reload.'});
+lang(L);
+}
+</script>
+</body>
+</html>
