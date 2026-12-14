@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海外のリコール製品は、韓国の「国外リコール」リストに何日後に載ったのか</title>
+<meta name="description" content="バーコードでつながった277組で韓国リストはEUより中央値2日遅れ、バーコード付きEU警報の27%だけが韓国リストに載りました（2019〜2021年ファイル）。">
+
+<style>
+/* VOICE: 실무자용 분석 노트 — 숫자 먼저, 관찰과 해석을 나눠 쓴다
+   IDEA: "한국 목록만 보면 놓치는 것"을 바코드 하나로 보여 준다
+   COLOUR: 흰 종이 / 밤에는 짙은 남색, 강조색은 경고 주황 #e8590c 하나
+   TYPE: IBM Plex Sans KR; LAYOUT: 760px 한 단, 핵심 숫자 4칸 */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#e8590c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:780px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+h1{font-size:clamp(27px,4.2vw,40px);line-height:1.18;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:38px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-size:13px;font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{background:var(--card);border-radius:12px;padding:12px 16px;font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+footer li{margin-bottom:6px}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600;font:inherit;color:inherit}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="en" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ko" href="https://korea-data-notes.vercel.app/ko/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="ja" href="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="zh-Hans" href="https://korea-data-notes.vercel.app/zh/articles/overseas-recalls-korea/"><link rel="alternate" hreflang="x-default" href="https://korea-data-notes.vercel.app/en/articles/overseas-recalls-korea/"><meta property="og:type" content="article"><meta property="og:url" content="https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/"><meta property="og:title" content="海外のリコール製品は、韓国の「国外リコール」リストに何日後に載ったのか"><meta property="og:description" content="バーコードでつながった277組で韓国リストはEUより中央値2日遅れ、バーコード付きEU警報の27%だけが韓国リストに載りました（2019〜2021年ファイル）。"><meta property="og:site_name" content="韓国データノート"><meta property="article:published_time" content="2026-12-14"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "海外のリコール製品は、韓国の「国外リコール」リストに何日後に載ったのか", "datePublished": "2026-12-14", "url": "https://korea-data-notes.vercel.app/ja/articles/overseas-recalls-korea/", "inLanguage": "ja", "publisher": {"@type": "Organization", "name": "Korea Data Notes"}}</script><script>window.__LANG="ja"</script></head>
+<body><nav class="sitebar" style="border-bottom:1px solid rgba(128,128,128,.25);font:14px/1.4 system-ui,sans-serif"><div style="max-width:820px;margin:0 auto;padding:10px 20px;display:flex;gap:16px;flex-wrap:wrap"><a href="../../../ja/" style="color:inherit;text-decoration:none"><b>韓国データノート</b></a><a href="../../../ja/about.html" style="color:inherit">このサイトについて</a></div></nav>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/overseas-recalls-korea/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/overseas-recalls-korea/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../ja/articles/overseas-recalls-korea/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">日本語</a><a href="../../../zh/articles/overseas-recalls-korea/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+
+<div data-l="ja" class="on" lang="ja"><h1>海外のリコール製品は、韓国の「国外リコール」リストに何日後に載ったのか</h1>
+<p class="meta">EUの危険製品警報2万2千件と韓国・国家技術標準院の国外リコールリストをバーコードで照合 · 2026年12月14日作成 · 韓国リストは2019年10月〜2021年7月のファイル</p>
+<p class="big">同じバーコードでつながった製品を見ると、韓国のリストにはEU公表からたいてい2日以内に載っていました。ただし、バーコードのあるEU警報の4件に3件近くは韓国リストにありませんでした。</p>
+<div class="kpi">
+<div><b>2日</b><span>韓国公表日 − EU公表日の中央値（277組、四分位 2〜8日）</span></div>
+<div><b>27%</b><span>同期間のバーコード付きEU警報985件のうち韓国リストに載った割合（264件）</span></div>
+<div><b>28/30</b><span>無作為の30組を別途確認し、同一製品と判定された数</span></div>
+<div><b>8%</b><span>米国CPSCのリコールのうちバーコードを載せている割合（2,360件中181件）</span></div>
+</div>
+<h2>照合したデータ</h2>
+<table>
+<thead><tr><th>データ</th><th>期間</th><th class="n">件数</th></tr></thead>
+<tbody>
+<tr><td>EU Safety Gate 週次警報</td><td>2020〜2026</td><td class="n">22,202（バーコード 10,816）</td></tr>
+<tr><td>韓国 国家技術標準院 国外リコール情報（公共データポータル 15040707）</td><td>2019-10 〜 2021-07</td><td class="n">2,566（バーコード 494）</td></tr>
+<tr><td>カナダ保健省 消費者製品リコール</td><td>2020〜</td><td class="n">1,662（バーコード 541）</td></tr>
+<tr><td>米国 CPSC リコール</td><td>2020〜2026</td><td class="n">2,360（バーコード 181）</td></tr>
+</tbody>
+</table>
+<p>照合キーはチェックディジットが正しいバーコード（GTIN・EAN・UPC）です。型番でも照合しましたが、日付の比較にはバーコードでつながった組だけを使いました。</p>
+<h2>観察</h2>
+<ul>
+<li>韓国の国外リコールリスト2,566行のうち、392行がバーコードまたは型番でEU警報とつながります。</li>
+<li>バーコードでつながった277組では、韓国の公表日はEUの公表日より<b>中央値で2日</b>遅れています。四分位範囲は2〜8日です。</li>
+<li>同期間のバーコード付きEU警報985件のうち、同じバーコードで韓国リストに載ったのは<b>264件（27%）</b>だけです。</li>
+<li>照合ルールを固定したあと、無作為に選んだ30組を別途確認しました。28組が同一製品、1組が別製品、1組が判断不能でした。バーコードでつながった20組はすべて同一製品でした。</li>
+<li>バーコードのあるカナダのリコール541件のうち、韓国リストとつながったのは15件、EU警報とつながったのは3件です。</li>
+<li>米国CPSCはリコール告知にバーコードをほとんど載せていません（8%）。EU警報とバーコードでつながった米国のリコールは0件です。</li>
+</ul>
+<h2>解釈（推論）</h2>
+<ul>
+<li>2日という短い間隔は、韓国リストがEU警報を素早く転載する仕組みだったことを示すとみられます。カナダとつながった件は、韓国の公表日とカナダ側の日付がほとんど同じでした。</li>
+<li>27%という割合は、韓国リストがEU警報をすべて載せず、選んで載せていたことを意味します。選定基準はデータにありません。</li>
+<li>そのため、韓国で海外製品を輸入・販売する事業者は韓国リストだけに頼れません。EU警報をバーコードで直接確認するほうが多く見つけられます。</li>
+<li>米国製品はバーコードがほとんどないため、ブランドと型番で確認する必要があります。</li>
+</ul>
+<div class="note"><b>限界。</b>公共データポータルの韓国国外リコールファイルは2021年7月で止まっています。そのため上の数字は2019〜2021年の姿であり、現在も同じかは最新データで測り直す必要があります。つながりはバーコードが同じという意味で、同じリコール措置かまでは確認していません。30組の確認はこの分析とは別の検討者（AIモデル）が判定したもので、独立した人による検証ではありません。カナダのデータには「最終更新日」しかなく、韓国の遅れは測れませんでした。</div>
+<h2>次に見ること</h2>
+<p>製品安全情報センターの最新リコールデータで2022年以降を測り直します。同じ方法で英国の告知とEU警報もつなげました（バーコード・型番で417件）。この結果は別にまとめます。</p>
+</div>
+
+</article>
+<footer>
+
+
+<div data-l="ja" class="on" lang="ja"><ul>
+<li>EU Safety Gate 週次報告XML（欧州委員会、ec.europa.eu、2020〜2026、2026-12-11取得）。欧州委員会文書再利用規則（2011/833/EU）に基づき出典を明示して使用。</li>
+<li>韓国 産業通商資源部 国家技術標準院 国外リコール製品情報（公共データポータル 15040707、2019-10〜2021-07）。</li>
+<li>Health Canada Recalls and safety alerts（recalls-rappels.canada.ca、消費者製品 2020〜、2026-12収集）。</li>
+<li>U.S. CPSC Recalls API（saferproducts.gov、2020〜2026）。</li>
+<li>数字はすべて上記データから直接数えた値です。バーコードはチェックディジットが正しい8・12・13・14桁の数字のみを使いました。</li>
+</ul></div>
+
+</footer>
+</main>
+<script>
+{
+let L=window.__LANG||(()=>{try{return localStorage.getItem('rec_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en');
+function lang(l){L=l;try{localStorage.setItem('rec_lang',l)}catch(e){}document.documentElement.lang=l==='zh'?'zh-Hans':l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l))}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));lang(L);
+}
+</script>
+</body>
+</html>
