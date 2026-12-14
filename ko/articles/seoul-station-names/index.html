@@ -103,8 +103,8 @@ footer p{margin:0 0 8px}
 {
 const T={en:{q:'Search: Hongik, 홍대, カンナム, 蚕室…',tr:'Translated names only',n:(a,b)=>`${a} of ${b} stations`,h:['Korean','English','Japanese','Chinese','Hanja','Lines','Source'],src:{S:'Seoul Metro',T:'Standard data',R:'RAFIS'},auto:'romanized:'},
 ko:{q:'찾기: 홍대, Hongik, カンナム, 蚕室…',tr:'번역된 이름만',n:(a,b)=>`${b}개 역 중 ${a}개`,h:['한글','영문','일문','중문','한자','노선','출처'],src:{S:'서울교통공사',T:'표준데이터',R:'RAFIS'},auto:'로마자 변환:'},
-ja:{q:'検索：カンナム、Hongik、홍대、蚕室…',tr:'訳された名前のみ',n:(a,b)=>`${b}駅中 ${a}駅`,h:['韓国語','英語','日本語','中国語','漢字','路線','出典'],src:{S:'ソウル交通公社',T:'標準データ',R:'RAFIS'},auto:'ローマ字変換：'},
-zh:{q:'搜索：蚕室、Hongik、홍대、カンナム…',tr:'仅意译名称',n:(a,b)=>`${b}个车站中 ${a}个`,h:['韩文','英文','日文','中文','汉字','线路','来源'],src:{S:'首尔交通公社',T:'标准数据',R:'RAFIS'},auto:'罗马字转写：'}};
+ja:{q:'駅名で検索：ホンデイック、カンナム、홍대…',tr:'訳された名前のみ',n:(a,b)=>`${b}駅中 ${a}駅を表示`,h:['韓国語','英語','日本語','中国語','漢字','路線','出典'],src:{S:'ソウル交通公社',T:'標準データ',R:'RAFIS'},auto:'ローマ字変換：'},
+zh:{q:'搜站名：弘益大学、蚕室、홍대、Hongik…',tr:'只看意译站名',n:(a,b)=>`共${b}个站，显示${a}个`,h:['韩文','英文','日文','中文','汉字','线路','来源'],src:{S:'首尔交通公社',T:'标准数据',R:'RAFIS'},auto:'罗马字转写：'}};
 const COL={"1":"#0052A4","2":"#00A84D","3":"#EF7C1C","4":"#00A5DE","5":"#996CAC","6":"#CD7C2F","7":"#747F00","8":"#E6186C","9":"#BDB092"};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let L=window.__LANG||(()=>{try{return localStorage.getItem('stn_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D=[],only=false;

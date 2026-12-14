@@ -97,8 +97,8 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 {
 const T={en:{q:'Search: Gangnam, 강남, カンナム…',fi:'Inside gates only',n:(a,b)=>`${a} of ${b} stations`,h:['Station','Toilets (line · gates · floor · near exit)'],in:'inside gates',out:'outside gates',ex:'exit',acc:'accessible stall'},
 ko:{q:'찾기: 강남, Gangnam, カンナム…',fi:'안쪽에만 있는 역',n:(a,b)=>`${b}개 역 중 ${a}개`,h:['역','화장실 (호선 · 개찰구 · 층 · 가까운 출구)'],in:'개찰구 안',out:'개찰구 밖',ex:'번 출구',acc:'장애인용 칸'},
-ja:{q:'検索：カンナム、Gangnam、강남…',fi:'改札内のみ',n:(a,b)=>`${b}駅中 ${a}駅`,h:['駅','トイレ（路線 · 改札 · 階 · 最寄り出口）'],in:'改札内',out:'改札外',ex:'番出口',acc:'車いす対応'},
-zh:{q:'搜索：江南、Gangnam、강남…',fi:'仅检票口内',n:(a,b)=>`${b}个车站中 ${a}个`,h:['车站','厕所（线路 · 检票口 · 楼层 · 最近出口）'],in:'检票口内',out:'检票口外',ex:'号出口',acc:'无障碍厕位'}};
+ja:{q:'駅名で検索：ミョンドン、カンナム、강남…',fi:'改札内のみ',n:(a,b)=>`${b}駅中 ${a}駅を表示`,h:['駅','トイレ（路線 · 改札 · 階 · 最寄り出口）'],in:'改札内',out:'改札外',ex:'番出口',acc:'車いす対応'},
+zh:{q:'搜站名：江南、弘大、Gangnam、강남…',fi:'只看闸机内',n:(a,b)=>`共${b}个站，显示${a}个`,h:['车站','厕所（线路 · 闸机内外 · 楼层 · 最近出口）'],in:'闸机内',out:'闸机外',ex:'号出口',acc:'无障碍厕位'}};
 const COL={"1":"#0052A4","2":"#00A84D","3":"#EF7C1C","4":"#00A5DE","5":"#996CAC","6":"#CD7C2F","7":"#747F00","8":"#E6186C","9":"#BDB092"};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D=[],only=false;
