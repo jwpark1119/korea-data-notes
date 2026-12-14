@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>서울 관광지·숙소 4곳 중 3곳은 지하철역에서 걸어갈 수 있다</title>
+<meta name="description" content="관광공사 1,848곳을 가장 가까운 역과 이어 보니 74%가 800m 안, 숙소는 91%. 버스·택시가 필요한 곳과 자치구별 차이까지.">
+<style>
+/* VOICE: trip-planning reference — the answer, then the exceptions, then a lookup table
+   IDEA: before booking a hotel or planning a day, see whether the place is walkable from the subway
+   COLOUR: white / deep navy at night, ink near-black, accent Seoul line-2 green #00a84d for "walk"
+   TYPE: IBM Plex Sans KR + system CJK; LAYOUT: single 860px column, filters above a paged table */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#00a84d;--bus:#0052a4;--far:#e8590c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input,select{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+table.s{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+table.s th,table.s td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line)}
+table.s td.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+#q{min-height:44px;flex:1 1 220px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+select{min-height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg)}
+.chip{min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:600}
+#n{color:var(--mute);font-size:14px}
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:12px 2px;border-bottom:1px solid var(--line)}
+.row b{font-weight:600}.row .sub{color:var(--mute);font-size:14px}
+.how{font-size:14px;grid-column:1/-1}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:9px;color:#fff;margin-right:6px;font-weight:600}
+.w{background:var(--acc)}.b{background:var(--bus)}.f{background:var(--far)}
+.route{display:inline-block;padding:0 6px;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:700}
+.dist{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+#more{min-height:44px;margin:14px 0;padding:0 18px;border-radius:22px;border:1.5px solid var(--ink);background:var(--bg);cursor:pointer;font-weight:600}
+.note{background:var(--card);border-radius:12px;padding:12px 16px;font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://korea-data-notes.vercel.app/ko/articles/seoul-station-to-places/"><link rel="alternate" hreflang="en" href="https://korea-data-notes.vercel.app/en/articles/seoul-station-to-places/"><link rel="alternate" hreflang="ko" href="https://korea-data-notes.vercel.app/ko/articles/seoul-station-to-places/"><link rel="alternate" hreflang="ja" href="https://korea-data-notes.vercel.app/ja/articles/seoul-station-to-places/"><link rel="alternate" hreflang="zh-Hans" href="https://korea-data-notes.vercel.app/zh/articles/seoul-station-to-places/"><link rel="alternate" hreflang="x-default" href="https://korea-data-notes.vercel.app/en/articles/seoul-station-to-places/"><meta property="og:type" content="article"><meta property="og:url" content="https://korea-data-notes.vercel.app/ko/articles/seoul-station-to-places/"><meta property="og:title" content="서울 관광지·숙소 4곳 중 3곳은 지하철역에서 걸어갈 수 있다"><meta property="og:description" content="관광공사 1,848곳을 가장 가까운 역과 이어 보니 74%가 800m 안, 숙소는 91%. 버스·택시가 필요한 곳과 자치구별 차이까지."><meta property="og:site_name" content="한국 데이터 노트"><meta property="article:published_time" content="2026-12-14"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "서울 관광지·숙소 4곳 중 3곳은 지하철역에서 걸어갈 수 있다", "datePublished": "2026-12-14", "url": "https://korea-data-notes.vercel.app/ko/articles/seoul-station-to-places/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "Korea Data Notes"}}</script><script>window.__LANG="ko"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style></head>
+<body><nav class="sitebar" style="border-bottom:1px solid rgba(128,128,128,.25);font:14px/1.4 system-ui,sans-serif"><div style="max-width:820px;margin:0 auto;padding:10px 20px;display:flex;gap:16px;flex-wrap:wrap"><a href="../../../ko/" style="color:inherit;text-decoration:none"><b>한국 데이터 노트</b></a><a href="../../../ko/about.html" style="color:inherit">소개</a></div></nav>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/seoul-station-to-places/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/seoul-station-to-places/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">한국어</a><a href="../../../ja/articles/seoul-station-to-places/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../zh/articles/seoul-station-to-places/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+
+
+<div data-l="ko" class="on" lang="ko">
+<h1>서울 관광지·숙소 4곳 중 3곳은 지하철역에서 걸어갈 수 있다</h1>
+<p class="meta">한국관광공사 관광정보 1,848곳을 가장 가까운 서울 지하철역과 이어 봤습니다 · 2026년 12월 14일</p>
+<p class="big">외국인 손님 일정을 짤 때 "역에서 걸어갈 수 있나"는 생각보다 중요합니다. 관광지·문화시설·레포츠·숙박 1,848곳 중 1,375곳(74%)이 지하철역에서 직선으로 800m 안에 있습니다. 가운데값은 456m입니다.</p>
+<div class="kpi">
+<div><b>74%</b><span>지하철역 800m 안 (1,848곳 중 1,375곳)</span></div>
+<div><b>91%</b><span>숙소 중 역 800m 안 (366곳 중 333곳)</span></div>
+<div><b>11분</b><span>버스를 갈아타야 하는 350곳의 배차간격 가운데값</span></div>
+<div><b>123곳</b><span>역+버스로 바로 이어지지 않는 곳</span></div>
+</div>
+<h2>종류별로 보면</h2>
+<table class="s"><thead><tr><th>종류</th><th class="n">곳</th><th class="n">800m 안</th><th class="n">가운데값</th></tr></thead><tbody>
+<tr><td>숙박</td><td class="n">366</td><td class="n">333 (91%)</td><td class="n">356m</td></tr>
+<tr><td>문화시설</td><td class="n">589</td><td class="n">465 (79%)</td><td class="n">434m</td></tr>
+<tr><td>관광지</td><td class="n">768</td><td class="n">504 (66%)</td><td class="n">557m</td></tr>
+<tr><td>레포츠</td><td class="n">125</td><td class="n">73 (58%)</td><td class="n">663m</td></tr>
+</tbody></table>
+<h2>멀어지는 곳</h2>
+<ul>
+<li><b>자치구 차이가 큽니다.</b> 중구(명동·남대문·을지로)는 가운데값이 300m인데, 강북구는 2,059m, 관악구 1,546m, 은평구 1,032m입니다. 산 둘레길·사찰처럼 도심 바깥 관광지가 많아서입니다.</li>
+<li><b>350곳은 역에서 버스를 한 번 더 타야 합니다.</b> 이때 찾은 버스의 배차간격 가운데값은 11분이고, 169곳은 10분 이내 간격, 27곳은 20분보다 드물게 옵니다.</li>
+<li><b>123곳은 역과 버스로 바로 이어지지 않습니다.</b> 이 중 83곳이 등산로 입구 같은 관광지입니다. 택시를 생각해 두는 게 좋습니다.</li>
+</ul>
+<h2>장소 찾기</h2>
+<p>이름으로 찾거나 자치구·종류로 걸러서 가장 가까운 역과 가는 방법을 볼 수 있습니다.</p>
+</div>
+
+
+
+
+
+<div class="ctl"><input id="q" type="search" autocomplete="off"><select id="gu" aria-label="District"></select></div>
+<div class="ctl" id="types"></div>
+<p id="n" aria-live="polite"></p>
+<div class="list" id="list"></div>
+<button id="more" type="button" hidden></button>
+
+
+<div data-l="ko" class="on" lang="ko">
+<h2>만든 방법</h2>
+<p>장소는 한국관광공사 국문·영문·일문 관광정보의 서울 관광지·문화시설·레포츠·숙박(2026-12-11 수집)입니다. 장소마다 1~9호선 중 가장 가까운 역을 찾았고, 직선 800m 안이면 걸어서 갈 수 있는 곳으로 셌습니다. 그보다 먼 곳은 가까운 역 3곳 중 한 곳에서 300m 안 정류장에서 타고, 장소에서 500m 안 정류장에 내리는 시내버스를 찾았습니다. 버스 첫차·막차·배차간격은 서울시가 2026-12-14에 공개한 값입니다.</p>
+<div class="note"><b>한계.</b> 거리는 직선거리라 실제 걷는 길은 더 깁니다(특히 언덕). 관광공사 목록이 서울의 모든 장소는 아닙니다. 배차간격은 공개된 평균이며 실시간 도착 정보가 아닙니다.</div>
+</div>
+
+
+</article>
+<footer>
+
+<p data-l="ko" class="on" lang="ko">출처: 한국관광공사 국문·영문·일문 관광정보 서비스(공공데이터포털, 2026-12-11), 서울교통공사·국가철도 공식 역명(OA-2751, 역사정보 표준데이터 2026-06-30, RAFIS), 국토교통부 노선별 경유정류소(15142031·15142032, 2026-11), 서울특별시 노선정보조회(15000193, 2026-12-14).</p>
+
+
+</footer>
+</main>
+<script>
+{
+const T={
+en:{q:'Search a place or station',all:'All districts',ty:{s:'Sights',c:'Culture',o:'Outdoor',h:'Stays'},n:(a,b)=>`${a} of ${b} places`,more:'Show more',
+ near:s=>`Nearest station: ${s}`,w:'Walk',b:'Station + bus',f:'Taxi / long walk',bus:(r,a,b,n,w)=>`Bus <span class="route">${r}</span> from ${a} → ${n} stops → ${b}, then walk about ${w} m`,hw:(h,f,l)=>`every ~${h} min · first ${f} · last ${l}`,m:'m'},
+ko:{q:'장소나 역 이름으로 찾기',all:'모든 자치구',ty:{s:'관광지',c:'문화시설',o:'레포츠',h:'숙박'},n:(a,b)=>`${b}곳 중 ${a}곳`,more:'더 보기',
+ near:s=>`가까운 역: ${s}`,w:'걸어서',b:'역+버스',f:'택시·먼 길',bus:(r,a,b,n,w)=>`${a}에서 <span class="route">${r}</span>번 → ${n}정류장 → ${b} 하차 후 약 ${w}m`,hw:(h,f,l)=>`약 ${h}분 간격 · 첫차 ${f} · 막차 ${l}`,m:'m'},
+ja:{q:'場所名・駅名で検索',all:'すべての区',ty:{s:'観光地',c:'文化施設',o:'レジャー',h:'宿泊'},n:(a,b)=>`${b}か所中 ${a}か所`,more:'もっと見る',
+ near:s=>`最寄り駅：${s}`,w:'徒歩',b:'駅＋バス',f:'タクシー推奨',bus:(r,a,b,n,w)=>`${a}から <span class="route">${r}</span>番バス → ${n}停留所 → ${b}で下車、徒歩約${w}m`,hw:(h,f,l)=>`約${h}分間隔・始発${f}・終発${l}`,m:'m'},
+zh:{q:'搜地点或地铁站',all:'全部区',ty:{s:'景点',c:'文化场馆',o:'休闲运动',h:'住宿'},n:(a,b)=>`共${b}个，显示${a}个`,more:'显示更多',
+ near:s=>`最近地铁站：${s}`,w:'步行',b:'地铁＋公交',f:'建议打车',bus:(r,a,b,n,w)=>`在${a}坐 <span class="route">${r}</span> 路 → ${n}站 → ${b}下车，再走约${w}米`,hw:(h,f,l)=>`约${h}分钟一班 · 首班${f} · 末班${l}`,m:'米'}};
+const GU={"강남구": ["Gangnam-gu", "江南区", "江南区"], "강동구": ["Gangdong-gu", "江东区", "江東区"], "강북구": ["Gangbuk-gu", "江北区", "江北区"], "강서구": ["Gangseo-gu", "江西区", "江西区"], "관악구": ["Gwanak-gu", "冠岳区", "冠岳区"], "광진구": ["Gwangjin-gu", "广津区", "広津区"], "구로구": ["Guro-gu", "九老区", "九老区"], "금천구": ["Geumcheon-gu", "衿川区", "衿川区"], "노원구": ["Nowon-gu", "芦原区", "蘆原区"], "도봉구": ["Dobong-gu", "道峰区", "道峰区"], "동대문구": ["Dongdaemun-gu", "东大门区", "東大門区"], "동작구": ["Dongjak-gu", "铜雀区", "銅雀区"], "마포구": ["Mapo-gu", "麻浦区", "麻浦区"], "서대문구": ["Seodaemun-gu", "西大门区", "西大門区"], "서초구": ["Seocho-gu", "瑞草区", "瑞草区"], "성동구": ["Seongdong-gu", "城东区", "城東区"], "성북구": ["Seongbuk-gu", "城北区", "城北区"], "송파구": ["Songpa-gu", "松坡区", "松坡区"], "양천구": ["Yangcheon-gu", "阳川区", "陽川区"], "영등포구": ["Yeongdeungpo-gu", "永登浦区", "永登浦区"], "용산구": ["Yongsan-gu", "龙山区", "龍山区"], "은평구": ["Eunpyeong-gu", "恩平区", "恩平区"], "종로구": ["Jongno-gu", "钟路区", "鍾路区"], "중구": ["Jung-gu", "中区", "中区"], "중랑구": ["Jungnang-gu", "中浪区", "中浪区"]};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L=window.__LANG||(()=>{try{return localStorage.getItem('pl_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D=[],TY=new Set(),LIM=60;
+const $=id=>document.getElementById(id);
+const guName=g=>!g?'':L==='ko'?g:L==='en'?(GU[g]||[g])[0]:L==='zh'?(GU[g]||[,g])[1]:(GU[g]||[,,g])[2];
+const stn=r=>L==='ko'?r[5]+'역':L==='ja'&&r[7]?r[7]+'駅':L==='zh'&&r[8]?r[8]+'站':r[6]+' Station';
+const place=r=>L==='ko'?[r[0],r[1]]:L==='ja'&&r[2]?[r[2],r[0]]:[r[1],r[0]];
+function lang(l){L=l;try{localStorage.setItem('pl_lang',l)}catch(e){}document.documentElement.lang=l==='zh'?'zh-Hans':l;
+ document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
+ const t=T[l];$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);$('more').textContent=t.more;
+ const cur=$('gu').value;$('gu').innerHTML=`<option value="">${esc(t.all)}</option>`+Object.keys(GU).map(g=>`<option value="${g}">${esc(guName(g))}</option>`).join('');$('gu').value=cur;
+ $('types').innerHTML=Object.entries(t.ty).map(([k,v])=>`<button class="chip" data-t="${k}" aria-pressed="${TY.has(k)}">${esc(v)}</button>`).join('');
+ document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{TY.has(b.dataset.t)?TY.delete(b.dataset.t):TY.add(b.dataset.t);b.setAttribute('aria-pressed',TY.has(b.dataset.t));LIM=60;draw()});draw()}
+function draw(){const t=T[L],q=$('q').value.trim().toLowerCase(),g=$('gu').value;const has=r=>L==='ko'?1:L==='ja'?(r[2]?1:0):r[21];D.sort((a,b)=>(has(b)-has(a))||a[9]-b[9]);
+ const F=D.filter(r=>(!g||r[4]===g)&&(!TY.size||TY.has(r[3]))&&(!q||[r[0],r[1],r[2],r[5],r[6],r[7],r[8]].some(x=>x&&String(x).toLowerCase().includes(q))));
+ $('n').textContent=t.n(F.length,D.length);
+ $('list').innerHTML=F.slice(0,LIM).map(r=>{const [a,b]=place(r);let how='';
+  if(r[10]==='b')how=t.bus(esc(r[11]),esc(L==='en'?r[13]:r[12]),esc(L==='en'?r[15]:r[14]),esc(r[16]),esc(r[17]))+(r[18]?` <span class="sub">(${esc(t.hw(r[18],r[19],r[20]))})</span>`:'');
+  return `<div class="row"><div><b>${esc(a)}</b>${b&&b!==a?`<div class="sub">${esc(b)}</div>`:''}<div class="sub">${esc(t.ty[r[3]])} · ${esc(guName(r[4]))} · ${esc(t.near(stn(r)))}</div></div>`+
+   `<div class="dist"><span class="tag ${r[10]}">${esc(t[r[10]])}</span><div class="sub">${r[9].toLocaleString()} ${esc(t.m)}</div></div>${how?`<div class="how">${how}</div>`:''}</div>`}).join('');
+ $('more').hidden=F.length<=LIM}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+$('q').addEventListener('input',()=>{LIM=60;draw()});$('gu').addEventListener('change',()=>{LIM=60;draw()});$('more').onclick=()=>{LIM+=60;draw()};
+fetch('places.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+lang(L);
+}
+</script>
+</body>
+</html>
