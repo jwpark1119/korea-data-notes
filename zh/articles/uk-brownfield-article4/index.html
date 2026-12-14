@@ -105,7 +105,7 @@ function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.d
  $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('fi').textContent=T[l].fi;$('fi').setAttribute('aria-pressed',only);$('th').innerHTML=T[l].h.map((h,i)=>`<th${i?' class="n"':''}>${esc(h)}</th>`).join('');draw()}
 function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
  for(const r of D){if(only&&!r.publishes_a4)continue;if(q&&!r.org.toLowerCase().includes(q))continue;n++;
-  o+=`<tr><td>${esc(r.org)}${r.publishes_a4?'':`<div class="sub">${esc(t.no)}</div>`}</td><td class="n">${r.sites.toLocaleString('en')}</td><td class="n">${r.in.toLocaleString('en')}</td><td class="n">${r.publishes_a4?Math.round(r.share*100)+'%':'—'}</td><td class="n">${r.in_hmo||''}</td><td class="n">${r.in_to_resi||''}</td></tr>`}
+  o+=`<tr><td>${esc(r.org)}${r.publishes_a4?'':`<div class="sub">${esc(t.no)}</div>`}</td><td class="n">${r.sites.toLocaleString('en')}</td><td class="n">${r.in.toLocaleString('en')}</td><td class="n">${r.publishes_a4?Math.floor(r.in/r.sites*100)+'%':'—'}</td><td class="n">${r.in_hmo||''}</td><td class="n">${r.in_to_resi||''}</td></tr>`}
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',draw);$('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};
