@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>서울 지하철 막차, 평일은 0시 45분 안팎 — 주말은 1시간 빠르고 행선지도 봐야 한다</title>
-<meta name="description">Last subway departures for all 405 stations in Seoul Metro's official lines 1–9 timetable (274 in Seoul, the rest on through-running sections outside the city): the median last train leaves at 00:44 on weekdays and 23:54 on Saturdays, Sundays and holidays, and the last train often stops short of the end of the line. Searchable by station, plus night buses.">
+<meta name="description">Last subway departures for all 404 stations in Seoul Metro's official lines 1–9 timetable (273 in Seoul, the rest on through-running sections outside the city): the median last train leaves at 00:44 on weekdays and 23:54 on Saturdays, Sundays and holidays, and the last train often stops short of the end of the line. Searchable by station, plus night buses.">
 <style>
 /* VOICE: practical traveller's reference — the rule, the trap, then the lookup
    IDEA: time AND destination of the last three trains, because the very last one often stops short
@@ -53,8 +53,8 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <div data-l="ko" class="on" lang="ko">
 <h1>서울 지하철 막차, 평일은 0시 45분 안팎 — 주말은 1시간 빠르고 행선지도 봐야 한다</h1>
 <p class="meta">2026년 12월 14일, 서울교통공사 공식 시간표(2026년 9월 1일 자 파일)로 정리</p>
-<p class="big">서울교통공사 1~9호선 시간표에 실린 405개 역의 평일 막차는 중간값으로 0시 44분에 떠납니다. 토요일·일요일·공휴일은 한 시간쯤 빠른 23시 54분입니다. 게다가 마지막 열차는 종점까지 가지 않는 경우가 많아서, 시간뿐 아니라 어디까지 가는지도 확인해야 합니다.</p>
-<p>이 405개 역 가운데 약 130곳은 경기·인천·충남의 직결 운행 구간에 있는 서울 밖 역입니다. 서울 안 274개 역만 따로 세어도 평일 0시 48분, 주말 23시 54분으로 거의 같습니다.</p>
+<p class="big">서울교통공사 1~9호선 시간표에 실린 404개 역의 평일 막차는 중간값으로 0시 44분에 떠납니다. 토요일·일요일·공휴일은 한 시간쯤 빠른 23시 54분입니다. 게다가 마지막 열차는 종점까지 가지 않는 경우가 많아서, 시간뿐 아니라 어디까지 가는지도 확인해야 합니다.</p>
+<p>이 404개 역 가운데 약 130곳은 경기·인천·충남의 직결 운행 구간에 있는 서울 밖 역입니다. 서울 안 273개 역만 따로 세어도 평일 0시 48분, 주말 23시 54분으로 거의 같습니다.</p>
 <div class="kpi">
 <div><b>00:44</b><span>평일 막차 출발 시각 중간값</span></div>
 <div><b>23:54</b><span>토·일·공휴일 막차 출발 시각 중간값</span></div>
@@ -74,7 +74,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 
 <div data-l="ko" class="on" lang="ko">
 <h2>만든 방법</h2>
-<p>서울교통공사 열차 운행 시각표(공공데이터포털 15098251, 2026년 9월 1일 자 파일)를 썼습니다. 이 자료에는 공개된 모든 역의 평일·토요일·일요일(공휴일) 출발 시각이 들어 있습니다. 직결 운행 구간을 포함한 1~9호선 405개 역이 담겨 있고, 그중 약 130곳은 서울 밖입니다. 자정 넘는 막차 비율은 역·방향 단위(891개)로 센 값으로 평일 94.3%, 토요일 27.7%, 일요일·공휴일 27.4%입니다. 역 단위(어느 한 방향이라도 자정 넘음)로 세면 98.5%, 50.6%, 50.1%입니다. 구로·수원·천안처럼 코레일과 함께 쓰는 역은 이 파일에 코레일 운행 열차가 들어 있는지 확인하지 못했으므로, 코레일 열차가 더 늦게 있을 수 있습니다. 역·호선·방향마다 마지막 세 열차와 각 열차의 종착역을 보여 줍니다. 그 역에서 운행을 끝내는 열차는 출발로 세지 않았습니다. 심야버스는 서울시 버스노선 정보(공공데이터포털 15000193, 2026-12-14)입니다. 시간표는 바뀔 수 있고, 연말·행사 때의 연장 운행은 이 파일에 없으니 당일 역 안내를 확인하세요.</p>
+<p>서울교통공사 열차 운행 시각표(공공데이터포털 15098251, 2026년 9월 1일 자 파일)를 썼습니다. 이 자료에는 공개된 모든 역의 평일·토요일·일요일(공휴일) 출발 시각이 들어 있습니다. 직결 운행 구간을 포함한 1~9호선의 역 이름 405개가 담겨 있습니다. 이 중 7호선 이수와 4호선 총신대입구는 따로 적혀 있지만 4·7호선 공식 환승역 하나이므로, 역은 404개로 셌고 그중 약 130곳은 서울 밖입니다. 자정 넘는 막차 비율은 역·방향 단위(891개)로 센 값으로 평일 94.3%, 토요일 27.7%, 일요일·공휴일 27.4%입니다. 역 단위(어느 한 방향이라도 자정 넘음)로 세면 98.5%, 50.7%, 50.2%입니다. 구로·수원·천안처럼 코레일과 함께 쓰는 역은 이 파일에 코레일 운행 열차가 들어 있는지 확인하지 못했으므로, 코레일 열차가 더 늦게 있을 수 있습니다. 역·호선·방향마다 마지막 세 열차와 각 열차의 종착역을 보여 줍니다. 그 역에서 운행을 끝내는 열차는 출발로 세지 않았습니다. 심야버스는 서울시 버스노선 정보(공공데이터포털 15000193, 2026-12-14)입니다. 시간표는 바뀔 수 있고, 연말·행사 때의 연장 운행은 이 파일에 없으니 당일 역 안내를 확인하세요.</p>
 </div>
 
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Seoul&#x27;s last subway: about 00:45 on weekdays, an hour earlier at weekends</title>
-<meta name="description">Last subway departures for all 405 stations in Seoul Metro's official lines 1–9 timetable (274 in Seoul, the rest on through-running sections outside the city): the median last train leaves at 00:44 on weekdays and 23:54 on Saturdays, Sundays and holidays, and the last train often stops short of the end of the line. Searchable by station, plus night buses.">
+<meta name="description">Last subway departures for all 404 stations in Seoul Metro's official lines 1–9 timetable (273 in Seoul, the rest on through-running sections outside the city): the median last train leaves at 00:44 on weekdays and 23:54 on Saturdays, Sundays and holidays, and the last train often stops short of the end of the line. Searchable by station, plus night buses.">
 <style>
 /* VOICE: practical traveller's reference — the rule, the trap, then the lookup
    IDEA: time AND destination of the last three trains, because the very last one often stops short
@@ -52,8 +52,8 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <div data-l="en" class="on">
 <h1>Seoul's last subway: about 00:45 on weekdays, an hour earlier at weekends</h1>
 <p class="meta">Compiled 14 December 2026 from Seoul Metro's official timetable (file dated 1 September 2026)</p>
-<p class="big">Across the 405 stations in Seoul Metro's lines 1–9 timetable, the median last weekday train leaves at 00:44. On Saturdays, Sundays and public holidays it leaves about an hour earlier, at 23:54. The very last train also often stops short of the end of the line, so check where it goes as well as when.</p>
-<p>About 130 of those stations are outside Seoul, on sections in Gyeonggi, Incheon and South Chungcheong that trains run through. Counting only the 274 stations in Seoul gives almost the same picture: 00:48 on weekdays, 23:54 at weekends.</p>
+<p class="big">Across the 404 stations in Seoul Metro's lines 1–9 timetable, the median last weekday train leaves at 00:44. On Saturdays, Sundays and public holidays it leaves about an hour earlier, at 23:54. The very last train also often stops short of the end of the line, so check where it goes as well as when.</p>
+<p>About 130 of those stations are outside Seoul, on sections in Gyeonggi, Incheon and South Chungcheong that trains run through. Counting only the 273 stations in Seoul gives almost the same picture: 00:48 on weekdays, 23:54 at weekends.</p>
 <div class="kpi">
 <div><b>00:44</b><span>median last departure on weekdays</span></div>
 <div><b>23:54</b><span>median last departure on Saturdays, Sundays and holidays</span></div>
@@ -73,7 +73,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <div id="cards"></div>
 <div data-l="en" class="on">
 <h2>How this was made</h2>
-<p>The source is Seoul Metro's train timetable (data.go.kr 15098251, file dated 1 September 2026): every scheduled departure at every station it publishes, on weekdays, Saturdays and Sundays/holidays. That covers lines 1–9 as published: 405 stations, about 130 of them outside Seoul on through-running sections. The after-midnight shares are counted per station and direction (891 pairs: 94.3% on weekdays, 27.7% on Saturdays, 27.4% on Sundays/holidays). Counted per station, with at least one direction after midnight, they are 98.5%, 50.6% and 50.1%. At stations shared with Korail (for example Guro, Suwon or Cheonan), we have not confirmed whether this file includes Korail-operated trains, so a later Korail train may exist there. For each station, line and direction we list the last three departures with each train's final stop. A train that ends at a station is not counted as departing from it. Night-bus details come from Seoul's bus route data (data.go.kr 15000193, 14 December 2026). Timetables change, and special late services on holidays or events are not in this file, so check the station board on the night.</p>
+<p>The source is Seoul Metro's train timetable (data.go.kr 15098251, file dated 1 September 2026): every scheduled departure at every station it publishes, on weekdays, Saturdays and Sundays/holidays. That covers lines 1–9 as published: 405 station names, which are 404 stations, because Isu (Line 7) and Chongshin Univ. (Line 4) are listed separately but are one official Line 4/7 transfer station; about 130 of them are outside Seoul on through-running sections. The after-midnight shares are counted per station and direction (891 pairs: 94.3% on weekdays, 27.7% on Saturdays, 27.4% on Sundays/holidays). Counted per station, with at least one direction after midnight, they are 98.5%, 50.7% and 50.2%. At stations shared with Korail (for example Guro, Suwon or Cheonan), we have not confirmed whether this file includes Korail-operated trains, so a later Korail train may exist there. For each station, line and direction we list the last three departures with each train's final stop. A train that ends at a station is not counted as departing from it. Night-bus details come from Seoul's bus route data (data.go.kr 15000193, 14 December 2026). Timetables change, and special late services on holidays or events are not in this file, so check the station board on the night.</p>
 </div>
 
 
