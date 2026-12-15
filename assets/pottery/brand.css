@@ -38,3 +38,7 @@ html:lang(ko) .dp-home .post h2,html:lang(ja) .dp-home .post h2,html:lang(zh-Han
 footer{color:var(--dp-muted);border-top:1px solid var(--dp-line)}.dp-home footer .wrap{padding:24px 32px}
 @media(max-width:900px){.dp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dp-hero{min-height:340px}.dp-hero-copy{padding:35px}.dp-data-grid{grid-template-columns:1fr}}
 @media(max-width:620px){.dp-header-inner{padding:13px 18px;gap:12px;flex-wrap:wrap}.dp-brand img{width:38px;height:38px}.dp-brand b{font-size:17px}.dp-brand small{font-size:9px}.dp-nav{gap:19px;font-size:13px}.dp-home .wrap{padding:18px 17px 40px}.dp-hero{grid-template-columns:1fr;min-height:0}.dp-hero-copy{padding:27px 22px 30px}.dp-kicker{margin-bottom:15px}.dp-hero h1{margin-bottom:16px}.dp-lead{font-size:15px;margin-bottom:20px}.dp-hero-art{height:200px;min-height:0}.dp-grid{grid-template-columns:1fr;gap:17px}.dp-section{margin-top:38px}.dp-post-body{padding:18px}.dp-datasets{padding:22px 16px}.dp-home footer .wrap{padding:18px}.dp-section-head span{margin-left:0}.dp-data-actions{margin-left:0;text-align:left;flex-basis:100%;display:flex;gap:18px}}
+/* v0.2.1: balance English headline and avoid duplicate lead-card imagery. */
+html:lang(en) .dp-hero h1{text-wrap:balance}
+.dp-grid .dp-post:nth-child(2) .dp-thumb.dp-travel{background-position:100% 100%}
+.dp-cta span{font-size:0;display:inline-block;width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-8deg)}
