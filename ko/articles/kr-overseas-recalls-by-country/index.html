@@ -54,7 +54,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <div><b>434건 중 7건</b><span>2026년 6~12월 영국 공지 중 지금까지 올라온 것</span></div>
 </div>
 <h2>해외직구·수입을 한다면</h2>
-<p>미국에서 리콜된 제품은 대개 일주일 안에 제품안전정보센터 국외 리콜 목록에서도 찾을 수 있습니다. 영국 리콜은 몇 달 늦게 몰아서 올라오는 경우가 있으니, 최근 영국 제품이라면 영국 정부 공지(GOV.UK)를 직접 확인하는 편이 안전합니다.</p>
+<p>2026년 미국 리콜 가운데 75%는 제품안전정보센터 국외 리콜 목록에서도 찾을 수 있었고, 올라온 경우에는 중간값으로 4일 뒤였습니다. 나머지는 목록에서 찾지 못했으니, 목록에 없다고 해서 리콜이 없었다는 뜻은 아닙니다. 영국 리콜은 몇 달 늦게 몰아서 올라오는 경우가 있으니, 최근 영국 제품이라면 영국 정부 공지(GOV.UK)를 직접 확인하는 편이 안전합니다.</p>
 <h2>연도별</h2>
 </div>
 
@@ -62,7 +62,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <div class="tw"><table><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div>
 
 <div data-l="ko" class="on" lang="ko">
-<div class="rule"><p><b>2026년 영국의 특이한 흐름.</b> 2026년 1~5월에 나온 영국 공지는 대부분 7월 말~9월에 몰아서 한국 목록에 올라왔습니다(중간값 135일 뒤). 6월 이후 공지는 아직 거의 없습니다. 밀린 것을 한꺼번에 처리하는 모습으로 보이지만, 자료에 이유는 없습니다. 2022년에는 영국 공지가 거의 옮겨지지 않았습니다(894건 중 7건).</p></div>
+<div class="rule"><p><b>2026년 영국의 특이한 흐름.</b> 2026년 1~5월에 나온 영국 공지는 대부분 7월 말~9월에 몰아서 한국 목록에 올라왔습니다(찾은 211건 기준 중간값 137일 뒤, 전체 315건). 6월 이후 공지는 아직 거의 없습니다. 밀린 것을 한꺼번에 처리하는 모습으로 보이지만, 자료에 이유는 없습니다. 2022년에는 영국 공지가 거의 옮겨지지 않았습니다(894건 중 7건).</p></div>
 <h2>다른 나라</h2>
 <p>캐나다 보건부의 2020년 이후 소비자제품 리콜 1,662건 중 721건(43%)이 한국 목록에 있습니다. 캐나다 목록에는 처음 발표일이 없어 걸린 날짜는 계산하지 않았습니다. EU 경보는 바코드로만 짝지을 수 있는데(별도 글 참고), 2026년 바코드가 있는 EU 경보의 49%가 한국 목록에 있고, 완구·전기용품·의류·조명은 81~91%입니다. 한국 목록의 기록 수로 보면 EU(18,347건)가 압도적이고, 그다음이 중국 DPAC(3,416건), 미국 CPSC(2,630건), 영국 OPSS(1,481건), 호주 ACCC(1,464건), 캐나다 보건부(1,410건)입니다.</p>
 <h2>분석 방법</h2>
@@ -73,7 +73,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 </article>
 <footer>
 
-<p data-l="ko" class="on" lang="ko">출처: 국가기술표준원 제품안전정보센터 OpenAPI 국외리콜정보(2026-12-14 수집), 미국 소비자제품안전위원회 리콜 API(saferproducts.gov, 2020~2026), 영국 GOV.UK 제품안전 공지(제품안전표준청, 2022~2026, Open Government Licence), 캐나다 보건부 리콜·안전 경보(소비자제품, 2020년~).</p>
+<p data-l="ko" class="on" lang="ko">출처: 국가기술표준원 <a href="https://www.safetykorea.kr/">제품안전정보센터</a> OpenAPI 국외리콜정보(2026-12-14 수집), 미국 소비자제품안전위원회 <a href="https://www.saferproducts.gov/RestWebServices/Recall">리콜 API</a>(saferproducts.gov, 2020~2026), 영국 <a href="https://www.gov.uk/product-safety-alerts-reports-recalls">GOV.UK 제품안전 공지</a>(제품안전표준청, 2022~2026, Open Government Licence), 캐나다 보건부 <a href="https://recalls-rappels.canada.ca/en">리콜·안전 경보</a>(소비자제품, 2020년~).</p>
 
 
 </footer>
@@ -83,7 +83,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 const ROWS=[["US",2020,257,100,6],["US",2021,219,90,15],["US",2022,292,161,21],["US",2023,324,180,5],["US",2024,305,194,5],["US",2025,420,284,4],["US",2026,543,407,4],
 ["UK",2022,894,7,null],["UK",2023,640,119,3],["UK",2024,798,550,8],["UK",2025,794,591,11],["UK",2026,749,218,135.5]];
 const NAME={US:['US CPSC','미국 CPSC','米国CPSC','美国CPSC'],UK:['UK GOV.UK','영국 GOV.UK','英国GOV.UK','英国GOV.UK']};
-const T={en:{h:['Source','Year','Recalls','Found in Korea','Share','Median days'],i:0},ko:{h:['출처','연도','리콜','한국 목록에 있음','비율','걸린 날(중간값)'],i:1},ja:{h:['出典','年','リコール','韓国リストに掲載','割合','日数（中央値）'],i:2},zh:{h:['来源','年份','召回','韩国名单中有','比例','天数（中位数）'],i:3}};
+const T={en:{h:['Source','Year','Notices','Found in Korea','Share','Median days'],i:0},ko:{h:['출처','연도','공지 수','한국 목록에 있음','비율','걸린 날(중간값)'],i:1},ja:{h:['出典','年','公表件数','韓国リストに掲載','割合','日数（中央値）'],i:2},zh:{h:['来源','年份','公告数','韩国名单中有','比例','天数（中位数）'],i:3}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en');
 const $=id=>document.getElementById(id);

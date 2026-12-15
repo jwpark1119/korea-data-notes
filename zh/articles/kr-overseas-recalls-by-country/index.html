@@ -55,8 +55,8 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <div><b>74%</b><span>2025年英国产品安全公告被转载的比例（794条中591条），中位数11天</span></div>
 <div><b>434条中7条</b><span>2026年6–12月英国公告目前被转载的数量</span></div>
 </div>
-<h2>跨境卖家注意：美国召回一周内就会出现在韩国名单</h2>
-<p>同一款产品在美国被CPSC召回后，通常一周内就会进入韩国的国外召回名单，韩国平台、进口商和消费者都能查到。如果你也在韩国卖同款，美国一出召回就应同步处理韩国渠道。英国召回则可能晚几个月才集中出现。</p>
+<h2>跨境卖家注意：美国召回中位数4天后就出现在韩国名单</h2>
+<p>2026年美国CPSC的召回中，有75%进入了韩国的国外召回名单，进入的中位数是召回后4天。这个名单是公开的，任何人都能查到。如果你也在韩国卖同款，美国一出召回就应同步处理韩国渠道。英国召回则可能晚几个月才集中出现。</p>
 <h2>按年份</h2>
 </div>
 <div class="tw"><table><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div>
@@ -64,7 +64,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 
 
 <div data-l="zh" class="on" lang="zh-Hans">
-<div class="rule"><p><b>2026年英国的异常情况。</b>2026年1–5月发布的英国公告，大多在7月底到9月集中补进韩国名单（中位数晚135天）；6月以后的公告目前几乎都还没有。看起来像是积压后分批处理，但数据里没有原因。2022年英国公告几乎没有被转载（894条中7条）。</p></div>
+<div class="rule"><p><b>2026年英国的异常情况。</b>2026年1–5月发布的英国公告，大多在7月底到9月集中补进韩国名单（找到的211条中位数晚137天，共315条）；6月以后的公告目前几乎都还没有。看起来像是积压后分批处理，但数据里没有原因。2022年英国公告几乎没有被转载（894条中7条）。</p></div>
 <h2>其他来源</h2>
 <p>加拿大卫生部2020年以来的1,662条消费品召回中，有721条（43%）出现在韩国名单里；加拿大名单没有首次发布日期，所以没有计算天数。欧盟预警只能按条码匹配（见另一篇文章）：2026年带条码的欧盟预警49%被收录，玩具、电器、服装、灯具达到81–91%。按记录数，韩国名单以欧盟最多（18,347条），其次是中国DPAC（3,416条）、美国CPSC（2,630条）、英国OPSS（1,481条）、澳大利亚ACCC（1,464条）、加拿大卫生部（1,410条）。</p>
 <h2>分析方法</h2>
@@ -75,7 +75,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 
 
 
-<p data-l="zh" class="on" lang="zh-Hans">来源：韩国国家技术标准院产品安全信息中心OpenAPI国外召回信息（2026年12月14日获取）；美国消费品安全委员会召回API（saferproducts.gov，2020–2026年）；英国GOV.UK产品安全公告（产品安全与标准办公室，2022–2026年，Open Government Licence）；加拿大卫生部召回与安全警报（消费品，2020年起）。</p>
+<p data-l="zh" class="on" lang="zh-Hans">来源：韩国国家技术标准院<a href="https://www.safetykorea.kr/">产品安全信息中心</a>OpenAPI国外召回信息（2026年12月14日获取）；美国消费品安全委员会<a href="https://www.saferproducts.gov/RestWebServices/Recall">召回API</a>（saferproducts.gov，2020–2026年）；<a href="https://www.gov.uk/product-safety-alerts-reports-recalls">英国GOV.UK产品安全公告</a>（产品安全与标准办公室，2022–2026年，Open Government Licence）；加拿大卫生部<a href="https://recalls-rappels.canada.ca/en">召回与安全警报</a>（消费品，2020年起）。</p>
 </footer>
 </main>
 <script>
@@ -83,7 +83,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 const ROWS=[["US",2020,257,100,6],["US",2021,219,90,15],["US",2022,292,161,21],["US",2023,324,180,5],["US",2024,305,194,5],["US",2025,420,284,4],["US",2026,543,407,4],
 ["UK",2022,894,7,null],["UK",2023,640,119,3],["UK",2024,798,550,8],["UK",2025,794,591,11],["UK",2026,749,218,135.5]];
 const NAME={US:['US CPSC','미국 CPSC','米国CPSC','美国CPSC'],UK:['UK GOV.UK','영국 GOV.UK','英国GOV.UK','英国GOV.UK']};
-const T={en:{h:['Source','Year','Recalls','Found in Korea','Share','Median days'],i:0},ko:{h:['출처','연도','리콜','한국 목록에 있음','비율','걸린 날(중간값)'],i:1},ja:{h:['出典','年','リコール','韓国リストに掲載','割合','日数（中央値）'],i:2},zh:{h:['来源','年份','召回','韩国名单中有','比例','天数（中位数）'],i:3}};
+const T={en:{h:['Source','Year','Notices','Found in Korea','Share','Median days'],i:0},ko:{h:['출처','연도','공지 수','한국 목록에 있음','비율','걸린 날(중간값)'],i:1},ja:{h:['出典','年','公表件数','韓国リストに掲載','割合','日数（中央値）'],i:2},zh:{h:['来源','年份','公告数','韩国名单中有','比例','天数（中位数）'],i:3}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en');
 const $=id=>document.getElementById(id);

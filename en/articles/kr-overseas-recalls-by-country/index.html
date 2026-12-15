@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 
 <div class="tw"><table><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div>
 <div data-l="en" class="on">
-<div class="rule"><p><b>The UK oddity in 2026.</b> UK notices published from January to May 2026 were mostly added to the Korean list in late July to September, a median 135 days later. Notices from June onwards are almost all still missing. The pattern looks like a backlog worked through in batches; the data does not say why. Earlier years also differ: in 2022 almost no UK notices were re-listed (7 of 894).</p></div>
+<div class="rule"><p><b>The UK oddity in 2026.</b> UK notices published from January to May 2026 were mostly added to the Korean list in late July to September, a median 137 days later (211 of 315 notices found). Notices from June onwards are almost all still missing. The pattern looks like a backlog worked through in batches; the data does not say why. Earlier years also differ: in 2022 almost no UK notices were re-listed (7 of 894).</p></div>
 <h2>Other sources</h2>
 <p>Health Canada: 721 of 1,662 consumer recalls published since 2020 (43%) appear in the Korean list. The Canadian list gives no first-publication date, so there is no lag figure. EU Safety Gate alerts can only be matched by barcode (see our separate article): in 2026, 49% of barcoded EU alerts appear, rising to 81–91% for toys, electrical goods, clothing and lighting. By number of entries, the Korean list is dominated by the EU (18,347), then China's DPAC (3,416), the US CPSC (2,630), UK OPSS (1,481), Australia's ACCC (1,464) and Health Canada (1,410).</p>
 <h2>Method</h2>
@@ -70,7 +70,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 
 </article>
 <footer>
-<p data-l="en" class="on">Sources: Korean Agency for Technology and Standards, SafetyKorea OpenAPI overseas-recall information (fetched 14 December 2026); U.S. Consumer Product Safety Commission, Recalls API (saferproducts.gov, 2020–2026); GOV.UK product safety alerts, reports and recalls (Office for Product Safety and Standards, 2022–2026, Open Government Licence); Health Canada, Recalls and safety alerts (consumer products, 2020 onwards).</p>
+<p data-l="en" class="on">Sources: Korean Agency for Technology and Standards, <a href="https://www.safetykorea.kr/">SafetyKorea</a> OpenAPI overseas-recall information (fetched 14 December 2026); U.S. Consumer Product Safety Commission, <a href="https://www.saferproducts.gov/RestWebServices/Recall">Recalls API</a> (saferproducts.gov, 2020–2026); <a href="https://www.gov.uk/product-safety-alerts-reports-recalls">GOV.UK product safety alerts, reports and recalls</a> (Office for Product Safety and Standards, 2022–2026, Open Government Licence); Health Canada, <a href="https://recalls-rappels.canada.ca/en">Recalls and safety alerts</a> (consumer products, 2020 onwards).</p>
 
 
 
@@ -81,7 +81,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 const ROWS=[["US",2020,257,100,6],["US",2021,219,90,15],["US",2022,292,161,21],["US",2023,324,180,5],["US",2024,305,194,5],["US",2025,420,284,4],["US",2026,543,407,4],
 ["UK",2022,894,7,null],["UK",2023,640,119,3],["UK",2024,798,550,8],["UK",2025,794,591,11],["UK",2026,749,218,135.5]];
 const NAME={US:['US CPSC','미국 CPSC','米国CPSC','美国CPSC'],UK:['UK GOV.UK','영국 GOV.UK','英国GOV.UK','英国GOV.UK']};
-const T={en:{h:['Source','Year','Recalls','Found in Korea','Share','Median days'],i:0},ko:{h:['출처','연도','리콜','한국 목록에 있음','비율','걸린 날(중간값)'],i:1},ja:{h:['出典','年','リコール','韓国リストに掲載','割合','日数（中央値）'],i:2},zh:{h:['来源','年份','召回','韩国名单中有','比例','天数（中位数）'],i:3}};
+const T={en:{h:['Source','Year','Notices','Found in Korea','Share','Median days'],i:0},ko:{h:['출처','연도','공지 수','한국 목록에 있음','비율','걸린 날(중간값)'],i:1},ja:{h:['出典','年','公表件数','韓国リストに掲載','割合','日数（中央値）'],i:2},zh:{h:['来源','年份','公告数','韩国名单中有','比例','天数（中位数）'],i:3}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en');
 const $=id=>document.getElementById(id);

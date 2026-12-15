@@ -55,7 +55,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <div><b>434件中7件</b><span>2026年6〜12月の英国公表のうち現時点で掲載されたもの</span></div>
 </div>
 <h2>越境EC・輸出事業者の方へ</h2>
-<p>米国でリコールされた製品は、多くの場合1週間以内に韓国のリストにも載り、韓国の取引先や消費者の目に触れます。英国のリコールは数か月遅れてまとめて載ることがあるため、時期がずれる点に注意が必要です。</p>
+<p>2026年に米国でリコールされた製品のうち75%は韓国の国外リコールリストにも載っており、載った場合は中央値で4日後でした。韓国のリストは公開されているため、取引先や消費者も見ることができます。英国のリコールは数か月遅れてまとめて載ることがあるため、時期がずれる点に注意が必要です。</p>
 <h2>年別</h2>
 </div>
 
@@ -63,7 +63,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 
 
 <div data-l="ja" class="on" lang="ja">
-<div class="rule"><p><b>2026年の英国の特異な動き。</b>2026年1〜5月の英国の公表は、多くが7月末〜9月にまとめて韓国リストに追加されました（中央値135日後）。6月以降の公表はまだほとんど載っていません。滞留分を一括で処理しているように見えますが、理由はデータからはわかりません。2022年は英国の公表がほとんど取り込まれていませんでした（894件中7件）。</p></div>
+<div class="rule"><p><b>2026年の英国の特異な動き。</b>2026年1〜5月の英国の公表は、多くが7月末〜9月にまとめて韓国リストに追加されました（見つかった211件の中央値で137日後、全315件）。6月以降の公表はまだほとんど載っていません。滞留分を一括で処理しているように見えますが、理由はデータからはわかりません。2022年は英国の公表がほとんど取り込まれていませんでした（894件中7件）。</p></div>
 <h2>その他の国</h2>
 <p>カナダ保健省の2020年以降の消費者製品リコール1,662件のうち721件（43%）が韓国リストにあります。カナダのリストには最初の公表日がないため、日数は計算していません。EUの警報はバーコードでしか照合できず（別記事参照）、2026年はバーコード付きEU警報の49%、玩具・電気製品・衣料品・照明では81〜91%が掲載されています。韓国リストの件数ではEU（18,347件）が最多で、中国DPAC（3,416件）、米国CPSC（2,630件）、英国OPSS（1,481件）、豪州ACCC（1,464件）、カナダ保健省（1,410件）が続きます。</p>
 <h2>分析方法</h2>
@@ -74,7 +74,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <footer>
 
 
-<p data-l="ja" class="on" lang="ja">出典：韓国国家技術標準院 製品安全情報センターOpenAPI 国外リコール情報（2026年12月14日取得）、米国消費者製品安全委員会 リコールAPI（saferproducts.gov、2020〜2026年）、英国GOV.UK 製品安全公表（製品安全基準局、2022〜2026年、Open Government Licence）、カナダ保健省 リコール・安全警報（消費者製品、2020年以降）。</p>
+<p data-l="ja" class="on" lang="ja">出典：韓国国家技術標準院 <a href="https://www.safetykorea.kr/">製品安全情報センター</a>OpenAPI 国外リコール情報（2026年12月14日取得）、米国消費者製品安全委員会 <a href="https://www.saferproducts.gov/RestWebServices/Recall">リコールAPI</a>（saferproducts.gov、2020〜2026年）、<a href="https://www.gov.uk/product-safety-alerts-reports-recalls">英国GOV.UK 製品安全公表</a>（製品安全基準局、2022〜2026年、Open Government Licence）、カナダ保健省 <a href="https://recalls-rappels.canada.ca/en">リコール・安全警報</a>（消費者製品、2020年以降）。</p>
 
 </footer>
 </main>
@@ -83,7 +83,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 const ROWS=[["US",2020,257,100,6],["US",2021,219,90,15],["US",2022,292,161,21],["US",2023,324,180,5],["US",2024,305,194,5],["US",2025,420,284,4],["US",2026,543,407,4],
 ["UK",2022,894,7,null],["UK",2023,640,119,3],["UK",2024,798,550,8],["UK",2025,794,591,11],["UK",2026,749,218,135.5]];
 const NAME={US:['US CPSC','미국 CPSC','米国CPSC','美国CPSC'],UK:['UK GOV.UK','영국 GOV.UK','英国GOV.UK','英国GOV.UK']};
-const T={en:{h:['Source','Year','Recalls','Found in Korea','Share','Median days'],i:0},ko:{h:['출처','연도','리콜','한국 목록에 있음','비율','걸린 날(중간값)'],i:1},ja:{h:['出典','年','リコール','韓国リストに掲載','割合','日数（中央値）'],i:2},zh:{h:['来源','年份','召回','韩国名单中有','比例','天数（中位数）'],i:3}};
+const T={en:{h:['Source','Year','Notices','Found in Korea','Share','Median days'],i:0},ko:{h:['출처','연도','공지 수','한국 목록에 있음','비율','걸린 날(중간값)'],i:1},ja:{h:['出典','年','公表件数','韓国リストに掲載','割合','日数（中央値）'],i:2},zh:{h:['来源','年份','公告数','韩国名单中有','比例','天数（中位数）'],i:3}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en');
 const $=id=>document.getElementById(id);
