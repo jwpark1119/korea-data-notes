@@ -1,0 +1,15 @@
+{
+ "redirects": [
+  {
+   "source": "/:path*",
+   "has": [
+    {
+     "type": "host",
+     "value": "korea-data-notes.vercel.app"
+    }
+   ],
+   "destination": "https://datapottery.com/:path*",
+   "permanent": true
+  }
+ ]
+}
