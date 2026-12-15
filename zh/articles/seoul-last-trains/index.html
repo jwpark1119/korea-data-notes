@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>首尔地铁末班车攻略：工作日0点45分左右，周末早一小时，还要看终点站</title>
-<meta name="description">Last subway departures for every Seoul Metro station, from the official timetable: the median last train leaves at 00:44 on weekdays and 23:54 on Saturdays, Sundays and holidays, and the last train often stops short of the end of the line. Searchable by station, plus night buses.">
+<meta name="description">Last subway departures for all 405 stations in Seoul Metro's official lines 1–9 timetable (274 in Seoul, the rest on through-running sections outside the city): the median last train leaves at 00:44 on weekdays and 23:54 on Saturdays, Sundays and holidays, and the last train often stops short of the end of the line. Searchable by station, plus night buses.">
 <style>
 /* VOICE: practical traveller's reference — the rule, the trap, then the lookup
    IDEA: time AND destination of the last three trains, because the very last one often stops short
@@ -55,11 +55,12 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <div data-l="zh" class="on" lang="zh-Hans">
 <h1>首尔地铁末班车攻略：工作日0点45分左右，周末早一小时，还要看终点站</h1>
 <p class="meta">2026年12月14日整理｜数据来自首尔交通公社官方时刻表（2026年9月1日版文件）</p>
-<p class="big">工作日首尔交通公社各站的末班车中位数是0点44分发车，周六、周日和法定节假日要早一个小时左右，是23点54分。而且最后一班车经常开不到终点站，所以不光要看时间，还要看它开到哪里。</p>
+<p class="big">首尔交通公社1–9号线时刻表收录的405个车站，工作日末班车中位数是0点44分发车，周六、周日和法定节假日要早一个小时左右，是23点54分。而且最后一班车经常开不到终点站，所以不光要看时间，还要看它开到哪里。</p>
+<p>这405个站里约有130个在首尔市外，属于京畿、仁川、忠清南道的直通运行区段。只算首尔市内的274个站，结果也差不多：工作日0点48分，周末23点54分。</p>
 <div class="kpi">
 <div><b>0:44</b><span>工作日末班车发车时间中位数</span></div>
 <div><b>23:54</b><span>周六、周日、节假日末班车发车时间中位数</span></div>
-<div><b>94% 对 27%</b><span>末班车过了午夜的车站比例：工作日 vs 周末</span></div>
+<div><b>94% 对 27–28%</b><span>末班车在午夜后发车的"车站+方向"比例（共891个）：工作日 vs 周末</span></div>
 <div><b>14条</b><span>首尔市内夜班公交（N开头），另有4条往返仁川机场的夜班车</span></div>
 </div>
 <h2>避坑：末班车可能不到你要去的站</h2>
@@ -75,14 +76,14 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 
 <div data-l="zh" class="on" lang="zh-Hans">
 <h2>数据说明</h2>
-<p>数据来自首尔交通公社列车运行时刻表（韩国公共数据门户15098251，2026年9月1日版文件），包含所公布全部车站在工作日、周六、周日（节假日）的发车时间，覆盖1–9号线，含直通运行区段。每个车站、线路、方向列出最后三班车及各自的终点站；在本站终到的列车不算作发车。夜班公交信息来自首尔市公交线路数据（韩国公共数据门户15000193，2026年12月14日）。时刻表可能调整，跨年、活动期间的加开班次不在此文件中，当天请以车站公告为准。</p>
+<p>数据来自首尔交通公社列车运行时刻表（韩国公共数据门户15098251，2026年9月1日版文件），包含所公布全部车站在工作日、周六、周日（节假日）的发车时间，覆盖1–9号线共405个站（含直通运行区段），其中约130个在首尔市外。午夜后末班车的比例按"车站+方向"计算（891个）：工作日94.3%，周六27.7%，周日及节假日27.4%；按车站计算（任一方向过午夜即算）则是98.5%、50.6%、50.1%。九老、水原、天安等与韩国铁道公社（KORAIL）共用的车站，尚未确认此文件是否包含KORAIL运营的列车，可能还有更晚的KORAIL车次。每个车站、线路、方向列出最后三班车及各自的终点站；在本站终到的列车不算作发车。夜班公交信息来自首尔市公交线路数据（韩国公共数据门户15000193，2026年12月14日）。时刻表可能调整，跨年、活动期间的加开班次不在此文件中，当天请以车站公告为准。</p>
 </div>
 <section class="dl" style="margin:2em 0;padding:1em 1.2em;border:1px solid #c9d3e0;border-radius:8px"><h2 style="margin-top:0">数据下载</h2><p><a href="../../../data/last_trains.csv" download onclick="window.va&&window.va('event',{name:'download',data:{file:'last_trains.csv',lang:'zh'}})"><b>last_trains.csv</b></a> · CSV格式，共8,019行，UTF-8编码。可免费使用，请注明原始出处。</p><p style="font-size:.9em">来源: 서울교통공사 열차운행시각표 (data.go.kr 15098251, file 2026-09-01). 公共数据门户许可：使用范围不受限制。</p></section></article>
 <footer>
 
 
 
-<p data-l="zh" class="on" lang="zh-Hans">来源：首尔交通公社"列车运行时刻表"（韩国公共数据门户15098251，2026年9月1日版文件）；首尔特别市"公交线路信息"（韩国公共数据门户15000193，2026年12月14日获取）；站名：首尔交通公社"站名多语言标记"（OA-2751，公共Nuri第1类），其他车站为自动罗马字。</p>
+<p data-l="zh" class="on" lang="zh-Hans">来源：首尔交通公社"<a href="https://www.data.go.kr/data/15098251/fileData.do">列车运行时刻表</a>"（韩国公共数据门户15098251，2026年9月1日版文件）；首尔特别市"<a href="https://www.data.go.kr/data/15000193/openapi.do">公交线路信息</a>"（韩国公共数据门户15000193，2026年12月14日获取）；站名：首尔交通公社"<a href="https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do">站名多语言标记</a>"（首尔开放数据广场OA-2751，无使用限制），其他车站为自动罗马字。</p>
 </footer>
 </main>
 <script>
