@@ -1,4 +1,4 @@
-# Korea Data Notes
+# Data Pottery Studio
 
 > Original analysis built from official open data — travel in Seoul and cross-border product safety. Articles are available in English, Korean, Japanese and Chinese (paths /en/, /ko/, /ja/, /zh/).
 
@@ -22,3 +22,4 @@
 - [station_toilets.csv](https://datapottery.com/data/station_toilets.csv): 서울교통공사 역사 화장실 (data.go.kr 15044453) + 서울시메트로9호선 2·3단계 (15120811); names: 서울교통공사 역명다국어표기 (OA-2751)
 - [station_names.csv](https://datapottery.com/data/station_names.csv): 서울교통공사 역명다국어표기 (OA-2751); 전국 도시철도 역사정보 표준데이터; 국가철도공단 RAFIS 역 정보 (15132601)
 - [station_cards.json](https://datapottery.com/data/station_cards.json): Seoul station cards (404 stations): official names in 4 languages, lines, coordinates, toilets, last trains, AREX, nearby places, sources and gaps. Sources: Seoul Metro OA-2751 (KOGL Type 1, attribution), data.go.kr 15013205/15044453/15120811/15098251/15098226 and KTO 15101578 (no restriction on use)
+
