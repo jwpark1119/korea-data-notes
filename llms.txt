@@ -3,6 +3,7 @@
 > Original analysis built from official open data — travel in Seoul and cross-border product safety. Articles are available in English, Korean, Japanese and Chinese (paths /en/, /ko/, /ja/, /zh/).
 
 ## Articles
+- [Seoul subway lockers: where to leave your bag for the day, and what it costs](https://datapottery.com/en/articles/seoul-subway-lockers/): At least 6,730 lockers in 249 Seoul stations. Seoul Metro sizes in cm, weekday and weekend fees, 05:00–24:00, six staffed counters, and 15 stations where the price depends on the operator. (2026-12-16)
 - [Seoul subway with a suitcase: hotel exits rarely have a lift](https://datapottery.com/en/articles/seoul-suitcase-hotel-exits/): Seoul Metro names 18 exits after hotels; only one has a street elevator. The lift exit at each station, lockers, luggage storage and airport-rail transfers. (2026-12-15)
 - [Seoul station names in English: Hongdae is "Hongik Univ."](https://datapottery.com/en/articles/seoul-station-names/): Official English, Japanese and Chinese names for 315 Seoul stations. 41 use translated names — Hongdae is Hongik Univ. on the signs. (2026-12-14)
 - [EU Safety Gate alerts on Korea's recall list: median 12 days later](https://datapottery.com/en/articles/overseas-recalls-korea/): 1,659 barcoded 2026 EU alerts vs Korea's overseas-recall list: toys 87%, electrical 81% found, median 12 days later; cosmetics 1 of 521. (2026-12-14)
@@ -20,5 +21,6 @@
 ## Data (CSV, free to reuse with attribution)
 - [last_trains.csv](https://datapottery.com/data/last_trains.csv): 서울교통공사 열차운행시각표 (data.go.kr 15098251, file 2026-09-01)
 - [station_toilets.csv](https://datapottery.com/data/station_toilets.csv): 서울교통공사 역사 화장실 (data.go.kr 15044453) + 서울시메트로9호선 2·3단계 (15120811); names: 서울교통공사 역명다국어표기 (OA-2751)
+- [station_lockers.csv](https://datapottery.com/data/station_lockers.csv): 국토교통부_철도역 무인 편의시설 (data.go.kr 15151815, file 20250923, modified 2025-11-13) + 서울교통공사 편의시설 (15044443); fees checked against seoulmetro.co.kr menuIdx=897/895 (2026-12-16); names: 서울교통공사 역명다국어표기 (OA-2751)
 - [station_names.csv](https://datapottery.com/data/station_names.csv): 서울교통공사 역명다국어표기 (OA-2751); 전국 도시철도 역사정보 표준데이터; 국가철도공단 RAFIS 역 정보 (15132601)
 - [station_cards.json](https://datapottery.com/data/station_cards.json): Seoul station cards (404 stations): official names in 4 languages, lines, coordinates, toilets, last trains, AREX, nearby places, sources and gaps. Sources: Seoul Metro OA-2751 (KOGL Type 1, attribution), data.go.kr 15013205/15044453/15120811/15098251/15098226 and KTO 15101578 (no restriction on use)

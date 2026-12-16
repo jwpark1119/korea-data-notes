@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>서울 지하철 물품보관함 데이터: 249개 역 최소 6,730칸, 같은 역에서도 운영사마다 요금이 다릅니다</title><meta name="description" content="서울 249개 역 최소 6,730칸. 운영사 5곳의 요금, 서울교통공사 주말 요금·이용 시간·크기, 운영사마다 요금이 다른 15개 역. 역별 CSV 제공.">
+
+<style>
+/* B048 draft (ADL-글쓰기, 2026-12-16). Brief: team/ideas/B045_LOCKER_ARTICLE_BRIEF.md (B047 fixes).
+   Numbers: data/travel/v1/seoul/station_lockers.csv @6db3000; fees/hours/sizes: seoulmetro.co.kr menuIdx=897/895 fetched 2026-12-16 (B034);
+   Korail/AREX pages fetched 2026-12-16 publish no fee/size/hours (B044). Lookup: lockers.json from make_lockers_json.py.
+   VOICE: decide first (locker or counter, which size), then prices, then the lookup. COLOUR: white / slate; accent locker green #2f9e6a */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10151d);--ink:light-dark(#14171c,#eef1f6);--mute:light-dark(#5b636e,#a1abba);--line:light-dark(#e1e5ea,#2a3546);--card:light-dark(#f5f7fa,#182130);--acc:#2f9e6a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.sub{color:var(--mute);font-size:13px}
+.inf{color:var(--mute);font-style:italic}
+#q{width:100%;max-width:420px;padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);margin:8px 0 12px}
+#lk td small{display:block;color:var(--mute);font-size:12px}
+footer a{color:inherit}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://datapottery.com/ko/articles/seoul-subway-lockers/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/seoul-subway-lockers/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/seoul-subway-lockers/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/ja/articles/seoul-subway-lockers/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/zh/articles/seoul-subway-lockers/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/seoul-subway-lockers/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/ko/articles/seoul-subway-lockers/"><meta property="og:title" content="서울 지하철 물품보관함 데이터: 249개 역 최소 6,730칸, 같은 역에서도 운영사마다 요금이 다릅니다"><meta property="og:description" content="서울 249개 역 최소 6,730칸. 운영사 5곳의 요금, 서울교통공사 주말 요금·이용 시간·크기, 운영사마다 요금이 다른 15개 역. 역별 CSV 제공."><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-16"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "서울 지하철 물품보관함 데이터: 249개 역 최소 6,730칸, 같은 역에서도 운영사마다 요금이 다릅니다", "datePublished": "2026-12-16", "url": "https://datapottery.com/ko/articles/seoul-subway-lockers/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="ko"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><!-- data-pottery-brand-v0.2 --><meta property="og:image" content="https://datapottery.com/assets/pottery/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Data Pottery Studio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/pottery/og.jpg"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/ko/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="저널"><a href="/ko/#journal">저널</a><a href="/ko/#data">공개 데이터</a><a href="/ko/about.html">소개</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/seoul-subway-lockers/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/seoul-subway-lockers/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">한국어</a><a href="../../../ja/articles/seoul-subway-lockers/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../zh/articles/seoul-subway-lockers/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+<!-- ============================ EN ============================ -->
+
+
+<!-- ============================ KO ============================ -->
+<div data-l="ko" class="on">
+<h1>서울 지하철 물품보관함 데이터: 249개 역 최소 6,730칸, 같은 역에서도 운영사마다 요금이 다릅니다</h1>
+<p class="meta">2026년 12월 16일 정리 · 국토교통부 철도역 무인 편의시설(공공데이터포털 15151815, 2025-11-13 수정) · 서울교통공사 물품보관함·짐보관 안내 페이지(2026-12-16 확인)</p>
+<p class="big">서울 역 물품보관함은 한 회사가 운영하지 않습니다. 서울교통공사, 서울시메트로9호선, 코레일, 공항철도, 신분당선(네오트랜스) 다섯 곳이 각자 보관함을 두고 각자 요금을 받습니다. 국토교통부 파일을 우리 역 카드에 역번호로 붙여 보니 서울 249개 역에 최소 6,730칸이 있었고, 그중 15개 역은 같은 크기 보관함인데도 운영사에 따라 요금이 달랐습니다. 역별 정리 파일은 이 글 아래에서 내려받을 수 있습니다.</p>
+<div class="kpi">
+<div><b>249개 역</b><span>보관함이 있는 서울 역(우리 역 카드 기준, 최소)</span></div>
+<div><b>6,730칸</b><span>보관함 수 · 보관함 묶음 1,094곳</span></div>
+<div><b>5곳</b><span>보관함을 운영하는 회사</span></div>
+<div><b>15개 역</b><span>같은 크기인데 요금이 둘 이상인 역</span></div>
+</div>
+
+<h2>운영사별 현황</h2>
+<div class="tw"><table>
+<thead><tr><th>운영사</th><th>역</th><th>보관함</th><th>기본요금 소 / 중 / 대</th><th>요금 근거</th></tr></thead>
+<tbody>
+<tr><td>서울교통공사</td><td class="n">222</td><td class="n">5,240</td><td class="n">2,200 / 3,300 / 4,400원</td><td>평일 최초 4시간, 운영사 페이지(2026-12-16)와 파일 값 같음</td></tr>
+<tr><td>서울시메트로9호선</td><td class="n">25</td><td class="n">550</td><td class="n">3,000 / 4,500 / 7,500원</td><td>파일 기준(2025-11-13)</td></tr>
+<tr><td>코레일</td><td class="n">11</td><td class="n">656</td><td class="n">대부분 1,000 / 1,500 / 2,000원</td><td>파일 기준(2025-11-13). 역에 따라 다른 값 있음</td></tr>
+<tr><td>공항철도</td><td class="n">6</td><td class="n">169</td><td class="n">2,000 / 3,000 / 4,000원</td><td>파일 기준(2025-11-13)</td></tr>
+<tr><td>신분당선(네오트랜스)</td><td class="n">2</td><td class="n">115</td><td class="n">3,000 / 4,500원(소·중)</td><td>파일 기준(2025-11-13)</td></tr>
+</tbody></table></div>
+<p class="sub">한 역에 운영사가 여럿이면 역 수는 운영사마다 셉니다(합계 249가 아님). 크기별로는 소 4,474칸, 중 1,080칸, 대 1,129칸, 기타 47칸입니다.</p>
+
+<h2>주말 요금·이용 시간·크기: 서울교통공사가 공개한 값</h2>
+<p>국토교통부 파일에는 기본요금 한 칸만 있습니다. 주말 요금, 추가 요금, 이용 시간, 크기(cm)는 서울교통공사 홈페이지(물품보관함 안내, 2026-12-16 확인)에서 가져왔습니다. 9호선과 신분당선(네오트랜스) 홈페이지는 아직 확인하지 않았습니다.</p>
+<div class="tw"><table>
+<thead><tr><th>서울교통공사 또타라커(T-Locker)</th><th>소</th><th>중</th><th>대</th></tr></thead>
+<tbody>
+<tr><td>평일 최초 4시간</td><td class="n">2,200원</td><td class="n">3,300원</td><td class="n">4,400원</td></tr>
+<tr><td>주말 최초 4시간</td><td class="n">3,100원</td><td class="n">4,600원</td><td class="n">6,100원</td></tr>
+<tr><td>추가 1시간당</td><td class="n">500원</td><td class="n">800원</td><td class="n">1,000원</td></tr>
+<tr><td>크기(가로×깊이×높이)</td><td class="n">50×30×60cm</td><td class="n">50×45×60cm</td><td class="n">50×90×60cm</td></tr>
+</tbody></table></div>
+<p>이용 시간은 05:00~24:00이며, 이 시간 밖에는 넣거나 찾을 수 없습니다. 찾아가지 않은 물품은 최대 1개월 보관합니다. 고객센터 1877-1265 / 1670-4302(06:00~24:00).</p>
+<p>코레일과 공항철도는 홈페이지에 보관함 위치만 있고 요금·크기·이용 시간은 <b>공개하지 않습니다</b>(2026-12-16 확인). 그래서 두 회사 보관함은 파일에 적힌 기본요금만 쓸 수 있습니다.</p>
+
+<h2>사람이 맡아 주는 짐보관(T-Luggage)</h2>
+<p>서울교통공사 짐보관 안내 페이지(2026-12-16 확인)에 나온 역은 서울역, 홍대입구, 잠실, 명동, 김포공항, 종로3가 6곳입니다. 평일 최초 4시간 S 3,000 / M 4,000 / L 6,000 / XL 9,000원, 주말 4,000 / 6,000 / 9,000 / 13,000원, 1시간마다 1,000원 추가, 09~22시 운영입니다.</p>
+<p class="sub">서울교통공사 편의시설 파일(공공데이터포털 15044443, 2026-09-02)에는 수서·종합운동장도 짐보관 역으로 표시돼 있지만 운영사 페이지에는 없습니다. 두 공식 자료가 다르므로 이 글은 페이지 기준 6곳으로 적고, 내려받는 파일에는 두 값을 나란히 두었습니다.</p>
+
+<h2>같은 역, 다른 요금: 15개 역</h2>
+<p>가산디지털단지, 강남, 고속터미널, 공덕, 김포공항, 노량진, 당산, 동작(현충원), 디지털미디어시티, 마곡나루, 서울역, 양재(서초구청), 여의도, 청량리(서울시립대입구), 홍대입구.</p>
+<p>홍대입구가 가장 분명합니다. 소·중·대 요금이 서울교통공사 2,200 / 3,300 / 4,400원(평일 4시간), 공항철도 2,000 / 3,000 / 4,000원, 코레일 3,000 / 4,000 / 5,000원입니다. 고속터미널과 김포공항에서는 9호선 대형이 7,500원으로 서울교통공사 대형(평일 4,400원)보다 비쌉니다. <span class="inf">요금 기준(평일 4시간 vs 파일 기본요금)이 운영사마다 달라 그대로 비교하기는 어렵다는 점은 감안해 주세요.</span></p>
+<p class="sub">참고: 9호선 개화역은 파일에 소·중도 7,500원으로 올라 있는데, 원자료 입력 오류일 가능성이 있어(검토 B042) 위 9호선 대표값에서는 뺐습니다. 내려받는 파일에는 원자료대로 남겨 두었습니다.</p>
+
+<h2>여행객이 많이 쓰는 역</h2>
+<p class="sub">역 선택은 우리 판단이고, 숫자는 파일 합계입니다.</p>
+<div class="tw"><table>
+<thead><tr><th>역</th><th>보관함</th><th>운영사</th><th>유인 짐보관</th></tr></thead>
+<tbody>
+<tr><td>홍대입구</td><td class="n">269</td><td>서울교통공사, 공항철도, 코레일</td><td>있음</td></tr>
+<tr><td>고속터미널</td><td class="n">216</td><td>서울교통공사, 9호선</td><td></td></tr>
+<tr><td>강남</td><td class="n">153</td><td>서울교통공사, 신분당선</td><td></td></tr>
+<tr><td>서울역</td><td class="n">128</td><td>서울교통공사, 공항철도</td><td>있음</td></tr>
+<tr><td>명동</td><td class="n">126</td><td>서울교통공사</td><td>있음</td></tr>
+<tr><td>잠실(송파구청)</td><td class="n">125</td><td>서울교통공사</td><td>있음</td></tr>
+<tr><td>동대문역사문화공원(DDP)</td><td class="n">97</td><td>서울교통공사</td><td></td></tr>
+<tr><td>김포공항</td><td class="n">91</td><td>서울교통공사, 9호선, 공항철도</td><td>있음</td></tr>
+<tr><td>안국</td><td class="n">83</td><td>서울교통공사</td><td></td></tr>
+<tr><td>종로3가</td><td class="n">68</td><td>서울교통공사</td><td>있음</td></tr>
+<tr><td>이태원</td><td class="n">51</td><td>서울교통공사</td><td></td></tr>
+<tr><td>성수</td><td class="n">45</td><td>서울교통공사</td><td></td></tr>
+</tbody></table></div>
+<p>보관함이 많은 다른 역: 영등포 203, 용산 168, 혜화 128, 건대입구 105, 청량리(서울시립대입구) 94.</p>
+
+<h2>데이터의 한계와 공식 자료끼리 다른 점</h2>
+<ul>
+<li><b>전체가 아닙니다.</b> 249개 역·6,730칸은 우리 역 카드에 붙은 역만 센 값입니다. 서울숲·압구정로데오·양재시민의숲(매헌)·청계산입구(86칸)는 원파일에는 있지만 역 카드가 없어 빠졌고, 역 이름이 비어 있는 9호선 24행(105칸)도 빠졌습니다. 그래서 "최소"로 읽어 주세요.</li>
+<li><b>보관함 수는 자료마다 다릅니다.</b> 서울교통공사 보관함 수는 홈페이지 5,557칸, 공공데이터 파일 5,643 / 5,354 / 5,459칸으로 서로 다릅니다. 이 글의 수는 국토교통부 파일(2025-11-13) 기준이며 다른 값으로 바꾸지 않았습니다.</li>
+<li><b>홈페이지와 파일이 다른 역.</b> 코레일 홈페이지에는 용산·영등포 보관함이 없지만 파일에는 있습니다(각 168, 203칸). 공항철도 홈페이지는 공덕·마곡나루 칸이 비어 있지만 파일에는 있습니다. 반대로 코레일 서울역 역사 2층 보관함 3곳은 홈페이지에만 있어 요금을 알 수 없습니다.</li>
+<li><b>실시간 빈칸, 결제 수단</b>은 이 데이터에 없습니다.</li>
+<li>요금·수량을 역 현장 안내문이나 보관함 화면과 대조하지는 않았습니다. 현장 안내가 다르면 현장 안내가 맞습니다.</li>
+</ul>
+</div>
+
+<!-- ============================ JA ============================ -->
+
+
+<!-- ============================ ZH ============================ -->
+
+
+<!-- ============================ Lookup (all languages) ============================ -->
+<section id="lookup">
+<h2 data-l="ko" class="on">역별 조회</h2>
+
+<div data-l="ko" class="on"><p class="sub">249개 역 전체, 보관함이 많은 순. 요금(원): 서울교통공사 = 평일 최초 4시간, 다른 운영사 = 국토교통부 파일(2025-11-13) 기본요금. 위치는 원자료 그대로입니다.</p></div>
+
+
+<input id="q" type="search" autocomplete="off">
+<div class="tw"><table id="lk"><thead></thead><tbody></tbody></table></div>
+</section>
+
+<section id="more">
+<h2 data-l="ko" class="on">함께 보면 좋은 글</h2>
+
+<ul data-l="ko" class="on"><li><a href="../seoul-suitcase-hotel-exits/">캐리어 들고 호텔 가기: 엘리베이터가 있는 출구</a></li><li><a href="../incheon-airport-arex/">인천공항 공항철도</a></li></ul>
+
+
+<h2 data-l="ko" class="on">출처</h2>
+<ul class="sub">
+<li>국토교통부_철도역 무인 편의시설, data.go.kr 15151815 (file 20250923, modified 2025-11-13) — locker counts, sizes, basic fees, positions</li>
+<li>서울교통공사 또타라커(T-Locker) https://www.seoulmetro.co.kr/kr/page.do?menuIdx=897 and 짐보관(T-Luggage) menuIdx=895, both fetched 2026-12-16</li>
+<li>서울교통공사 편의시설, data.go.kr 15044443 (2026-09-02) — staffed luggage flag</li>
+<li>공항철도 https://www.airportrailroad.com/train/normal/service and Korail www.korail.com station pages, fetched 2026-12-16 — locations only; no fee, size or hours published</li>
+<li>Station names (en/ja/zh): 서울교통공사 역명다국어표기 (OA-2751) via our station cards</li>
+</ul>
+</section>
+
+<section class="dl" style="margin:2em 0;padding:1em 1.2em;border:1px solid #c9d3e0;border-radius:8px"><h2 style="margin-top:0">데이터 내려받기</h2><p><a href="../../../data/station_lockers.csv" download onclick="window.va&&window.va('event',{name:'download',data:{file:'station_lockers.csv',lang:'ko'}})"><b>station_lockers.csv</b></a> · CSV, 886행, UTF-8. 자유롭게 쓰셔도 되며, 원출처를 함께 밝혀 주세요.</p><p style="font-size:.9em">출처: 국토교통부_철도역 무인 편의시설 (data.go.kr 15151815, file 20250923, modified 2025-11-13) + 서울교통공사 편의시설 (15044443); fees checked against seoulmetro.co.kr menuIdx=897/895 (2026-12-16); names: 서울교통공사 역명다국어표기 (OA-2751). 이용허락범위: 제한 없음(공공데이터포털), 역명은 공공누리 제1유형(출처 표시).</p></section></article>
+<script>
+{
+const T={en:{q:'Type a station name',h:['Station','Lockers','Run by · small / medium / large (₩)','Where in the station'],st:'staffed counter',none:'No station found',op:{sm:'Seoul Metro',l9:'Line 9',kr:'Korail',ar:'AREX',sb:'Shinbundang'},sz:{S:'S',M:'M',L:'L',X:'other'}},
+ko:{q:'역 이름을 입력하세요',h:['역','보관함','운영사 · 소 / 중 / 대(원)','위치'],st:'유인 짐보관',none:'해당 역이 없습니다',op:{sm:'서울교통공사',l9:'9호선',kr:'코레일',ar:'공항철도',sb:'신분당선'},sz:{S:'소',M:'중',L:'대',X:'기타'}},
+ja:{q:'駅名を入力してください',h:['駅','ロッカー','運営会社・小 / 中 / 大（ウォン）','駅の中の場所'],st:'有人預かり',none:'該当する駅がありません',op:{sm:'ソウル交通公社',l9:'9号線',kr:'KORAIL',ar:'空港鉄道',sb:'新盆唐線'},sz:{S:'小',M:'中',L:'大',X:'その他'}},
+zh:{q:'输入站名',h:['车站','寄存柜','运营公司 · 小 / 中 / 大（韩元）','站内位置'],st:'人工寄存',none:'没有找到车站',op:{sm:'首尔交通公社',l9:'9号线',kr:'Korail',ar:'机场铁路',sb:'新盆唐线'},sz:{S:'小',M:'中',L:'大',X:'其他'}}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D=null;
+const $=id=>document.getElementById(id);
+const nm=s=>s[L]||s.ko;
+const fee=f=>f.map(x=>x.toLocaleString('en-US')).join('/');
+function draw(){const t=T[L];$('q').placeholder=t.q;
+ $('lk').tHead.innerHTML='<tr>'+t.h.map(x=>`<th>${esc(x)}</th>`).join('')+'</tr>';
+ if(!D)return;const q=$('q').value.trim().toLowerCase();
+ const R=D.stations.filter(s=>!q||[s.ko,s.en,s.ja,s.zh].some(n=>(n||'').toLowerCase().includes(q)));
+ $('lk').tBodies[0].innerHTML=R.length?R.map(s=>{const ops=Object.entries(s.ops);
+  return `<tr><td>${esc(nm(s))}${L!=='ko'?`<small>${esc(s.ko)}</small>`:''}${s.staffed_page?`<small>${esc(t.st)}</small>`:''}</td><td class="n">${s.n}</td><td>${ops.map(([k,o])=>`${esc(t.op[k])} (${esc(o.lines.join(', '))}): ${['S','M','L','X'].filter(z=>o.sizes[z]).map(z=>`${esc(t.sz[z])} ${fee(o.sizes[z].fees)}`).join(' · ')}`).join('<br>')}</td><td>${ops.map(([k,o])=>esc(o.pos.join(' | '))).join('<br>')}</td></tr>`}).join(''):`<tr><td colspan="4">${esc(t.none)}</td></tr>`;}
+function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l==='zh'?'zh-Hans':l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));draw()}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+$('q').oninput=draw;
+fetch('lockers.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('lk').tBodies[0].innerHTML='<tr><td>Could not load the data. Please reload.</td></tr>'});
+lang(L);
+}
+</script>
+</main>
+</body>
+</html>

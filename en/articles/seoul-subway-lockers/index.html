@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seoul subway lockers: where to leave your bag for the day, and what it costs</title><meta name="description" content="At least 6,730 lockers in 249 Seoul stations. Seoul Metro sizes in cm, weekday and weekend fees, 05:00–24:00, six staffed counters, and 15 stations where the price depends on the operator.">
+
+<style>
+/* B048 draft (ADL-글쓰기, 2026-12-16). Brief: team/ideas/B045_LOCKER_ARTICLE_BRIEF.md (B047 fixes).
+   Numbers: data/travel/v1/seoul/station_lockers.csv @6db3000; fees/hours/sizes: seoulmetro.co.kr menuIdx=897/895 fetched 2026-12-16 (B034);
+   Korail/AREX pages fetched 2026-12-16 publish no fee/size/hours (B044). Lookup: lockers.json from make_lockers_json.py.
+   VOICE: decide first (locker or counter, which size), then prices, then the lookup. COLOUR: white / slate; accent locker green #2f9e6a */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10151d);--ink:light-dark(#14171c,#eef1f6);--mute:light-dark(#5b636e,#a1abba);--line:light-dark(#e1e5ea,#2a3546);--card:light-dark(#f5f7fa,#182130);--acc:#2f9e6a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.sub{color:var(--mute);font-size:13px}
+.inf{color:var(--mute);font-style:italic}
+#q{width:100%;max-width:420px;padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);margin:8px 0 12px}
+#lk td small{display:block;color:var(--mute);font-size:12px}
+footer a{color:inherit}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://datapottery.com/en/articles/seoul-subway-lockers/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/seoul-subway-lockers/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/seoul-subway-lockers/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/ja/articles/seoul-subway-lockers/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/zh/articles/seoul-subway-lockers/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/seoul-subway-lockers/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/en/articles/seoul-subway-lockers/"><meta property="og:title" content="Seoul subway lockers: where to leave your bag for the day, and what it costs"><meta property="og:description" content="At least 6,730 lockers in 249 Seoul stations. Seoul Metro sizes in cm, weekday and weekend fees, 05:00–24:00, six staffed counters, and 15 stations where the price depends on the operator."><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-16"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Seoul subway lockers: where to leave your bag for the day, and what it costs", "datePublished": "2026-12-16", "url": "https://datapottery.com/en/articles/seoul-subway-lockers/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="en"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><!-- data-pottery-brand-v0.2 --><meta property="og:image" content="https://datapottery.com/assets/pottery/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Data Pottery Studio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/pottery/og.jpg"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/en/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="Journal"><a href="/en/#journal">Journal</a><a href="/en/#data">Open data</a><a href="/en/about.html">About</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/seoul-subway-lockers/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">English</a><a href="../../../ko/articles/seoul-subway-lockers/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../ja/articles/seoul-subway-lockers/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../zh/articles/seoul-subway-lockers/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+<!-- ============================ EN ============================ -->
+<div data-l="en" class="on">
+<h1>Seoul subway lockers: where to leave your bag for the day, and what it costs</h1>
+<p class="meta">Compiled 16 December 2026 from the Ministry of Land, Infrastructure and Transport's station facilities file on data.go.kr (dataset 15151815, last updated 13 November 2025) and Seoul Metro's locker and luggage pages (read 16 December 2026)</p>
+<p class="big">Checked out at eleven, flight in the evening? Most Seoul subway stations you will pass through have coin lockers. The useful questions are which size your bag needs, how long you can leave it, and whether a staffed counter is the better choice. We counted at least 6,730 lockers in 249 Seoul stations, and at 15 of those stations the price depends on which railway company's lockers you walk up to.</p>
+<div class="kpi">
+<div><b>6,730</b><span>lockers in 249 Seoul stations in our station cards (at least — some stations are missing, see the limits below)</span></div>
+<div><b>₩4,400</b><span>a large Seoul Metro locker for the first 4 hours on a weekday (₩6,100 at weekends)</span></div>
+<div><b>05:00–24:00</b><span>when Seoul Metro lockers can be used; outside these hours you cannot put a bag in or take it out</span></div>
+<div><b>6</b><span>stations where Seoul Metro runs a staffed luggage counter, according to its own page</span></div>
+</div>
+
+<h2>Locker or staffed counter?</h2>
+<p>Seoul Metro runs both. Its self-service lockers, 또타라커 (T-Locker), are at 222 stations in our count; its staffed luggage counters (T-Luggage) are at six stations only. Both prices below are what Seoul Metro publishes on its website, read on 16 December 2026.</p>
+<div class="tw"><table>
+<thead><tr><th></th><th>Locker (또타라커, T-Locker)</th><th>Staffed counter (T-Luggage)</th></tr></thead>
+<tbody>
+<tr><td>Where</td><td>222 Seoul Metro stations in our cards (Lines 1–8)</td><td>Seoul Station, Hongik Univ., Jamsil, Myeongdong, Gimpo Int'l Airport, Jongno 3(sam)ga</td></tr>
+<tr><td>Hours</td><td>05:00–24:00</td><td>09:00–22:00</td></tr>
+<tr><td>First 4 hours, weekday</td><td class="n">small ₩2,200 · medium ₩3,300 · large ₩4,400</td><td class="n">S ₩3,000 · M ₩4,000 · L ₩6,000 · XL ₩9,000</td></tr>
+<tr><td>First 4 hours, weekend</td><td class="n">₩3,100 · ₩4,600 · ₩6,100</td><td class="n">₩4,000 · ₩6,000 · ₩9,000 · ₩13,000</td></tr>
+<tr><td>Each extra hour</td><td class="n">₩500 · ₩800 · ₩1,000</td><td class="n">₩1,000</td></tr>
+</tbody></table></div>
+<p class="rule">A rule of thumb from these numbers: one bag that fits a locker is cheaper in a locker. A large locker for a full working day (8 hours) comes to ₩4,400 + 4 × ₩1,000 = ₩8,400 on a weekday; the large size at the counter comes to ₩6,000 + 4 × ₩1,000 = ₩10,000. <span class="inf">(Our arithmetic from the published rates, not a price the operator quotes.)</span> The counter makes sense when the bag does not fit, or when you have several bags and the lockers at your station are taken. Note the counter closes at 22:00, two hours before the lockers.</p>
+<p class="sub">One more official list, Seoul Metro's own facilities file on data.go.kr (15044443, 2 September 2026), also marks Suseo and Sports Complex as having staffed luggage storage. Seoul Metro's T-Luggage page does not list them. We follow the operator's page and do not count those two.</p>
+
+<h2>Will your suitcase fit?</h2>
+<p>Seoul Metro gives the inside size of its lockers (width × depth × height), so measure your bag before you go:</p>
+<div class="tw"><table>
+<thead><tr><th>Size</th><th>Width × depth × height</th><th>Lockers of this size in our 249 stations (all operators)</th></tr></thead>
+<tbody>
+<tr><td>Small</td><td class="n">50 × 30 × 60 cm</td><td class="n">4,474</td></tr>
+<tr><td>Medium</td><td class="n">50 × 45 × 60 cm</td><td class="n">1,080</td></tr>
+<tr><td>Large</td><td class="n">50 × 90 × 60 cm</td><td class="n">1,129</td></tr>
+</tbody></table></div>
+<p>Two thirds of all lockers are small, and only the large box is deeper than 45 cm. The other 47 lockers in the file are listed as "other" sizes. These centimetre sizes are Seoul Metro's; the other railway companies publish size names only, no measurements.</p>
+<p>If you leave a bag past closing time it stays locked until the next morning, and Seoul Metro keeps items left behind for at most one month. Seoul Metro's locker call centre: 1877-1265 or 1670-4302 (06:00–24:00).</p>
+
+<h2>One station, several prices</h2>
+<p>Seoul's stations are often shared by several railway companies, and each runs its own lockers. Hongik Univ. station is the clearest case, with three sets of lockers and three price lists for the same size of box:</p>
+<div class="tw"><table>
+<thead><tr><th>Lockers run by</th><th>Small</th><th>Medium</th><th>Large</th><th>Price basis</th></tr></thead>
+<tbody>
+<tr><td>Seoul Metro (Line 2)</td><td class="n">₩2,200</td><td class="n">₩3,300</td><td class="n">₩4,400</td><td>first 4 h, weekday (operator page, 16 Dec 2026)</td></tr>
+<tr><td>AREX (Airport Railroad)</td><td class="n">₩2,000</td><td class="n">₩3,000</td><td class="n">₩4,000</td><td>basic fee in the government file (13 Nov 2025)</td></tr>
+<tr><td>Korail (Gyeongui–Jungang Line)</td><td class="n">₩3,000</td><td class="n">₩4,000</td><td class="n">₩5,000</td><td>basic fee in the government file (13 Nov 2025)</td></tr>
+</tbody></table></div>
+<p>The same thing happens at 15 stations, including Seoul Station, Gangnam, Express Bus Terminal, Gimpo Int'l Airport, Yeouido and Digital Media City. The Line 9 lockers, for example, list ₩3,000 / ₩4,500 / ₩7,500 for small / medium / large, against Seoul Metro's ₩2,200 / ₩3,300 / ₩4,400 on a weekday.</p>
+<p>For AREX and Korail lockers we can only give the basic fee from the government file. On 16 December 2026 neither company's website published a locker fee, size or opening hours, so for those lockers <b>fees beyond the basic fee, sizes and hours are not published</b>. Korail's page also lists three groups of lockers on the second floor of the Korail building at Seoul Station that are in no data file; their price is unknown.</p>
+
+<h2>Lockers at the stations visitors use most</h2>
+<p class="sub">Which stations visitors use most is our judgement; the numbers are counts from the file.</p>
+<div class="tw"><table>
+<thead><tr><th>Station</th><th>Lockers</th><th>Run by</th><th>Staffed counter</th></tr></thead>
+<tbody>
+<tr><td>Hongik Univ.</td><td class="n">269</td><td>Seoul Metro, AREX, Korail</td><td>yes</td></tr>
+<tr><td>Express Bus Terminal</td><td class="n">216</td><td>Seoul Metro, Line 9</td><td></td></tr>
+<tr><td>Gangnam</td><td class="n">153</td><td>Seoul Metro, Shinbundang Line</td><td></td></tr>
+<tr><td>Seoul Station</td><td class="n">128</td><td>Seoul Metro, AREX</td><td>yes</td></tr>
+<tr><td>Myeongdong</td><td class="n">126</td><td>Seoul Metro</td><td>yes</td></tr>
+<tr><td>Jamsil (Songpa-gu Office)</td><td class="n">125</td><td>Seoul Metro</td><td>yes</td></tr>
+<tr><td>Dongdaemun History &amp; Culture Park(DDP)</td><td class="n">97</td><td>Seoul Metro</td><td></td></tr>
+<tr><td>Gimpo Int'l Airport</td><td class="n">91</td><td>Seoul Metro, Line 9, AREX</td><td>yes</td></tr>
+<tr><td>Anguk</td><td class="n">83</td><td>Seoul Metro</td><td></td></tr>
+<tr><td>Jongno 3(sam)ga</td><td class="n">68</td><td>Seoul Metro</td><td>yes</td></tr>
+<tr><td>Itaewon</td><td class="n">51</td><td>Seoul Metro</td><td></td></tr>
+<tr><td>Seongsu</td><td class="n">45</td><td>Seoul Metro</td><td></td></tr>
+</tbody></table></div>
+<p>Every other station is in the lookup below, with the locker positions as the operators describe them (in Korean, for example "(지하 1) 11 14번 출입구 주변" = basement 1, near exits 11 and 14).</p>
+
+<h2>What this data cannot tell you</h2>
+<ul>
+<li><b>Whether a locker is free right now.</b> There is no live availability in this data. At busy stations, have a second station in mind.</li>
+<li><b>How to pay.</b> We have no official source on payment methods yet, so we do not say.</li>
+<li><b>Every station.</b> 249 is the number of Seoul stations in our station cards that have lockers in the file. Some stations with lockers (for example Seoul Forest and Apgujeong Rodeo) and 24 Line 9 rows without a station name are not included, so read every total as "at least".</li>
+<li><b>Today's numbers.</b> Counts come from a file dated 13 November 2025, and official counts differ between files. Lockers are added and removed.</li>
+</ul>
+<p class="rule">If a sign or locker screen in the station says something different from this page, the sign is right.</p>
+</div>
+
+<!-- ============================ KO ============================ -->
+
+
+<!-- ============================ JA ============================ -->
+
+
+<!-- ============================ ZH ============================ -->
+
+
+<!-- ============================ Lookup (all languages) ============================ -->
+<section id="lookup">
+<h2 data-l="en" class="on">Look up a station</h2>
+<div data-l="en" class="on"><p class="sub">All 249 stations, largest first. Fees per size in won: Seoul Metro = weekday first 4 hours; other operators = basic fee in the government file of 13 November 2025. Locker positions are in Korean as published.</p></div>
+
+
+
+<input id="q" type="search" autocomplete="off">
+<div class="tw"><table id="lk"><thead></thead><tbody></tbody></table></div>
+</section>
+
+<section id="more">
+<h2 data-l="en" class="on">Related</h2>
+<ul data-l="en" class="on"><li><a href="../seoul-suitcase-hotel-exits/">Seoul with a suitcase: which exit has the lift</a></li><li><a href="../incheon-airport-arex/">Incheon Airport by AREX</a></li></ul>
+
+
+
+<h2 data-l="en" class="on">Sources</h2>
+<ul class="sub">
+<li>국토교통부_철도역 무인 편의시설, data.go.kr 15151815 (file 20250923, modified 2025-11-13) — locker counts, sizes, basic fees, positions</li>
+<li>서울교통공사 또타라커(T-Locker) https://www.seoulmetro.co.kr/kr/page.do?menuIdx=897 and 짐보관(T-Luggage) menuIdx=895, both fetched 2026-12-16</li>
+<li>서울교통공사 편의시설, data.go.kr 15044443 (2026-09-02) — staffed luggage flag</li>
+<li>공항철도 https://www.airportrailroad.com/train/normal/service and Korail www.korail.com station pages, fetched 2026-12-16 — locations only; no fee, size or hours published</li>
+<li>Station names (en/ja/zh): 서울교통공사 역명다국어표기 (OA-2751) via our station cards</li>
+</ul>
+</section>
+
+<section class="dl" style="margin:2em 0;padding:1em 1.2em;border:1px solid #c9d3e0;border-radius:8px"><h2 style="margin-top:0">Download the data</h2><p><a href="../../../data/station_lockers.csv" download onclick="window.va&&window.va('event',{name:'download',data:{file:'station_lockers.csv',lang:'en'}})"><b>station_lockers.csv</b></a> · CSV, 886 rows, UTF-8. Free to reuse; please credit the original source.</p><p style="font-size:.9em">Source: 국토교통부_철도역 무인 편의시설 (data.go.kr 15151815, file 20250923, modified 2025-11-13) + 서울교통공사 편의시설 (15044443); fees checked against seoulmetro.co.kr menuIdx=897/895 (2026-12-16); names: 서울교통공사 역명다국어표기 (OA-2751). Licences: no restriction on use (data.go.kr); station names under KOGL Type 1, attribution required.</p></section></article>
+<script>
+{
+const T={en:{q:'Type a station name',h:['Station','Lockers','Run by · small / medium / large (₩)','Where in the station'],st:'staffed counter',none:'No station found',op:{sm:'Seoul Metro',l9:'Line 9',kr:'Korail',ar:'AREX',sb:'Shinbundang'},sz:{S:'S',M:'M',L:'L',X:'other'}},
+ko:{q:'역 이름을 입력하세요',h:['역','보관함','운영사 · 소 / 중 / 대(원)','위치'],st:'유인 짐보관',none:'해당 역이 없습니다',op:{sm:'서울교통공사',l9:'9호선',kr:'코레일',ar:'공항철도',sb:'신분당선'},sz:{S:'소',M:'중',L:'대',X:'기타'}},
+ja:{q:'駅名を入力してください',h:['駅','ロッカー','運営会社・小 / 中 / 大（ウォン）','駅の中の場所'],st:'有人預かり',none:'該当する駅がありません',op:{sm:'ソウル交通公社',l9:'9号線',kr:'KORAIL',ar:'空港鉄道',sb:'新盆唐線'},sz:{S:'小',M:'中',L:'大',X:'その他'}},
+zh:{q:'输入站名',h:['车站','寄存柜','运营公司 · 小 / 中 / 大（韩元）','站内位置'],st:'人工寄存',none:'没有找到车站',op:{sm:'首尔交通公社',l9:'9号线',kr:'Korail',ar:'机场铁路',sb:'新盆唐线'},sz:{S:'小',M:'中',L:'大',X:'其他'}}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D=null;
+const $=id=>document.getElementById(id);
+const nm=s=>s[L]||s.ko;
+const fee=f=>f.map(x=>x.toLocaleString('en-US')).join('/');
+function draw(){const t=T[L];$('q').placeholder=t.q;
+ $('lk').tHead.innerHTML='<tr>'+t.h.map(x=>`<th>${esc(x)}</th>`).join('')+'</tr>';
+ if(!D)return;const q=$('q').value.trim().toLowerCase();
+ const R=D.stations.filter(s=>!q||[s.ko,s.en,s.ja,s.zh].some(n=>(n||'').toLowerCase().includes(q)));
+ $('lk').tBodies[0].innerHTML=R.length?R.map(s=>{const ops=Object.entries(s.ops);
+  return `<tr><td>${esc(nm(s))}${L!=='ko'?`<small>${esc(s.ko)}</small>`:''}${s.staffed_page?`<small>${esc(t.st)}</small>`:''}</td><td class="n">${s.n}</td><td>${ops.map(([k,o])=>`${esc(t.op[k])} (${esc(o.lines.join(', '))}): ${['S','M','L','X'].filter(z=>o.sizes[z]).map(z=>`${esc(t.sz[z])} ${fee(o.sizes[z].fees)}`).join(' · ')}`).join('<br>')}</td><td>${ops.map(([k,o])=>esc(o.pos.join(' | '))).join('<br>')}</td></tr>`}).join(''):`<tr><td colspan="4">${esc(t.none)}</td></tr>`;}
+function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l==='zh'?'zh-Hans':l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));draw()}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+$('q').oninput=draw;
+fetch('lockers.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('lk').tBodies[0].innerHTML='<tr><td>Could not load the data. Please reload.</td></tr>'});
+lang(L);
+}
+</script>
+</main>
+</body>
+</html>
