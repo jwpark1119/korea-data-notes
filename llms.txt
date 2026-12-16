@@ -18,6 +18,9 @@
 - [How fast Korea lists US, UK and Canada recalls: US in 4 days](https://datapottery.com/en/articles/kr-overseas-recalls-by-country/): US CPSC, UK and Health Canada recalls matched by link to Korea's overseas-recall list: 75% of 2026 US recalls found, median 4 days; Canada 43%. (2026-12-14)
 - [Overseas-bought products fail Korea's safety tests 3.5× as often](https://datapottery.com/en/articles/direct-purchase-vs-domestic/): KATS tested 1,200 overseas-bought products in 2026: 17.5% failed vs about 5% for products sold in Korea. Children's textiles (mostly hats, shoes) failed most. (2026-12-14)
 
+## Tools
+- [Seoul station lookup](https://datapottery.com/en/stations/): elevator exits, lockers, toilets and last trains for every Seoul subway station (en/ko/ja/zh)
+
 ## Data (CSV, free to reuse with attribution)
 - [last_trains.csv](https://datapottery.com/data/last_trains.csv): 서울교통공사 열차운행시각표 (data.go.kr 15098251, file 2026-09-01)
 - [station_toilets.csv](https://datapottery.com/data/station_toilets.csv): 서울교통공사 역사 화장실 (data.go.kr 15044453) + 서울시메트로9호선 2·3단계 (15120811); names: 서울교통공사 역명다국어표기 (OA-2751)
