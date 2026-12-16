@@ -3887,42 +3887,42 @@
 서울대입구,Seoul Nat‘l Univ. (Gwanak-gu Office),official OA-2751 (zh 20211215),2,OUT,봉천,SAT,1,23:47,신도림,Sindorim
 서울대입구,Seoul Nat‘l Univ. (Gwanak-gu Office),official OA-2751 (zh 20211215),2,OUT,봉천,SAT,2,23:37,홍대입구,Hongik Univ.
 서울대입구,Seoul Nat‘l Univ. (Gwanak-gu Office),official OA-2751 (zh 20211215),2,OUT,봉천,SAT,3,23:32,신도림,Sindorim
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,DOWN,남영,DAY,1,24:12,구로,Guro
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,DOWN,남영,DAY,2,24:04,구로,Guro
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,DOWN,남영,DAY,3,23:56,구로,Guro
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,DOWN,남영,END,1,24:07,구로,Guro
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,DOWN,남영,END,2,23:54,구로,Guro
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,DOWN,남영,END,3,23:43,구로,Guro
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,DOWN,남영,SAT,1,24:07,구로,Guro
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,DOWN,남영,SAT,2,23:54,구로,Guro
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,DOWN,남영,SAT,3,23:43,구로,Guro
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,UP,시청,DAY,1,24:48,동묘앞,Dongmyo
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,UP,시청,DAY,2,24:22,동묘앞,Dongmyo
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,UP,시청,DAY,3,24:10,청량리,Cheongnyangni(University of Seoul)
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,UP,시청,END,1,24:00,광운대,Kwangwoon Univ.
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,UP,시청,END,2,23:48,동묘앞,Dongmyo
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,UP,시청,END,3,23:41,창동,Changdong
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,UP,시청,SAT,1,24:00,광운대,Kwangwoon Univ.
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,UP,시청,SAT,2,23:48,동묘앞,Dongmyo
-서울역,Seoul Station,official OA-2751 (zh 20211215),1,UP,시청,SAT,3,23:41,창동,Changdong
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,DOWN,숙대입구,DAY,1,24:42,사당,Sadang
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,DOWN,숙대입구,DAY,2,24:27,사당,Sadang
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,DOWN,숙대입구,DAY,3,24:14,사당,Sadang
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,DOWN,숙대입구,END,1,23:44,산본,Sanbon
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,DOWN,숙대입구,END,2,23:33,사당,Sadang
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,DOWN,숙대입구,END,3,23:22,안산,Ansan
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,DOWN,숙대입구,SAT,1,23:44,산본,Sanbon
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,DOWN,숙대입구,SAT,2,23:33,사당,Sadang
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,DOWN,숙대입구,SAT,3,23:22,안산,Ansan
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,UP,회현,DAY,1,24:47,한성대입구,Hansung Univ. (Samseongyo)
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,UP,회현,DAY,2,24:28,불암산,Danggogae
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,UP,회현,DAY,3,24:16,불암산,Danggogae
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,UP,회현,END,1,23:44,한성대입구,Hansung Univ. (Samseongyo)
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,UP,회현,END,2,23:28,노원,Nowon
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,UP,회현,END,3,23:18,불암산,Danggogae
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,UP,회현,SAT,1,23:44,한성대입구,Hansung Univ. (Samseongyo)
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,UP,회현,SAT,2,23:28,노원,Nowon
-서울역,Seoul Station,official OA-2751 (zh 20211215),4,UP,회현,SAT,3,23:18,불암산,Danggogae
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,DOWN,남영,DAY,1,24:12,구로,Guro
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,DOWN,남영,DAY,2,24:04,구로,Guro
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,DOWN,남영,DAY,3,23:56,구로,Guro
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,DOWN,남영,END,1,24:07,구로,Guro
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,DOWN,남영,END,2,23:54,구로,Guro
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,DOWN,남영,END,3,23:43,구로,Guro
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,DOWN,남영,SAT,1,24:07,구로,Guro
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,DOWN,남영,SAT,2,23:54,구로,Guro
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,DOWN,남영,SAT,3,23:43,구로,Guro
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,UP,시청,DAY,1,24:48,동묘앞,Dongmyo
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,UP,시청,DAY,2,24:22,동묘앞,Dongmyo
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,UP,시청,DAY,3,24:10,청량리,Cheongnyangni(University of Seoul)
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,UP,시청,END,1,24:00,광운대,Kwangwoon Univ.
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,UP,시청,END,2,23:48,동묘앞,Dongmyo
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,UP,시청,END,3,23:41,창동,Changdong
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,UP,시청,SAT,1,24:00,광운대,Kwangwoon Univ.
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,UP,시청,SAT,2,23:48,동묘앞,Dongmyo
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",1,UP,시청,SAT,3,23:41,창동,Changdong
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,DOWN,숙대입구,DAY,1,24:42,사당,Sadang
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,DOWN,숙대입구,DAY,2,24:27,사당,Sadang
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,DOWN,숙대입구,DAY,3,24:14,사당,Sadang
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,DOWN,숙대입구,END,1,23:44,산본,Sanbon
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,DOWN,숙대입구,END,2,23:33,사당,Sadang
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,DOWN,숙대입구,END,3,23:22,안산,Ansan
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,DOWN,숙대입구,SAT,1,23:44,산본,Sanbon
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,DOWN,숙대입구,SAT,2,23:33,사당,Sadang
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,DOWN,숙대입구,SAT,3,23:22,안산,Ansan
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,UP,회현,DAY,1,24:47,한성대입구,Hansung Univ. (Samseongyo)
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,UP,회현,DAY,2,24:28,불암산,Danggogae
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,UP,회현,DAY,3,24:16,불암산,Danggogae
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,UP,회현,END,1,23:44,한성대입구,Hansung Univ. (Samseongyo)
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,UP,회현,END,2,23:28,노원,Nowon
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,UP,회현,END,3,23:18,불암산,Danggogae
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,UP,회현,SAT,1,23:44,한성대입구,Hansung Univ. (Samseongyo)
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,UP,회현,SAT,2,23:28,노원,Nowon
+서울역,Seoul Station,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",4,UP,회현,SAT,3,23:18,불암산,Danggogae
 서정리,Seojeong-ri,official station standard data 2026-06-30 (EN/Hanja),1,DOWN,평택지제,DAY,1,23:50,천안,Cheonan
 서정리,Seojeong-ri,official station standard data 2026-06-30 (EN/Hanja),1,DOWN,평택지제,DAY,2,23:28,신창,Sinchang
 서정리,Seojeong-ri,official station standard data 2026-06-30 (EN/Hanja),1,DOWN,평택지제,DAY,3,23:08,신창,Sinchang

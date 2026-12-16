@@ -71,6 +71,16 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 
 <div class="ctl"><input id="q" type="search" autocomplete="off"><span id="n" aria-live="polite"></span></div>
 <div id="cards"></div>
+<section id="slides">
+<div data-l="en" class="on">
+<h2>In pictures</h2>
+<figure style="margin:18px 0"><img style="width:100%;height:auto;border:1px solid var(--line);border-radius:8px" src="../../../assets/slides/seoul-last-trains/median-last-train.webp" width="1344" height="756" loading="lazy" alt="Slide: median last train, weekday 00:44 and weekend 23:54"><figcaption style="font-size:.95em;margin-top:6px">Median last departure: 00:44 on weekdays across 404 stations (00:48 for the stations inside Seoul), 23:54 on Saturdays, Sundays and public holidays. Friday night runs on the weekday timetable; Saturday night ends about an hour earlier.</figcaption></figure>
+<figure style="margin:18px 0"><img style="width:100%;height:auto;border:1px solid var(--line);border-radius:8px" src="../../../assets/slides/seoul-last-trains/data-limits.webp" width="1344" height="756" loading="lazy" alt="Slide: data limits and 'the station board is always right'"><figcaption style="font-size:.95em;margin-top:6px">What the data cannot tell you: the times come from Seoul Metro's timetable file of 1 Sep 2026; we kept the last three trains for each station, direction and day type (8,019 rows). Special holiday services are not in it, and at stations shared with Korail, such as Guro, Suwon and Cheonan, a later Korail train may exist. On the night, the station board wins.</figcaption></figure>
+</div>
+
+
+
+</section>
 <div data-l="en" class="on">
 <h2>How this was made</h2>
 <p>The source is Seoul Metro's train timetable (data.go.kr 15098251, file dated 1 September 2026): every scheduled departure at every station it publishes, on weekdays, Saturdays and Sundays/holidays. That covers lines 1–9 as published: 405 station names, which are 404 stations, because Isu (Line 7) and Chongshin Univ. (Line 4) are listed separately but are one official Line 4/7 transfer station; about 130 of them are outside Seoul on through-running sections. The after-midnight shares are counted per station and direction (891 pairs: 94.3% on weekdays, 27.7% on Saturdays, 27.4% on Sundays/holidays). Counted per station, with at least one direction after midnight, they are 98.5%, 50.7% and 50.2%. At stations shared with Korail (for example Guro, Suwon or Cheonan), we have not confirmed whether this file includes Korail-operated trains, so a later Korail train may exist there. For each station, line and direction we list the last three departures with each train's final stop. A train that ends at a station is not counted as departing from it. Night-bus details come from Seoul's bus route data (data.go.kr 15000193, 14 December 2026). Timetables change, and special late services on holidays or events are not in this file, so check the station board on the night.</p>

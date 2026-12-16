@@ -160,7 +160,7 @@
 새절,새절(신사),Saejeol(Sinsa),セジョル,赛折(新寺),새절(新寺),6호선,official OA-2751 (zh 20211215)
 샛강,샛강,Saetgang,,,赛江,수도권 경량도시철도 신림선 서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
 서대문,서대문,Seodaemun,ソデムン,西大门,西大門,5호선,official OA-2751 (zh 20211215)
-서울,서울역,Seoul Station,ソウルヨク,首尔站,,1호선 4호선 인천국제공항선,official OA-2751 (zh 20211215)
+서울,서울역,Seoul Station,ソウル,首尔站,,1호선 4호선 인천국제공항선,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)"
 서울대입구,서울대입구(관악구청),Seoul Nat‘l Univ. (Gwanak-gu Office),ソウルデイック,首尔大学(冠岳区厅),서울大入口(冠岳區廳),2호선,official OA-2751 (zh 20211215)
 서초,서초,Seocho,ソチョ,瑞草,瑞草,2호선,official OA-2751 (zh 20241101)
 석계,석계,Seokgye,ソッケ,石溪,石溪,6호선 경원선,official OA-2751 (zh 20241101)
@@ -321,7 +321,7 @@
 회현,회현(남대문시장),Hoehyeon (Namdaemun Market),フェヒョン,会贤(南大门市场),會賢(南大門市場),4호선,official OA-2751 (zh 20211215)
 효창공원앞,효창공원앞,Hyochang Park,ヒョチャンゴンウォンアプ,孝昌公园,孝昌公園앞,6호선 경의중앙선,official OA-2751 (zh 20211215)
 흑석,흑석(중앙대입구),Heukseok(Chung-Ang Univ.),,,黑石(中央大入口),서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
-서울역,서울역,Seoul Station,ソウルヨク,首尔站,,1호선 4호선 인천국제공항선,official OA-2751 (zh 20211215)
+서울역,서울역,Seoul Station,ソウル,首尔站,,1호선 4호선 인천국제공항선,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)"
 동두천,동두천역,Dongducheon,,,東豆川,경원선,official station standard data 2026-06-30 (EN/Hanja)
 의정부,의정부역,Uijeongbu,,,議政府,경원선,official station standard data 2026-06-30 (EN/Hanja)
 양주,양주역,Yangju,,,楊州,경원선,official station standard data 2026-06-30 (EN/Hanja)

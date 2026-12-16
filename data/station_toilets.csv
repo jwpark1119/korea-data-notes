@@ -151,8 +151,8 @@
 새절,Saejeol(Sinsa) Station,official (Seoul Metro OA-2751),セジョル,赛折(新寺),6,Outside fare gates,改札外,检票口外,B1,2,대합실 1층 2번 출구 옆,05:00~24:00,True,True,True
 서대문,Seodaemun Station,official (Seoul Metro OA-2751),ソデムン,西大门,5,Outside fare gates,改札外,检票口外,B1,1 또는2,"지하1층 대합실 1, 2번 출구
 내려와서 왼쪽편",05:00~24:00,True,True,True
-서울,Seoul Station,official (Seoul Metro OA-2751),ソウルヨク,首尔站,1,Outside fare gates,改札外,检票口外,B1,2,지하1층 2번출구 부근,05:00~24:00,True,True,True
-서울,Seoul Station,official (Seoul Metro OA-2751),ソウルヨク,首尔站,4,Outside fare gates,改札外,检票口外,B1,11,"14번 출구  옆, 11번 출구 물품보관함 건너편",05:00~24:00,True,True,True
+서울,Seoul Station,"official (Seoul Metro OA-2751); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",ソウル,首尔站,1,Outside fare gates,改札外,检票口外,B1,2,지하1층 2번출구 부근,05:00~24:00,True,True,True
+서울,Seoul Station,"official (Seoul Metro OA-2751); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)",ソウル,首尔站,4,Outside fare gates,改札外,检票口外,B1,11,"14번 출구  옆, 11번 출구 물품보관함 건너편",05:00~24:00,True,True,True
 서울대입구,Seoul Nat‘l Univ. (Gwanak-gu Office) Station,official (Seoul Metro OA-2751),ソウルデイック,首尔大学(冠岳区厅),2,Outside fare gates,改札外,检票口外,B1,8,"대합실 1층 (7,8번출구쪽)",05:00~24:00,True,True,True
 서초,Seocho Station,official (Seoul Metro OA-2751),ソチョ,瑞草,2,Outside fare gates,改札外,检票口外,B1,1,"대합실1층 (1,2,7,8번 출구쪽),게이트외",05:00~24:00,True,True,True
 석계,Seokgye Station,official (Seoul Metro OA-2751),ソッケ,石溪,6,Outside fare gates,改札外,检票口外,B1,7,지하 1층 대합실(7번출구 앞),05:00~24:00,True,True,True
