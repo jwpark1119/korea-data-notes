@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>首尔地铁无障碍换乘攻略：81个站、846条只坐电梯的换乘路线</title><meta name="description" content="首尔81个站、846条无台阶换乘路线，一步一步写清楚。109条要用轮椅升降平台，5个站全部路线都要用。可按车站查询。">
+
+<style>
+/* VOICE: practical reference for stroller, wheelchair and big-suitcase travellers — answer first, then the station search
+   IDEA: before you change lines, know whether there is a lift-only way and whether it needs a wheelchair platform lift
+   COLOUR: same system as the toilets article; accent signage yellow #ffcd00, lift warning outlined
+   TYPE: IBM Plex Sans KR + system CJK; LAYOUT: single 820px column, station cards with expandable routes */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#ffcd00}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+.gl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:8px 0}
+.gl dt{font-weight:600}.gl dd{margin:0}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+#q{min-height:44px;flex:1 1 220px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+.chip{min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#111;font-weight:600}
+#n{color:var(--mute);font-size:14px}
+.st{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.st h3{margin:0 0 6px;font-size:19px}
+.sub{color:var(--mute);font-size:13px}
+details{border-top:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style-position:outside;padding:4px 0}
+.ln{display:inline-block;padding:0 6px;border-radius:9px;color:#fff;font-size:12px;font-weight:700;margin-right:4px;background:#777;white-space:nowrap}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:0 6px;font-size:13px;margin-left:4px;white-space:nowrap}
+.lift{border-color:#d23;color:light-dark(#b01020,#ff8a95);font-weight:600}
+ol{margin:6px 0 6px 1.2em;padding:0;font-size:15px}
+#more{min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer;margin:8px 0}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://datapottery.com/zh/articles/seoul-step-free-transfers/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/seoul-step-free-transfers/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/seoul-step-free-transfers/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/ja/articles/seoul-step-free-transfers/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/zh/articles/seoul-step-free-transfers/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/seoul-step-free-transfers/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/zh/articles/seoul-step-free-transfers/"><meta property="og:title" content="首尔地铁无障碍换乘攻略：81个站、846条只坐电梯的换乘路线"><meta property="og:description" content="首尔81个站、846条无台阶换乘路线，一步一步写清楚。109条要用轮椅升降平台，5个站全部路线都要用。可按车站查询。"><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-17"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "首尔地铁无障碍换乘攻略：81个站、846条只坐电梯的换乘路线", "datePublished": "2026-12-17", "url": "https://datapottery.com/zh/articles/seoul-step-free-transfers/", "inLanguage": "zh-Hans", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="zh"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><!-- data-pottery-brand-v0.2 --><meta property="og:image" content="https://datapottery.com/assets/pottery/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Data Pottery Studio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/pottery/og.jpg"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/zh/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="研究文章"><a href="/zh/#journal">研究文章</a><a href="/zh/#data">公开数据</a><a href="/zh/about.html">关于</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/seoul-step-free-transfers/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/seoul-step-free-transfers/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../ja/articles/seoul-step-free-transfers/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../zh/articles/seoul-step-free-transfers/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">中文</a></nav>
+<article>
+
+
+
+
+
+
+
+<div data-l="zh" class="on" lang="zh-Hans">
+<h1>首尔地铁无障碍换乘攻略：81个站、846条只坐电梯的换乘路线</h1>
+<p class="meta">2026年12月17日整理｜数据来自韩国国土交通部"铁路车站换乘移动路线信息"（2026年8月11日文件）｜81个站，846条路线</p>
+<p class="big">推轮椅、推婴儿车或者拖着大箱子坐首尔地铁，最难的往往不是出站，而是换乘。韩国国土交通部公开了首尔81个站、846条换乘路线的无台阶走法：在哪儿下车、坐哪部电梯、走到哪里，一步一步写清楚。其中109条（13%）要用轮椅升降平台，有5个站所有公开路线都要用。</p>
+<div class="kpi">
+<div><b>846条</b><span>81个站的无台阶换乘路线</span></div>
+<div><b>109条</b><span>需要轮椅升降平台的路线（13%）</span></div>
+<div><b>5个站</b><span>所有路线都要用轮椅升降平台</span></div>
+<div><b>7步</b><span>每条路线的步骤数中位数（2–15步）</span></div>
+</div>
+<h2>路线怎么看</h2>
+<p>每条路线都是从一个站台到另一个站台的单向走法，比如"7号线往Jayang（자양）方向 → 2号线往圣水方向"。步骤写成"站台下车 → 坐电梯 → 去站厅 → …… → 在轮椅车厢上车"，换楼层越多，步骤越多。最长的一条是建国大学站7号线（往Jayang（자양）方向）换2号线（往圣水方向），共15步。</p>
+<p>官方步骤只有韩文版，我们按原文列出，需要时可以直接把屏幕给工作人员看。几个常见词先记一下：</p>
+<dl class="gl">
+<dt lang="ko">승강장 하차</dt><dd>在站台下车</dd>
+<dt lang="ko">엘리베이터 탑승</dt><dd>坐电梯</dd>
+<dt lang="ko">대합실로 이동</dt><dd>去站厅（闸机所在层）</dd>
+<dt lang="ko">환승통로로 이동</dt><dd>走换乘通道</dd>
+<dt lang="ko">휠체어리프트 탑승</dt><dd>坐轮椅升降平台（沿楼梯运行的升降台）</dd>
+<dt lang="ko">승차 (휠체어칸)</dt><dd>在有轮椅位的车厢上车</dd>
+<dt lang="ko">방면</dt><dd>……方向</dd>
+</dl>
+<p>括号里的（B3）、（2F）是楼层，B3就是地下3层。</p>
+<h2>数据告诉我们</h2>
+<ul>
+<li><b>需要轮椅升降平台的路线不多，但要提前心里有数。</b>846条里有109条（分布在17个站）要用升降平台。佛光、石溪、水西、新堂、总神大学(梨水)/梨水这5个站，所有公开路线都要用。推婴儿车或拖行李箱能不能用升降平台，数据里没有写，建议问车站工作人员。</li>
+<li><b>大多数路线最后一步是"在轮椅车厢上车"。</b>846条里有738条。步骤是按在这节车厢上车来写的，所以在站台上就去对应位置等车。</li>
+<li><b>大换乘站路线最多。</b>往十里、孔德各48条，金浦机场40条，首尔站26条，都是三到五条线交汇的站。</li>
+</ul>
+<h2>按车站查</h2>
+<p>中文、韩文、英文、日文站名都能搜。点开路线就能看到每一步。</p>
+</div>
+
+<div class="ctl"><input id="q" type="search" autocomplete="off"><button class="chip" id="fi" aria-pressed="false"></button><span id="n" aria-live="polite"></span></div>
+<div id="list"></div>
+<button id="more" type="button" hidden></button>
+
+
+
+
+<div data-l="zh" class="on" lang="zh-Hans">
+<h2>数据说明（以及没包括的）</h2>
+<p>数据来自韩国国土交通部"铁路车站换乘移动路线信息"（韩国公共数据门户15130556，2026年8月11日文件），由各运营公司填报：846条里首尔交通公社509条、韩国铁道公社（KORAIL）182条、9号线58条、机场铁路47条，其余来自另外4家公司。文件是无台阶路线清单；步骤里写到"楼梯（계단）"的Kwangwoon Univ.（광운대）站2条路线，我们没有收录。站名使用各语言的官方名称。"要用轮椅升降平台"是指步骤里出现了轮椅升降平台。</p>
+<ul>
+<li>文件没有给出走楼梯的路线作对比，所以算不出坐电梯要多走多少米、多花几分钟。</li>
+<li>电梯和升降平台当天是否正常运行，数据里没有。</li>
+<li>有18条路线的步骤里既没有电梯也没有升降平台，比如金浦机场站机场铁路换9号线，全程在同一层走。</li>
+<li>路线没有实地核对。站内指示牌或工作人员的说法不一样时，以现场为准。</li>
+</ul>
+</div>
+<section class="dl" style="margin:2em 0;padding:1em 1.2em;border:1px solid #c9d3e0;border-radius:8px"><h2 style="margin-top:0">数据下载</h2><p><a href="../../../data/step_free_transfers.csv" download onclick="window.va&&window.va('event',{name:'download',data:{file:'step_free_transfers.csv',lang:'zh'}})"><b>step_free_transfers.csv</b></a> · CSV格式，共846行，UTF-8编码。可免费使用，请注明原始出处。</p><p style="font-size:.9em">来源: 국토교통부_철도역 환승 이동경로 정보 (data.go.kr 15130556, file 20260811, modified 2026-08-11); station IDs: 전국 도시철도역사정보 표준데이터 (15013205, 2026-06-30); names: 서울교통공사 역명다국어표기 (OA-2751). 许可：使用范围不受限制（公共数据门户）；站名适用韩国公共著作物许可（KOGL）第1类（须注明出处）。</p></section></article>
+<footer>
+
+
+
+<p data-l="zh" class="on" lang="zh-Hans">来源：韩国国土交通部"铁路车站换乘移动路线信息"（韩国公共数据门户15130556，文件20260811，2026-08-11更新）；车站代码：全国城市轨道交通车站标准数据（公共数据门户15013205，2026-06-30）；站名：首尔交通公社"站名多语言标记"（首尔开放数据广场OA-2751，公共Nuri第1类）及国家车站信息。</p>
+</footer>
+</main>
+<script>
+{
+const T={en:{q:'Search: Gongdeok, 공덕, コンドク…',fi:'Only routes without a wheelchair lift',n:(a,b,r)=>`${a} of ${b} stations · ${r} routes`,st:n=>`${n} steps`,lift:'wheelchair lift',wc:'board at wheelchair space',rt:n=>`${n} routes`,more:'Show more stations',ko:'Steps as published (Korean)'},
+ko:{q:'찾기: 공덕, Gongdeok, コンドク…',fi:'휠체어리프트 없는 경로만',n:(a,b,r)=>`${b}개 역 중 ${a}개 · 경로 ${r}개`,st:n=>`${n}단계`,lift:'휠체어리프트',wc:'휠체어칸 승차',rt:n=>`경로 ${n}개`,more:'역 더 보기',ko:'단계(국토교통부 자료 원문)'},
+ja:{q:'駅名で検索：コンドク、ソウル駅、공덕…',fi:'車いす用リフトなしのルートのみ',n:(a,b,r)=>`${b}駅中 ${a}駅・${r}ルート`,st:n=>`${n}ステップ`,lift:'車いす用リフト',wc:'車いすスペースの車両に乗車',rt:n=>`${n}ルート`,more:'駅をもっと見る',ko:'手順（公開されている韓国語の原文）'},
+zh:{q:'搜站名：孔德、首尔站、Gongdeok、공덕…',fi:'只看不用轮椅升降平台的路线',n:(a,b,r)=>`共${b}个站，显示${a}个 · ${r}条路线`,st:n=>`${n}步`,lift:'轮椅升降平台',wc:'在轮椅车厢上车',rt:n=>`${n}条路线`,more:'显示更多车站',ko:'步骤（官方韩文原文）'}};
+const LN=[[/^(\d)\s*호선/,m=>({c:m[1],en:'Line '+m[1],ja:m[1]+'号線',zh:m[1]+'号线',ko:m[1]+'호선'})],
+[/^경의중앙(선)?/,()=>({c:'GJ',en:'Gyeongui–Jungang',ja:'京義・中央線',zh:'京义中央线',ko:'경의중앙선'})],
+[/^수인분당(선)?/,()=>({c:'SB',en:'Suin–Bundang',ja:'水仁・盆唐線',zh:'水仁盆唐线',ko:'수인분당선'})],
+[/^신분당선/,()=>({c:'SN',en:'Sinbundang',ja:'新盆唐線',zh:'新盆唐线',ko:'신분당선'})],
+[/^분당선/,()=>({c:'SB',en:'Bundang',ja:'盆唐線',zh:'盆唐线',ko:'분당선'})],
+[/^경춘(선)?/,()=>({c:'GC',en:'Gyeongchun',ja:'京春線',zh:'京春线',ko:'경춘선'})],
+[/^공항철도/,()=>({c:'A',en:'AREX',ja:'空港鉄道',zh:'机场铁路',ko:'공항철도'})],
+[/^신림선/,()=>({c:'SL',en:'Sillim',ja:'新林線',zh:'新林线',ko:'신림선'})],
+[/^우이신설(선)?/,()=>({c:'UI',en:'Ui–Sinseol',ja:'牛耳新設線',zh:'牛耳新设线',ko:'우이신설선'})],
+[/^김포골드라인/,()=>({c:'GG',en:'Gimpo Goldline',ja:'金浦ゴールドライン',zh:'金浦黄金线',ko:'김포골드라인'})],
+[/^서해선/,()=>({c:'WS',en:'Seohae',ja:'西海線',zh:'西海线',ko:'서해선'})]];
+const COL={"1":"#0052A4","2":"#00A84D","3":"#EF7C1C","4":"#00A5DE","5":"#996CAC","6":"#CD7C2F","7":"#747F00","8":"#E6186C","9":"#BDB092",GJ:"#77C4A3",SB:"#F5A200",SN:"#D4003B",GC:"#0C8E72",A:"#0090D2",SL:"#6789CA",UI:"#B0CE18",GG:"#A17800",WS:"#8FC31F"};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const badge=s=>{for(const [re,f] of LN){const m=String(s).trim().match(re);if(m){const x=f(m);return `<span class="ln" style="background:${COL[x.c]||'#777'}">${esc(x[L])}</span>`}}return ''};
+let L=window.__LANG||(()=>{try{return localStorage.getItem('sft_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D=[],only=false,lim=20;
+const $=id=>document.getElementById(id);
+function lang(l){L=l;try{localStorage.setItem('sft_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
+ $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('fi').textContent=T[l].fi;$('more').textContent=T[l].more;draw()}
+function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,nr=0,o='';
+ for(const s of D){if(q&&!s.slice(0,4).some(x=>String(x).toLowerCase().includes(q)))continue;const R=only?s[4].filter(r=>!r[3]):s[4];if(!R.length)continue;n++;nr+=R.length;if(n>lim)continue;
+  const nm=L==='ko'?`<span lang="ko">${esc(s[0])}</span>`:L==='ja'?`<span lang="ja">${esc(s[2]||s[1])}</span>`:L==='zh'?`<span lang="zh-Hans">${esc(s[3]||s[1])}</span>`:esc(s[1]);
+  const sub=L==='ko'?esc(s[1]):`<span lang="ko">${esc(s[0])}</span>${L==='en'?'':' · '+esc(s[1])}`;
+  o+=`<section class="st"><h3>${nm}</h3><div class="sub">${sub} · ${esc(t.rt(R.length))}</div>`+R.map(r=>`<details><summary>${badge(r[0])}<span lang="ko">${esc(r[0])}</span> → ${badge(r[1])}<span lang="ko">${esc(r[1])}</span> <span class="tag">${esc(t.st(r[2]))}</span>${r[3]?` <span class="tag lift">${esc(t.lift)}</span>`:''}</summary><div class="sub">${esc(t.ko)}${r[4]?' · '+esc(t.wc):''}</div><ol lang="ko">${r[5].split(' | ').map(x=>`<li>${esc(x)}</li>`).join('')}</ol></details>`).join('')+`</section>`}
+ $('list').innerHTML=o;$('more').hidden=n<=lim;$('n').textContent=t.n(n,D.length,nr)}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+$('q').addEventListener('input',()=>{lim=20;draw()});$('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};$('more').onclick=()=>{lim+=40;draw()};
+fetch('transfers.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+lang(L);
+}
+</script>
+</body>
+</html>
