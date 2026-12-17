@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>일요일·공휴일·밤늦게 여는 약국, 서울 지하철역 근처에서 찾기</title><meta name="description" content="서울 약국 1,306곳이 일요일, 222곳이 밤 10시 이후 운영시간을 등록. 역별로 가까운 약국과 응급실 있는 종합병원을 찾아보세요. 응급은 119.">
+
+<style>
+/* VOICE: practical reference for a traveller who needs medicine on a Sunday, a holiday or late at night — answer first, then the station search
+   IDEA: the nearest pharmacy with listed Sunday / holiday / late hours from your station, and the nearest hospital with an emergency room
+   COLOUR: same system as the step-free article; accent pharmacy green #00a36c, emergency red outlined
+   TYPE: IBM Plex Sans KR + system CJK; LAYOUT: single 820px column, station cards with expandable pharmacies */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#00a36c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+.sos{border:2px solid #d23;border-radius:12px;padding:12px 18px;margin:18px 0}
+.gl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:8px 0}
+.gl dt{font-weight:600}.gl dd{margin:0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+#q{min-height:44px;flex:1 1 220px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+.chip{min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+#n{color:var(--mute);font-size:14px}
+.st{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.st h3{margin:0 0 6px;font-size:19px}
+.sub{color:var(--mute);font-size:13px}
+details{border-top:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style-position:outside;padding:4px 0}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:0 6px;font-size:13px;margin-left:4px;white-space:nowrap}
+.ok{border-color:var(--acc);color:light-dark(#00754e,#5fd6a6);font-weight:600}
+.er{border-color:#d23;color:light-dark(#b01020,#ff8a95);font-weight:600}
+.hr{font-size:15px;margin:4px 0}
+#more{min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer;margin:8px 0}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://datapottery.com/ko/articles/seoul-pharmacies-open-sunday-night/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/seoul-pharmacies-open-sunday-night/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/seoul-pharmacies-open-sunday-night/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/ja/articles/seoul-pharmacies-open-sunday-night/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/zh/articles/seoul-pharmacies-open-sunday-night/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/seoul-pharmacies-open-sunday-night/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/ko/articles/seoul-pharmacies-open-sunday-night/"><meta property="og:title" content="일요일·공휴일·밤늦게 여는 약국, 서울 지하철역 근처에서 찾기"><meta property="og:description" content="서울 약국 1,306곳이 일요일, 222곳이 밤 10시 이후 운영시간을 등록. 역별로 가까운 약국과 응급실 있는 종합병원을 찾아보세요. 응급은 119."><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-17"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "일요일·공휴일·밤늦게 여는 약국, 서울 지하철역 근처에서 찾기", "datePublished": "2026-12-17", "url": "https://datapottery.com/ko/articles/seoul-pharmacies-open-sunday-night/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="ko"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><!-- data-pottery-brand-v0.2 --><meta property="og:image" content="https://datapottery.com/assets/pottery/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Data Pottery Studio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/pottery/og.jpg"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/ko/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="저널"><a href="/ko/#journal">저널</a><a href="/ko/#data">공개 데이터</a><a href="/ko/about.html">소개</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/seoul-pharmacies-open-sunday-night/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/seoul-pharmacies-open-sunday-night/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">한국어</a><a href="../../../ja/articles/seoul-pharmacies-open-sunday-night/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../zh/articles/seoul-pharmacies-open-sunday-night/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+
+
+<div data-l="ko" class="on" lang="ko">
+<h1>일요일·공휴일·밤늦게 여는 약국, 서울 지하철역 근처에서 찾기</h1>
+<p class="meta">2026년 12월 17일, 국립중앙의료원 약국·병원 정보(공공데이터포털, 2026년 12월 17일 수집)로 정리 · 약국 5,913곳, 종합병원 59곳, 역 273개</p>
+<p class="big">서울 약국 대부분은 일요일 운영시간을 등록하지 않았지만, 일요일을 올려 둔 곳이 1,306곳, 공휴일을 올려 둔 곳이 1,280곳입니다. 서울 지하철역 273개 가운데 226개 역은 직선 500m 안에 일요일 운영시간이 등록된 약국이 있습니다. 밤늦게는 사정이 다릅니다. 밤 10시 넘어서까지 여는 약국은 222곳뿐이고, 83개 역은 가장 가까운 곳이 1km보다 멉니다.</p>
+<div class="sos"><p><b>응급 상황이면 119</b>에 전화하거나 병원 응급실로 가세요. 이 글의 종합병원 59곳은 모두 응급실이 있습니다. 아래 약국 시간은 등록된 그대로이니, 가기 전에 전화하거나 약국 문 앞 안내를 확인하세요.</p></div>
+<div class="kpi">
+<div><b>1,306곳</b><span>일요일 운영시간을 등록한 약국(운영시간 공개 5,443곳 중)</span></div>
+<div><b>1,280곳</b><span>공휴일 운영시간을 등록한 약국</span></div>
+<div><b>222곳</b><span>하루라도 밤 10시 넘어서까지 여는 약국</span></div>
+<div><b>273개 중 226개</b><span>직선 500m 안에 일요일 약국이 있는 역</span></div>
+</div>
+<h2>'일요일 운영시간 등록'의 뜻</h2>
+<p>약국은 요일별·공휴일 운영시간을 국립중앙의료원에 등록합니다. 이 글은 일요일 시간이 등록된 약국만 일요일에 연다고 셉니다. 두 가지는 꼭 알아 두세요.</p>
+<ul>
+<li><b>매주 일요일이라는 뜻은 아닙니다.</b> 1,306곳 중 165곳은 일요일에 관한 안내를 따로 적어 두었습니다. '매달 2,4번째 일요일 정기 휴무', '일요일 방문 전 전화 확인 요망' 같은 식입니다. 역 검색에서 각 약국의 안내 문구를 그대로 보여 줍니다.</li>
+<li><b>등록이 없다고 문을 닫는 것은 아닙니다.</b> 일요일 시간이 등록되지 않은 약국도 일요일에 열 수 있으니 전화로 확인하세요. 이와 별도로 179곳은 이 목록의 일요일 시간이 같은 기관의 다른 안내와 맞지 않습니다(공휴일은 100곳). 이런 곳은 연다고 세지 않았고, 닫는다고도 하지 않았습니다.</li>
+</ul>
+<h2>자료에서 보이는 것</h2>
+<ul>
+<li><b>일요일·공휴일은 대부분의 역 근처에서 해결됩니다.</b> 역에서 가장 가까운 일요일 약국까지 중간값 146m, 공휴일 약국까지 140m입니다. 1km 안에 없는 역은 6곳입니다. 온수(1,528m), 동작(1,307m), 남태령(1,304m), 도봉산(1,226m), 일원(1,116m), 김포공항(1,036m).</li>
+<li><b>빈틈은 늦은 밤입니다.</b> 밤 10시 넘어서까지 여는 222곳 중 199곳은 평일 내내, 165곳은 일요일에도 그렇고, 92곳은 하루라도 자정이나 그 뒤까지 엽니다. 500m 안에 있는 역은 100개뿐이고, 가장 가까운 곳까지 중간값 675m입니다. 매일 24시간으로 등록된 약국은 제일그랜드약국 한 곳입니다.</li>
+<li><b>번화가는 걱정이 적습니다.</b> 명동역에서는 일요일·공휴일·늦은 밤 약국이 모두 52m, 이태원은 일요일 30m·늦은 밤 77m, 강남은 48m·94m, 홍대입구는 69m·191m입니다. 서울역은 예외로 일요일 370m, 늦은 밤 1,151m입니다.</li>
+<li><b>큰 병원은 일요일 진료가 아니라 응급실입니다.</b> 종합병원 59곳 모두 응급실이 있습니다. 일요일 외래 시간이 등록된 곳은 3곳(삼육서울병원 09:00~17:00, 차의과학대학교 강남차병원 08:30~12:30, 강남베드로병원 00:00~23:59), 공휴일은 강남베드로병원 1곳뿐입니다. 역에서 가장 가까운 종합병원까지는 중간값 1,214m이고, 9개 역은 3km보다 멀며 가장 먼 곳은 도봉산역(4,740m)입니다.</li>
+</ul>
+<h2>외국인 일행에게 알려 주면 좋은 말</h2>
+<dl class="gl">
+<dt>약국</dt><dd>pharmacy / 薬局 / 药店</dd>
+<dt>일요일 · 공휴일</dt><dd>Sunday · public holiday</dd>
+<dt>휴무 · 정기 휴무</dt><dd>closed · regular closing day</dd>
+<dt>전화 확인</dt><dd>call to check</dd>
+<dt>응급실</dt><dd>emergency room</dd>
+</dl>
+<h2>역 찾기</h2>
+<p>역 이름은 한국어·영어·일본어·중국어로 찾을 수 있습니다. 역마다 일요일·공휴일·밤 10시 이후 운영시간이 있는 약국 중 가까운 곳(1km 안, 그리고 1km 밖이라도 종류별로 가장 가까운 곳)과 가까운 종합병원 2곳을 보여 줍니다. 약국을 누르면 평일 시간·전화번호·안내 문구가 나옵니다. 거리는 역에서 잰 직선거리입니다.</p>
+</div>
+
+
+
+
+
+<div class="ctl"><input id="q" type="search" autocomplete="off"><button class="chip" data-f="s" aria-pressed="false"></button><button class="chip" data-f="h" aria-pressed="false"></button><button class="chip" data-f="l" aria-pressed="false"></button><span id="n" aria-live="polite"></span></div>
+<div id="list"></div>
+<button id="more" type="button" hidden></button>
+
+
+<div data-l="ko" class="on" lang="ko">
+<h2>만든 방법과 빠진 것</h2>
+<p>운영시간은 국립중앙의료원 전국 약국 정보 조회 서비스(공공데이터포털 15000576)와 전국 병·의원 찾기 서비스(15000736)를 2026년 12월 17일에 받아 썼습니다. 여기에 없는 약국 84곳은 서울 열린데이터광장(OA-20402)의 평일 시간만 썼습니다. 약국 5,913곳과 종합병원 59곳의 목록·위치는 건강보험심사평가원 병원·약국 정보(공공데이터포털 15051059, 2026년 9월 파일)입니다. 둘은 이름이 같고 300m 안에 있거나, 이름과 도로명 주소가 같을 때 짝지었고, 운영시간이 공개된 약국은 5,443곳입니다. 역 위치는 전국 도시철도역사정보 표준데이터(15013205, 2026년 6월 30일)입니다.</p>
+<ul>
+<li>시간은 약국·병원이 등록한 그대로입니다. 전화나 현장으로 확인하지는 않았습니다. 점심시간이나 임시 휴무는 대개 시간에 나오지 않습니다.</li>
+<li>'일요일 운영시간 등록'은 어느 일요일인지까지 알려 주지 않습니다. 안내 문구를 보고 전화로 확인하세요.</li>
+<li>병원 시간은 외래 진료 시간입니다. 응급실은 따로이며 이 시간에 묶이지 않습니다.</li>
+<li>거리는 역 위치에서 잰 직선거리이며, 출구에서 걷는 거리가 아닙니다.</li>
+<li>두 자료의 도로명 주소가 다른 약국 15곳은 전체 숫자에는 넣었지만 역 검색에서는 뺐습니다.</li>
+<li>내려받기 파일에는 서울 약국·병원 5,705곳의 공개 운영시간 전체가 들어 있습니다.</li>
+</ul>
+</div>
+
+
+<section class="dl" style="margin:2em 0;padding:1em 1.2em;border:1px solid #c9d3e0;border-radius:8px"><h2 style="margin-top:0">데이터 내려받기</h2><p><a href="../../../data/medical_hours_public.csv" download onclick="window.va&&window.va('event',{name:'download',data:{file:'medical_hours_public.csv',lang:'ko'}})"><b>medical_hours_public.csv</b></a> · CSV, 5,705행, UTF-8. 자유롭게 쓰셔도 되며, 원출처를 함께 밝혀 주세요.</p><p style="font-size:.9em">출처: 국립중앙의료원 전국 약국 정보 조회 서비스(공공데이터포털 15000576) + 전국 병·의원 찾기 서비스(15000736), 2026-12-17 수집; 서울 열린데이터광장 OA-20402(약국 188곳 평일 시간)·OA-20337(병원 2곳); 건강보험심사평가원 병원·약국 정보(15051059, 2026-09)와 연결. 공공데이터포털 이용허락범위: 제한 없음.</p></section></article>
+<footer>
+
+<p data-l="ko" class="on" lang="ko">출처: 국립중앙의료원 전국 약국 정보 조회 서비스(공공데이터포털 15000576)·전국 병·의원 찾기 서비스(15000736), 2026-12-17 수집; 서울 열린데이터광장 OA-20402(약국 84곳 평일 시간); 건강보험심사평가원 병원·약국 정보(공공데이터포털 15051059, 2026-09); 역 위치: 전국 도시철도역사정보 표준데이터(15013205, 2026-06-30); 역 이름: 서울교통공사 역명다국어표기(서울 열린데이터광장 OA-2751, 공공누리 제1유형).</p>
+
+
+</footer>
+</main>
+<script>
+{
+const T={en:{q:'Search: Myeongdong, 명동, ミョンドン…',f:{s:'Sunday',h:'Public holiday',l:'After 22:00'},n:(a,b)=>`${a} of ${b} stations`,n5:n=>`${n} pharmacies with listed hours within 500 m`,m:d=>`${d.toLocaleString('en')} m`,sun:'Sun',hol:'Holiday',late:t=>`until ${t}`,c:'sources disagree – not counted',wk:['Mon','Tue','Wed','Thu','Fri','Sat'],no:'not listed',tel:'Phone',note:'Note (as published, Korean)',hosp:'Nearest general hospitals (emergency room)',er:'ER',hs:'Sunday outpatient',more:'Show more stations',next:'(+1 day)',none:'No pharmacy of this kind within 1 km'},
+ko:{q:'찾기: 명동, Myeongdong, ミョンドン…',f:{s:'일요일',h:'공휴일',l:'밤 10시 이후'},n:(a,b)=>`${b}개 역 중 ${a}개`,n5:n=>`500m 안 운영시간 공개 약국 ${n}곳`,m:d=>`${d.toLocaleString('ko')}m`,sun:'일',hol:'공휴일',late:t=>`${t}까지`,c:'자료끼리 다름 – 세지 않음',wk:['월','화','수','목','금','토'],no:'등록 없음',tel:'전화',note:'안내 문구(등록된 그대로)',hosp:'가까운 종합병원(응급실)',er:'응급실',hs:'일요일 외래',more:'역 더 보기',next:'(다음 날)',none:'1km 안에 해당 약국 없음'},
+ja:{q:'駅名で検索：ミョンドン、明洞、명동…',f:{s:'日曜',h:'祝日',l:'22時以降'},n:(a,b)=>`${b}駅中 ${a}駅`,n5:n=>`500m以内に営業時間公開の薬局${n}軒`,m:d=>`${d.toLocaleString('ja')}m`,sun:'日',hol:'祝日',late:t=>`${t}まで`,c:'資料が食い違い・数えていません',wk:['月','火','水','木','金','土'],no:'登録なし',tel:'電話',note:'案内（登録されたままの韓国語）',hosp:'近くの総合病院（救急室）',er:'救急室',hs:'日曜外来',more:'駅をもっと見る',next:'（翌日）',none:'1km以内に該当する薬局なし'},
+zh:{q:'搜站名：明洞、Myeongdong、명동…',f:{s:'周日',h:'节假日',l:'晚上10点后'},n:(a,b)=>`共${b}个站，显示${a}个`,n5:n=>`500米内公开营业时间的药店${n}家`,m:d=>`${d.toLocaleString('zh')}米`,sun:'周日',hol:'节假日',late:t=>`营业到${t}`,c:'两份资料不一致，未计入',wk:['周一','周二','周三','周四','周五','周六'],no:'未登记',tel:'电话',note:'说明（登记原文，韩文）',hosp:'最近的综合医院（急诊室）',er:'急诊室',hs:'周日门诊',more:'显示更多车站',next:'（次日）',none:'1公里内没有这类药店'}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hm=t=>{let h=+t.slice(0,2),m=t.slice(2);return (h>=24?String(h-24).padStart(2,'0')+':'+m+' '+T[L].next:String(h).padStart(2,'0')+':'+m)};
+const rg=v=>{const [a,b]=v.split('-');return hm(a)+'–'+(+b<+a&&+b<2400?hm(b)+' '+T[L].next:hm(b))};
+const hmL=v=>+v<1200?hm(v)+' '+T[L].next:hm(v);
+let L=window.__LANG||(()=>{try{return localStorage.getItem('pha_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D={p:[],h:[],s:[]},F={s:false,h:false,l:false},lim=20;
+const $=id=>document.getElementById(id);
+function lang(l){L=l;try{localStorage.setItem('pha_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
+ $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);document.querySelectorAll('[data-f]').forEach(b=>b.textContent=T[l].f[b.dataset.f]);$('more').textContent=T[l].more;draw()}
+const ok=p=>(!F.s||(p[3]&&p[3].includes('-')))&&(!F.h||(p[4]&&p[4].includes('-')))&&(!F.l||p[5]);
+const slot=(lab,v,t)=>v&&v.includes('-')?`<span class="tag ok">${esc(lab)} ${esc(rg(v))}</span>`:v==='c'?`<span class="tag">${esc(lab)}: ${esc(t.c)}</span>`:'';
+function ph(x,t){const p=D.p[x[0]];return `<details><summary><span lang="ko">${esc(p[0])}</span> · ${esc(t.m(x[1]))} ${slot(t.sun,p[3],t)}${slot(t.hol,p[4],t)}${p[5]?`<span class="tag ok">${esc(t.late(hmL(p[5])))}</span>`:''}</summary>`
+ +`<div class="hr">${p[6].map((v,i)=>`${esc(t.wk[i])} ${v?esc(rg(v)):esc(t.no)}`).join(' · ')}</div>`
+ +`<div class="hr">${esc(t.tel)}: <a href="tel:${esc(p[1])}">${esc(p[1])}</a> · <span lang="ko">${esc(p[2])}</span></div>`
+ +(p[7]?`<div class="hr">${esc(t.note)}: <span lang="ko">${esc(p[7])}</span></div>`:'')+`</details>`}
+function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
+ for(const s of D.s){if(q&&!s.slice(0,4).some(x=>String(x).toLowerCase().includes(q)))continue;n++;if(n>lim)continue;
+  const P=s[5].filter(x=>ok(D.p[x[0]]));
+  const nm=L==='ko'?`<span lang="ko">${esc(s[0])}</span>`:L==='ja'?`<span lang="ja">${esc(s[2]||s[1])}</span>`:L==='zh'?`<span lang="zh-Hans">${esc(s[3]||s[1])}</span>`:esc(s[1]);
+  const sub=L==='ko'?esc(s[1]):`<span lang="ko">${esc(s[0])}</span>${L==='en'?'':' · '+esc(s[1])}`;
+  o+=`<section class="st"><h3>${nm}</h3><div class="sub">${sub} · ${esc(t.n5(s[4]))}</div>`+(P.length?P.map(x=>ph(x,t)).join(''):`<p class="sub">${esc(t.none)}</p>`)
+   +`<div class="sub" style="margin-top:8px">${esc(t.hosp)}</div>`+s[6].map(([i,d])=>{const h=D.h[i];return `<div class="hr"><span lang="ko">${esc(h[0])}</span> · ${esc(t.m(d))} <span class="tag er">${esc(t.er)}</span>${h[4]&&h[4].includes('-')?`<span class="tag ok">${esc(t.hs)} ${esc(rg(h[4]))}</span>`:''} · <a href="tel:${esc(h[1])}">${esc(h[1])}</a></div>`}).join('')+`</section>`}
+ $('list').innerHTML=o;$('more').hidden=n<=lim;$('n').textContent=t.n(Math.min(n,lim),n)}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{F[b.dataset.f]=!F[b.dataset.f];b.setAttribute('aria-pressed',F[b.dataset.f]);draw()});
+$('q').addEventListener('input',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
+fetch('medical.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+lang(L);
+}
+</script>
+</body>
+</html>
