@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026년 12월 24일 ~ 2027년 1월 1일, 서울 지하철역 근처 무료 행사</title><meta name="description" content="2026.12.24~2027.1.1에 하루라도 걸치는 서울시 등록 행사 122건, 이 중 무료 87건. 행사별 정확한 기간을 역으로 찾아보세요. 2026년 12월 18일 기준.">
+
+<style>
+/* VOICE: practical, dated guide for a traveller in Seoul between Christmas Eve and New Year's Day — the window and the data date first, then what is on, then the station search
+   IDEA: every event with its own start and end date from the city's listing; "dates include 25 Dec" is never "open on 25 Dec"
+   COLOUR: same system as the pharmacy / step-free articles; accent winter red #c8102e
+   TYPE: IBM Plex Sans KR + system CJK; LAYOUT: single 820px column, station cards with expandable events */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#c8102e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.asof{border-left:3px solid var(--acc);padding:6px 10px;margin:0 0 14px;font-size:15px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{border:2px solid var(--acc);border-radius:12px;padding:12px 18px;margin:18px 0}
+.gl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:8px 0}
+.gl dt{font-weight:600}.gl dd{margin:0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+#q{min-height:44px;flex:1 1 220px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+.chip{min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+#n{color:var(--mute);font-size:14px}
+.st{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.st h3{margin:0 0 6px;font-size:19px}
+.sub{color:var(--mute);font-size:13px}
+details{border-top:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style-position:outside;padding:4px 0}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:0 6px;font-size:13px;margin-left:4px;white-space:nowrap}
+.ok{border-color:#00a36c;color:light-dark(#00754e,#5fd6a6);font-weight:600}
+.wa{border-color:var(--acc);color:light-dark(#a00d25,#ff8a95);font-weight:600}
+.hr{font-size:15px;margin:4px 0}
+.dt{font-variant-numeric:tabular-nums;font-weight:600}
+#more{min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer;margin:8px 0}
+#all summary{font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://datapottery.com/ko/articles/seoul-yearend-events-2026/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/seoul-yearend-events-2026/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/seoul-yearend-events-2026/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/ja/articles/seoul-yearend-events-2026/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/zh/articles/seoul-yearend-events-2026/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/seoul-yearend-events-2026/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/ko/articles/seoul-yearend-events-2026/"><meta property="og:title" content="2026년 12월 24일 ~ 2027년 1월 1일, 서울 지하철역 근처 무료 행사"><meta property="og:description" content="2026.12.24~2027.1.1에 하루라도 걸치는 서울시 등록 행사 122건, 이 중 무료 87건. 행사별 정확한 기간을 역으로 찾아보세요. 2026년 12월 18일 기준."><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-18"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "2026년 12월 24일 ~ 2027년 1월 1일, 서울 지하철역 근처 무료 행사", "datePublished": "2026-12-18", "url": "https://datapottery.com/ko/articles/seoul-yearend-events-2026/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="ko"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><!-- data-pottery-brand-v0.2 --><meta property="og:image" content="https://datapottery.com/assets/pottery/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Data Pottery Studio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/pottery/og.jpg"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/ko/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="저널"><a href="/ko/#journal">저널</a><a href="/ko/#data">공개 데이터</a><a href="/ko/about.html">소개</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/seoul-yearend-events-2026/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/seoul-yearend-events-2026/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">한국어</a><a href="../../../ja/articles/seoul-yearend-events-2026/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../zh/articles/seoul-yearend-events-2026/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+
+
+<div data-l="ko" class="on" lang="ko">
+<h1>2026년 12월 24일 ~ 2027년 1월 1일, 서울 지하철역 근처 무료 행사</h1>
+<p class="asof"><b>이 목록은 2026년 12월 18일 오전 10시 13분(한국 시간)에 받은 서울시 문화행사 목록(서울 열린데이터광장)에서 뽑은 자료입니다. 그 뒤 바뀐 일정은 각 행사 공식 페이지를 확인하세요.</b></p>
+<p class="meta">대상 기간: 2026년 12월 24일(목) ~ 2027년 1월 1일(금) · 자료: 서울시 문화행사 정보(서울 열린데이터광장 OA-15486), 2026년 12월 18일 수집 · 행사 122건, 서울 지하철역 273개</p>
+<p class="big">크리스마스이브부터 새해 첫날까지 아흐레 가운데 하루라도 기간이 걸치는 서울시 등록 행사는 122건이고, 이 중 87건이 무료입니다. 가장 많이 몰린 곳은 도심입니다(종로구·중구에 122건 중 49건). 저녁이면 광화문·청계천·시청 일대에서 빛 전시, 마켓, 빛초롱축제를 걸어서 몇 분 거리로 이어 볼 수 있고, 제야의 종은 종각역에서 69m 떨어진 보신각에서 칩니다. 아래 모든 행사에는 서울시 목록에 적힌 시작일과 종료일을 그대로 붙였습니다.</p>
+<div class="kpi">
+<div><b>122건</b><span>기간이 2026.12.24~2027.1.1과 겹치는 행사</span></div>
+<div><b>87건</b><span>무료로 등록된 행사</span></div>
+<div><b>113건</b><span>지하철역에서 직선 1km 안</span></div>
+<div><b>58건</b><span>아흐레 내내 기간에 들어가는 행사</span></div>
+</div>
+<div class="rule"><p><b>날짜는 '기간'이지 '여는 날'이 아닙니다.</b> '12월 25일 포함'은 그날이 행사 시작일과 종료일 사이에 있다는 뜻일 뿐, 그날 문을 연다는 뜻이 아닙니다. 목록에는 공휴일 운영 여부를 적는 칸이 없습니다. 12월 25일과 1월 1일은 공휴일이고, 12월 28일은 많은 전시관이 쉬는 월요일입니다. 시간 안내에 휴관 문구가 있는 행사는 23건이며, 역 검색에서는 빨간 표시로 보여 줍니다. 공휴일에 연다는 것은 행사 안내에 직접 적혀 있을 때만 믿고, 가기 전에 공식 페이지를 확인하세요.</p></div>
+
+<h2>날짜별로 보면</h2>
+<p>각 날짜가 기간 안에 들어가는 등록 행사 수입니다(그날 모두 연다는 뜻은 아닙니다).</p>
+<div class="tw"><table>
+<thead><tr><th>날짜</th><th class="n">행사</th><th class="n">그중 무료</th></tr></thead>
+<tbody>
+<tr><td>2026년 12월 24일(목) 크리스마스이브</td><td class="n">107</td><td class="n">79</td></tr>
+<tr><td>2026년 12월 25일(금) 성탄절, 공휴일</td><td class="n">106</td><td class="n">79</td></tr>
+<tr><td>2026년 12월 31일(목) 한 해 마지막 날</td><td class="n">82</td><td class="n">66</td></tr>
+<tr><td>2027년 1월 1일(금) 새해 첫날, 공휴일</td><td class="n">59</td><td class="n">46</td></tr>
+</tbody></table></div>
+<p>성탄절 뒤로 줄어드는 것은 대부분 행사 기간 자체 때문입니다. 12월 31일에 끝나는 행사가 23건, 1월 1일까지 끝나는 행사가 64건입니다. 이 아흐레 안에 시작하는 행사는 20건, 하루짜리는 14건뿐입니다.</p>
+
+<h2>도심의 저녁(등록상 무료)</h2>
+<ul>
+<li><b>2026 서울빛초롱축제</b>, 청계천 일대(청계광장~삼일교): <b>2026.12.11 ~ 2027.1.31</b>, 18:00~23:00. 광화문역에서 298m.</li>
+<li><b>2026 서울라이트 광화문 [윤슬 : 시간의 수면]</b>, 광화문광장 북측: <b>2026.12.11 ~ 2027.1.10</b>, 18:00~23:00. 광화문역에서 42m.</li>
+<li><b>2026 광화문마켓</b>, 광화문광장·세종로공원 일대: <b>2026.12.11 ~ 2027.1.10</b>, 일~목 17:30~22:00, 금·토 17:30~22:30.</li>
+<li><b>2026 아뜰리에 광화 네 번째 전시 [스미는 빛]</b>, 세종문화회관 외벽 미디어파사드: <b>2026.12.1 ~ 2027.3.19</b>, 매일 18:00~23:00.</li>
+<li><b>서울라이트 DDP 2026 겨울</b>, 동대문디자인플라자 전면: <b>2026.12.17 ~ 12.31</b>, 18:00~22:00. 금·토와 12월 24일(목)은 23시까지 연장한다고 적혀 있습니다. 동대문역사문화공원역에서 204m.</li>
+<li><b>2026 서울로미디어캔버스 네 번째 전시</b>: <b>2026.12.1 ~ 2027.2.28</b>, 18:00~23:00(일몰 시간에 따라 조정될 수 있다고 적혀 있음). 서울역에서 352m.</li>
+</ul>
+<p>무료는 아니지만 부담 없는 곳: <b>서울광장 스케이트장</b>, <b>2026.12.18 ~ 2027.2.9</b>, 10:00~21:30(금·토는 24:30까지), 이용료 1,000원(스케이트화·안전장비 대여 포함). 시청역에서 45m.</p>
+
+<h2>크리스마스이브와 성탄절</h2>
+<ul>
+<li><b>12월 25일 하루만, 무료:</b> 서울생활문화센터 체부의 <b>크리스마스 모닝 레이브 [AM SERVICE]</b>, 9:00~13:00(경복궁역에서 207m). 문래공원사거리 인근의 <b>윈터페스타 IN 문래 - 크리스마스의 선물</b>, 13:00~20:00(문래역에서 375m). 문래 행사는 골목탐험만 팀당 10,000원이고 정상 참여하면 1주일 안에 돌려주며, 나머지는 무료라고 적혀 있습니다.</li>
+<li><b>한강에서:</b> 뚝섬한강공원 <b>2026 한강플플 크리스마스 캔디케인</b>, <b>2026.12.18 ~ 12.27</b>, 무료. 안내에 공휴일 시간(일요일과 같은 10:00~20:00)과 월요일 휴관이 함께 적혀 있습니다. 자양역에서 99m. <b>2026 한강페스티벌-겨울</b>은 <b>2026.12.19 ~ 12.27</b>, 여의도·반포·뚝섬·망원 한강공원에서 열리며 시간은 프로그램별로 다르고, 무료(일부 유료)입니다.</li>
+<li><b>안내에 12월 25일 공연 시간이 적힌 유료 행사:</b> 가족극 [산타찾기](12월 25일까지, 성탄절 13:00·16:00), 힙합 뮤지컬 [킬링 맥벌스](성탄절 당일 15:00·18:00), 노원문화예술회관 [호두까기 인형](14:00·18:00), 연극 [안녕, 피터팬](18:00), 연극 [가난한 손자 2](15:30·18:30), 김동하 스탠드업 코미디(18:00), 운현궁 다도 원데이 클래스(16:00~17:20). 무료로는 북서울미술관 라이브 스튜디오의 12월 25일 워크숍(11:30~14:30)이 있습니다.</li>
+<li><b>안내에 공휴일 휴관이 적혀 있어 성탄절에 쉬는 곳:</b> 12월 31일까지 하는 무료 전시 3건입니다. 서울문화예술교육센터 은평 '춤추는 라운지'의 전시 2건과 성수아뜰리에 연말기획전시입니다.</li>
+</ul>
+
+<h2>12월 31일과 새해 첫날</h2>
+<ul>
+<li><b>제야의 종:</b> <b>2026 제야의 종 타종행사</b>, 서울 보신각 일대, <b>2026.12.31(목) 23:15 ~ 2027.1.1(금) 00:25</b>, 무료. 종각역에서 69m. 1월 1일 시간이 안내에 직접 적힌 행사는 이것 하나입니다.</li>
+<li><b>1월 1일은 두 번 확인하세요.</b> 기간에 1월 1일이 들어가는 행사는 59건이지만, 어느 곳이 문을 여는지는 목록에 없습니다. 청계천박물관은 '휴관일: 월요일, 1월 1일', 두산갤러리는 휴관 안내에 '12.31.(목)-1.2.(토)'를 적어 두었습니다. 공휴일 시간이 적혀 있어도 1월 1일은 다를 수 있습니다. 서울시립 사진미술관(창동)·북서울미술관(하계)·남서울미술관(사당)은 목록에 공휴일 10:00~18:00으로 적혀 있지만, 서울시립미술관 홈페이지에는 휴관일이 '1월 1일, 매주 월요일'로 나와 있습니다(2026년 12월 18일 확인).</li>
+</ul>
+
+<h2>어디에 몰려 있나</h2>
+<p>122건 중 49건이 종로구(29건)와 중구(20건)에 있습니다. 직선 1km 안 행사가 가장 많은 역은 광화문(25건), 종각(20건), 을지로입구(20건), 시청(19건)입니다. 서울 273개 역 가운데 1km 안에 행사가 하나라도 있는 역은 113개, 500m 안은 43개입니다. 종류는 전시가 58건으로 가장 많고, 교육·체험 24건, 콘서트 8건, 연극 5건, 뮤지컬·오페라 4건, 축제 9건입니다.</p>
+
+<h2>외국인 일행에게 알려 주면 좋은 말</h2>
+<dl class="gl">
+<dt>휴관 · 휴무</dt><dd>closed / 休館 / 闭馆</dd>
+<dt>월요일 휴관</dt><dd>closed on Mondays (12월 28일이 월요일)</dd>
+<dt>공휴일</dt><dd>public holiday (12월 25일, 1월 1일)</dd>
+<dt>입장마감</dt><dd>last entry</dd>
+<dt>무료</dt><dd>free / 無料 / 免费</dd>
+<dt>사전예약</dt><dd>booking required / 要予約 / 需预约</dd>
+</dl>
+
+<h2>역으로 찾기</h2>
+<p>역 이름은 한국어·영어·일본어·중국어 어느 것으로 찾아도 됩니다. 역마다 직선 1km 안의 등록 행사를 가까운 순서로 보여 주고, 1km 안에 없으면 가장 가까운 3건을 보여 줍니다. 행사를 열면 등록된 시간, 휴관 문구, 요금, 장소, 문의 전화, 공식 페이지가 나옵니다. 검색 아래에는 122건 전체를 시작일 순으로 정리한 목록이 있습니다.</p>
+<p class="asof"><b>이 목록은 2026년 12월 18일 오전 10시 13분(한국 시간)에 받은 서울시 문화행사 목록(서울 열린데이터광장)에서 뽑은 자료입니다. 그 뒤 바뀐 일정은 각 행사 공식 페이지를 확인하세요.</b></p>
+</div>
+
+
+
+
+
+<div class="ctl"><input id="q" type="search" autocomplete="off"><button class="chip" data-f="f" aria-pressed="false"></button><button class="chip" data-f="0" aria-pressed="false"></button><button class="chip" data-f="1" aria-pressed="false"></button><button class="chip" data-f="2" aria-pressed="false"></button><button class="chip" data-f="3" aria-pressed="false"></button><span id="n" aria-live="polite"></span></div>
+<div id="list"></div>
+<button id="more" type="button" hidden></button>
+<details id="all"><summary></summary><div class="tw" id="allt"></div></details>
+
+
+<div data-l="ko" class="on" lang="ko">
+<h2>만든 방법과 빠진 것</h2>
+<p>행사는 모두 서울시 문화행사 정보(서울 열린데이터광장 OA-15486)를 2026년 12월 18일에 받은 것입니다. 그날 이후 끝나는 행사 280건 가운데 세 가지 기준을 모두 맞춘 122건을 남겼습니다. 기간이 2026.12.24~2027.1.1과 겹치는 것(98건 제외), 등록된 날짜가 말이 되는 것(2건 제외, 종료일이 2099년·2626년), 2026년 11월 1일 이후에 시작해 이번 시즌 행사인 것(58건 제외, 11월 전에 시작한 상설·장기 전시)입니다. 시작일·종료일·시간·요금·장소는 서울시 목록 그대로 옮겼습니다.</p>
+<ul>
+<li>서울시 목록에 오른 행사만입니다. 민간 공연장, 교회, 클럽, 백화점 장식 같은 것은 대부분 빠져 있습니다.</li>
+<li>날짜는 행사 기간입니다. 12월 25일, 1월 1일을 포함해 특정 날짜에 여는지는 목록에 없습니다. '포함' 필터는 날짜만 봅니다.</li>
+<li>시간은 한국어 자유 문장입니다. 운영시간으로 바꾸지 않았고, 행사장에 전화로 확인하지도 않았습니다. 시간 안내에 휴관 문구가 있는 23건 중 1건은 '휴관 없음'입니다.</li>
+<li>몇 건은 참여 행사가 아니라 수강 신청 기간이나 온라인 프로그램입니다(도서관 팟캐스트, 강좌 모집 등). 목록 그대로 두었습니다.</li>
+<li>'무료'는 서울시 목록의 유무료 칸입니다. 무료 행사에도 일부 유료 프로그램이 있을 수 있어 요금 문구를 함께 보여 줍니다.</li>
+<li>거리는 역 위치에서 행사 좌표까지 잰 직선거리이며, 걷는 길이 아닙니다. 1km 안에 역이 없는 행사는 9건입니다. 이 중 6건은 역 검색의 '가장 가까운 3건'에 나오고, 9건 모두 검색 아래 전체 목록에 있습니다.</li>
+<li>목록은 날마다 바뀝니다. 이 글은 2026년 12월 18일 기준입니다.</li>
+</ul>
+</div>
+
+
+<section class="stations" style="margin:2em 0;padding:1em 1.2em;border:1px solid #c9d3e0;border-radius:8px"><h2 style="margin-top:0">이 글에 나온 역</h2><p>위에 나온 역마다 엘리베이터 출구·물품보관함·화장실·막차를 한 페이지에 모았습니다.</p><p style="line-height:2"><a href="../../../ko/stations/gwanghwamun/">광화문역</a> · <a href="../../../ko/stations/city-hall/">시청역</a> · <a href="../../../ko/stations/jonggak/">종각역</a> · <a href="../../../ko/stations/seoul-station/">서울역</a> · <a href="../../../ko/stations/gyeongbokgung/">경복궁역</a> · <a href="../../../ko/stations/euljiro-1/">을지로입구역</a></p><p style="font-size:.9em"><a href="../../../ko/stations/">서울 지하철역 찾기 →</a></p></section><section class="dl" style="margin:2em 0;padding:1em 1.2em;border:1px solid #c9d3e0;border-radius:8px"><h2 style="margin-top:0">데이터 내려받기</h2><p><a href="../../../data/yearend_events_2026.csv" download onclick="window.va&&window.va('event',{name:'download',data:{file:'yearend_events_2026.csv',lang:'ko'}})"><b>yearend_events_2026.csv</b></a> · CSV, 122행, UTF-8. 자유롭게 쓰셔도 되며, 원출처를 함께 밝혀 주세요.</p><p style="font-size:.9em">출처: 서울특별시 문화행사 정보(서울 열린데이터광장 OA-15486), 2026-12-18 수집; 기간이 2026-12-24~2027-01-01과 겹치고 2026-11-01 이후 시작한 행사(기준은 selection_rule 열). 이용허락: 공공누리 제1유형(출처 표시, 상업적 이용·변경 가능).</p></section></article>
+<footer>
+
+<p data-l="ko" class="on" lang="ko">출처: 서울특별시 문화행사 정보(서울 열린데이터광장 OA-15486), 2026-12-18 수집, 공공누리 제1유형(출처 표시); 행사별 공식 페이지 culture.seoul.go.kr; 서울시립미술관 휴관일은 sema.seoul.go.kr(2026-12-18 확인). 역 위치: 이 프로젝트의 서울 역 카드(전국 도시철도역사정보 표준데이터). 대상 기간: 2026년 12월 24일 ~ 2027년 1월 1일.</p>
+
+
+</footer>
+</main>
+<script>
+{
+const T={en:{q:'Search: Gwanghwamun, 광화문, 光化門…',f:{f:'Free',0:'Dates include 24 Dec',1:'Dates include 25 Dec',2:'Dates include 31 Dec',3:'Dates include 1 Jan'},n:(a,b)=>`${a} of ${b} stations`,n1:n=>n?`${n} listed events within 1 km`:'none within 1 km – the 3 nearest',m:d=>`${d.toLocaleString('en')} m`,free:'Free',paid:'Paid',cl:'Closing-day text',tm:'Times (as listed)',fee:'Fee',pl:'Place',tel:'Enquiries',pg:'Official page',none:'No listed event matches the filters within 1 km.',more:'Show more stations',all:n=>`All ${n} events by start date`,h:['Dates','Event','Type','Free','Nearest station'],mo:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],d:(y,m,dd,t)=>`${dd} ${t.mo[m-1]} ${y}`,
+ c:{'전시/미술':'Exhibition','교육/체험':'Class / hands-on','기타':'Other','콘서트':'Concert','연극':'Theatre','뮤지컬/오페라':'Musical / opera','무용':'Dance','클래식':'Classical','국악':'Korean traditional music',fest:'Festival'}},
+ko:{q:'찾기: 광화문, Gwanghwamun, 光化門…',f:{f:'무료',0:'12/24 포함',1:'12/25 포함',2:'12/31 포함',3:'1/1 포함'},n:(a,b)=>`${b}개 역 중 ${a}개`,n1:n=>n?`1km 안 등록 행사 ${n}건`:'1km 안에 없음 – 가장 가까운 3건',m:d=>`${d.toLocaleString('ko')}m`,free:'무료',paid:'유료',cl:'휴관 문구',tm:'시간(등록 그대로)',fee:'요금',pl:'장소',tel:'문의',pg:'공식 페이지',none:'1km 안에 조건에 맞는 등록 행사가 없습니다.',more:'역 더 보기',all:n=>`행사 ${n}건 전체(시작일 순)`,h:['기간','행사','종류','무료','가까운 역'],d:(y,m,dd)=>`${y}.${m}.${dd}`,
+ c:{'전시/미술':'전시/미술','교육/체험':'교육/체험','기타':'기타','콘서트':'콘서트','연극':'연극','뮤지컬/오페라':'뮤지컬/오페라','무용':'무용','클래식':'클래식','국악':'국악',fest:'축제'}},
+ja:{q:'駅名で検索：光化門、광화문、Gwanghwamun…',f:{f:'無料',0:'12/24を含む',1:'12/25を含む',2:'12/31を含む',3:'1/1を含む'},n:(a,b)=>`${b}駅中 ${a}駅`,n1:n=>n?`1km以内の登録イベント${n}件`:'1km以内になし・近い順に3件',m:d=>`${d.toLocaleString('ja')}m`,free:'無料',paid:'有料',cl:'休館の記載',tm:'時間（登録どおり）',fee:'料金',pl:'場所',tel:'問い合わせ',pg:'公式ページ',none:'1km以内に条件に合う登録イベントはありません。',more:'さらに表示',all:n=>`全${n}件（開始日順）`,h:['期間','イベント','種類','無料','最寄り駅'],d:(y,m,dd)=>`${y}年${m}月${dd}日`,
+ c:{'전시/미술':'展示・美術','교육/체험':'教育・体験','기타':'その他','콘서트':'コンサート','연극':'演劇','뮤지컬/오페라':'ミュージカル・オペラ','무용':'舞踊','클래식':'クラシック','국악':'国楽（韓国伝統音楽）',fest:'フェスティバル'}},
+zh:{q:'搜站名：光化门、Gwanghwamun、광화문…',f:{f:'免费',0:'含12/24',1:'含12/25',2:'含12/31',3:'含1/1'},n:(a,b)=>`共${b}个站，显示${a}个`,n1:n=>n?`1公里内登记活动${n}项`:'1公里内没有，列出最近3项',m:d=>`${d.toLocaleString('zh')}米`,free:'免费',paid:'收费',cl:'闭馆说明',tm:'时间（原文）',fee:'费用',pl:'地点',tel:'咨询',pg:'官方页面',none:'1公里内没有符合筛选条件的登记活动。',more:'显示更多车站',all:n=>`全部${n}项活动（按开始日期）`,h:['期间','活动','类型','免费','最近车站'],d:(y,m,dd)=>`${y}年${m}月${dd}日`,
+ c:{'전시/미술':'展览·美术','교육/체험':'教育体验','기타':'其他','콘서트':'演唱会','연극':'话剧','뮤지컬/오페라':'音乐剧·歌剧','무용':'舞蹈','클래식':'古典音乐','국악':'国乐（韩国传统音乐）',fest:'节庆活动'}}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L=window.__LANG||(()=>{try{return localStorage.getItem('yev_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D={e:[],s:[]},F={f:false,0:false,1:false,2:false,3:false},lim=20;
+const $=id=>document.getElementById(id);
+const dt=(s,t)=>{const [y,m,d]=s.split('-').map(Number);return t.d(y,m,d,t)};
+const span=(e,t)=>e[3]===e[4]?dt(e[3],t):dt(e[3],t)+(L==='ko'?' ~ ':L==='ja'?'〜':' – ')+dt(e[4],t);
+const cat=(c,t)=>c.startsWith('축제')?t.c.fest:(t.c[c]||c);
+const ok=e=>(!F.f||e[7]==='free')&&[0,1,2,3].every(k=>!F[k]||e[13][k]==='1');
+function ev(x,t){const e=D.e[x[0]];return `<details><summary><span lang="ko">${esc(e[1])}</span> · ${esc(t.m(x[1]))}<br><span class="dt">${esc(span(e,t))}</span> <span class="tag${e[7]==='free'?' ok':''}">${esc(e[7]==='free'?t.free:t.paid)}</span><span class="tag">${esc(cat(e[2],t))}</span>${e[6]?`<span class="tag wa">${esc(t.cl)}</span>`:''}</summary>`
+ +`<div class="hr">${esc(t.tm)}: <span lang="ko">${esc(e[5])}</span></div>`
+ +(e[6]?`<div class="hr"><span class="tag wa">${esc(t.cl)}</span> <span lang="ko">${esc(e[6])}</span></div>`:'')
+ +(e[8]?`<div class="hr">${esc(t.fee)}: <span lang="ko">${esc(e[8])}</span></div>`:'')
+ +`<div class="hr">${esc(t.pl)}: <span lang="ko">${esc(e[9])}</span> (${esc(e[10])})</div>`
+ +(e[12]?`<div class="hr">${esc(t.tel)}: <span lang="ko">${esc(e[12])}</span></div>`:'')
+ +`<div class="hr"><a href="${esc(e[11])}" rel="noopener" target="_blank">${esc(t.pg)}</a></div></details>`}
+function lang(l){L=l;try{localStorage.setItem('yev_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
+ $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);document.querySelectorAll('[data-f]').forEach(b=>b.textContent=T[l].f[b.dataset.f]);$('more').textContent=T[l].more;draw();table()}
+function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
+ for(const s of D.s){if(q&&!s.slice(0,4).some(x=>String(x).toLowerCase().includes(q)))continue;n++;if(n>lim)continue;
+  const E=s[5].filter(x=>ok(D.e[x[0]]));
+  const nm=L==='ko'?`<span lang="ko">${esc(s[0])}</span>`:L==='ja'?`<span lang="ja">${esc(s[2]||s[1])}</span>`:L==='zh'?`<span lang="zh-Hans">${esc(s[3]||s[1])}</span>`:esc(s[1]);
+  const sub=L==='ko'?esc(s[1]):`<span lang="ko">${esc(s[0])}</span>${L==='en'?'':' · '+esc(s[1])}`;
+  o+=`<section class="st"><h3>${nm}</h3><div class="sub">${sub} · ${esc(t.n1(s[4]))}</div>`+(E.length?E.map(x=>ev(x,t)).join(''):`<p class="sub">${esc(t.none)}</p>`)+`</section>`}
+ $('list').innerHTML=o;$('more').hidden=n<=lim;$('n').textContent=t.n(Math.min(n,lim),n)}
+function table(){const t=T[L],E=D.e.map((e,i)=>i).filter(i=>ok(D.e[i])).sort((a,b)=>(D.e[a][3]+D.e[a][4]).localeCompare(D.e[b][3]+D.e[b][4])||a-b);
+ $('all').querySelector('summary').textContent=t.all(E.length);
+ $('allt').innerHTML=`<table><thead><tr>${t.h.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>`+E.map(i=>{const e=D.e[i];return `<tr><td class="dt">${esc(span(e,t))}</td><td><a href="${esc(e[11])}" rel="noopener" target="_blank" lang="ko">${esc(e[1])}</a>${e[6]?` <span class="tag wa">${esc(t.cl)}</span>`:''}</td><td>${esc(cat(e[2],t))}</td><td>${esc(e[7]==='free'?t.free:t.paid)}</td><td>${e[17]==null?'':`${L==='ko'?`<span lang="ko">${esc(e[15])}</span>`:esc(e[16])} ${esc(t.m(e[17]))}`}</td></tr>`}).join('')+`</tbody></table>`}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{F[b.dataset.f]=!F[b.dataset.f];b.setAttribute('aria-pressed',F[b.dataset.f]);draw();table()});
+$('q').addEventListener('input',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
+fetch('events.json').then(r=>r.json()).then(j=>{D=j;draw();table()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+lang(L);
+}
+</script>
+</body>
+</html>
