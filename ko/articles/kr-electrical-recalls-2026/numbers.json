@@ -1,0 +1,169 @@
+{
+ "source": "SafetyKorea OpenAPI recall/recallList.json publishDate=2026",
+ "fetched_kst": "2026-12-23T08:54:48+09:00",
+ "raw_sha256": "19c22eb2037c2001a4f4084d7258b08b9e3d6592e4b817c89ff48a26f6aa74f5",
+ "all_2026": 204,
+ "elec": 44,
+ "newest_publish_all": "20261214",
+ "newest_publish_elec": "20261214",
+ "item_group_blank": [
+  "10023444"
+ ],
+ "elec_share_pct": 21.6,
+ "groups": {
+  "battery": 11,
+  "plug": 10,
+  "charger_power": 8,
+  "heating": 5,
+  "lighting": 5,
+  "other": 5
+ },
+ "type": {
+  "자발적리콜": 15,
+  "명령에따른리콜": 29
+ },
+ "type_by_group": {
+  "battery": {
+   "자발적리콜": 7,
+   "명령에따른리콜": 4
+  },
+  "plug": {
+   "명령에따른리콜": 8,
+   "자발적리콜": 2
+  },
+  "charger_power": {
+   "명령에따른리콜": 7,
+   "자발적리콜": 1
+  },
+  "heating": {
+   "명령에따른리콜": 4,
+   "자발적리콜": 1
+  },
+  "lighting": {
+   "명령에따른리콜": 4,
+   "자발적리콜": 1
+  },
+  "other": {
+   "명령에따른리콜": 2,
+   "자발적리콜": 3
+  }
+ },
+ "power_bank_named": 4,
+ "harm": {
+  "temperature_rise 온도 ?상승": 18,
+  "fire_or_overheat 화재|발화|과열|발열": 15,
+  "electric_shock 감전": 4,
+  "insulation 연면거리|공간거리|절연": 7
+ },
+ "harm_by_group": {
+  "battery": {
+   "temperature_rise 온도 ?상승": 0,
+   "fire_or_overheat 화재|발화|과열|발열": 8,
+   "electric_shock 감전": 0,
+   "insulation 연면거리|공간거리|절연": 0
+  },
+  "plug": {
+   "temperature_rise 온도 ?상승": 9,
+   "fire_or_overheat 화재|발화|과열|발열": 2,
+   "electric_shock 감전": 1,
+   "insulation 연면거리|공간거리|절연": 0
+  },
+  "charger_power": {
+   "temperature_rise 온도 ?상승": 3,
+   "fire_or_overheat 화재|발화|과열|발열": 1,
+   "electric_shock 감전": 0,
+   "insulation 연면거리|공간거리|절연": 5
+  },
+  "heating": {
+   "temperature_rise 온도 ?상승": 4,
+   "fire_or_overheat 화재|발화|과열|발열": 1,
+   "electric_shock 감전": 0,
+   "insulation 연면거리|공간거리|절연": 1
+  },
+  "lighting": {
+   "temperature_rise 온도 ?상승": 0,
+   "fire_or_overheat 화재|발화|과열|발열": 1,
+   "electric_shock 감전": 3,
+   "insulation 연면거리|공간거리|절연": 1
+  },
+  "other": {
+   "temperature_rise 온도 ?상승": 2,
+   "fire_or_overheat 화재|발화|과열|발열": 2,
+   "electric_shock 감전": 0,
+   "insulation 연면거리|공간거리|절연": 0
+  }
+ },
+ "making_country": {
+  "중국": 18,
+  "대한민국": 13,
+  "(empty)": 13
+ },
+ "model_present": 44,
+ "brand_present": 44,
+ "retail_barcode_8_14": 10,
+ "recall_vol_present": 0,
+ "by_month": {
+  "01": 1,
+  "02": 14,
+  "06": 1,
+  "07": 8,
+  "08": 1,
+  "09": 3,
+  "10": 7,
+  "11": 5,
+  "12": 4
+ },
+ "by_day_top": [
+  [
+   "20260226",
+   13
+  ],
+  [
+   "20260723",
+   7
+  ],
+  [
+   "20261029",
+   7
+  ],
+  [
+   "20260914",
+   2
+  ],
+  [
+   "20261127",
+   2
+  ],
+  [
+   "20261203",
+   2
+  ]
+ ],
+ "by_year": {
+  "2022": {
+   "all": 258,
+   "elec": 57,
+   "battery": 4
+  },
+  "2023": {
+   "all": 258,
+   "elec": 50,
+   "battery": 7
+  },
+  "2024": {
+   "all": 259,
+   "elec": 70,
+   "battery": 9
+  },
+  "2025": {
+   "all": 250,
+   "elec": 62,
+   "battery": 10
+  },
+  "2026": {
+   "all": 204,
+   "elec": 44,
+   "battery": 11
+  }
+ }
+}
