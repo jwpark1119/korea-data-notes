@@ -1,0 +1,122 @@
+{
+ "numbers": {
+  "AREX_on_line": 6,
+  "AREX_st": 6,
+  "AREX_in": 6,
+  "AREX_out_only": 0,
+  "AREX_rows": 11,
+  "AREX_rows_in": 6,
+  "L9_on_line": 38,
+  "L9_st": 37,
+  "L9_in": 10,
+  "L9_out_only": 27,
+  "L9_rows": 50,
+  "L9_rows_in": 11,
+  "SBD_on_line": 5,
+  "SBD_st": 5,
+  "SBD_in": 2,
+  "SBD_out_only": 3,
+  "SBD_rows": 9,
+  "SBD_rows_in": 2,
+  "L9_st_op9": 25,
+  "L9_st_sm": 12,
+  "gimpo_rows": 8,
+  "gimpo_lines": 5,
+  "gimpo_lines_in": 4,
+  "r130_n": 243,
+  "r130_out_only": 175,
+  "gap": 6,
+  "noacc": 4,
+  "rows_all": 70,
+  "acc_rows": 65,
+  "excel": 3,
+  "ja_katakana_fallback": [
+   "중앙보훈병원",
+   "한성백제"
+  ],
+  "no_cjk_name": [
+   "가양",
+   "개화",
+   "공항시장",
+   "구반포",
+   "국회의사당",
+   "노들",
+   "노량진",
+   "등촌",
+   "마곡나루",
+   "사평",
+   "샛강",
+   "선유도",
+   "신논현",
+   "신목동",
+   "신반포",
+   "신방화",
+   "양천향교",
+   "염창",
+   "증미",
+   "흑석(중앙대입구)"
+  ],
+  "linked": 7,
+  "linked_by_lang": {
+   "en": 7,
+   "ko": 7,
+   "ja": 6,
+   "zh": 6
+  }
+ },
+ "gap_stations": [
+  "김포공항",
+  "공덕",
+  "홍대입구",
+  "서울역",
+  "고속터미널",
+  "여의도"
+ ],
+ "no_accessible_inside": [
+  [
+   "김포공항",
+   "AREX"
+  ],
+  [
+   "김포공항",
+   "L9"
+  ],
+  [
+   "강남",
+   "SBD"
+  ],
+  [
+   "양재(서초구청)",
+   "SBD"
+  ]
+ ],
+ "excel_exits_omitted": [
+  [
+   "고속터미널",
+   "L9",
+   "08월 01일"
+  ],
+  [
+   "고속터미널",
+   "L9",
+   "08월 02일"
+  ],
+  [
+   "노량진",
+   "L9",
+   "03월 01일"
+  ]
+ ],
+ "linked_station_pages": [
+  "강남",
+  "공덕",
+  "김포공항",
+  "디지털미디어시티",
+  "마곡나루",
+  "서울역",
+  "홍대입구"
+ ],
+ "line9_no_row": [
+  "선정릉"
+ ]
+}
