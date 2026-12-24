@@ -1,0 +1,4153 @@
+{
+"source": "KATS SafetyKorea open API, overseas direct-purchase unsafe products published in 2026 (recall/overseasList.json); group and reasons are text rules by AGENT DATA LAB, not official",
+"fetched_kst": "2026-12-23 12:02 (same content as the 2026-12-18 file)",
+"raw_sha256": "9ad7a32291299c4dcf54ad549d28c905ad4c393a87554d44cdc2f6c7fab5925d",
+"rows": [
+{
+"uid": "10022845",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "자전거용 안전모(운동용 안전모)",
+"model": "자전거 안전 헬멧 3C 인증 남성 및 여성 성인 전기 자전거 오토바이 사이클링 고글이있는 하프 헬멧",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 충격흡수성 부적합\n- 측정값: 측정불가\n- 기준치: 2 943 m/s2 이하",
+"hazard": "ㅇ 제품 사용 중 머리 등 신체의 심각한 상해의 위험 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-23-17-3-36_안전모_제품사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-23-17-3-37_안전모_제품_부분사진.PNG"
+]
+},
+{
+"uid": "10022846",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "승차용 안전모(승차용 안전모)",
+"model": "Oyoson 자외선차단 라이딩 안전 헬멧 흡수 충격 통풍, 블랙, 1개",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ충격흡수성\n-기준치: 최대가속도가 2 943 m/s2 이하일 것\n-측정치: (고온 ) 10 000 m/s2,  (저온) 10 000 m/s2\nㅇ턱걸이 끈의 강도\n-기준치: 떨어지거나 손상이 없이 신장량은  25 mm 이상이어서는 안됨\n-측정치: 버클 파손",
+"hazard": "ㅇ 제품 사용 중 머리 등 신체의 심각한 상해의 위험 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-15-23-44_승차용안전모-10_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-15-23-44_승차용안전모-10_부분사진(충격흡수성,턱걸이끈의강도).PNG"
+]
+},
+{
+"uid": "10022847",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "승차용 안전모(승차용 안전모)",
+"model": "남성과 여성을위한 귀여운 오토바이 헬멧 통합 HD 더블 바이저 오픈 페이스 헬멧 온난화 탈착식 라이너 안전 캡 55-60CM",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ충격흡수성\n-기준치: 최대가속도가 2 943 m/s2 이하일 것\n-측정치: (고온) 3 282 m/s2,  (저온) 6 704 m/s2",
+"hazard": "ㅇ 제품 사용 중 머리 등 신체의 심각한 상해의 위험 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-15-4-54_승차용안전모-5_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-15-4-55_승차용안전모-5_부분사진(충격흡수성).PNG"
+]
+},
+{
+"uid": "10022848",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "승차용 안전모(승차용 안전모)",
+"model": "오프로드 모터사이클 헬멧 랠리 다운힐 풀 헬멧 고글 포함 모든 계절에 적합 남녀 어린이용",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ충격흡수성\n-기준치: 최대가속도가 2 943 m/s2 이하일 것\n-측정치: (고온) 1 0000 m/s2,  (저온) 10 000 m/s2",
+"hazard": "ㅇ 제품 사용 중 머리 등 신체의 심각한 상해의 위험 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-15-3-51_승차용안전모-4_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-15-3-51_승차용안전모-4_부분사진(충격흡수성).PNG"
+]
+},
+{
+"uid": "10022849",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "승차용 안전모(승차용 안전모)",
+"model": "오토바이 듀얼 바이저 플립 업 모듈러 풀 페이스 헬멧 여성, 남성, 4 가지 색상 용 안개 방지 거리 자전거 레이싱 헬멧",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ충격흡수성\n-기준치: 최대가속도가 2 943 m/s2 이하일 것\n-측정치: (고온) 10 000 m/s2,  (저온) 8 686 m/s2",
+"hazard": "ㅇ 제품 사용 중 머리 등 신체의 심각한 상해의 위험 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-15-2-22_승차용안전모-1_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-15-2-22_승차용안전모-1_부분사진(충격흡수성).PNG"
+]
+},
+{
+"uid": "10022850",
+"publish_date": "2026-04-28",
+"group": "battery",
+"item": "알칼리·망간 전지(건전지)",
+"model": "2-50PCS 1.55V 45mAh AG7 알카라인 코인 셀 LR927 LR57 SR927W 399 GR927 395A 배터리 버튼 배터리 시계 장난감 원격 셀",
+"brand": "Koonenda",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"mercury"
+],
+"most_serious": false,
+"harm_dscr": "기준 : 수은 1 mg/kg\n시험결과 : 수은 1845.8 mg/kg",
+"hazard": "ㅇ 수은에 노출될 경우, 신경세포 마비, 언어장애 등의 증상을 초래할 수 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-13-45-9_KT2026-00291_(1).PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-13-45-9_KT2026-00291_표시사항_(1).PNG"
+]
+},
+{
+"uid": "10022851",
+"publish_date": "2026-04-28",
+"group": "battery",
+"item": "알칼리·망간 전지(건전지)",
+"model": "36개 AAA 배터리, 1.5V 고성능 알칼라인 배터리, 고품질 알칼라인 배터리",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "기준 : 카드뮴 10 mg/kg\n시험결과 : 카드뮴 71 mg/kg",
+"hazard": "ㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-13-46-3_KT2026-00290_(1).PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-13-46-3_KT2026-00290_표시사항.PNG"
+]
+},
+{
+"uid": "10022852",
+"publish_date": "2026-04-28",
+"group": "battery",
+"item": "알칼리·망간 전지(건전지)",
+"model": "CD 플레이어 무선 마우스 키보드 카메라 플래시 장난감용 일회용 알카라인 건전지",
+"brand": "-",
+"making_country": "",
+"reasons": [
+"chemical",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 카드뮴 기준치 7.2 배 초과\n  - 부위: 완제품\n  - 측정값: 72 mg/kg\n  - 기준치: 10 mg/kg 이하",
+"hazard": "ㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-15-13-57-53_건전지_3.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-15-13-57-53_건전지_3.PNG"
+]
+},
+{
+"uid": "10022899",
+"publish_date": "2026-04-28",
+"group": "battery",
+"item": "전지(전지(충전지만 해당))",
+"model": "샤오미 50000mAh 파워뱅크 고속 충전 대용량 내장형 4개 케이블 휴대용 추가 배터리 충전기 아이폰 삼성용",
+"brand": "샤오미",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 과충전 시험 부적합\n- 보호회로 부품 손상됨",
+"hazard": "ㅇ 발화 및 폭발의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-17-40-55_20260406_094250.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-17-40-56_20260406_094309.PNG"
+]
+},
+{
+"uid": "10022900",
+"publish_date": "2026-04-28",
+"group": "lighting",
+"item": "안정기 내장형램프(LED용 포함)(안정기 내장형램프)",
+"model": "1/2개 3색 USB LED 전구 충전식 전구 스마트 전구 디밍 가능 E27 전구 타이밍 기능 무선 배터리 작동 전구",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n1. 충전부에 대한 감전보호 부적합\n- 커버가 손으로 열리며 열린 상태에서 충전부(PCB LED) 노출\n- 외부 전원 인가 없이 동작함",
+"hazard": "ㅇ 충전부 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-20-7-40_KakaoTalk_20260414_161953666.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-20-7-41_KakaoTalk_20260414_161953666_01.PNG"
+]
+},
+{
+"uid": "10022901",
+"publish_date": "2026-04-28",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "18W-48W LED 천장 조명 30CM 사각형 천장 패널 조명 홈 침실 주방 거실 조명 장식 AC 110-220V",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 연면거리 및 공간거리\n1. 극성이 다른 충전부 사이 연면, 공간거리 미비\n- 기준값 2.5 mm(연면거리), 1.5 mm(공간거리) / 측정값 1.63 mm,\n\n2. 충전부와 외곽금속 및 부착표면 사이 연면, 공간거리 미비\n- 기준값 5.0 mm(연면거리), 3.0 mm(공간거리) / 측정값 0.00 mm,\n(전원 커넥터 부분이 탈착되어 도체가 노출됨)",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-11-5-49_20260413_101248.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-11-5-50_20260403_095255.PNG"
+]
+},
+{
+"uid": "10022902",
+"publish_date": "2026-04-28",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "어린이용 LED 천장 램프, 여아 방 침실 서재 클라우드 천장 조명, 하트 모양 핑크, 아이 별 샹들리에 조명",
+"brand": "DUTRIEUX",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n1. 전기적강도 부적합\n- 충전부와 접근가능한 금속부 사이 AC 2 880 V를 견디지 못함 (2종 기기)\n2. 감전에 대한 보호 부적합\n - 커버가 손으로 열리고 열린 상태에서 충전부(LED모듈) 노출\n3. 연면거리 및 공간거리 부적합\n- 충전부(LED모듈)와 접근가능한 금속부 사이 연면거리 및 공간거리 미비\nㅇ연면거리\n- 측정값: 0.5 mm\n- 기준치: 5.0 mm (2종 기기)\nㅇ공간거리\n- 측정값: 0.5 mm\n- 기준치: 3.0 mm (2종 기기)",
+"hazard": "ㅇ 충전부 접촉 시 감전의 위험이 있음\nㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음\nㅇ 과전압이 흐를시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-20-5-49_KakaoTalk_20260414_153424133.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-20-5-50_KakaoTalk_20260414_153424133_01.PNG"
+]
+},
+{
+"uid": "10022903",
+"publish_date": "2026-04-28",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "어린이 침실 꽃 모양 LED 천장 조명, 흰색 핑크 LED 천장 램프, 어린이 보육실용 3 가지 색상, 110-240V",
+"brand": "visiluce",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 연면거리 및 공간거리 부적합\n- 충전부(LED모듈패턴)과 외함(금속) 사이 절연거리 부족\n: 기준값 5.0 mm, 측정값 0.91 mm\n\nㅇ (최중결함) 전기적강도\n- 충전부와 부착표면(금속) 사이\n기준 전압 1 440V(1종)시험 부적합",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음\nㅇ 과전압이 흐를시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-13-46-58_전면.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-13-46-59_후면.PNG"
+]
+},
+{
+"uid": "10022904",
+"publish_date": "2026-04-28",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "현대 LED 천장 조명 어린이 방 눈 보호 천장 조명, 소년 소녀 크리에이티브 로켓 크리에이티브 만화 행성 조명",
+"brand": "DVOLADOR",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 연면거리 및 공간거리\n1. 충전부(LED모듈)와 외곽금속 및 부착표면 사이 연면, 공간거리 미비\n- 기준값 5.0 mm(연면거리), 3.0 mm(공간거리) / 측정값 0.53 mm,\n\nㅇ 절연내력(전기적 강도) 부적합\n- 2 880 V견디지 못함\n\nㅇ 감전에 대한 보호\n- 충전부 접근 가능",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음\nㅇ 충전부 접촉 시 감전의 위험이 있음\nㅇ 절연파괴에 의한 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-11-3-45_20260319_134450.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-11-3-45_20260319_135040.PNG"
+]
+},
+{
+"uid": "10022905",
+"publish_date": "2026-04-28",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "크리 에이 티브 클라우드 LED 천장 조명 흰색 어린이 방 램프 현대 홈 장식 침실 연구 아크릴 조명 천장 샹들리에",
+"brand": "JAYGIY LIGHT",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n1. 전기적강도 부적합\n- 충전부와 접근가능한 금속부 사이 AC 1 440 V를 견디지 못함 (1종 기기)\n2. 감전에 대한 보호 부적합\n - 커버가 손으로 열리고 열린 상태에서 충전부(LED모듈) 노출\n3. 연면거리 및 공간거리 부적합\n- 충전부(LED모듈)와 접근가능한 금속부 사이 연면거리 및 공간거리 미비\nㅇ연면거리\n- 측정값: 0.7 mm\n- 기준치: 2.5 mm (1종 기기)\nㅇ공간거리\n- 측정값: 0.7 mm\n- 기준치: 1.5 mm (1종 기기)",
+"hazard": "ㅇ 충전부 접촉 시 감전의 위험이 있음\nㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음\nㅇ 과전압이 흐를시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-20-5-3_KakaoTalk_20260414_153100166.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-20-5-4_KakaoTalk_20260414_153100166_01.PNG"
+]
+},
+{
+"uid": "10022906",
+"publish_date": "2026-04-28",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "현대 LED 천장 조명 실내 조명 침실 거실 주방 식당 복도 발코니 홈 Decoretion 천장 조명",
+"brand": "lyfs",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 연면거리 및 공간거리\n1. 극성이 다른 충전부 사이 연면, 공간거리 미비\n- 기준값 2.5 mm(연면거리), 1.5 mm(공간거리) / 측정값 2.21 mm,\n2. 충전부(LED모듈)와 외곽금속 및 부착표면 사이 연면, 공간거리 미비\n- 기준값 2.5 mm(연면거리), 1.5 mm(공간거리) / 측정값 0.67 mm,\n\nㅇ 감전에 대한 보호\n- 충전부 접근 가능",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음\nㅇ 충전부 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-11-2-17_20260316_150318.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-11-2-17_20260316_150436.PNG"
+]
+},
+{
+"uid": "10022907",
+"publish_date": "2026-04-28",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "어린이 방 조명 침실 방 램프 및 랜턴, 현대적인 심플 스칸디나비아 소년 소녀 크리에이티브 LED 천장 조명",
+"brand": "KAIRUIANG",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n1. 전기적강도 부적합\n- 충전부와 접근가능한 금속부 사이 AC 2 880 V를 견디지 못함 (2종 기기)\n2. 감전에 대한 보호 부적합\n - 커버가 손으로 열리고 열린 상태에서 충전부(LED모듈) 노출\n3. 연면거리 및 공간거리 부적합\n- 충전부(LED모듈)와 접근가능한 금속부 사이 연면거리 및 공간거리 미비\nㅇ연면거리\n- 측정값: 0.7 mm\n- 기준치: 5.0 mm (2종 기기)\nㅇ공간거리\n- 측정값: 0.7 mm\n- 기준치: 3.0 mm (2종 기기)",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음\nㅇ 충전부 접촉 시 감전의 위험이 있음\nㅇ 과전압이 흐를시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-20-4-6_KakaoTalk_20260414_153848873_01.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-20-4-7_KakaoTalk_20260414_153848873_02.PNG"
+]
+},
+{
+"uid": "10022908",
+"publish_date": "2026-04-28",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "침실 거실 식사 연구 호텔 홀 샹들리에 실내 홈 Decoratioan 조명기구 광택에 대한 현대 LED 천장 조명",
+"brand": "sanoni",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 연면거리 및 공간거리 부적합\n- 충전부(LED모듈패턴)과 외함(금속) 사이 절연거리 부족\n: 기준값 5.0 mm, 측정값 0 mm\n\nㅇ (최중결함) 전기적강도\n- 충전부와 부착표면(금속) 사이\n기준 전압 1 440V(1종)시험 부적합",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음\nㅇ 과전압이 흐를시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-13-45-23_전면.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-13-45-23_후면.PNG"
+]
+},
+{
+"uid": "10022909",
+"publish_date": "2026-04-28",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "120W USB C 충전기 GaN 고속 충전 충전기 PD 빠른 충전 QC3.0 iPhone 15 용 벽 어댑터",
+"brand": "Anmuguin",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n1. 공간 및 연면거리 부적합 (최중결함)\n* 1차(PCB) - 2차(PCB) 사이 절연거리 미비\n- 공간거리 측정치: 3.10 mm\n  (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 3.10 mm\n  (기준치: 5.0 mm 이상)",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-20-3-0_KakaoTalk_20260319_171915794_02.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-20-3-1_KakaoTalk_20260319_171915794_08.PNG"
+]
+},
+{
+"uid": "10022910",
+"publish_date": "2026-04-28",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "LED 조명이있는 240W GaN 고속 충전기 2USB + 3Type-C iPhone 용 멀티 포트 전화 충전 헤드",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 연면거리 및 공간거리 부적합\n     -  1-2차 간 강화절연거리 부적합 (단위 : mm)\n        • PCB (CY1[Capacitor]): 공간거리 2.8 / 연면거리 2.8 (기준치: 4.0 / 5.0)\n        • PCB (T1[Transformer]): 공간거리 1.5 / 연면거리 1.5 (기준: 4.0 / 5.0)\n        • PCB(L패턴 과 2차 패턴사이): 공간거리 3.0 / 연면거리 3.0 (기준: 4.0 / 5.0)\n        • PCB(T1[Transformer] core와 E3[Capacitor]: 공간거리 2.7 / 연면거리 2.7 (기준: 4.0 / 5.0)\n        • T1[Transformer] 내부: 공간거리 0 / 연면거리 0 (기준: 4.0 / 5.0)",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-16-49-28_1.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-16-49-29_3.PNG"
+]
+},
+{
+"uid": "10022911",
+"publish_date": "2026-04-28",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "80W 초고속 충전 타입 C USB 휴대폰 충전기 (아이폰 16, 15, 삼성 노트북용, 텔레스코픽 USB C 케이블 포함, 조명 기능)",
+"brand": "Toocki",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 절연재질 및 요구사항\n- 트랜스포머 T1 절연거리\n (측정거리: 0 mm/ 요구거리(공간: ≥4.0 mm, 연면: ≥5.0 mm))\n- L-N 절연거리\n  (측정거리: 1.6 mm/ 요구거리(공간: ≥2.0 mm, 연면: ≥2.5 mm))",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-10-18-43_20260306_112141.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-10-18-44_20260306_112336.PNG"
+]
+},
+{
+"uid": "10022912",
+"publish_date": "2026-04-28",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "USB 충전기 고속 충전기 및 USB C 충전기 1.2m, Samsung Galaxy S22 S21 S20 S10 S9 S8",
+"brand": "FasChage",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 연면거리 및 공간거리 부적합\n     -  1차 및 2차 간 강화절연거리 부적합 (단위 : mm)\n        • PCB (CY1[Capacitor]): 공간거리 3.1 / 연면거리 4.0 (기준: 4.0 / 5.0)\n        • PCB (T1[Transformer] core와 EC4[Capacitor]: 공간거리 1.3 / 연면거리 1.3 mm (기준: 4.0 / 5.0)\n        • PCB (T1 core와 USB port 사이): 공간거리 1.2 / 연면거리 1.2 (기준: 4.0 / 5.0)\n        • T1[Transformer] 내부: 공간거리 0 / 연면거리 0 (기준: 4.0 /5.0)",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-16-48-24_1.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-16-48-24_3.PNG"
+]
+},
+{
+"uid": "10022913",
+"publish_date": "2026-04-28",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "USB 초고속 충전기 어댑터, Redmi K50 K60 Note12T 샤오미 14 13 Ultra 12 POCO F5 F6 Mi Turbo",
+"brand": "KALUOS",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n1. 공간 및 연면거리 부적합 (최중결함)\n* 1차(PCB) - 2차(PCB) 사이 절연거리 미비\n- 공간거리 측정치: 2.64 mm\n  (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 2.64 mm\n  (기준치: 5.0 mm 이상)",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-20-0-10_KakaoTalk_20260319_154058267_03.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-20-0-11_KakaoTalk_20260319_154058267_09.PNG"
+]
+},
+{
+"uid": "10022914",
+"publish_date": "2026-04-28",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "유형 C PD + QC3.0 USB 어댑터 Apple iPhone 14 13 Mini 12 11 Pro 8 Plus XS MAX XR iPad Air3",
+"brand": "RELXTANK",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 연면거리 및 공간거리 부적합\n     - 1차 기초절연거리 및1-2차 간 강화절연거리 부적합 (단위 : mm)\n        • L-N: 공간거리 1.2 / 연면거리 1.2 (기준: 2.0 / 2.5)\n        • PCB (U2[IC]) : 공간거리 3.0 / 연면거리 3.0 (기준: 4.0 / 5.0)\n        • PCB (T1[Transformer]) : 공간거리 1.7 / 연면거리 1.7 (기준: 4.0 / 5.0)\n        • PCB(EC5[Capacitor]와 USB port 사이: 공간거리 2.7 / 연면거리 2.7 (기준: 4.0 / 5.0)\n        • PCB(T1 core와 U2): 공간거리 1.3 / 연면거리 1.3 (기준: 4.0 / 5.0)\n        • T1[Transformer] 내부: 공간거리 0 / 연면거리 0 (기준: 4.0 /5.0)",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-16-47-41_1.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-16-47-42_3.PNG"
+]
+},
+{
+"uid": "10022915",
+"publish_date": "2026-04-28",
+"group": "home_electric",
+"item": "커피분쇄기(교류 전원을 사용하는 주방용 전동기기)",
+"model": "새로운 다기능 전기 커피 그라인더 220V 홈 콩 너트 스파이스 그라인더 휴대용 주방 스파이스 그라인더 푸드 프로세서",
+"brand": "LISM",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ온도상승 부적합\n- Supply cord : (측정) 53.5K, (기준) 50K 이하",
+"hazard": "ㅇ 제품 상의 절연 파괴로 인한 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-17-14-2-41_IMG_9203.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-17-14-2-42_IMG_9210.PNG"
+]
+},
+{
+"uid": "10022916",
+"publish_date": "2026-04-28",
+"group": "home_electric",
+"item": "전기머리인두(모발관리기)",
+"model": "킨세이뷰티 헤어 전기 브러쉬 핫 에어 브러쉬 2 in 1 헤어 드라이어 스타일링 브러쉬 여성용 음이온 1200W 빠른 배송",
+"brand": "KinseiBeauty",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ온도상승 부적합\n- Handle 측정치 54.5K / 기준치 50K)",
+"hazard": "ㅇ 통상 사용 시 신체에 접촉될 경우 화상의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-17-14-2-1_IMG_9681.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-17-14-2-2_IMG_9683_-_복사본.PNG"
+]
+},
+{
+"uid": "10022917",
+"publish_date": "2026-04-28",
+"group": "home_electric",
+"item": "플러그 및 콘센트(전기설비용 부속품 및 연결부품)",
+"model": "스마트 전원 스트립 EU 플러그 AC 콘센트 다중 연장 코드 전기 소켓 네트워크 필터",
+"brand": "MAOZUA",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ(최중결함)\n1. 감전에 대한 보호 부적합(셔터 없음)\n2. 온도상승 접지 연결 안되어있음(시험불가)\n*접지형 구조이나 접지선이 없음",
+"hazard": "ㅇ 충전부 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-58-44_DSCN9578.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-58-44_DSCN9577.PNG"
+]
+},
+{
+"uid": "10022918",
+"publish_date": "2026-04-28",
+"group": "home_electric",
+"item": "플러그 및 콘센트(전기설비용 부속품 및 연결부품)",
+"model": "표준 접지 전원 스트립 4 EU 플러그 소켓 4 USB 2 유형 C 포트 홈 오피스용 연장 케이블로 과부하 보호",
+"brand": "Romoral",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 감전에 대한 보호 부적합\n     - 충전부가 게이지에 접촉할 수 없는 구조일 것 : 셔터 없음",
+"hazard": "ㅇ 충전부 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-20-15-31-48_displayFile2_(2).png",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-16-45-59_3.표시사항.png"
+]
+},
+{
+"uid": "10022919",
+"publish_date": "2026-04-28",
+"group": "home_electric",
+"item": "플러그 및 콘센트(전기설비용 부속품 및 연결부품)",
+"model": "LDNIO 3 콘센트 전원 스트립 EU 표준 PD 65W 4 USB 포트 USB 충전 2M 연장 코드 소켓 어댑터",
+"brand": "LDNIO",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 온도 상승\n- 단자의 온도 상승이 기준값 45K 초과\n1. 접지단자 67 K 초과 (LE 시험)\n※ 관련 표준 (KC 60884-1 - 19. 온도 상승)",
+"hazard": "ㅇ 기준온도 초과시 제품 화재의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-9-9-16_IMG_7926.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-9-9-17_IMG_7938.PNG"
+]
+},
+{
+"uid": "10022920",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "점심 가방 연필 케이스가 포함된 여자 학교 배낭 멀티 포켓 하드 쉘 디자인 학교",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 1.7배 초과\n- 부위: (가방&크로스백 겉배색1) 보라색 코팅\n- 측정값: 158.9 mg/kg\n- 기준치: 90 mg/kg 이하\nㅇ 총 카드뮴 기준치 1.9배 초과\n- 부위: (가방&크로스백 겉배색1) 보라색 코팅\n- 측정값: 147.1 mg/kg\n- 기준치: 75 mg/kg 이하\nㅇ 프탈레이트계 가소제 ① 39.5배, ② 108.9배, ③ 19.0배, ④ 74.1배, ⑤ 24.1배 초과\n- 부위: ① (가방&크로스백 겉배색1) 보라색 코팅, ② 가방 겉배색4-앞주머니 상단&크로스백 겉배색 멀티색 합성수지, ③ 가방 겉배색5-앞주머니 하단&크로스백 바인딩 보라색펄 합성수지, ④ 가방 겉배색6-앞주머니 하단&이름표 꽂이 투명색 합성수지, ⑤ (이름표 꽂이 인조가죽) 은색 코팅\n- 측정값: ① 총 합 3.951 %(DBP: 0.016 %, DEHP: 2.202 %, DINP: 1.733 %), ② 총 합 10.893 %(DBP: 0.010 %, DEHP: 10.876 %, DINP: 0.007 %), ③ 총 합 1.910 %(DBP: 0.006 %, DEHP: 1.897 %, DINP: 0.007 %), ④ 총 합 7.420 %(DBP: 0.012 %, DEHP: 7.408 %), ⑤ 총 합 2.413 %(DEHP: 2.413 %)\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-16-11-32-40_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-11-32-40_부분사진.PNG"
+]
+},
+{
+"uid": "10022921",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "유치원 소년 소녀용 경량 공룡 프린트 학교 배낭",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 함유량 기준치 ① 15.9배, ② 13.8.배 초과\n- 부위: ① 금속지퍼슬라이더, ② 금속지퍼풀러\n- 측정값: ① 1 593 mg/kg, ② 1 382 mg/kg\n- 기준치: 100 mg/kg 이하\n\nㅇ 총 카드뮴 함유량 기준치 1.2배 초과\n- 부위: 금속지퍼풀러\n- 측정값: 91  mg/kg\n- 기준치: 75  mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-8-2_KakaoTalk_20260316_160018743_15.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-8-3_부적합부위-금속지퍼슬라이더,_금속지퍼풀러.PNG"
+]
+},
+{
+"uid": "10022922",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "디즈니 자동차 만화 가방, 소년 소녀, 초등학교 3-12 세 유치원 만화 배낭",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 ① 2.5배 , ② 2.5배 초과\n- 부위: ① (옆주머니 겉배색 안쪽) 검정색 코팅, ② (옆주머니 겉배색 안쪽) 빨강색 코팅\n- 측정값: ① 227.1 mg/kg, ② 226.0 mg/kg\n- 기준치: 90 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-16-13-21-22_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-13-21-22_부분사진.PNG"
+]
+},
+{
+"uid": "10022923",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "블루이 토끼 귀 가방 - 캐주얼 스타일 여행용 백팩 (남아, 여아, 십대 및 어린이용)",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치162.7배 초과\n- 부위: 가죽패치코팅\n- 측정값: DEHP 16.27 %\n- 기준치: 총 합 0.1 % 이하\n\nㅇ 총 납 함유량 기준치 ① 5.1배, ② 4.7배 초과\n- 부위: ① 금속지퍼슬라이더, ② 금속지퍼풀러\n- 측정값: ① 517 mg/kg, ② 479 mg/kg\n- 기준치: 100 mg/kg 이하\n\nㅇ 총 카드뮴 함유량 기준치 ①     2.3배, ② 1.8배 초과\n- 부위: ① 금속지퍼슬라이더, ② 금속지퍼풀러\n- 측정값: ① 176 mg/kg, ② 135 mg/kg\n- 기준치: 75  mg/kg 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-10-57_KakaoTalk_20260316_165231689.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-10-58_부적합부위-가죽패치코팅,_금속지퍼슬라이더,_금속지퍼풀러.PNG"
+]
+},
+{
+"uid": "10022924",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "Kawaii 만화 Capybara 배낭 나일론 경량 Capybara 학교 가방",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 17.3배 초과\n- 부위: 귀모양가죽패치\n- 측정값: DEHP 1.73 %\n- 기준치: 총 합 0.1 % 이하\n\nㅇ 총 납 함유량 기준치 ① 6.3배, ② 5.8배 초과\n- 부위: ① 금속지퍼슬라이더, ② 금속지퍼풀러\n- 측정값: ① 639 mg/kg, ② 585 mg/kg\n- 기준치: 100 mg/kg 이하\n\nㅇ 총 카드뮴 함유량 기준치 ① 2.9배, ② 1.6배 초과\n- 부위: ① 금속지퍼슬라이더, ② 금속지퍼풀러\n- 측정값: ① 223 mg/kg, ② 121 mg/kg\n- 기준치: 75  mg/kg 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-19-34_KakaoTalk_20260316_160018743_09.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-19-35_부적합부위-귀모양가죽패치,_금속지퍼슬라이더,_금속지퍼풀러.PNG"
+]
+},
+{
+"uid": "10022925",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "유니섹스 플랫탑 어부 모자 -6에 적합, 솔리드 컬러로 사계절(봄, 여름 포함)",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 1.2배 초과\n- 부위: 마감테이프 흰색 원단\n- 측정값: 95 mg/kg\n- 기준치: 75 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-16-13-25-32_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-13-56-15_부분사진.PNG"
+]
+},
+{
+"uid": "10022926",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "여아용 여름 스트로우 모자와 가방 2개 세트. 햇빛을 차단하는 넓은 챙 디자인",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 1.2배 초과\n- 부위: 금속금색아일렛\n- 측정값: 128 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-8-26-36_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-8-26-36_부분사진.PNG"
+]
+},
+{
+"uid": "10022927",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "여름 어린이 귀여운 모자 미니 야구 모자 힙합 여성 어린이 Snapback",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 ① 3.8배, ② 1.7배 초과\n- 부위: ① 안감&챙 흰색 원단, ② 마감테이프 흰색 원단\n- 측정값: ① 289 mg/kg, ② 133 mg/kg\n- 기준치: 75 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-16-13-26-48_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-13-26-48_부분사진.PNG"
+]
+},
+{
+"uid": "10022928",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "2PC/1PC 센추리 스타 UPF 50+ 키즈 바이저 햇빛 가리개 모자, 조절 가능한",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 ① 1.2배, ② 1.0배, ③ 1.4배 초과\n- 부위: ① 겉감 흰색 원단, ② 챙안감 흰색 원단, ③ 땀테이프 흰색 원단\n- 측정값: ① 93 mg/kg, ② 78 mg/kg, ③ 106 mg/kg\n- 기준치: 75 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-16-14-0-12_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-14-0-12_부분사진.PNG"
+]
+},
+{
+"uid": "10022929",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "사계절 어린이 운동화 소년 통기성 편안한 운동화 소녀 패션 스포츠 캐주얼 부드러운 밑창",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ프탈레이트계 가소제 기준치의 ①210.4배 초과, ②4.9배 초과\n-부위:①고분자-발등 위, ②페인트/유사코팅-겉감프린트\n-측정값: ①총 합 21.04 %(DBP 21.04 %),\n②총 합 0.49 %( DBP 0.49 %)\n-기준치:총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-10-16-49-43_아동용_섬유제품24_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-10-16-49-43_아동용_섬유제품24_부분.PNG"
+]
+},
+{
+"uid": "10022930",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "어린이 캐주얼 핑크색 여아용 메쉬 통기성 신발, 7-15세 청소년 및 학생을 위한",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ프탈레이트계 가소제 기준치의 ①391.6배 초과, ②430.7배 초과,③321.7배 초과\n-부위:①고분자-옆면장식(블랙), ②고분자-옆면장식(핑크),③고분자-옆면장식(연핑크)\n-측정값: ①총 합 39.16 %(DEHP 39.06 %, DBP 0.1 %),\n②총 합 43.07 %(DEHP 42.96 %, DBP 0.11 %),\n③ 총 합 32.17 %(DEHP 32.08 %, DBP 0.09 %),\n-기준치:총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-10-16-50-17_아동용_섬유제품22_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-10-16-50-18_아동용_섬유제품22_부분.PNG"
+]
+},
+{
+"uid": "10022931",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "어린이 캔버스 신발 가을 높은 상위 소년과 소녀 신발 한국어 버전 유행 높은 튜브",
+"brand": "Ragcci",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ총 납 함유량 기준치 1.2배 초과\n-부위:금속-슬라이더\n-측정값:116 mg/kg\n-기준치:100 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-10-16-52-25_아동용_섬유제품20_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-10-16-52-26_아동용_섬유제품20__부분.PNG"
+]
+},
+{
+"uid": "10022932",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "어린이 캔버스 신발, 부드러운 바닥 패션, 캐주얼 스포츠 러닝화, 미끄럼 방지",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 ① 290.3배, ② 2.9배 초과\n- 부위: ① 앞코 흰색 합성수지, ② (겉감) 멀티색 코팅\n- 측정값: ① 총 합 29.034 % (DBP 29.034 %), ② 총 합 0.296 % (DBP 0.296 %)\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-16-13-27-57_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-13-27-58_부분사진.PNG"
+]
+},
+{
+"uid": "10022933",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "크기 21-36 소년을위한 아기 유아 신발 소녀 통기성 메쉬 작은 어린이 캐주얼 운동화",
+"brand": "ZYCZWL",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 2.6배 초과\n- 부위: 청록색 가죽코팅\n- 측정값: DEHP 0.03 %, DBP 0.23 %\n- 기준치: 총 합 0.1 % 이하\n\nㅇ 총 납 함유량 기준치 6.2배 초과\n- 부위: 청록색 가죽코팅\n- 측정값: 564 mg/kg\n- 기준치: 90 mg/kg 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-22-3_KakaoTalk_20260312_163844613_16.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-22-4_부적합부위-청록색_가죽코팅.PNG"
+]
+},
+{
+"uid": "10022934",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "포켓몬 피카츄 어린이 운동화, 애니메이션 소년 스니커즈, 학생 통기성 미끄럼",
+"brand": "Potdemiel",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ프탈레이트계 가소제 기준치의 ①20.4배 초과, ②29.5배 초과\n-부위:①고분자-사이드번개장식(레드), ②고분자-사이드번개장식(옐로우)\n-측정값: ①총 합 2.04 %(DEHP 2.02 %, DBP 0.02 %),\n②총 합 2.95 %(DEHP 2.93 %, DBP 0.02 %)\n-기준치:총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-10-16-52-53_아동용_섬유제품14_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-10-16-52-54_아동용_섬유제품14_부분.PNG"
+]
+},
+{
+"uid": "10022935",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "어린이용 킥보드(어린이용 킥보드)",
+"model": "어린이 스쿠터 3 in 1 유아용 스쿠터 슬라이드, 스탠드, 플래시 기능",
+"brand": "SHENGDI",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 63.3배 초과\n- 부위: 필름투명MIX(스티커)\n- 측정값: DEHP 6.339 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-8-27-1_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-8-27-1_부분사진.PNG"
+]
+},
+{
+"uid": "10022936",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "어린이용 킥보드(어린이용 킥보드)",
+"model": "높이 조절 접이식 어린이 킥 스쿠터, 2-12 세 소년 소녀, 야외 사이클링",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 카드뮴 기준치 3.9배 초과\n- 부위: 필름스티커\n- 측정값: 297 mg/kg\n- 기준치: 75 mg/kg 이하\nㅇ 프탈레이트계 가소제 기준치 197.2배 초과\n- 부위: 필름스티커\n- 측정값: DEHP 19.034 %, DINP 0.689 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-14-38-55_어린이용_킥보드-2_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-14-38-56_어린이용_킥보드-2_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022937",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "어린이용 롤러스케이트(어린이용 롤러스케이트)",
+"model": "어린이 초심자용 스케이트 신발, 아기 더블 로우, 4 륜 롤러, 소년 소녀, 어린이",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 ① 193.2배, ② 158.1배 초과\n- 부위: ① 인조가죽진분홍, ② 날개연질진분홍\n- 측정값: ① DEHP 19.329 %, ② DEHP 0.143 %, DBP 15.245 %, DIBP 0.431 %\n- 기준치: 총 합 0.1% 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-14-41-19_어린이용_롤러스케이트-1_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-14-41-20_어린이용_롤러스케이트-1_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022938",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "어린이용 바퀴달린 운동화(어린이용 바퀴달린 운동화)",
+"model": "여아용 2륜 롤러스케이트, 발광 부츠, 어린이 쿼드 스케이트, 키즈 스케이팅 슈즈",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 15.4배 초과\n- 부위: ① USB케이블전선피복하양\n- 측정값: 1 549 mg/kg\n- 기준치: 100 mg/kg 이하\nㅇ 프탈레이트계 가소제 기준치 ① 133.5배, ② 157.8배 초과\n- 부위: ① USB케이블전선피복하양, ② 5핀케이블연결부연질하양\n- 측정값: ① DEHP 6.916 %, DBP 6.358 %, DINP 0.077 %, ② DEHP 13.132 %, DBP 1.247 %, DINP 1.402 %\n- 기준치: 총 합 0.1% 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-14-42-22_어린이용_바퀴달린_운동화-5_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-14-42-23_어린이용_바퀴달린_운동화-5_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022939",
+"publish_date": "2026-04-28",
+"group": "kids_leather",
+"item": "어린이용 가죽제품(어린이용 가죽제품)",
+"model": "디즈니 미키 만화 패션 배낭 여성 미니 캔버스 학교 가방 소년과 소녀",
+"brand": "디즈니",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead",
+"cadmium",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 1.2배 초과\n- 부위: 금속은색지퍼슬라이더\n- 측정값: 124 mg/kg\n- 기준치: 100 mg/kg 이하\n\nㅇ 총 카드뮴 기준치 1.3배 초과\n- 부위: 금속은색지퍼슬라이더\n- 측정값: 98 mg/kg\n- 기준치: 75 mg/kg 이하\n\nㅇ 폼알데하이드 기준치 8.7배 초과\n- 부위: 원단검정안감\n- 측정값: 654.6 mg/kg\n- 기준치: 75 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능\nㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-8-34-13_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-9-31-51_부분사진.PNG"
+]
+},
+{
+"uid": "10022940",
+"publish_date": "2026-04-28",
+"group": "kids_leather",
+"item": "어린이용 가죽제품(어린이용 가죽제품)",
+"model": "소녀 어린이 스포츠 신발 2024 봄 메쉬 통기성 유아 학교 운동화 패션 미끄럼",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 6.8배 초과\n- 부위: 코팅베이지/갈색갑피\n- 측정값: ① DBP 0.670 %, ② DEHP 0.011 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-8-34-42_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-8-34-42_부분사진.PNG"
+]
+},
+{
+"uid": "10022941",
+"publish_date": "2026-04-28",
+"group": "kids_leather",
+"item": "어린이용 가죽제품(어린이용 가죽제품)",
+"model": "어린이 빛나는 신발 어린 소녀 보드 스니커즈 소년 빛나는 빛 유아 스니커즈 소녀 빛나는",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 13.2배 초과\n- 부위: 코팅민트배색\n- 측정값: 1 192 mg/kg\n- 기준치: 90 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-10-36-9_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-10-36-9_부분사진.PNG"
+]
+},
+{
+"uid": "10022942",
+"publish_date": "2026-04-28",
+"group": "kids_leather",
+"item": "어린이용 가죽제품(어린이용 가죽제품)",
+"model": "2023 어린이 스포츠 패션 신발, 겨울 따뜻한 워킹 슈즈, 캐주얼 스니커즈",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 365.7배 초과\n- 부위: 로고와펜\n- 측정값: DEHP 36.51 %, DBP 0.06 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-27-49_KakaoTalk_20260312_163906971_02.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-27-49_부적합부위-로고와펜.PNG"
+]
+},
+{
+"uid": "10022943",
+"publish_date": "2026-04-28",
+"group": "kids_leather",
+"item": "어린이용 가죽제품(어린이용 가죽제품)",
+"model": "여름 어린이 패션 스포츠 소년 달리기 레저 통기성 야외 신발 경량 운동화 신발",
+"brand": "NBGAGA",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 82.5배 초과\n- 부위: 은색-가죽\n- 측정값: DEHP 8.25 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-29-5_KakaoTalk_20260312_163844613_20.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-29-6_부적합부위-은색가죽.PNG"
+]
+},
+{
+"uid": "10022944",
+"publish_date": "2026-04-28",
+"group": "kids_leather",
+"item": "어린이용 가죽제품(어린이용 가죽제품)",
+"model": "크기 21-30 가을 어린이 소녀 핑크 신발 가을 통기성 어린이 운동화 5-18 세",
+"brand": "Daypepe",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ총 납 함유량 기준치 2.3배 초과\n-부위:가죽기질-가죽기질(브라운)\n-측정값:234 mg/kg\n-기준치:100 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-10-17-4-45_어린이용_가죽제품2_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-10-17-4-45_어린이용_가죽제품2_부분.PNG"
+]
+},
+{
+"uid": "10022945",
+"publish_date": "2026-04-28",
+"group": "kids_leather",
+"item": "유아용 가죽제품(어린이용 가죽제품)",
+"model": "2025년 신상 유아용 남아 여아 첫걸음마 신발 클래식 스트라이프",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ프탈레이트계 가소제 기준치의 113.2배 초과\n-부위:페인트/유사코팅-사이드+뒤꿈치(블랙) 가죽 코팅\n-측정값: 총 합 11.32 %(DEHP 11.32 %)\n-기준치:총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-10-17-5-12_어린이용_가죽제품1_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-10-17-5-13_어린이용_가죽제품1_부분.PNG"
+]
+},
+{
+"uid": "10022946",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "유아용 캐리어(유아용 캐리어)",
+"model": "BBL 베이비 캐리어 랩 다기능 어린이 캐리어 아기 유아 캐리어 도구",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 동적강도\n- 부위: 본품\n- 측정값: 이상있음 (조절장치 부품 파손)\n- 기준치:6.4.3에 따른 시험에서 캐리어의 각 부분에서 부적합이 나타나지 않아야 한다.\n머리 보호대에 대한 요구사항과 탈·부착 할 수 있는 머리 보호대에 대한 고정 장치, 부착장치의 조절기능 및 내구성 등이 만족스러워야 한다.",
+"hazard": "ㅇ 사용 중 제품 결함으로 유아가 낙상하여 상해 발생 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-31-20_KakaoTalk_20260316_160018743_01.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-31-21_부적합부위_조절장치_부품.PNG"
+]
+},
+{
+"uid": "10022947",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "유모차(유모차)",
+"model": "캐노피가 있는 가볍고 컴팩트한 코스트 라이더 유모차 한 손으로 쉽게 접을",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 내구성 부적합\n- 부위: 버클(가랑이 벨트)\n- 측정값: 버클 파손(벨트 연결부위 튿어짐)\n- 기준치: 6.4.9에 따라 시험할 때 유모차의 안전성을 저해하는 제품의 파손 또는 변형이 없어야 함",
+"hazard": "ㅇ 사용 중 제품 결함으로 유아가 낙상하여 상해 발생 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-14-43-33_유모차-2_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-14-43-33_유모차-2_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022948",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "유모차(유모차)",
+"model": "어린이 산책 아기 유모차 유아 여행 캐리지 카트 4 바퀴 유모차 아이 접이식 트롤리 아기",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 내구성 부적합\n- 측정값: 19회 시험 후 리벳 파손됨\n- 기준치: 유모차의 안전성을 저해하는 제품의 파손 또는 변형이 없어야 함",
+"hazard": "ㅇ 사용 중 제품 결함으로 유아가 낙상하여 상해 발생 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-16-14-14-18_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-14-14-18_부분사진.PNG"
+]
+},
+{
+"uid": "10022949",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "어린이용 자전거(어린이용 자전거)",
+"model": "어린이 자전거 2-9세 남아 여아용 접이식 자전거",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 ① 3.3배, ② 4.6배, ③ 6.5배, ④ 20.0배, ⑤ 1.7배, ⑥ 1.6배 초과\n- 부위: ① 연질플라스틱회색(클램프조절부손잡이), ② 필름투명MIX(스티커), ③ 합성가죽연갈색, ④ 탄성코팅연갈색, ⑤ 코팅베이지(금속), ⑥ 금속은색(접는부분클램프손잡이)\n- 측정값: ① 339 mg/kg , ② 468 mg/kg , ③ 658 mg/kg, ④ 1803 mg/kg, ⑤ 154 mg/kg,  ⑥ 167 mg/kg\n- 기준치:  100 mg/kg 이하(코팅 90 mg/kg 이하)\nㅇ 총 카드뮴 기준치 3.7배  초과\n- 부위: 탄성코팅연갈색\n- 측정값: 284 mg/kg\n- 기준치: 75 mg/kg 이하\nㅇ 프탈레이트계 가소제 기준치 ① 136.0배,  ② 93.3배, ③ 184.1배, ④ 321.8배 초과\n- 부위: ① 연질플라스틱회색(클램프조절부손잡이), ② 필름투명MIX(스티커), ③ 합성가죽연갈색, ④ 탄성코팅연갈색\n- 측정값: ① DIBP 0.154 %, DBP 8.463 %, DEHP 4.500 %, DINP 0.486 %, ② DEHP 9.338 %, ③ DBP 0.135 % DEHP 18.232 %, DINP 0.047 % ④ DBP 0.203 %, DEHP 31.921 %, DINP 0.061 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-10-38-47_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-10-38-47_부분사진.PNG"
+]
+},
+{
+"uid": "10022950",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "어린이용 자전거(어린이용 자전거)",
+"model": "어린이 자전거, 2-3-5-6-7-9 세 소년 소녀 버기 조기 교육,이중 브레이크,안전",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 ① 1.3배, ② 1.2배, ③ 13.5배, ④ 3.1배 초과\n- 부위: ① 플라스틱검정(벨), ② 플라스틱검정(벨거치대), ③ 코팅민트(금속), ④ 금속은색(핸들스템)\n- 측정값: ① 130 mg/kg , ② 126 mg/kg , ③ 1215 mg/kg, ④ 310 mg/kg\n- 기준치: 100 mg/kg 이하(코팅 90 mg/kg 이하)\nㅇ 총 카드뮴 기준치 ① 3.2배, ② 8.0배 초과\n- 부위: ① 필름투명MIX(스티커), ② 필름흰색MIX(스티커),\n- 측정값: ① 243 mg/kg , ② 605 mg/kg\n- 기준치: 75 mg/kg 이하\nㅇ 프탈레이트계 가소제 기준치 ① 72.6배,  ② 67.1배, ③ 146.5배, ④ 211.1배 초과\n- 부위: ① 필름투명MIX(스티커), ② 필름흰색MIX(스티커), ③ 합성가죽갈색(안장), ④ 탄성코팅갈색(안장)\n- 측정값: ① DEHP 7.261 %, ② DEHP 6.714 %, ③ DEHP 14.653 %, ④ DEHP 21.114 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-10-39-6_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-10-39-6_부분사진.PNG"
+]
+},
+{
+"uid": "10022951",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "어린이용 자전거(어린이용 자전거)",
+"model": "여아용 자전거, 훈련 바퀴 바구니 포함, 3-7 세 어린이 자전거",
+"brand": "LIXADA",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"physical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ안장 및 시트포스트 조립장치 피로시험 부적합\n- 측정값: 안장부분 균열, 파열 있음\n- 기준치: 시트포스트, 안장, 클램프에 가시적인 균열 또는 파열이 없어야 함\nㅇ 총 납 기준치 ① 1.3배, ② 21.8배, ③ 26.2배 초과\n- 부위: ① 플라스틱검정(브레이크), ② 연질플라스틱검정(핸들바), ③ 연질플라스틱회색(클램프조절부손잡이)\n- 측정값: ① 135 mg/kg , ② 2186 mg/kg , ③ 2626 mg/kg,\n- 기준치: 100 mg/kg 이하\nㅇ 프탈레이트계 가소제 기준치 ① 114.1배,  ② 134.6배, ③ 130.9배, ④ 131.2배, ⑤ 154.4배,  ⑥ 173.6배 초과\n- 부위: ① 연질플라스틱검정(핸들바), ② 연질플라스틱회색(클램프조절부손잡이), ③ 합성가죽갈색(안장), ④ 합성가죽갈색(프레임부분), ⑤ 탄성코팅갈색(안장), ⑥탄성코팅갈색흰색(프레임부분)\n- 측정값: ① DIBP 0.192 %, DBP 4.496 %, DEHP 4.577 %, DINP 2.151 %, ② DIBP 0.025 %, DBP 12.832 %, DEHP 0.609 % ③ DBP 0.006 %, DEHP 13.089 % ④  DBP 0.021 %, DEHP 13.105 %, ⑤ DBP 0.005 %, DEHP 15.441 %, ⑥ DBP 0.017 %, DEHP 17.349 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 균열 또는 파열이 있을 경우 안전사고 발생 위험이 있음\nㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-10-39-33_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-10-39-33_부분사진.PNG"
+]
+},
+{
+"uid": "10022952",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "어린이용 자전거(어린이용 자전거)",
+"model": "12 인치 어린이 자전거 안정적인 승마 고 탄소강 프레임 2-6 세 어린이를위한 훈련",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 ① 17.1배, ② 13.7배, ③ 2.1배, ④ 1.1배, ⑤ 1.6배, ⑥ 2배, ⑦ 9.6배 초과\n- 부위: ① 손잡이연질, ② 바구니고정PL(검정), ③ 앞포크스티커(검정투명MIX), ④ 프레임스티커(갈색투명MIX), ⑤ 주의스티커(빨강MIX), ⑥ 프레임곰캐릭터스티커(투명MIX), ⑦ 안장가죽(검정)\n- 측정값: ① 1 719 mg/kg, ② 1 374 mg/kg, ③ 216 mg/kg, ④ 115 mg/kg, ⑤ 165 mg/kg, ⑥ 200 mg/kg, ⑦ 969 mg/kg\n- 기준치: 100 mg/kg 이하\nㅇ 총 카드뮴 기준치 1.9배 초과\n- 부위: ⑦ 안장가죽(검정)\n- 측정값: 149 mg/kg\n- 기준치: 75 mg/kg 이하\nㅇ 프탈레이트계 가소제 기준치 ① 140.4배, ③ 104.7배, ④ 100.9배, ⑤ 84.2배, ⑥ 75.2배, ⑦ 378.7배 초과\n- 부위: ① 손잡이연질, ③ 앞포크스티커(검정투명MIX), ④ 프레임스티커(갈색투명MIX), ⑤ 주의스티커(빨강MIX), ⑥ 프레임곰캐릭터스티커(투명MIX), ⑦ 안장가죽(검정)\n- 측정값: ① DEHP 11.126 %, DBP 1.616 %, DINP 1.298 %, DIBP 0.193 %, ③ DEHP 10.471 %, ④ DEHP 10.090 %, ⑤ DEHP 8.429 %, ⑥ DEHP 7.522 %, ⑦ DEHP 37.629 %, DBP 0.022 %, DINP 0.220 %\n- 기준치: 총 합 0.1% 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-14-44-52_어린이용_자전거-2_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-14-44-52_어린이용_자전거-2_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022953",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "어린이용 자전거(어린이용 자전거)",
+"model": "14",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 ① 9.4배, ② 1.6배, ③ 2배, ④ 1.8배, ⑤ 1.7배, ⑥ 1.8배, ⑦ 20.2배, ⑧ 4.2배, ⑨ 4.1배, ⑩ 3.9배 초과\n- 부위: ① 손잡이연질(검정), ② 브레이크레버PL(검정), ③ 앞포크스티커(검정투명MIX), ④ 로고스티커(검정흰색MIX), ⑤ 프레임스티커(검정투명MIX), ⑥ 주의사항스티커(검정흰색MIX), ⑦ 싯클램프조절레버연질(회색), ⑧ 앞포크금속코팅(하늘), ⑨ 프레임금속코팅(하늘), ⑩ 싯클램프금속코팅(하늘)\n- 측정값: ① 941 mg/kg, ② 169 mg/kg, ③ 205 mg/kg, ④ 184 mg/kg, ⑤ 178 mg/kg, ⑥ 180 mg/kg, ⑦ 2 027 mg/kg, ⑧ 379 mg/kg, ⑨ 369 mg/kg, ⑩ 356 mg/kg\n- 기준치: 100 mg/kg 이하 (페인트 및 표면코팅 90 mg/kg 이하)\nㅇ 프탈레이트계 가소제 기준치 ① 134.9배, ③ 160.2배, ④ 131.7배, ⑤ 118.5배, ⑥ 128.6배, ⑦ 185배, ⑪ 184.4배 초과\n- 부위: ① 손잡이연질(검정), ③ 앞포크스티커(검정투명MIX), ④ 로고스티커(검정흰색MIX), ⑤ 프레임스티커(검정투명MIX), ⑥ 주의사항스티커(검정흰색MIX), ⑦ 싯클램프조절레버연질(회색), ⑪ 안장가죽(갈색)\n- 측정값: ① DEHP 4.772 %, DBP 2.825 %, DINP 2.703 %, DIBP 3.192%, ③ DEHP 16.023 %, ④ DEHP 13.179 %, ⑤ DEHP 11.851 %, ⑥ DEHP 12.868 %, ⑦ DEHP 15.748 %, DBP 2.761 %, ⑪ DEHP 18.441 %\n- 기준치: 총 합 0.1% 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-14-46-9_어린이용_자전거-1_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-14-46-10_어린이용_자전거-1_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022954",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "승용완구(완구)",
+"model": "레트로 스타일 유아 밸런스 자동차, 조명 및 소리 포함, 스쿠터 밸런스 자전거",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 ① 10.6배, ② 11.7배 초과\n- 부위: ① <의자 밑면> 전선 빨강색 합성수지, ② 전선 검정색 합성수지\n- 측정값: ① 1 067.7 mg/kg, ② 1 178.9 mg/kg\n- 기준치: 100 mg/kg 이하\nㅇ 총 카드뮴 기준치 2.9배 초과\n- 부위: 가운데 전선 끝 은색 금속(전기전자 연결소자)\n- 측정값: 222.4 mg/kg\n- 기준치: 75 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-16-14-28-24_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-14-28-24_부분사진.PNG"
+]
+},
+{
+"uid": "10022955",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "승용완구(완구)",
+"model": "아기 땅콩 트위스트 자동차 유아 스쿠터 워커 사운드 라이트 자동 휠 야외 타고 장난감",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 2.0배 초과\n- 부위: 드라이버 검정색 플라스틱\n- 측정값: 207.3 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-16-14-30-33_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-14-30-33_부분사진.PNG"
+]
+},
+{
+"uid": "10022956",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "운동완구(완구)",
+"model": "1PC스킵볼 야외 놀이 장난감 볼 클래식 스킵볼 운동 협응력 및 균형 훈련 점프 놀이터",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 ① 3.5배, ② 218.7배 초과\n- 부위: ① 녹색-플라스틱(연질-스펀지), ② 투명-플라스틱(연질-끈)\n- 측정값: ① DBP 0.31 %, DIBP 0.04 %, ② DEHP 0.05 %, DBP 20.94 %, DIBP 0.88 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-36-41_KakaoTalk_20260312_154438948_14.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-36-42_부적합부위-녹색-플라스틱(연질-스펀지),_투명-플라스틱(연질-끈).PNG"
+]
+},
+{
+"uid": "10022957",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "운동완구(완구)",
+"model": "LED 빛과 거품 범퍼와 에어 파워 호버 공 실내 야외 장난감 공기 부동 축구",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 6.8배 초과\n- 부위: 연질플라스틱검정(케이블)\n- 측정값: 682 mg/kg\n- 기준치: 100 mg/kg 이하\n\nㅇ 프탈레이트계 가소제 기준치 ① 7.9배,  ② 276.1배, ③ 75.7배, ④ 51.0배, ⑤ 4.0배 초과\n- 부위: ① 연질플라스틱검정(USB및잭부분), ② 연질플라스틱흰색,\n③ 연질플라스틱투명(공기주입구), ④ 연질플라스틱검정(케이블), ⑤ 스티커MIX\n- 측정값: ① DBP 0.048 %, DEHP 0.135 %, DINP 0.614 %, ② DBP 23.110 %, DEHP 4.501 %,\n③ DBP 6.538 %, DEHP 0.762 %, DIBP 0.273 %, ④  DBP 0.026 %, DEHP 0.982 %, DINP 4.101 %, ⑤ DBP 0.401 %, DEHP 0.006 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-10-39-51_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-10-39-51_부분사진.PNG"
+]
+},
+{
+"uid": "10022958",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "운동완구(완구)",
+"model": "작은 농구 세트 조정 된 손목 단단한 고무 탄성 공 어린이 운동",
+"brand": "NoEnName_Null",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트 가소제 총 합 207 배 초과\n  - 부위: 고무:흡입컵(투명)\n  - 측정값: 20.7 %\nDBP: 20.697\n  - 기준치: 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-17-10-46-1_완구_41_전체_(44).PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-10-23-29_부분사진1.PNG"
+]
+},
+{
+"uid": "10022959",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "조종완구(완구)",
+"model": "1/24 RC카 무선 조종 트랙터 트레일러 라이트 포함 농부 트럭 전동",
+"brand": "CONUSEA",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 12.23 배 초과\n  - 부위: 연질플라스틱:USB케이블선(검정)\n  - 측정값:  1,223 mg/kg\n  - 기준치: 100 mg/kg 이하\n\n ㅇ 프탈레이트 가소제 총 합 36.1 배 초과\n  - 부위: 연질플라스틱:USB케이블선(검정)\n  - 측정값: 3.61 %\nDEHP: 1.569, DBP: 0.067, DINP: 1.97\n  - 기준치: 0.1 % 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-23-9-29-34_전체사진(최종).PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-10-22-41_부분사진1.PNG"
+]
+},
+{
+"uid": "10022960",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "조종완구(완구)",
+"model": "2025 새로운 무선 미니 딱정벌레 합금 원격 제어 자동차 작은 휴대 전화",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 128배 초과\n- 부위: 하양-플라스틱(USB전선-연질)\n- 측정값: DEHP 12.80 %\n- 기준치: 총 합 0.1 % 이하\n\nㅇ 총 납 함유량 기준치 ① 23.9배, ② 36.3배 초과\n- 부위: ① 하양-플라스틱(USB-경질), ② 하양-플라스틱(USB전선-연질)\n- 측정값: ① 2 392 mg/kg, ② 3 639 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-38-54_KakaoTalk_20260324_143522282_09.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-38-54_부적합부위-하양-플라스틱(USB전선-연질),_하양-플라스틱(USB전선-연질).PNG"
+]
+},
+{
+"uid": "10022961",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "조종완구(완구)",
+"model": "6601녹색 RC 자동차 미니 합금 1/64 원격 제어 자동차 작업 시간 60분",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 ② 37.2배, ③ 57.8배 초과\n- 부위: ② 연질플라스틱C타입머리하양, ③ 연질플라스틱USB타입머리하양\n- 측정값: ② 3 721 mg/kg, ③ 5 788 mg/kg\n- 기준치: 100 mg/kg 이하\nㅇ 프탈레이트계 가소제 기준치 ① 74.7배, ② 67.9배, ③ 59.1배 초과\n- 부위: ① 연질플라스틱전선하양, ② 연질플라스틱C타입머리하양, ③ 연질플라스틱USB타입머리하양\n- 측정값: ① DEHP 2.291 %, DBP 5.185 %, ② DEHP 3.771 %, DBP 0.323 %, DINP 2.703 %, ③ DEHP 3.239 %, DBP 0.407 %, DINP 2.267 %\n- 기준치: 총 합 0.1% 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-14-47-9_완구-24_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-14-47-10_완구-24_부분사진_(안전기준).PNG"
+]
+},
+{
+"uid": "10022962",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "조종완구(완구)",
+"model": "4WD RC 스턴트 자동차 회전 드리프트 2.4G 무선 원격 제어 자동차 어린이",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 5.2배 초과\n- 부위: 연질전선머리검정\n- 측정값: 525 mg/kg\n- 기준치: 100 mg/kg 이하\nㅇ 프탈레이트계 가소제 기준치 106.2배 초과\n- 부위: 연질전선머리검정\n- 측정값: DEHP 4.418 %, DBP 2.382 %, DINP 3.820 %\n- 기준치: 총 합 0.1% 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-14-48-26_완구-23_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-14-48-27_완구-23_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022963",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "조종완구(완구)",
+"model": "RC 자동차 2.4G 4채널 무선 조종 1:18 LED 라이트 스포츠카 고속 라디오",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 ① 45.9배, ② 59.7배, ③ 31.1배, ④ 39.7배 초과\n- 부위: ① 전선하양, ② 전선빨강, ③ 전선초록, ④ 전선노랑\n- 측정값: ① 4 596 mg/kg, ② 5 979 mg/kg, ③ 3 117 mg/kg, ④ 3 971 mg/kg\n- 기준치: 100 mg/kg 이하\nㅇ 총 카드뮴 기준치 ① 1.8배, ② 1.4배, ③ 1.5배, ④ 1.6배 초과\n- 부위: ① 전선하양, ② 전선빨강, ③ 전선초록, ④ 전선노랑\n- 측정값: ① 138 mg/kg, ② 110 mg/kg, ③ 114 mg/kg, ④ 121 mg/kg\n- 기준치: 75 mg/kg 이하\nㅇ 프탈레이트계 가소제 기준치 ① 142.7배, ② 120.5배, ③ 220.2배, ④ 321.7배 초과\n- 부위: ① 전선하양, ② 전선빨강, ③ 전선초록, ④ 전선노랑\n- 측정값: ① DEHP 5.675 %, DBP 0.133 %, DINP 8.468 %, ② DEHP 10.609 %, DBP 0.628 %, DINP 0.816 %, ③ DEHP 2.713 %, DBP 0.039 %, DINP 19.276 %, ④ DEHP 0.198 %, DBP 0.049 %, DINP 31.924 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-14-49-8_완구-22_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-17-10-40-54_완구-22_부분사진(안전기준)수정.PNG"
+]
+},
+{
+"uid": "10022964",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "조종완구(완구)",
+"model": "RC 드리프트 자동차 4륜구동 무선 조종 고속 레이싱 자동차 LED 조명",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 7.4배 초과\n- 부위: 전선하양\n- 측정값: DEHP 0.721 %, DBP 0.021 %\n- 기준치: 총 합 0.1% 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-14-49-52_완구-21_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-17-10-38-2_완구-21_부분사진(안전기준)수정.PNG"
+]
+},
+{
+"uid": "10022965",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "모형완구(완구)",
+"model": "4피스 건설차량 세트 + 드라이버 1개, 어린이 조립 및 분해 장난감",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 1.65 배 초과\n  - 부위: 플라스틱:하부(검정)\n  - 측정값:  165 mg/kg\n  - 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-17-10-44-24_전체사진1.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-10-22-4_부분사진1.PNG"
+]
+},
+{
+"uid": "10022966",
+"publish_date": "2026-04-28",
+"group": "toys",
+"item": "모형완구(완구)",
+"model": "변신하는 경찰차 장난감 세트, 헬리콥터 및 미니 자동차가 포함된 5-in-1",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 2.04 배 초과\n  - 부위: 플라스틱:미니경찰차바퀴(검정)\n  - 측정값:  204 mg/kg\n  - 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-23-9-29-3_전체사진(최종).PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-10-21-31_부분사진1.PNG"
+]
+},
+{
+"uid": "10022967",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "어린이용 스케이트보드(어린이용 스케이트보드)",
+"model": "60CM 어린이 스케이트 보드 만화 스케이트 보드 공룡 거미 롱 보드 Marple",
+"brand": "penggue",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 내구력 시험 부적합\n- 부위: 바퀴, 바퀴축\n- 측정값: 바퀴와 바퀴축 파손 및 변형\n- 기준치: 시험 후 파손 또는 기능장애가 있거나, 고정장치가 느슨하게 작동되어서는 안됨\nㅇ 낙하 시험 부적합\n- 부위: 갑판\n- 측정값: 갑판 파손\n- 기준치: 시험 후 파손 또는 기능장애가 있거나, 고정장치가 느슨하게 작동되어서는 안됨",
+"hazard": "ㅇ 사용 중 바퀴이탈 등 파손으로 인한 사고 유발 가능\nㅇ 사용 중 부품의 파손으로 인한 사고 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-14-50-29_어린이용_스케이트보드-1_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-14-50-30_어린이용_스케이트보드-1_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022968",
+"publish_date": "2026-04-28",
+"group": "ride",
+"item": "보호장구(어린이용 스포츠 보호용품)",
+"model": "6 in 1 무릎 보호대 팔꿈치 보호대 보호 장비 세트 소년 소녀용 손목",
+"brand": "BraceTop",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 충격강도 부적합\n- 부위: 무릎 보호대, 팔꿈치 보호대, 손목 및 손바닥 보호대\n- 측정값: 파괴 및 균열이 있음\n- 기준치: 파괴되거나 균열이 생기지 않아야 함",
+"hazard": "ㅇ 넘어질 때 외부 충격으로부터 신체를 보호하지 못하여 부상 발생 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-10-40-15_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-10-40-16_부분사진.PNG"
+]
+},
+{
+"uid": "10022969",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "0-18개월 아기 여아 첫 걸음마 신발 - 미끄럼 방지 겨울 신발, 간편한 매직",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 ① 3.9배, ② 1.9배, ③  3.6배 초과\n- 부위: ① 하양-섬유(겉감), ② 하양-섬유(안감), ③ 빨강-섬유(밴드 및 뒷부분)\n- 측정값: ① 79.6 mg/kg, ② 38.5 mg/kg, ③ 72.4 mg/kg\n- 기준치: 20 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-42-36_KakaoTalk_20260407_130558681_09.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-42-36_부적합부위-하양-섬유(겉감),_하양-섬유(안감),_빨강-섬유(밴드_및_뒷부분).PNG"
+]
+},
+{
+"uid": "10022970",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "어린이 운동화 소년 소녀 캐주얼 메쉬 통기성 미끄럼 방지 걷기 패치",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 431.2배 초과\n- 부위: 밑창 남색 합성수지\n- 측정값: 총 합 43.127 % (DBP 43.127 %)\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-16-14-47-8_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-14-47-8_부분사진.PNG"
+]
+},
+{
+"uid": "10022971",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "프린트 스타 스포츠 베이비 캔버스 클래식 스니커즈 신생아 베이비 보이즈",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ프탈레이트계 가소제 기준치의 98.3배 초과\n-부위:앞코 테두리 가죽코팅\n-측정값: 총 합 9.83 %(DEHP 9.69 %, DBP 0.06 %, DINP 0.08 %)\n-기준치:총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-10-17-6-29_유아용_섬유제품36_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-10-17-6-29_유아용_섬유제품36_부분.PNG"
+]
+},
+{
+"uid": "10022972",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "야구 모자, 남아 여아 모두에게 적합, 어린이용 완벽한 햇빛 가리개 모자",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 ① 13.2배, ② 17.0배 초과\n- 부위: ① 안감 흰색 원단, ② 이마테이프&안쪽마감테이프 흰색 원단\n- 측정값: ① 265 mg/kg, ② 341 mg/kg\n- 기준치: 20 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-16-14-51-1_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-16-14-51-1_부분사진.PNG"
+]
+},
+{
+"uid": "10022973",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "어린이를위한 여름 해변 태양 보호 모자 여성용 짚으로 짠 어부",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 6.3배 초과\n- 부위: 하양-섬유(바이어스)\n- 측정값: 127.1 mg/kg\n- 기준치: 20 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-44-52_KakaoTalk_20260312_163844613_05.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-44-53_부적합부위-하양-섬유(바이어스).PNG"
+]
+},
+{
+"uid": "10022974",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "만화 공룡 자수 아기 모자, 여름 어린이 야구 모자, 야외 조절",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 4.8배 초과\n- 부위: 바이어스원단\n- 측정값: 97.5 mg/kg\n- 기준치: 20 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-14-19-45-58_KakaoTalk_20260312_163844613_08.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-14-19-45-59_부적합부위-바이어스원단.PNG"
+]
+},
+{
+"uid": "10022975",
+"publish_date": "2026-04-28",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "신생아 여아 남아 롬퍼, 긴 소매 코튼 어린이 점프수트, 귀여운 옷",
+"brand": "lxdedxm",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 1.6배 초과\n- 부위: 금속은색스냅(링)\n- 측정값: 163 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/03/202604/2026-4-13-10-40-36_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 1차(봄, 야외활동)/04/202604/2026-4-13-10-40-36_부분사진.PNG"
+]
+},
+{
+"uid": "10022794",
+"publish_date": "2026-08-06",
+"group": "other",
+"item": "기타 어린이제품(기타 어린이제품)",
+"model": "DIY 과일 레몬 세트 신발 참 장식, 클로그 슬라이드 샌들 정원 신발 장식 버클",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 ① 14.5배, ② 22.6배 초과\n- 부위: ① 반투명-연결부, ② 라임-플라스틱\n- 측정값: ① DEHP 1.40 %, DBP 0.05 %, ② DEHP 0.05 %, DINP 2.11 %, DIBP 0.10 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-15-50-12_기타_어린이제품7.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-15-50-12_기타_어린이제품7(부적합부위).PNG"
+]
+},
+{
+"uid": "10022795",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "2026 신형 업그레이드 유니섹스 키즈 스포츠 샌들, 패션 소프트 솔 학생용 샌들",
+"brand": "TEEOEC",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ프탈레이트계 가소제 기준치 ①56.7배 초과,②36.5배 초과, ③216.7배 초과, ④204배 초과,⑤272.4배 초과, ⑥232.3배 초과,  ⑦16.2배 초과\n-부위:①고분자-벨크로(암), ②고분자-벨크로(수), ③고분자-몸판(핑크), ④고분자-몸판_발등+벨크로위+뒷꿈치(블루), ⑤고분자-몸판_발등+벨크로위+사이드(퍼플), ⑥고분자-사이드공룡무늬(블루), ⑦페인트/유사코팅-깔창가죽코팅\n-측정값: ①총 합 5.67 %(DEHP 0.44 %, DBP 5.23 %), ②총 합 3.65 %(DEHP 0.47 %, DBP3.18 %), ③총 합 21.67 %(DEHP 0.38 %, DBP 21.29 %), ④총 합 20.4 %(DEHP 2.24 %, DBP 18.16 %), ⑤총 합 27.24 %(DEHP 0.41 %, DBP 26.83 %), ⑥총 합 23.23 %(DEHP 15.08 %, DBP 8.15 %),  ⑦총 합 1.62 %(DEHP 1.35 %, DBP 0.27 %)\n-기준치:총 합 0.1 % 이하\n\nㅇ총 납 함유량 기준치 ①4.5배 초과,②26.4배 초과, ③29.6배 초과\n-부위:①고분자-몸판(핑크), ②고분자-몸판_발등+벨크로위+뒷꿈치(블루),③고분자-몸판_발등+벨크로위+사이드(퍼플)\n-측정값:①452 mg/kg, ②2 640 mg/kg, ③2 960 mg/kg\n-기준치:100 mg/kg 이하\n\nㅇ총 카드뮴 함유량 기준치 1.6배 초과\n-부위:고분자-사이드공룡무늬(블루)\n-측정값:125 mg/kg\n-기준치:75 mg/kg 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202606/2026-6-30-21-24-0_아동용_섬유제품66_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-9-28-50_아동용_섬유제품66_부분.PNG"
+]
+},
+{
+"uid": "10022796",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "2024 새로운 어린이 슬리퍼 여름 소녀와 소년 욕실 홈 안티 슬립 비치 신발",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ프탈레이트계 가소제 기준치 301.9배 초과\n-부위:고분자-발등꽃장식(화이트)\n-측정값: 총 합 30.19 %(DEHP 27.16 %, BBP 3.03 %)\n-기준치:총 합 0.1 % 이하\n\nㅇ총 납 함유량 기준치 8.1배 초과\n-부위:가죽기질-깔창가죽\n-측정값:813 mg/kg\n-기준치:100 mg/kg 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202606/2026-6-30-21-24-27_아동용_섬유제품65_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202606/2026-6-30-21-24-27_아동용_섬유제품65_부분.PNG"
+]
+},
+{
+"uid": "10022797",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "Xinbaoguan 100% 폴리에스테르 1147 여름 햇빛가리개 모자, 큰 챙 햇빛가리개",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 1.4 배 초과\n- 부위: 스토퍼2 암수 검정색 플라스틱\n- 측정값: 141.6 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-2-19-48-27_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-2-19-48-27_부분사진.PNG"
+]
+},
+{
+"uid": "10022798",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "여름 가을 스포츠 모자, 학교 아기 소년 야구 2024 자수 킹 어린이 야외 어린이",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 1.7배 초과\n- 부위: 땀받이원단\n- 측정값: 134.8 mg/kg\n- 기준치: 75 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-15-51-46_아동용_섬유제품60.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-15-51-46_아동용_섬유제품60(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022799",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "가방류(아섬)(아동용 섬유제품)",
+"model": "SANRIO 1개 귀여운 카툰 헬로 키티 & 쿠로미 프린트 백팩, 경량 소형 학생 학교",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 336.4 배 초과\n- 부위: (겉배색 인조가죽) 캐릭터 멀티색 코팅\n- 측정값: 총 합 33.647 % (DEHP 33.639 %, DINP 0.008 %)\n- 기준치: 총 합 0.1 % 이하\n\nㅇ 총 납 기준치 ① 9.7 배, ② 9.3 배, ③ 8.7 배 초과\n- 부위: ① 지퍼 몸통 은색 금속, ② 지퍼 이음새 은색 금속, ③ 지퍼 손잡이 은색 금속\n- 측정값: ① 970.5 mg/kg, ② 936.9 mg/kg, ③ 878.5 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-46-27_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-48-19_부분사진.PNG"
+]
+},
+{
+"uid": "10022800",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "가방류(아섬)(아동용 섬유제품)",
+"model": "맞춤형 어린이 배낭, 수 놓은 코듀로이 배낭, 학교로 돌아 가기, 어린이 이름 배낭",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead",
+"cadmium",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 2.7배 초과\n- 부위: 안감\n- 측정값: 203.8 mg/kg\n- 기준치: 75 mg/kg 이하\n\nㅇ 총 납 함유량 기준치 ① 5.9배, ② 3배 초과\n- 부위: ① 금속지퍼슬라이더, ② 금속지퍼풀러\n- 측정값: ① 592 mg/kg, ② 309 mg/kg\n- 기준치: 100 mg/kg 이하\n\nㅇ 총 카드뮴 함유량 기준치 1.5배 초과\n- 부위: 금속지퍼슬라이더\n- 측정값: 114 mg/kg\n- 기준치: 75 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능\nㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-15-52-42_아동용_섬유제품53.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-15-52-42_아동용_섬유제품53(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022801",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "가방류(아섬)(아동용 섬유제품)",
+"model": "ROMWE Kawaii 맞춤형 미니 백팩 어린이스쿨 가방, 스쿨 북백, 학교용 백팩, 가벼움",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 ① 3.3배, ② 4.1배 초과\n- 부위: ① 금속은색지퍼슬라이더(뒤), ② 금속은색지퍼손잡이(뒤)\n- 측정값: ① 336 mg/kg, ② 410 mg/kg\n- 기준치: 100 mg/kg 이하\n\nㅇ 총 카드뮴 기준치 ① 5.1배,  ② 4.1배 초과\n- 부위: ① 연질플라스틱흰색라벨, ② 연질플라스틱빨강라벨\n- 측정값: ① 388 mg/kg, ② 314 mg/kg\n- 기준치: 75 mg/kg 이하\n\nㅇ 프탈레이트계 가소제 기준치 ① 300.5배, ②387.0배 초과\n- 부위: ① 연질플라스틱흰색라벨, ② 연질플라스틱빨강라벨\n- 측정값: ① DBP 0.054 %, DEHP 29.999 %,\n② DBP 0.079 %, DEHP 38.628 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-15-41-5_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-15-41-6_부분사진.PNG"
+]
+},
+{
+"uid": "10022802",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "가방류(아섬)(아동용 섬유제품)",
+"model": "새로운 귀여운 핫 스탬핑 사랑 배낭 노트북 가방 학교 여행 피크닉을위한",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 카드뮴 기준치 ① 1.5배 ② 5.4배 초과\n- 부위: ① 금속금색고리장식(가방), ② 연질플라스틱투명안감이름표(가방)\n- 측정값: ① 118 mg/kg\n, ② 406 mg/kg\n- 기준치: 75 mg/kg 이하",
+"hazard": "ㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-15-41-29_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-15-41-29_부분사진.PNG"
+]
+},
+{
+"uid": "10022803",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "어린이용 버킷 모자, 유니콘 모자 액세서리, 여름 태양광 낚시 모자 모자, 방풍",
+"brand": "cnmimo",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 3.1배 초과\n- 부위: 원단노랑안감\n- 측정값: 237.6 mg/kg\n- 기준치: 75 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-15-42-44_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-15-42-45_부분사진.PNG"
+]
+},
+{
+"uid": "10022804",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "2024 여름 키즈 야구 모자, 소녀 자외선 차단 메쉬 모자, 소년 패션 문자 피크 캡",
+"brand": "Guamaotian",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 ① 1.1배, ② 2.3배, ③ 2.8배 초과\n- 부위: ① 매쉬원단하늘겉감, ② 원단베이지챙,\n③원단하늘안감땀테이프/바이어스\n- 측정값: ① 84.4 mg/kg, ② 172.5 mg/kg, ③ 213.9 mg/kg\n- 기준치: 75 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-15-51-15_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-15-51-16_부분사진.PNG"
+]
+},
+{
+"uid": "10022805",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "어린이 만화 공룡 야구 모자 여름 캐주얼 조정 가능한 바이저 태양 모자 어린이",
+"brand": "I LOVE DAD",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ폼알데하이드 기준치 5.6배 초과\n-부위:원단5-모자안감(화이트)\n-측정값:426 mg/kg\n-기준치:75 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202606/2026-6-30-21-27-41_아동용_섬유제품39_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202606/2026-6-30-21-27-41_아동용_섬유제품39_부분.PNG"
+]
+},
+{
+"uid": "10022806",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "한국 아기 버킷햇, 빠른 건조, 얇은 어부 모자, 야외 등반, 해변 여행, 단색 파나마",
+"brand": "I LOVE DADDY & MUMMY",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ프탈레이트계 가소제 기준치 1.4배 초과\n-부위:고분자-스토퍼(끈부위)\n-측정값: 총 합 0.14 %(DEHP 0.09 %,DBP 0.02 %, DINP 0.02 %, DIBP 0.01 %)\n-기준치:총 합 0.1 % 이하\n\nㅇ총 납 함유량 기준치 1.5배 초과\n-부위:고분자-스토퍼(끈부위)\n-측정값:155 mg/kg\n-기준치:100 mg/kg 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202606/2026-6-30-21-28-3_아동용_섬유제품37_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202606/2026-6-30-21-28-3_아동용_섬유제품37_부분.PNG"
+]
+},
+{
+"uid": "10022807",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "새로운 여름 아동 스포츠 샌들, 어린이 캐주얼 통기성 맨발 신발, 미끄럼 방지",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 1.8배 초과\n- 부위: 끈 마감 연질(검정)\n- 측정값: 182 mg/kg\n- 기준치: 100 mg/kg 이하\nㅇ 프탈레이트계 가소제 기준치 167.9배 초과\n- 부위: 끈 마감 연질(검정)\n- 측정값: DEHP 13.929 %, DBP 1.355 %, DINP 1.491 %, DIBP 0.020 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-9-44-55_아동용_섬유제품-24_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-9-44-55_아동용_섬유제품-24_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022808",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "어린이 야외 워터 슈즈 맨발 퀵 드라이 아쿠아 요가 양말, 부드러운 다이빙 웨이딩",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"nonylphenol"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 노닐페놀 총 함량 기준치 ① 5.0배, ② 6.7배 초과\n- 부위: ① 원단멀티겉감, ② 원단분홍바이어스\n- 측정값: ① 4-Nonylphenol 503.5 mg/kg, ② 4-Nonylphenol 670.9 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 노닐페놀에 노출될 경우 생식기 발달장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-15-43-58_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-15-43-59_부분사진.PNG"
+]
+},
+{
+"uid": "10022809",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "중의류(아섬)(아동용 섬유제품)",
+"model": "2pcs 여름 스트라이프 텍스처 니트 캐주얼 팬츠 세트, 외출 및 야외 활동에 완벽",
+"brand": "DREAMY DRESSES",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"nonylphenol"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 노닐페놀 총 함량 기준치 2.4배 초과\n- 부위: 원단베이지카라(상의)\n- 측정값: Nonylphenolethylates 248.4 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 노닐페놀에 노출될 경우 생식기 발달장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-15-49-16_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-15-49-16_부분사진.PNG"
+]
+},
+{
+"uid": "10022810",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "남아여아 후드 비옷, 방풍, 유아, 어린이 만화 레인 기어 슈트, 가벼운 방수 레인",
+"brand": "Mom Susy",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 코드 및 조임끈 부적합\n- 부위: 후면 부분(D부분)\n- 측정값: 조절탭 10.0 cm / 조절탭이 의복 밑단 아래로 내려오지 않음\n- 기준치: 3.6.3 조절 탭의 길이는 7.5 cm 이하여야 하고, 의복 밑단 아래로 내려오면 안된다. 자유단(free end)에 걸릴 위험성이 있는 단추, 토글, 버클 등을 사용하면 안 된다.",
+"hazard": "ㅇ 코드 및 조임끈의 끼임, 얽힘 등으로 인한 사고 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-50-19_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-50-19_부분사진.PNG"
+]
+},
+{
+"uid": "10022811",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "아기 비옷 남아 여아 투명 우비 재사용 가능 후드 판초 레인코트 모자 케이프",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"physical",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 3.18 배 초과\n- 부위: 하트장식 노란색 인조가죽\n- 측정값: 318.0 mg/kg\n- 기준치: 100 mg/kg 이하\nㅇ 총 카드뮴 기준치 3.17 배 초과\n- 부위: 하트장식 노란색 인조가죽\n- 측정값: 238.0 mg/kg\n- 기준치: 75 mg/kg 이하\nㅇ 코드 및 조임끈 부적합\n- 부위: 아동복의 머리, 목, 가슴상단 부분(A부분)\n- 측정값: 장식성코드 22.5 cm\n- 기준치: 3.3.3 장식성 코드는 3차원 장식물 또는 다른 부착물을 포함한 길이가 7.5 cm 이하여야 한다. 장식성 코드는 탄성 코드로 만들어서는 안 된다.\n[비고] 신축성이 있는 탄성코드에 토글이 부착되어 있다면 얼굴이나 목으로 튕겨 부상을 입힐 위험이 있어 사용을 제한한다.",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능\nㅇ 코드 및 조임끈의 끼임, 얽힘 등으로 인한 사고 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-53-3_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-53-3_부분사진.PNG"
+]
+},
+{
+"uid": "10022812",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "만화 비옷, 소녀 및 소년 비옷",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 코드 및 조임끈 부적합\n- 부위: ① 아동복의 머리, 목, 가슴상단 부분(A부분). ② 후면 부분(D부분)\n- 측정값: ① 장식성 코드 : 12.8 cm, 12.4 cm, ② 장식성 코드 10.0 cm\n- 기준치: ① 3.3.3 장식성 코드는 3차원 장식물 또는 다른 부착물을 포함한 길이가 7.5 cm 이하여야 한다. 장식성 코드는 탄성 코드로 만들어서는 안 된다.\n[비고] 신축성이 있는 탄성코드에 토글이 부착되어 있다면 얼굴이나 목으로 튕겨 부상을 입힐 위험이 있어 사용을 제한한다.\n② 3.6.2 장식성 코드의 길이는 7.5 cm 이하여야 하고, 토글이나 매듭, 3차원 장식물을 사용하면 안 된다.",
+"hazard": "ㅇ 코드 및 조임끈의 끼임, 얽힘 등으로 인한 사고 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-54-28_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-54-28_부분사진.PNG"
+]
+},
+{
+"uid": "10022813",
+"publish_date": "2026-08-06",
+"group": "other",
+"item": "어린이용 우산 및 양산(어린이용 우산 및 양산)",
+"model": "산리오 마이멜로디 자동 우산 (여아용/아동용) 햇빛과 비를 겸용하는 우산",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 끝 살의 말단부의 강도 부적합\n- 부위: 말단부, 끝살\n- 측정값: 말단부 분리됨, 끝 살 지름 1.5 mm\n- 기준치: 말단부가 끝살로부터 분리되지 않을 것, 분리 시 끝살의 지름 2 mm 이상",
+"hazard": "ㅇ 끝 살의 말단부가 분리될 경우 끝 살로 인한 찔림, 베임 등 상해의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-15-54-5_어린이용_우산_및_양산9.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-15-54-6_어린이용_우산_및_양산9(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022814",
+"publish_date": "2026-08-06",
+"group": "kids_leather",
+"item": "어린이용 가죽제품(어린이용 가죽제품)",
+"model": "어린이 샌들, 여아용 여름 통기성 및 미끄럼 방지 소프트 솔 신발, 여아용",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 ① 27.4 배, ② 20.8 배 초과\n- 부위: ① (스트랩) 갈색 합성수지, ② (깔창) 갈색 코팅\n- 측정값: ① 2 740.7  mg/kg, ② 1 880.8 mg/kg\n- 기준치: ① 100 mg/kg, ② 90 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-55-15_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-55-15_부분사진.PNG"
+]
+},
+{
+"uid": "10022815",
+"publish_date": "2026-08-06",
+"group": "kids_leather",
+"item": "어린이용 가죽제품(어린이용 가죽제품)",
+"model": "새로운 여아용 피쉬 마우스 슈즈, 낮은 굽, 미끄럼 방지 샌들, 하트 링 장식 샌들,",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 339.3배 초과\n- 부위: 반투명아웃솔\n- 측정값: DEHP 33.93\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-15-54-46_어린이용_가죽제품5.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-15-54-47_어린이용_가죽제품5(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022816",
+"publish_date": "2026-08-06",
+"group": "kids_leather",
+"item": "유아용 가죽제품(어린이용 가죽제품)",
+"model": "아기 여아 남아 샌들 2025 여름 유아 신발 천연 가죽 부드러운 밑창 학교 어린이",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 카드뮴 기준치 1.4배 초과\n- 부위: 연질플라스틱흰색밑창\n- 측정값: 111 mg/kg\n- 기준치: 75 mg/kg 이하\n\nㅇ 프탈레이트계 가소제 기준치 ① 1.7배, ② 2.1배, ③ 276.2배 초과\n- 부위: ① 연질플라스틱검정로고 , ② 연질플라스틱흰색로고, ③ 연질플라스틱흰색밑창\n- 측정값: ① DBP 0.012 %, DEHP 0.158 %,\n② DIBP 0.010 %, DBP 0.042 %, DEHP 0.166 %\n③ DIBP 3.003 %, DBP 13.705 %, DEHP 10.816 %, DINP 0.098 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-15-49-56_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-15-49-57_부분사진.PNG"
+]
+},
+{
+"uid": "10022817",
+"publish_date": "2026-08-06",
+"group": "toys",
+"item": "조종완구(완구)",
+"model": "2.4G 원격 제어 보트 카약 패들링 로잉 스피드 보트 레이싱 선박 야외 경쟁 게임",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ부록A 전동완구 A.2.5 부적합\n-부위:제품\n-측정값:전지에 쉽게 접근 가능\n-기준치:모든 완구의 경우 5.2(작은 부품시험)에 따라서 시험할 때 작은 부품인 전지는 공구를 사용하거나 개폐함의 두 곳에 동시에 힘을 가하지 않으면 전지에 쉽게 접근할 수 없어야 한다.",
+"hazard": "ㅇ 작은 전지에 쉽게 접근이 가능한 구조로 전지 삼킴 사고 발생 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202606/2026-6-30-21-35-15_완구44_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-2-16-43-47_완구44_부분.PNG"
+]
+},
+{
+"uid": "10022818",
+"publish_date": "2026-08-06",
+"group": "toys",
+"item": "조종완구(완구)",
+"model": "스마트 RC 상어 고래 물 스프레이 장난감 원격 조종 보트 선박 잠수함 로봇",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 1.4배 초과\n- 부위: 플라스틱검정(드라이버)\n- 측정값: 148 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-15-50-19_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-15-50-19_부분사진.PNG"
+]
+},
+{
+"uid": "10022819",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "어린이용 명랑한 마리오 신발, 아기 샌들, 부드러운 소년 발 착용 샌들",
+"brand": "Cheerful Mario",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde",
+"nonylphenol"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 ① 2.5배 ② 1.4배 초과\n- 부위: ① 겉감테두리, ② 깔창\n- 측정값: ① 51.7 mg/kg, ② 29.0 mg/kg\n- 기준치: 20 mg/kg 이하\n\nㅇ 노닐페놀 기준치 1.7배 초과\n- 부위: 깔창\n- 측정값: NPEO 173 mg/kg\n- 기준치: 총 합 100 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능\nㅇ 노닐페놀에 노출될 경우 생식기 발달장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-15-55-25_유아용_섬유제품35.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-15-55-25_유아용_섬유제품35(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022820",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "어린이 야외용 모자 라운드형 통기성 레이스 햇빛 가리개 모자 여자 아기용",
+"brand": "Somenie",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ폼알데하이드 기준치 ①35배 초과, ②2.1배 초과\n-부위:①원단2-창+땀받이+내측테이프(화이트), ②원단3-안감(메쉬)\n-측정값:①701 mg/kg, ②43 mg/kg\n-기준치:20 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202606/2026-6-30-21-35-46_유아용_섬유제품10_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202606/2026-6-30-21-35-46_유아용_섬유제품10_부분1.PNG"
+]
+},
+{
+"uid": "10022821",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "소년 소녀 목 보호 어린이 파나마 모자 통기성 여름 아기 모자 만화 곰 귀 자수",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ폼알데하이드 기준치 ①2.7배 초과, ②3.3배 초과\n-부위:①원단1-몸판+끈+자수포함(베이지), ②원단3-창+귀장식(브라운)\n-측정값:①54 mg/kg, ②67 mg/kg\n-기준치:20 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202606/2026-6-30-21-36-56_유아용_섬유제품9_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202606/2026-6-30-21-36-56_유아용_섬유제품9_부분.PNG"
+]
+},
+{
+"uid": "10022822",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "딸기 자수 장식이 있는 소녀 낚시꾼 모자 48-50cm 봄 여름 신상 남아 귀여운",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 5배 초과\n- 부위: 토글검정\n- 측정값: 504 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-9-46-31_유아용섬유제품-7_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-9-46-31_유아용섬유제품-7_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022823",
+"publish_date": "2026-08-06",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "1-3Y 여름 귀여운 아기 모자 동물 패턴 UV 보호 야구 모자 유아 소년 소녀 얇은",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 ① 2.2배, ② 1.5배, ③ 3.2배 초과\n- 부위: ① 섬유메쉬베이지, ② 섬유분홍, ③ 안감테두리하양mix\n- 측정값: ① 44 mg/kg, ② 31 mg/kg, ③ 65 mg/kg\n- 기준치: 20 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-9-47-16_유아용섬유제품-6_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-9-47-16_유아용섬유제품-6_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022824",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "수영보조용품(착용형)(어린이용 물놀이기구)",
+"model": "HeySplash Swim Vest for Kids, Toddler Pool",
+"brand": "-",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ부양 부적합\n- 부위: 본체\n- 측정값: 24 N\n- 기준치: 25 N 이상",
+"hazard": "ㅇ 제품의 최저 부력이 기준치 미만일 경우 부양 성능 미달로 인해 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-2-21-33-48_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-2-21-33-48_부분사진.PNG"
+]
+},
+{
+"uid": "10022825",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "61cm(24인치) 아동용 수영장 공기 주입식 튜브, 코끼리 거북이 상어 수영 튜브 링",
+"brand": "-",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"chemical",
+"physical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수및 재료(두께) 부적합\n- 부위: 본체\n- 측정값: 0.14 mm\n- 기준치: 0.25 mm 이상\n\nㅇ 프탈레이트계가소제 총 합 기준치 ① 21.8 배, ② 26.8 배 초과\n  - 부위: ① 범고래손잡이(노랑), ② 거북이손잡이(노랑)\n  - 측정값: ① 2.18 %, ② 2.68 %\n  - 기준치: 0.1 % 이하",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202606/2026-6-30-11-2-53_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202606/2026-6-30-11-2-53_부분사진2.PNG"
+]
+},
+{
+"uid": "10022826",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "공기 주입식 상어 수영장 튜브, 만 3-11세 아동용, 아동용 플로티 수영장 장난감",
+"brand": "-",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 구조(독립공기실, 보조공기실의 용적) 부적합\n- 부위: 완제품(76cm 이상)\n- 측정값: 독립공기실 1개, 보조공기실 부재\n- 기준치: 물놀이기구(76cm 이상)의 공기실은 2개 이상의 독립된 공기실을 가지고 있어야 하고 가장 큰 공기실이 파손됐을 경우라도 정원이 뜨기에 적당한 용적의 보조공기실을 가지고 있어야 한다\nㅇ 치수 및 재료(두께-본체) (76cm 이상) 부적합\n- 부위: 제품 본체\n- 측정값: 0.24 mm\n- 기준치: 0.30 mm 이상",
+"hazard": "ㅇ 터짐등의 파손 시 익사 사고 발생 가능\nㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-9-48-30_어린이용_물놀이기구-24_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-9-48-30_어린이용_물놀이기구-24_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022827",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "Intex, 432342327 개구리, 오리, 펭귄, 기린, 개구리, 펭귄 포함 동물",
+"brand": "-",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(두께-본체) (50cm 이상 76cm 미만) 부적합\n- 부위: ① 제품 본체(동물 노랑), ②제품 본체(동물 파랑), ③ 제품 본체(동물 분홍)\n- 측정값: ① 0.18 mm, ② 0.18 mm, ③ 0.18 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-9-49-45_어린이용_물놀이기구-23_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-9-49-45_어린이용_물놀이기구-23_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022828",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "GAME 공기 주입식 고무 수영장 튜브 - 더비 덕 디자인, 3팩, 만 3세 이상 아동용",
+"brand": "-",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(두께) 부적합\n- 부위: 본체\n- 측정값: 0.23 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202606/2026-6-30-11-2-18_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202606/2026-6-30-11-2-19_부분사진.PNG"
+]
+},
+{
+"uid": "10022829",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "공기 주입식 도너츠 - (4팩) 61cm(24인치) 도넛 수영장 튜브, 2-6세 아동용",
+"brand": "-",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 두께 기준치 28.0 % 미달\n- 부위: 본체\n- 측정값: 0.18 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-15-56-15_어린이용_물놀이기구21.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-15-56-16_어린이용_물놀이기구21(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022830",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "1PC 수영장 풍선 플로트, 수영 시트 링, 수영 액세서리, 수상 스포츠 링, 원형",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(두께) 부적합\n- 부위: 본체\n- 측정값: 0.21 mm\n- 기준치: 0.30 mm 이상\n\nㅇ 치수 및 재료(두께) 부적합\n- 부위: 부분품\n- 측정값: 0.17 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202606/2026-6-30-11-1-39_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202606/2026-6-30-11-1-39_부분사진.PNG"
+]
+},
+{
+"uid": "10022831",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "JOYIN 3팩 수영장 튜브, 아동용 수영 링 공기 주입식 튜브, 유니콘 바다 동물",
+"brand": "-",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ  구조(독립공기실, 보조공기실의 용적) 부적합\n- 측정값: (87 cm) 독립공기실, 보조공기실 없음\n- 기준치: (76 cm 이상의 것에 한함)  물놀이기구의 공기실은 2개의 이상의 독립된 공기실을 가지고 있어야 하고, 가장 큰 공기실이 파손됐을 경우라도 정원이 뜨기에 적당한 용적의 보조공기실을 가지고 있어야 한다.\n\nㅇ 치수 및 재료(두께) 부적합\n- 부위: 본체\n- 측정값: 0.26 mm\n- 기준치: 0.30 mm 이상",
+"hazard": "ㅇ 터짐등의 파손 시 익사 사고 발생 가능\nㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202606/2026-6-30-11-1-10_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202606/2026-6-30-11-1-10_부분사진.PNG"
+]
+},
+{
+"uid": "10022832",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "2026 수박 프린트 풍선 장난감 플로팅 링 여름 야외 수영장 해변 누수 방지",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(두께) 부적합\n- 부위: 본체\n- 측정값: 0.17 mm\n - 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202606/2026-6-30-11-0-32_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202606/2026-6-30-11-0-32_부분사진.PNG"
+]
+},
+{
+"uid": "10022833",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "베스트웨이 36014 2 스타일/1개입 풍선형 수영 튜브, 스윗 크리처스 풍선형 튜브",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 두께 부적합\n- 부위: ① 본체 상부, ② 본체 하부\n- 측정값: ① 0.15 mm, ② 0.15 mm\n- 기준치: 본체 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-56-44_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-56-44_부분사진.PNG"
+]
+},
+{
+"uid": "10022834",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "여름 선물용 풍선 수영 튜브, 레트로 스트라이프 디자인, 어린이 및 성인용, 해변",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 두께 부적합\n- 부위: 본체\n- 측정값: 0.21 mm\n- 기준치: 본체 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-57-33_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-57-33_부분사진.PNG"
+]
+},
+{
+"uid": "10022835",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "아기 수영 시트 링 풍선 튜브 어린이 수영 링 튜브 유아용 수영 시트 원형",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 두께 부적합\n- 부위: 본체\n- 측정값: 0.18 mm\n- 기준치: 본체 0.25 mm 이상\nㅇ 플라스틱 생지의 인장절단하중 부적합\n- 부위: 본체\n- 측정값: 3.1 kg\n- 기준치: 본체 3.5kg 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음\nㅇ 사용 중 외부 충격 등에 의한 제품 파손시 익사 사고 발생 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-58-25_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-58-25_부분사진.PNG"
+]
+},
+{
+"uid": "10022836",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "아기 여름 수영 링 손잡이가 있는 풍선 장난감 야외 차양 플로팅 시트 풀 수영",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"physical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 두께 부적합\n- 부위: ① 본체 상부, ② 본체 하부\n- 측정값: ① 0.17 mm, ② 0.18 mm\n- 기준치: ① 본체 0.25 mm 이상, ② 부분품 0.20 mm 이상\nㅇ 프탈레이트계 가소제 2.9 배 초과\n- 부위: 손잡이 하늘색 합성수지\n- 측정값: 총 합 0.295 % (DEHP 0.295 %)\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-59-31_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-59-31_부분사진.PNG"
+]
+},
+{
+"uid": "10022837",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "물총이 달린 수영장 플로트, 공기 주입식 플로트, 수영장, 해변 및 모든 여름 파티",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 독립공기실, 보조공기실의 용적 부적합\n- 부위: 보조공기실\n- 측정값:  2개 이상의 독립된 공기실 없음 (공기실 : 1개, 용적 : 0 m³)\n- 기준치: 물놀이기구의 공기실은 2개의 이상의 독립된 공기실을 가지고 있어야 하고, 가장 큰 공기실이 파손됐을 경우라도 정원이 뜨기에 적당한 용적의 보조공기실을 가지고 있어야 한다. 이때 정원이 뜨기에 필요한 용적의 계산은 1인당 0.0075 m³ (7.5 dm³) 로 한다.\nㅇ 두께 부적합\n- 부위: ① 본체, ② 부분품\n- 측정값: ① 0.25 mm, ② 0.23 mm\n- 기준치: ① 본체 0.30 mm 이상, ② 부분품 0.25 mm 이상",
+"hazard": "ㅇ 터짐등의 파손 시 익사 사고 발생 가능\nㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-15-1-52_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-15-1-53_부분사진.PNG"
+]
+},
+{
+"uid": "10022838",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "수영보조용품(착용형)(어린이용 물놀이기구)",
+"model": "어린이 응급 처치 구명조끼, 만화 수영장 플로트 완장 부표",
+"brand": "QHSPE",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 착용 및 몸에 맞는 정도(버클의 안전성) 부적합\n- 부위: 버클\n- 측정값: 40 N\n- 기준치: 버클이 열리도록 하는데 소요되는 힘이 50 N 이상 되도록 장치를 하여야 한다",
+"hazard": "ㅇ 사용 중 버클이 풀리는 경우 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-9-50-57_어린이용_물놀이기구-9_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-9-50-57_어린이용_물놀이기구-9_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022839",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "수영보조용품(착용형)(어린이용 물놀이기구)",
+"model": "성인 어린이용 팔 플로트, 수영 풍선 팔 링, 어린이 플로팅 서클 슬리브, 부표",
+"brand": "APWIKOGER",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"physical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 ① 117.1배, ② 97.9배 초과\n- 부위: ① 시트(파랑), ② 주입구(투명)\n- 측정값: ① DIBP 0.593 %, DEHP 9.645 %, DINP 1.480 %, ② DIBP 8.211 %, DEHP 0.928 %, DINP 0.651 %\n- 기준치: 총 합 0.1 % 이하\nㅇ 부양(기구의 부양특성) 부적합\n- 부위: 완제품(완장-한쌍)\n- 측정값: 34 N (최저부력)\n- 기준치: 40 N 이상 (최저부력)\nㅇ 작은 부품 부적합\n- 부위: 공기주입구 마개\n- 측정값: 공기주입구 마개가 90 ± 2 N의 강도에 분리됨\n- 기준치: 작은 부품은 분리되지 않는 상태에서 90 ± 2 N의 강도에 견딜 수 있어야 한다",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 제품의 최저 부력이 기준치 미만일 경우 부양 성능 미달로 인해 익사 사고의 우려가 있음\nㅇ 제품을 삼켰을 경우 질식의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-9-51-44_어린이용_물놀이기구-8_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-9-51-44_어린이용_물놀이기구-8_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022840",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "어린이용 다이아몬드 팽창식 수영 링, 귀여운 수영장 플로트 튜브 장식, 야외",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(두께-본체) (50cm 이상 76cm 미만) 부적합\n- 부위: 제품 본체\n- 측정값: 0.21 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-9-52-38_어린이용_물놀이기구-7_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-9-52-38_어린이용_물놀이기구-7_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022841",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "아기 수영튜브, 풍선 장난감, 수영링, 물놀이용 튜브, 수영장, 여름 해변, 수영장",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(두께-본체) (50cm 이상 76cm 미만) 부적합\n- 부위: 제품 본체\n- 측정값: 0.23 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-1-9-53-13_어린이용_물놀이기구-5_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-1-9-53-13_어린이용_물놀이기구-5_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10022842",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "수영 반지 아기 수영 좌석 아기 장난감 귀여운 여름 풍선 유아 욕조 어린이 바퀴",
+"brand": "CatXaa",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 두께 기준치 20 % 미달\n- 부위: 본체\n- 측정값: 0.20 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-15-56-44_어린이용_물놀이기구4.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-15-56-44_어린이용_물놀이기구4(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022843",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "유니콘 플라밍고 수영 튜브 풍선형 풀 플로트 수영 링 여름 물놀이 수영 플로트 ﻿",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"physical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 183.1배 초과\n- 부위: 투명-플라스틱(공기주입부)\n- 측정값: DEHP 15.80 %, DINP 2.51 %\n- 기준치: 총 합 0.1 % 이하\n\nㅇ 두께 기준치 32% 미달\n- 부위: 본체\n- 측정값: 0.17 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-15-57-29_어린이용_물놀이기구2.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-15-57-30_어린이용_물놀이기구2(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022844",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입식 물놀이기구(어린이용 물놀이기구)",
+"model": "환경 PVC 어린이 수영 반지 물 장난감 해변 수영장 스티어링 휠 물 장난감",
+"brand": "CatXaa",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 두께 기준치 52 % 미달\n- 부위: 본체\n- 측정값: 0.12 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/03/202607/2026-7-3-15-58-10_어린이용_물놀이기구1.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 2차(여름용품)/04/202607/2026-7-3-15-58-11_어린이용_물놀이기구1(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022876",
+"publish_date": "2026-08-06",
+"group": "ride",
+"item": "킥보드(킥보드)",
+"model": "만 8-12세 아동용, 청소년 및 성인용 스쿠터",
+"brand": "LEEYV",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ접는 장치의 안전성 부적합\n - 부위: 접는 장치\n - 측정값: 발판 하단 연결부 파손으로 접힘\n - 기준치: 접힘 등 사용상 이상이 없을 것",
+"hazard": "ㅇ 접힘장치 접힘 등으로 인한 상해의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-48-24_킥보드-3_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-48-24_킥보드-3_부분사진(안전기준-접힘장치의_안전성).PNG"
+]
+},
+{
+"uid": "10022877",
+"publish_date": "2026-08-06",
+"group": "ride",
+"item": "킥보드(킥보드)",
+"model": "전문 스쿠터 익스트림 스쿠터 페달, 특수 기술 점프 판타지",
+"brand": "xinlilong",
+"making_country": "",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ브레이크 제동력 부적합\n - 부위: 풋 브레이크\n - 측정값:  7 mm 초과 이동 (계속 이동함)\n - 기준치: 7 mm 이상 이동하지 않아야 함",
+"hazard": "ㅇ 브레이크 제동력 저하로 인한 상해의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-54-13_킥보드-1_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-54-13_킥보드-1_부분사진(안전기준-브레이크_제동력).PNG"
+]
+},
+{
+"uid": "10022878",
+"publish_date": "2026-08-06",
+"group": "ride",
+"item": "전동킥보드(전동보드)",
+"model": "미니 접이식 성인용 전동 스쿠터",
+"brand": "SEALUP",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 최고속도\n - 부위: 완제품\n - 측정치: 39 km/h\n - 기준치: 25 km/h를 넘지 않아야 한다",
+"hazard": "ㅇ 과속으로 인한 사고가 발생할 수 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-56-16_전동보드(전동킥보드)-6_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-56-17_전동보드(전동킥보드)-6_부분사진(안전기준_최고속도).PNG"
+]
+},
+{
+"uid": "10022879",
+"publish_date": "2026-08-06",
+"group": "ride",
+"item": "전동킥보드(전동보드)",
+"model": "S5 ELECTRIC SCOOTER Advanced Tecjnology",
+"brand": "-",
+"making_country": "",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 최고속도 부적합\n- 측정값 : 30.1 km/h\n-  기준값 : 25 km/h",
+"hazard": "ㅇ 과속으로 인한 사고가 발생할 수 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-6-9-32-9_전동보드_4.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-6-9-32-9_전동보드_4.PNG"
+]
+},
+{
+"uid": "10022880",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "수영보조용품(착용형)(물놀이기구)",
+"model": "여름 수영 벨트 풀 플로트 수영 벨트",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 기구의 부양특성 기준치 12% 미달\n- 부위: 가슴벨트\n- 측정값: 22 N\n- 기준치: 최저부력 25 N\n\nㅇ 버클 및 기타 부착물의 안전성 부적합\n- 부위: 버클\n- 측정치: 25 N\n- 기준치: 50 N 이상\n\nㅇ 착용하는 기구의 완제품 하중시험 부적합\n- 부위: 조임 장치\n- 측정값: 착용한 방향으로 25 mm 이상 밀림\n- 기준치: 착용한 방향으로 25 mm 이상 밀리지 말아야 함",
+"hazard": "ㅇ 제품의 최저 부력이 기준치 미만일 경우 부양 성능 미달로 인한 익사 사고의 우려가 있음\nㅇ 사용 중 버클이 풀리는 경우 익사 사고의 우려가 있음\nㅇ 파손될 경우 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-3-17-50-15_물놀이기구23.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-3-17-50-15_물놀이기구23(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022881",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "성인용 수영장 튜브, 공기 주입식 수영장 튜브",
+"brand": "KASIYLUX",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 독립공기실 부적합\n- 부위: 완제품\n- 측정값: 공기실 1개\n- 기준치: 물놀이기구의 공기실은 2개의 이상의 독립된 공기실을 가지고 있어야 한다.\nㅇ 두께 부적합\n- 부위: 본체 합성수지\n- 측정값: 0.20 mm\n- 기준치: 본체 0.30 mm 이상",
+"hazard": "ㅇ 터짐 등의 파손 시 익사 사고의 우려가 있음\nㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-2-21-27-14_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-2-21-27-14_부분사진.PNG"
+]
+},
+{
+"uid": "10022882",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "Sumind 하트 풀 튜브 공기 주입식 수영 링 2개",
+"brand": "Sumind",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 독립공기실 부적합\n- 부위: 완제품\n- 측정값: 공기실 1개\n- 기준치: 물놀이기구의 공기실은 2개의 이상의 독립된 공기실을 가지고 있어야 한다.\nㅇ 두께 부적합\n- 부위: 본체 합성수지\n- 측정값: 0.19 mm\n- 기준치: 본체 0.30 mm 이상",
+"hazard": "ㅇ 터짐 등의 파손 시 익사 사고의 우려가 있음\nㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-2-21-29-11_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-2-21-29-11_부분사진.PNG"
+]
+},
+{
+"uid": "10022883",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "MoKo 공기 주입식 수영 반지, 귀여운 수영장 튜브",
+"brand": "MoKo",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 두께 기준치 16 % 미달\n- 부위: 본체\n- 측정값: 0.21 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-3-17-51-55_물놀이기구16.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-3-17-51-55_물놀이기구16(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022884",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "Drinking Buddies 수영장 덩어리 반지 - 라이프가드",
+"brand": "NPW",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 두께 기준치 36.7 % 미달\n- 부위: 본체\n- 측정값: 0.19 mm\n- 기준치: 0.30 mm 이상\n\nㅇ 인장절단하중 기준치 4.4 % 미달\n- 부위: 본체\n- 측정값: 4.3 kgf\n- 기준치: 4.5 kgf 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음\nㅇ 인장 절단 하중 기준치 미달로 인한 제품 파손 시 익사사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-3-17-52-26_물놀이기구15.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-3-17-52-27_물놀이기구15(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022885",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "수영장 튜브, 공기 주입식 수영장 튜브",
+"brand": "HeySplasah",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 독립공기실, 보조공기실의 용적 부적합\n- 부위: 본품\n- 측정값: 1개의 독립된 공기실, 보조공기실 없음\n- 기준치: 2개의 독립된 공기실과 적당한 용적의 보조공기실이 있어야 함\n\nㅇ 두께 기준치 26.7 % 미달\n- 부위: 본체\n- 측정값: 0.22 mm\n- 기준치: 0.30 mm 이상",
+"hazard": "ㅇ 터짐 등의 파손 시 익사 사고의 우려가 있음\nㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-3-17-52-49_물놀이기구14.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-3-17-52-49_물놀이기구14(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022886",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "YQ2510",
+"brand": "Rtudan",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 두께 기준치 16.7 % 미달\n- 부위: 본체\n- 측정값: 0.25 mm\n- 기준치: 0.30 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-3-17-53-11_물놀이기구13.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-3-17-53-11_물놀이기구13(부적합_부위).PNG"
+]
+},
+{
+"uid": "10022887",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "1pc 풍선 도넛 수영 반지 PVC",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 독립공기실 부적합\n- 부위: 완제품\n- 측정값: 공기실 1개\n- 기준치: 물놀이기구의 공기실은 2개의 이상의 독립된 공기실을 가지고 있어야 한다.\nㅇ 두께 부적합\n- 부위: 본체 합성수지\n- 측정값: 0.17 mm\n- 기준치: 본체 0.30 mm 이상",
+"hazard": "ㅇ 터짐 등의 파손 시 익사 사고의 우려가 있음\nㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-2-21-30-37_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-2-21-30-38_부분사진.PNG"
+]
+},
+{
+"uid": "10022888",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "HeySplash 수영장 플로트, 풍선 다이아몬드 링",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 독립공기실 부적합\n- 부위: 완제품\n- 측정값: 공기실 1개\n- 기준치: 물놀이기구의 공기실은 2개의 이상의 독립된 공기실을 가지고 있어야 한다.\nㅇ 두께 부적합\n- 부위: 본체 합성수지\n- 측정값: 0.23 mm\n- 기준치: 본체 0.30 mm 이상",
+"hazard": "ㅇ 터짐 등의 파손 시 익사 사고의 우려가 있음\nㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-2-21-31-39_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-2-21-31-39_부분사진.PNG"
+]
+},
+{
+"uid": "10022889",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "달콤한 사랑 수영 반지 90cm 풍선 PVC",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(본체 두께) (50 cm 이상 76 cm 미만) 부적합\n- 부위: 완제품\n- 측정값: 0.18 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202606/2026-6-30-14-13-21_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202606/2026-6-30-14-13-21_부분사진.PNG"
+]
+},
+{
+"uid": "10022890",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "1 PC 꽃무늬 수영 후프 겨드랑이 후프",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(본체 두께) (50 cm 이상 76 cm 미만) 부적합\n- 부위: 완제품\n- 측정값: 0.19 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202606/2026-6-30-14-8-39_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202606/2026-6-30-14-8-39_부분사진.PNG"
+]
+},
+{
+"uid": "10022891",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "1pc 두꺼운 PVC 풍선 수영 서클 스팽글",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(본체 두께) (50 cm 이상 76 cm 미만) 부적합\n- 부위: 완제품\n- 측정값: 0.20 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202606/2026-6-30-14-6-13_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202606/2026-6-30-14-6-13_부분사진.PNG"
+]
+},
+{
+"uid": "10022892",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "성인용 PVC 플라밍고 수영 링, 풀 파티 플로트 용품",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(본체 두께) (76 cm 이상) 부적합\n- 부위: 완제품\n- 측정값: (본체) 0.19 mm, (부분품) 0.19 mm\n- 기준치: (본체) 0.30 mm 이상, (부분품) 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202606/2026-6-30-14-3-4_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202606/2026-6-30-14-3-4_부분사진.PNG"
+]
+},
+{
+"uid": "10022893",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "2/4 여름용 풍선형 물놀이 아이스크림 세트",
+"brand": "",
+"making_country": "",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(본체 두께) (76 cm 이상) 부적합\n- 부위: 완제품\n- 측정값: (본체) 0.17 mm, (부분품) 0.19 mm\n- 기준치: (본체) 0.30 mm 이상, (부분품) 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202606/2026-6-30-13-43-19_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202606/2026-6-30-13-43-19_부분사진.PNG"
+]
+},
+{
+"uid": "10022894",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "두꺼운 풍선형 수영 링 풀 플로트 수영 용품",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(본체 두께) (76 cm 이상) 부적합\n- 부위: 완제품\n- 측정값: (본체) 0.21 mm, (부분품) 0.21 mm\n- 기준치: (본체) 0.30 mm 이상, (부분품) 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202606/2026-6-30-13-37-25_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202606/2026-6-30-13-37-26_부분사진.PNG"
+]
+},
+{
+"uid": "10022895",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "수박 모양의 풍선 수영 링",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(본체 두께) (50 cm 이상 76 cm 미만) 부적합\n- 부위: 완제품\n- 측정값: 0.18 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202606/2026-6-30-13-19-6_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202606/2026-6-30-13-19-6_부분사진.PNG"
+]
+},
+{
+"uid": "10022896",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "풍선 수박 모양의 수영 반지 풀 링 튜브 플로팅",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 치수 및 재료(본체 두께) (50 cm 이상 76 cm 미만) 부적합\n- 부위: 완제품\n- 측정값: 0.16 mm\n- 기준치: 0.25 mm 이상",
+"hazard": "ㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202606/2026-6-30-13-11-21_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202606/2026-6-30-13-11-21_부분사진.PNG"
+]
+},
+{
+"uid": "10022897",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "팽창식 수영 링 성인용 풀 플로트 팽창식",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 구조(독립공기실, 보조공기실의 용적) 부적합\n - 부위: 완제품\n - 측정값: 독립된 공기실 1개, 보조공기실 부재\n - 기준치: 2개 이상의 독립된 공기실을 가지고 있어야 하고 가장 큰 공기실이 파손됐을 경우라도 정원이 뜨기에 적당한 용적의 보조공기실을 가지고 있어야 한다.\n\nㅇ 치수 및 재료(본체 두께) 부적합\n - 부위: 제품 본체\n - 측정값:  0.21 mm\n - 기준치:  0.30 mm 이상",
+"hazard": "ㅇ 터짐 등의 파손 시 익사 사고의 우려가 있음\nㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-58-6_물놀이기구(공기주입물놀이기구)-2_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-58-6_물놀이기구(공기주입물놀이기구)-2_부분사진(안전기준_독립공기실,보조공기실의_용적_및_본체두께).PNG"
+]
+},
+{
+"uid": "10022898",
+"publish_date": "2026-08-06",
+"group": "water",
+"item": "공기주입물놀이기구(물놀이기구)",
+"model": "HJ0575300",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 구조(독립공기실, 보조공기실의 용적) 부적합\n - 부위: 완제품\n - 측정값: 독립된 공기실 1개, 보조공기실 부재\n - 기준치: 2개 이상의 독립된 공기실을 가지고 있어야 하고 가장 큰 공기실이 파손됐을 경우라도 정원이 뜨기에 적당한 용적의 보조공기실을 가지고 있어야 한다.\n\nㅇ 치수 및 재료(본체 두께) 부적합\n - 부위: 제품 본체\n - 측정값:  0.15 mm\n - 기준치:  0.30 mm 이상",
+"hazard": "ㅇ 터짐 등의 파손 시 익사 사고의 우려가 있음\nㅇ 제품에 사용되는 재료의 두께가 기준치 이하일 경우 터짐 등의 파손 및 익사 사고의 우려가 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/03/202607/2026-7-3-14-59-28_물놀이기구(공기주입물놀이기구)-1_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 2차(여름용품)/04/202607/2026-7-3-14-59-28_물놀이기구(공기주입물놀이기구)-1_부분사진(안전기준_독립공기실,보조공기실의_용적_및_본체두께).PNG"
+]
+},
+{
+"uid": "10022976",
+"publish_date": "2026-08-06",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "하이콜리티 10인치 플러시 마운트 LED 천장 조명, 17W 1100lm, 2700K/3000K/3500K/4000K/5000K",
+"brand": "-",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 연면거리 및 공간거리 부적합\n1. 극성이 다른 충전부 사이 연면거리 미비\n- 기준값 2.5 mm(연면거리), 1.5 mm(공간거리) / 측정값 1.98 mm",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-1-14-7-35_20260629_103321.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-1-14-7-35_20260629_103301.PNG"
+]
+},
+{
+"uid": "10022977",
+"publish_date": "2026-08-06",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "EIDISUNY 32W 모던 LED 천장 조명, 소형 매립형 조명, 6500K 냉백색 천장 램프, 거실, 침실, 욕실",
+"brand": "-",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n１. 감전에 대한 보호 부적합\n - 커버가 손으로 열리고 열린 상태에서 충전부(LED모듈) 노출\n2. 연면거리 및 공간거리 부적합\n- 충전부(LED모듈)와 접근가능한 금속부 사이 연면거리 및 공간거리 미비\nㅇ연면거리\n- 측정값: 0.9 mm\n- 기준치: 2.5 mm\nㅇ공간거리\n- 측정값: 0.9 mm\n- 기준치: 1.5 mm",
+"hazard": "ㅇ 충전부 접촉 시 감전의 위험이 있음\nㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-3-18-29-16_KakaoTalk_20260703_164407422_26.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-3-18-29-16_KakaoTalk_20260703_164407422_28.PNG"
+]
+},
+{
+"uid": "10022978",
+"publish_date": "2026-08-06",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "모던 LED 천장 조명, 6500K 매립형 천장 램프, 50W 금속 스마트 천장 샹들리에 조명기구",
+"brand": "-",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n１. 감전에 대한 보호 부적합\n - 커버가 손으로 열리고 열린 상태에서 충전부(LED모듈) 노출\n2. 연면거리 및 공간거리 부적합\n- 충전부(LED모듈)와 접근가능한 금속부 사이 연면거리 및 공간거리 미비\nㅇ연면거리\n- 측정값: 0.9 mm\n- 기준치: 2.5 mm\nㅇ공간거리\n- 측정값: 0.9 mm\n- 기준치: 1.5 mm",
+"hazard": "ㅇ 충전부 접촉 시 감전의 위험이 있음\nㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-3-18-32-26_KakaoTalk_20260703_164407422_20.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-3-18-32-26_KakaoTalk_20260703_164407422_15.PNG"
+]
+},
+{
+"uid": "10022979",
+"publish_date": "2026-08-06",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "원형 모던 LED 플러시 마운트 천장 조명, 24W LED 조명기구, 블랙 색상, 식당, 침실, 주방",
+"brand": "-",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 연면거리 및 공간거리 부적합\n-  충전부(LED모듈패턴)과 접근가능부(금속외함)사이 절연거리 미비\n기준값 1.49 mm, 측정값 약 1.09 mm",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202606/2026-6-30-11-31-19_전면.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202606/2026-6-30-11-31-19_후면.PNG"
+]
+},
+{
+"uid": "10022980",
+"publish_date": "2026-08-06",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "모던 미니멀리스트 삼중링 천장등, 블랙/실버/골드 LED 삼색 조명 (웜화이트, 중성화이트, 콜드화이트)",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 연면거리 및 공간거리 부적합\n- 충전부(LED패턴)와 외함(금속) 사이 절연거리 미비\n기준값 1.43mm, 측정값 0.73 mm",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202606/2026-6-30-11-35-19_전면.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202606/2026-6-30-11-35-20_후면.PNG"
+]
+},
+{
+"uid": "10022981",
+"publish_date": "2026-08-06",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "USB C 충전기, 45W 4포트 USBC 플러그 충전기 고속 충전, 다중 QC 3.0+PD 고속 벽면 어댑터 Type C",
+"brand": "CIOFYNT",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 절연 재질 및 요구사항 부적합(온도 상승 부적합)\n- 트랜스포머 권선 측정온도: 120.7 ℃(264 V), 허용치: 110 ℃\n- 트랜스포머 코어 측정온도: 115.7 ℃(264 V), 허용치: 110 ℃",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-1-17-1-47_IMG_7220.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-1-17-1-48_IMG_7223.PNG"
+]
+},
+{
+"uid": "10022982",
+"publish_date": "2026-08-06",
+"group": "battery",
+"item": "전지(전지(충전지만 해당))",
+"model": "E-스쿠터, 8.5인치 전동 스쿠터 앱 기능 포함, 휴대폰 거치대 및 도난 방지 기능, 25-30km, 접이식",
+"brand": "SUNNIGOO",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 과충전시험 부적합\n- 전지 최대상승온도 :  499.7 ℃\n- 과충전전압 : 51 V\n- 과충전전류 : 20.8 A",
+"hazard": "ㅇ 발화 및 폭발의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-1-9-43-31_전면_촬영.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-1-9-43-32_후면_촬영.PNG"
+]
+},
+{
+"uid": "10022983",
+"publish_date": "2026-08-06",
+"group": "battery",
+"item": "전지(전지(충전지만 해당))",
+"model": "2024 새로운 반도체 냉동 고속 휴대용 전기 팬 4000mAh USB 휴대용 충전식 야외 소형 팬",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ 최중결함\n1. 외부단락 시험 부적합\n(연결된 단전지 상 실장된 와이어 소손 확인됨)",
+"hazard": "ㅇ 과전류가 흐를시 과열로 인한 발화 또는 폭발의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-3-18-36-49_IMG_0195.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-3-18-36-50_IMG_0201.PNG"
+]
+},
+{
+"uid": "10022984",
+"publish_date": "2026-08-06",
+"group": "battery",
+"item": "전지(전지(충전지만 해당))",
+"model": "200000 mAh 태양광 보조베터리 초고속 충전 초대용량 USB 유형 C LED 조명 Xiaomi iPhone 15용 4 in1 야외 보조베터리",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 과충전 시험 부적합\n- 보호회로 부품 손상됨",
+"hazard": "ㅇ 발화 및 폭발의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-1-14-34-39_20260618_112426.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-1-14-34-40_20260618_112203.PNG"
+]
+},
+{
+"uid": "10022985",
+"publish_date": "2026-08-06",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "모던 LED 천장 조명, AC90-260V 샹들리에 천장 조명, 거실 장식, 24W",
+"brand": "IRALAN",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 연면거리 및 공간거리 부적합\n1. 충전부와 외곽금속 및 부착표면 사이\n연면, 공간거리 미비\n- 기준값 5.0 mm(연면거리), 3.0 mm(공간거리) / 측정값 1.03 mm,\n\nㅇ 전기적 강도 부적합\n- AC 2 880 V견디지 못함",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음\nㅇ 절연파괴에 의한 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-1-17-8-16_IMG_2907.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-1-17-8-16_IMG_2903.PNG"
+]
+},
+{
+"uid": "10022986",
+"publish_date": "2026-08-06",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "실내 LED 벽 램프 거실 장식 램프 홈 조명기구 다락방 계단 램프 원형 알루미늄 AC 90-260 볼트",
+"brand": "RTONTR",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 연면거리 및 공간거리 부적합\n1. 극성이 다른 충전부 사이 연면 거리 미비\n- 기준값 2.5 mm(연면거리), 1.5 mm(공간거리) / 측정값 2.07 mm,\n\n2. 충전부와 외곽금속 및 부착표면 사이\n연면, 공간거리 미비\n- 기준값 5.0 mm(연면거리), 3.0 mm(공간거리) / 측정값 0.62 mm,\n\nㅇ 전기적 강도 부적합\n- AC 2 880 V 견디지 못함",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음\nㅇ 절연파괴에 의한 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-1-14-11-26_IMG_2887.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-1-14-11-26_IMG_2886.PNG"
+]
+},
+{
+"uid": "10022987",
+"publish_date": "2026-08-06",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "북유럽 LED 천장 조명 나무 마카롱 원형 천장 램프 현대 간단한 침실 발코니 연구 홈 장식 조명",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n１. 감전에 대한 보호 부적합\n - 커버가 손으로 열리고 열린 상태에서 충전부(LED모듈) 노출\n2. 연면거리 및 공간거리 부적합\n- 충전부(LED모듈)와 접근가능한 금속부 사이 연면거리 및 공간거리 미비\nㅇ연면거리\n- 측정값: 1.3 mm\n- 기준치: 2.5 mm\nㅇ공간거리\n- 측정값: 1.3 mm\n- 기준치: 1.5 mm",
+"hazard": "ㅇ 충전부 접촉 시 감전의 위험이 있음\nㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-3-19-15-33_KakaoTalk_20260703_164336907_13.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-3-19-15-33_KakaoTalk_20260703_164336907_15.PNG"
+]
+},
+{
+"uid": "10022988",
+"publish_date": "2026-08-06",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "PIR 모션 센서 천장 조명 15w 20w 30w 40w 모션 탐지기 복도 차고 계단 발코니 220V에 대 한 현대 천장 조명",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 연면거리 및 공간거리 부적합\n- 충전부(컨버터부)과 외함(닿을수있는부) 사이 절연거리 미비\n기준값 5.0 mm, 측정값 1.53 mm\n\nㅇ (최중결함) 전기적 강도 부적합\n- 충전부와 부착 표면사이 부적합 2종등기구 2880 V 부적합",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음\nㅇ 과전압이 흐를시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202606/2026-6-30-11-37-42_전면.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202606/2026-6-30-11-37-43_후면.PNG"
+]
+},
+{
+"uid": "10022989",
+"publish_date": "2026-08-06",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "현대 LED 천장 조명 2 링 크리 에이 티브 디자인 천장 조명 실내 조명기구 복도 발코니 통로 사무실 조명",
+"brand": "RmmKss",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n１. 감전에 대한 보호 부적합\n - 커버가 손으로 열리고 열린 상태에서 충전부(LED모듈) 노출\n2. 연면거리 및 공간거리 부적합\n- 충전부(LED모듈)와 접근가능한 금속부 사이 연면거리 및 공간거리 미비\nㅇ연면거리\n- 측정값: 0.9 mm\n- 기준치: 5.0 mm\n(제품에 접지가 없어 2종 기기 기준으로 시험)\nㅇ공간거리\n- 측정값: 0.9 mm\n- 기준치: 3.0 mm\n(제품에 접지가 없어 2종 기기 기준으로 시험)",
+"hazard": "ㅇ 충전부 접촉 시 감전의 위험이 있음\nㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-3-19-17-30_KakaoTalk_20260703_164336907_03.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-3-19-17-30_KakaoTalk_20260703_164336907_09.PNG"
+]
+},
+{
+"uid": "10022990",
+"publish_date": "2026-08-06",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "EU/US/UK 3 포트 USB 여행용 충전기 충전 벽 iPhone 용 충전 Samsung Xiaomi 모바일 플러그 충전 어댑터",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 절연 재질 및 요구 사항 부적합\n  - 트랜스포머 T1 절연거리\n   연면거리(측정) 0 mm, (기준) 5.0 mm 이상\n   공간거리(측정) 0 mm, (기준) 4.0 mm 이상\n  - 1차-2차 PCB 절연거리\n   연면거리(측정) 2.7 mm, (기준) 5.0 mm 이상\n   공간거리(측정) 2.7 mm, (기준) 4.0 mm 이상\nㅇ 내전압 시험 부적합\n  - 1차-2차 사이 DC 4000 V 부적합",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음\nㅇ 절연파괴에 의한 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-1-16-55-56_20260619_143155.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-1-16-55-56_20260619_143422.PNG"
+]
+},
+{
+"uid": "10022991",
+"publish_date": "2026-08-06",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "USB C GaN 충전기 240W 5 in 1 고속 충전 휴대폰 충전기 전원 어댑터 아이폰 삼성 샤오미 타입 C EU/US 플러그 벽면 충전기",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 절연 재질 및 요구사항 부적합\n  - 변압기 절연거리 부적합\n    (공간거리 기준치: 3.0 mm, 측정치: 0 mm)\n    (연면거리 기준치: 5.0 mm, 측정치: 0 mm)\n  - PCB상 1차 2차 절연거리 부적합\n    (공간거리 기준치: 3.0 mm, 측정치: 2.5 mm)\n    (연면거리 기준치: 5.0 mm, 측정치: 2.5 mm)\n\nㅇ 내전압 시험 부적합\n  - 1차 2차 내전압 시험 부적합",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음\nㅇ 절연파괴에 의한 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-1-16-52-35_IMG_7236.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-1-16-52-36_IMG_7237.PNG"
+]
+},
+{
+"uid": "10022992",
+"publish_date": "2026-08-06",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "240W USB 충전기 6포트 타입 C 초고속 충전 모바일 폰 충전 어댑터 USB PD3.0 EU/UK/US",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "○ 공간 및 연면거리 (최중결함)\n* 1차(Y-Cap.1) - 2차(Y-Cap.1) 사이 절연거리 미비\n- 공간거리 측정치: 3.12 mm (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 3.12 mm (기준치: 5.0 mm 이상)\n\n* 1차(Y-Cap.2) - 2차(Y-Cap.2) 사이 절연거리 미비\n- 공간거리 측정치: 3.00 mm (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 3.00 mm (기준치: 5.0 mm 이상)\n\n* 1차(PCB) - 2차(Trans. T1) 사이 절연거리 미비\n- 공간거리 측정치: 2.71 mm (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 2.71 mm (기준치: 5.0 mm 이상)\n\n* 1차(PCB) - 2차(Trans. T2) 사이 절연거리 미비\n- 공간거리 측정치: 2.34 mm (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 2.34 mm (기준치: 5.0 mm 이상)",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202607/2026-7-3-19-26-21_KakaoTalk_20260611_162929354_04.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202607/2026-7-3-19-26-22_KakaoTalk_20260611_162929354_06.PNG"
+]
+},
+{
+"uid": "10022993",
+"publish_date": "2026-08-06",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "Xiaomi 용 67W USB 고속 충전기 14 13 12 11 10 Ultra Redmi Note 12T 13 Pro",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 온도상승 부적합\n- Transformer: 121.7 도 (기준치: 110 도)\n\nㅇ (최중결함) 연면거리 및 공간거리 부적합\n- 1-2차 간 강화절연거리\n• [부품] U4:  연면거리 4.4 mm (기준치: 5.0mm)\n• [부품] CY1: 공간거리 2.8 mm / 연면거리 2.8 mm (기준치: 4.0mm/5.0mm)\n• [부품] T1: 공간거리 2.0 mm / 연면거리 2.0 mm (기준: 4.0mm/5.0mm)\n\nㅇ (최중결함) 내전압 부적합\n- 1차및 2차 간 DC 4 000 V 인가시 견디지 못함",
+"hazard": "ㅇ 기준온도 초과시 제품 화재의 위험이 있음\nㅇ 제품 표면 접촉 시 감전의 위험이 있음\nㅇ 과전압이 흐를시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202606/2026-6-30-13-27-20_1.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202606/2026-6-30-13-27-20_3.PNG"
+]
+},
+{
+"uid": "10022994",
+"publish_date": "2026-08-06",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "Quick Charge 3.0 Fast Charger Muti Total 120W 4 Port USB Type C",
+"brand": "Maerknon",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 연면거리 및 공간거리 부적합\n- 1차 기초절연거리 및1-2차 간 강화절연거리\n• [충전부] L-N: 공간거리 1.0 mm / 연면거리 1.0 mm (기준치: 2.0mm/2.5mm)\n• [부품] CY1: 공간거리 1.3 mm / 연면거리 1.3 mm (기준치: 4.0mm/5.0mm)\n• [부품] T1: 공간거리 1.7 mm / 연면거리 1.7 mm (기준: 4.0mm/5.0mm)\n• [부품] T1 내부: 공간거리 0 mm / 연면거리 0 mm (기준: 4.0mm/5.0mm)\n\nㅇ (최중결함) 내전압 부적합\n- 1차및 2차 간 DC 4 000 V 인가시 견디지 못함",
+"hazard": "ㅇ 제품 표면 접촉 시 감전의 위험이 있음\nㅇ 과전압이 흐를시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202606/2026-6-30-13-24-46_1.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202606/2026-6-30-13-24-46_3.PNG"
+]
+},
+{
+"uid": "10022995",
+"publish_date": "2026-08-06",
+"group": "home_electric",
+"item": "전기토스터(주방용 전열기구)",
+"model": "와플용 전기 토스터기, 조절 가능한 자동 아침 식사 기계, 4 슬라이스",
+"brand": "Kesoto",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함) 온도상승 기준치 초과\n- 외함 118 K [기준값 55K]",
+"hazard": "ㅇ 기준온도 초과시 제품 화재의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/03/202606/2026-6-30-13-52-22_20260609_070245.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 2차(여름용품)/04/202606/2026-6-30-13-52-22_20260609_070303.PNG"
+]
+},
+{
+"uid": "10023236",
+"publish_date": "2026-11-26",
+"group": "lighting",
+"item": "LED등기구(일반조명기구)",
+"model": "ASD LED 18",
+"brand": "ASD",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n１. 감전에 대한 보호 부적합\n - 커버가 손으로 열리고 열린 상태에서 충전부(LED모듈) 노출",
+"hazard": "ㅇ 전원부에 닿을 수 있는 위험이 존재하여 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/03/2026/2026-11-4-11-40-38_KakaoTalk_20261030_152742984_06.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/04/2026/2026-11-4-11-40-38_KakaoTalk_20261030_152742984_07.PNG"
+]
+},
+{
+"uid": "10023237",
+"publish_date": "2026-11-26",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "USB C 벽면 충전기 블록, 듀얼 포트 PD 전력 전달 고속 Type C 충전기 플러그",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 절연재질 및 요구사항\n- 시험전압 AC 90 V, 60 Hz에서 Transformer 온도상승 부적합 (기준치 110 ℃, 측정치(Coil 121.8 ℃, Core 119.3 ℃))",
+"hazard": "ㅇ 제품 상의 절연 파괴로 인한 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/03/2026/2026-11-5-9-57-23_20261015_094806.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/04/2026/2026-11-5-9-57-23_20261015_094815.PNG"
+]
+},
+{
+"uid": "10023238",
+"publish_date": "2026-11-26",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "20W USB C Fast European Plug Adapter for iPhone",
+"brand": "Anigaduo",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 절연재질 및 요구사항\n- 시험전압 AC 90 V, 60 Hz에서 Transformer 온도상승 부적합 (기준치 110 ℃, 측정치(Coil 121.0 ℃, Core 113.9 ℃))\n\nㅇ 공간거리 및 연면거리\n- Y-capacitor(CY1) 1차-2차 절연거리 미비 (기준치 공간거리 4.0 mm 이상, 연면거리 5.0 mm 이상, 측정치 3.33 mm)\n- Transformer(T1) 1차-2차 절연거리 미비 (기준치 공간거리 4.0 mm 이상, 연면거리 5.0 mm 이상, 측정치 0.0 mm)\n\nㅇ 내전압 시험\n- 1차-2차(Output terminal) 사이 시험전압 DC 4 000 V 견디지 못함",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음\nㅇ 과전압이 흐를시 감전의 위험이 있음\nㅇ 제품 상의 절연 파괴로 인한 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/03/2026/2026-11-5-10-32-58_IMG_6511.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/04/2026/2026-11-5-10-32-58_IMG_6517.PNG"
+]
+},
+{
+"uid": "10023239",
+"publish_date": "2026-11-26",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "European Charger Plug，EU Travel Plug Adapter,2 Pac",
+"brand": "Akrnoe SC",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n１.공간 및 연면거리 (최중결함)\n* 1차(Y-Cap.) - 2차(Y-Cap.) 사이 절연거리 미비\n- 공간거리 측정치: 2.81 mm (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 2.81 mm (기준치: 5.0 mm 이상)\n\n* 1차(Opto.) - 2차(PCB) 사이 절연거리 미비\n- 공간거리 측정치: 3.90 mm (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 3.90 mm (기준치: 5.0 mm 이상)\n\n* 1차(PCB Trans. T1) - 2차(PCB Trans. T1)\n   사이 절연거리 미비\n- 공간거리 측정치: 2.91 mm (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 2.91 mm (기준치: 5.0 mm 이상)\n\n* 1차(PCB Trans. T2) - 2차(PCB Trans. T2)\n   사이 절연거리 미비\n- 공간거리 측정치: 4.31 mm (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 4.31 mm (기준치: 5.0 mm 이상)",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/03/2026/2026-11-4-11-38-39_KakaoTalk_20261026_133203205_02.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/04/2026/2026-11-4-11-38-41_KakaoTalk_20261026_133203205_04.PNG"
+]
+},
+{
+"uid": "10023240",
+"publish_date": "2026-11-26",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "European USB C Charger, 40W PD4.0 European Travel",
+"brand": "CARZONJX",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n1. 공간 및 연면거리 (최중결함)\n* 1차(Y-Cap.) - 2차(Y-Cap.) 사이 절연거리 미비\n- 공간거리 측정치: 2.51 mm (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 2.51 mm (기준치: 5.0 mm 이상)\n\n* 1차(Opto.) - 2차(PCB) 사이 절연거리 미비\n- 공간거리 측정치: 2.12 mm (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 2.12 mm (기준치: 5.0 mm 이상)\n\n* 1차(PCB Trans.) - 2차(PCB Trans.)\n   사이 절연거리 미비\n- 공간거리 측정치: 3.51 mm (기준치: 4.0 mm 이상)\n- 연면거리 측정치: 3.51 mm (기준치: 5.0 mm 이상)",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/03/2026/2026-11-4-11-37-5_KakaoTalk_20261016_152835263_02.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/04/2026/2026-11-4-11-37-6_KakaoTalk_20261016_152835263_02.PNG"
+]
+},
+{
+"uid": "10023241",
+"publish_date": "2026-11-26",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "European Wall Charger, Vifigen 2-Pack USB 2.1AMP",
+"brand": "VIFIGEN",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "1. 트랜스포머 온도 부적합\n90V/60Hz: T1 coil 128.5 °C/ T1 core 112.8 °C (기준치: 110 °C)\n264V/60Hz: T1 coil 129.7 °C/ T1 core 115.0 °C (기준치: 110 °C)\n2. 1-2차 간 강화절연거리 부적합\nCY1: 공간거리 2.6 mm / 연면거리 2.6 mm (기준치: 4.0mm/5.0mm)\nT1: 공간거리 1.5 mm / 연면거리 1.5 mm (기준치: 4.0mm/5.0mm)",
+"hazard": "ㅇ 기준온도 초과시 제품 화재의 위험이 있음\nㅇ 제품 표면 접촉 시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/03/2026/2026-11-3-18-53-25_2.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/04/2026/2026-11-3-18-53-26_4-1.PNG"
+]
+},
+{
+"uid": "10023242",
+"publish_date": "2026-11-26",
+"group": "power_supply",
+"item": "직류전원장치(직류전원장치)",
+"model": "Essager 100W USB Type C 충전기 65W PD Quick Charge4",
+"brand": "ESSAGER",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 공간거리 및 연면거리\n- Transformer: 1차-2차 절연거리 미비( 기준치 공간거리 3.0 mm이상, 기준치 연면거리 5.0 mm이상, 측정치: 0.0 mm)\n- Y-capacitor(CY3) 1차-2차 절연거리 미비 (기준치 연면거리 5.0 mm 이상, 측정치 4.6 mm)\n- PCB 1차-2차 절연거리 미비 (기준치 연면거리 5.0 mm 이상, 측정치 3.7 mm)\n\nㅇ 내전압 시험\n- 1차-2차(Output terminal) 사이 시험전압 DC 4 000 V 견디지 못함",
+"hazard": "ㅇ 절연거리가 부족할 경우 도전부를 사람이 만질 시 감전의 위험이 있음\nㅇ 과전압이 흐를시 감전의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/03/2026/2026-11-5-9-59-37_20261031_082321.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/04/2026/2026-11-5-9-59-38_20261031_082331.PNG"
+]
+},
+{
+"uid": "10023243",
+"publish_date": "2026-11-26",
+"group": "home_electric",
+"item": "(교)전기찜질기(교류전원을 사용하는 전기찜질기, 발 보온기)",
+"model": "Electric Heating Pad for Seniors, 20\"x24\" Heat Wra",
+"brand": "ZUODUN",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n1. 온도상승 시험 부적합\n- 표면 기준치 : 50 ℃(50 ℃ 초과할떄 부터 2시간 이후 최대값)\n- 표면 측정치 : 76.1 ℃",
+"hazard": "ㅇ 통상 사용 시 신체에 접촉될 경우 화상의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/03/2026/2026-11-5-9-14-49_KakaoTalk_20261102_130253327_13.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/04/2026/2026-11-5-9-14-50_KakaoTalk_20261102_130253327_25.PNG"
+]
+},
+{
+"uid": "10023244",
+"publish_date": "2026-11-26",
+"group": "home_electric",
+"item": "(교)전기찜질기(교류전원을 사용하는 전기찜질기, 발 보온기)",
+"model": "Pure Enrichment PureRelief Ultra-Wide Microplush",
+"brand": "Pure Enrichment",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ온도상승 표면온도\n기준치 초과\n-기준치: 50.0 ℃\n-측정치: 62.1 ℃, 64.0 ℃",
+"hazard": "ㅇ 통상 사용 시 신체에 접촉될 경우 화상의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/03/2026/2026-11-3-18-51-30_제품외부.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/04/2026/2026-11-3-18-51-31_제품_부적합사진.PNG"
+]
+},
+{
+"uid": "10023245",
+"publish_date": "2026-11-26",
+"group": "home_electric",
+"item": "(교)전기찜질기(교류전원을 사용하는 전기찜질기, 발 보온기)",
+"model": "30*60cm 천연 옥석 온열 패드 노인 애완동물용 9단계 온찜질 타이밍 매트 손 다리 복부 여름용 쿨 시트 쿠션",
+"brand": "PASTSKY",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n1. 온도상승 시험 부적합\n- 표면 기준치 : 50 ℃ (50 ℃ 초과할때 부터 2시간 이후 최대값)\n- 표면 측정치 : 66.3 ℃",
+"hazard": "ㅇ 통상 사용 시 신체에 접촉될 경우 화상의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/03/2026/2026-11-5-9-13-14_KakaoTalk_20261102_123606092_08.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/04/2026/2026-11-5-9-13-15_KakaoTalk_20261102_123606092_12.PNG"
+]
+},
+{
+"uid": "10023247",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "중의류(아섬)(아동용 섬유제품)",
+"model": "어린이 장갑 방수 야외 전체 손가락 열 장갑 어린이 겨울 눈 장갑",
+"brand": "YIYUEQIANLI",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead",
+"nonylphenol"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 ①1.8배, ② 114.5배 초과\n- 부위: ① 조절탭 ② 미끄럼방지원단코팅\n- 측정값: ① 0.18 %(DEHP 0.08 %,  DBP 0.08 %, DINP 0.02 %), ② 11.45 %(DEHP 0.34 %, DBP 11.11 %)\n- 기준치: 총 합 0.1 % 이하\n\nㅇ 총 납 함유량 기준치 1.2배 초과\n- 부위: 조절탭\n- 측정값: 127 mg/kg\n- 기준치: 100 mg/kg 이하\n\nㅇ 노닐페놀 기준치 1.1배 초과\n- 부위: 안감화이트원단(엄지손가락)\n- 측정값: NPEO 118 mg/kg\n- 기준치: 총 합 100 mg/kg 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 노닐페놀에 노출될 경우 생식기 발달장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-2-16-22-14_아동용_섬유제품-34.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-2-16-22-30_아동용_섬유제품-34(부적합_부위).PNG"
+]
+},
+{
+"uid": "10023248",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "중의류(아섬)(아동용 섬유제품)",
+"model": "야외 겨울 어린이 소년 소녀 스키 장갑 인쇄 방풍 라이닝 딱지",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치  112.5배 초과\n- 부위: 검정패치\n- 측정값: 11.25 %(DEHP 11.15 %, DBP 0.01 %, DINP 0.09 %)\n- 기준치: 총 합 0.1 % 이하\n\nㅇ 총 납 함유량 기준치 2.2배 초과\n- 부위: 검정패치\n- 측정값: 222 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-2-16-23-32_아동용_섬유제품-33.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-2-16-23-33_아동용_섬유제품-33(부적합_부위).PNG"
+]
+},
+{
+"uid": "10023249",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "중의류(아섬)(아동용 섬유제품)",
+"model": "어린이 겨울 따뜻한 방풍 추운 날씨 야외 스포츠 장갑 소년 소녀",
+"brand": "MOONBIFFY",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"nonylphenol"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 ①1.5배, ② 405.2배 초과\n- 부위: ① 조절탭 ② 미끄럼방지원단코팅\n- 측정값: ① 0.15 %(DEHP 0.13 %, DINP 0.02 %), ② 40.52 %(DEHP 40.51 %, DBP 0.01 %)\n- 기준치: 총 합 0.1 % 이하\n\nㅇ 노닐페놀 기준치 5.4배 초과\n- 부위: 미끄럼방지코팅원단\n- 측정값: NPEO 542 mg/kg\n- 기준치: 총 합 100 mg/kg 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능\nㅇ 노닐페놀에 노출될 경우 생식기 발달장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-2-16-24-24_아동용_섬유제품-32.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-2-16-24-25_아동용_섬유제품-32(부적합_부위).PNG"
+]
+},
+{
+"uid": "10023250",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "중의류(아섬)(아동용 섬유제품)",
+"model": "아이들이 좋아하는 푹신한 귀마개 재미있는 디자인 따뜻한 귀마개",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 카드뮴 기준치 5.7배 초과\n- 부위: 연질플라스틱투명귀장식\n- 측정값: 432 mg/kg\n- 기준치: 75 mg/kg 이하\n\nㅇ 프탈레이트계 가소제 기준치 150.6배 초과\n- 부위: 연질플라스틱투명귀장식\n- 측정값: DEHP 15.066 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-3-10-31-26_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-3-10-31-26_부분사진.PNG"
+]
+},
+{
+"uid": "10023251",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "Taiyin 2피스 플라워 걸 랩 숄 인조 모피 여아용 프린세스 숄더",
+"brand": "Taiyin",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 코드 및 조임끈 부적합\n- 부위: 아동복의 머리, 목, 가슴상단 부분(A부분)의 리본\n- 측정값: 기능성코드 (좌) 60.0 cm, (우) 60.0 cm\n- 기준치: 3.3.2 기능성 코드는 길이가 7.5 cm 이하여야 한다. 기능성 코드는 탄성 코드로 만들면 안 된다.",
+"hazard": "ㅇ 코드 및 조임끈의 끼임, 얽힘 등으로 인한 사고 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-4-12-3-25_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-4-12-3-25_부분사진.PNG"
+]
+},
+{
+"uid": "10023252",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "야외 방풍 스카프 어린이 소년 소녀 스카프 겨울 따뜻한 패션",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"nonylphenol"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ노닐페놀 총 함량 기준치 1.03배 초과\n-부위:원단1-분홍체크\n-측정값:NPEO 103 mg/kg\n-기준치:총 합 100 mg/kg 이하",
+"hazard": "ㅇ 노닐페놀에 노출될 경우 생식기 발달장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-10-29-19-58-6_아동용_섬유제품11_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-10-29-19-58-6_아동용_섬유제품11_부분.PNG"
+]
+},
+{
+"uid": "10023253",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "Camptrace 아기 유아 겨울 이어플랩 모자 플리스 안감",
+"brand": "Camptrace",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 1.6배 초과\n- 부위: 방울 단추 금속(수)\n- 측정값: 166 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-3-9-4-33_아동용_섬유제품-7_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-3-9-4-34_아동용_섬유제품-7_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10023254",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "한국 단색 코듀로이 어린이 멜론 모자, 3-7 세 어린이 모자, 소년 소녀",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 폼알데하이드 기준치 ① 1.9배, ② 3.5배 초과\n- 부위: ① 원단검정안감테이프, ② 원단검정땀테이프\n- 측정값: ① 147.5 mg/kg, ② 262.7 mg/kg\n- 기준치: 75 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-3-10-31-52_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-3-10-31-52_부분사진.PNG"
+]
+},
+{
+"uid": "10023255",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "귀 덮개가 있는 어린이 겨울 모자 - 소년과 소녀를 위한 부드럽고 따뜻한 비니",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate",
+"lead",
+"cadmium"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 5.3배 초과\n- 부위: 로고 연질 MIX\n- 측정값: 530 mg/kg\n- 기준치: 100 mg/kg 이하\nㅇ 총 카드뮴 기준치 2.9배 초과\n- 부위: 로고 연질 MIX\n- 측정값: 222 mg/kg\n- 기준치: 75 mg/kg 이하\nㅇ 프탈레이트계 가소제 기준치 346.7배 초과\n- 부위: 로고 연질 MIX\n- 측정값: DEHP 34.540 %, DBP 0.132 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능\nㅇ 카드뮴에 노출될 경우 신장, 호흡기계 부작용 및 어린이 학습능력 저하 유발 가능\nㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-3-9-5-50_아동용_섬유제품-2_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-3-9-5-50_아동용_섬유제품-2_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10023256",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "외의류(아섬)(아동용 섬유제품)",
+"model": "어린이용 니트 겨울 모자 귀 보호 따뜻한 면 스카프 헤드 커버",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"nonylphenol"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 노닐페놀 총 함량 기준치 6.0배 초과\n- 부위: 겉감 (회색)\n- 측정값: NPEO 605 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 노닐페놀에 노출될 경우 생식기 발달장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-3-9-6-49_아동용_섬유제품-1_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-5-8-10-39_아동용_섬유제품-1_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10023257",
+"publish_date": "2026-11-26",
+"group": "kids_leather",
+"item": "어린이용 가죽제품(어린이용 가죽제품)",
+"model": "어린이 가죽 부츠 여아 패션 가을 겨울 신상 캐주얼 편안한 숏 부츠",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 70.2 배 초과\n- 부위: (갑피) 갈색 코팅\n- 측정값: 6 326.4 mg/kg\n- 기준치: 90 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-4-12-4-3_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-4-12-4-3_부분사진.PNG"
+]
+},
+{
+"uid": "10023258",
+"publish_date": "2026-11-26",
+"group": "kids_leather",
+"item": "어린이용 가죽제품(어린이용 가죽제품)",
+"model": "어린이용 스노우 부츠. 새로운 겨울 아동용 남아 여아 두꺼운 따뜻한",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ폼알데하이드 기준치 1.3배 초과\n-부위:가죽기질-내피\n-측정값:101 mg/kg\n-기준치:75 mg/kg 이하",
+"hazard": "ㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-10-29-19-58-28_어린이용_가죽제품6_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-10-29-19-58-28_어린이용_가죽제품6_부분.PNG"
+]
+},
+{
+"uid": "10023259",
+"publish_date": "2026-11-26",
+"group": "kids_leather",
+"item": "어린이용 가죽제품(어린이용 가죽제품)",
+"model": "DADAWEN 여아용 인조 모피 안감 니하이 부츠, 패션 보우 펄 사이드 지퍼",
+"brand": "-",
+"making_country": "국외>미주지역>미국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 총 납 기준치 3.7배 초과\n- 부위: 코팅베이지겉감\n- 측정값: 336 mg/kg\n- 기준치: 90 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-3-10-32-18_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-3-10-32-18_부분사진.PNG"
+]
+},
+{
+"uid": "10023260",
+"publish_date": "2026-11-26",
+"group": "toys",
+"item": "기타완구(완구)",
+"model": "할로윈 어두운 별이 빛나는 하늘 시리즈 고양이 발톱 Squishy Fidget",
+"brand": "SMHXIANGQIANJIN",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 3.4배 초과\n- 부위: 연질플라스틱하늘\n- 측정값: DEHP 0.346 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간·신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-3-10-32-47_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-3-10-32-47_부분사진.PNG"
+]
+},
+{
+"uid": "10023261",
+"publish_date": "2026-11-26",
+"group": "toys",
+"item": "모형완구(완구)",
+"model": "어린이용 항공기 캐리어 전투 계획, 발사 가능한 전투기",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"physical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 저장된 에너지로 발사되는 완구 부적합\n- 부위: 플라스틱 발사체\n- 측정값: 작은 부품 발생함\n- 기준치: 발사체는 어느 방향에서도 작은 부품 실린더 안으로 완전히 들어가서는 안 될 것.",
+"hazard": "ㅇ 발사체를 몸에 겨누어 발사할 경우 상해 발생 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-4-12-0-42_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-4-12-0-42_부분사진.PNG"
+]
+},
+{
+"uid": "10023262",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "중의류(유섬)(유아용 섬유제품)",
+"model": "한국 패션 아동용 귀마개 겨울 신상 여자 레이스 타이 니트 두꺼운",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"lead"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ총 납 함유량 기준치 58.1배 초과\n-부위:페인트/유사코팅-레드리본장식코팅\n-측정값:5 230 mg/kg\n-기준치:90 mg/kg 이하",
+"hazard": "ㅇ 납에 노출될 경우 피부염·각막염·중추신경장애 등 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-10-29-19-58-58_유아용_섬유제품33_전체.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-10-29-19-58-58_유아용_섬유제품33_부분.PNG"
+]
+},
+{
+"uid": "10023263",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "신생아 아기 모자 스카프 사진 소품 복장 아크릴 비니 진짜 자연",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"formaldehyde",
+"nonylphenol"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 노닐페놀 총 함량 기준치 7.0배 초과\n- 부위: 장식브라운\n- 측정값: NPEO 709 mg/kg\n- 기준치: 100 mg/kg 이하\nㅇ 폼알데하이드 기준치 6.1배 초과\n- 부위: 장식브라운\n- 측정값: 122 mg/kg\n- 기준치: 20 mg/kg 이하",
+"hazard": "ㅇ 노닐페놀에 노출될 경우 생식기 발달장애 유발 가능\nㅇ 폼알데하이드에 노출될 경우 시력장애, 피부장애, 소화기 및 호흡기 장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-3-9-8-2_유아용_섬유제품-8_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-3-9-8-2_유아용_섬유제품-8_부분사진(안전기준).png"
+]
+},
+{
+"uid": "10023264",
+"publish_date": "2026-11-26",
+"group": "kids_wear",
+"item": "외의류(유섬)(유아용 섬유제품)",
+"model": "스트라이프 니트 모자, 남아 비니 캡, 여아 보닛 캡, 라벨 포함",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"nonylphenol"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 노닐페놀 총 함량 기준치 3.1배 초과\n- 부위: 섬유빨강\n- 측정값: NPEO 318 mg/kg\n- 기준치: 100 mg/kg 이하",
+"hazard": "ㅇ 노닐페놀에 노출될 경우 생식기 발달장애 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/03/2026/2026-11-3-9-8-37_유아용_섬유제품-5_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_어린이제품_해외직구 3차(겨울용품)/04/2026/2026-11-3-9-8-37_유아용_섬유제품-5_부분사진(안전기준).PNG"
+]
+},
+{
+"uid": "10023265",
+"publish_date": "2026-11-26",
+"group": "other",
+"item": "매트류(합성수지제품)",
+"model": "(온라인) 140/180/200cm 아이스 하키 롤러 스케이트 다리 운동을위한 다기능 요가 슬라이딩 매트",
+"brand": "",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"chemical",
+"phthalate"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 프탈레이트계 가소제 기준치 363.4배 초과\n- 부위: 흡착판 (투명)\n- 측정값: DEHP 36.343 %\n- 기준치: 총 합 0.1 % 이하",
+"hazard": "ㅇ 프탈레이트계 가소제에 노출될 경우 간, 신장 등의 손상 유발 가능",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 3차(겨울용품)/03/2026/2026-11-3-9-17-20_합성수지제품-1_전체사진.PNG",
+"http://office.safetykorea.kr/fileData/2026_생활용품_해외직구 3차(겨울용품)/04/2026/2026-11-3-9-17-20_합성수지제품-1_부분사진(안전기준준수_프탈레이트계가소제).PNG"
+]
+},
+{
+"uid": "10023269",
+"publish_date": "2026-11-26",
+"group": "home_electric",
+"item": "전기요(전기담요 및 매트, 전기침대)",
+"model": "110/220V 전기 담요 두꺼운 히터 홈 침대 시트 열 매트 3 크기 겨울 홈 온도 조절기 더블 바디 워머 패드",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": false,
+"harm_dscr": "ㅇ 온도상승 부적합\n- 11절 온도상승 부적합 : 열선 측정치 211 ℃, 기준치 115 ℃",
+"hazard": "ㅇ 통상 사용 시 신체에 접촉될 경우 화상의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/03/2026/2026-11-5-11-3-42_IMG_3609.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/04/2026/2026-11-5-11-3-43_IMG_3612.PNG"
+]
+},
+{
+"uid": "10023270",
+"publish_date": "2026-11-26",
+"group": "home_electric",
+"item": "전기요(전기담요 및 매트, 전기침대)",
+"model": "내구성 있는 전기담요 더블 가정용 싱글 전기 매트리스 이중 온도 조절 전기 난방 매트리스",
+"brand": "-",
+"making_country": "국외>아시아지역>중국",
+"reasons": [
+"electrical"
+],
+"most_serious": true,
+"harm_dscr": "ㅇ (최중결함)\n1. 온도상승 시험 부적합\n- 전열소자 기준치 : 115 ℃\n- 전열소자 측정치 : 187.0 ℃",
+"hazard": "ㅇ 신체에 장시간 접촉시 화상의 위험이 있음",
+"image_urls": [
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/03/2026/2026-11-5-9-11-12_20261029_153155.PNG",
+"http://office.safetykorea.kr/fileData/2026_전기용품_해외직구 3차(겨울용품)/04/2026/2026-11-5-9-11-13_20261029_153752.PNG"
+]
+}
+]
+}

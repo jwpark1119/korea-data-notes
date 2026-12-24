@@ -1,0 +1,225 @@
+{
+ "source": "SafetyKorea OpenAPI recall/overseasList.json publishDate=2026 (KATS overseas direct-purchase unsafe products)",
+ "file": "research/claude/r140/safetykorea_direct_purchase_v2.jsonl",
+ "raw_sha256": "9ad7a32291299c4dcf54ad549d28c905ad4c393a87554d44cdc2f6c7fab5925d",
+ "latest_pull_kst": "2026-12-23T12:02:13+09:00 (B206; same sha256, new 0 / gone 0)",
+ "raw_rows_checked": true,
+ "rows": 210,
+ "by_date": {
+  "2026-04-28": 85,
+  "2026-08-06": 94,
+  "2026-11-26": 31
+ },
+ "season_folder_by_date": {
+  "2026-08-06": {
+   "2차(여름용품)": 94
+  },
+  "2026-04-28": {
+   "1차(봄, 야외활동)": 85
+  },
+  "2026-11-26": {
+   "3차(겨울용품)": 31
+  }
+ },
+ "groups": {
+  "kids_wear": 58,
+  "water": 40,
+  "ride": 23,
+  "lighting": 20,
+  "power_supply": 18,
+  "toys": 17,
+  "kids_leather": 13,
+  "home_electric": 11,
+  "battery": 7,
+  "other": 3
+ },
+ "group_by_date": {
+  "2026-04-28": {
+   "kids_wear": 22,
+   "ride": 19,
+   "toys": 13,
+   "lighting": 9,
+   "kids_leather": 7,
+   "power_supply": 6,
+   "home_electric": 5,
+   "battery": 4
+  },
+  "2026-08-06": {
+   "water": 40,
+   "kids_wear": 23,
+   "lighting": 10,
+   "power_supply": 6,
+   "ride": 4,
+   "kids_leather": 3,
+   "battery": 3,
+   "other": 2,
+   "toys": 2,
+   "home_electric": 1
+  },
+  "2026-11-26": {
+   "kids_wear": 13,
+   "power_supply": 6,
+   "home_electric": 5,
+   "kids_leather": 3,
+   "toys": 2,
+   "lighting": 1,
+   "other": 1
+  }
+ },
+ "reason": {
+  "chemical": 101,
+  "electrical": 53,
+  "physical": 62,
+  "phthalate": 52,
+  "lead": 47,
+  "cadmium": 21,
+  "formaldehyde": 20,
+  "nonylphenol": 9,
+  "mercury": 1
+ },
+ "reason_combos": {
+  "chemical": 95,
+  "physical": 56,
+  "electrical": 53,
+  "chemical+physical": 6
+ },
+ "reason_by_group": {
+  "kids_wear": {
+   "chemical": 55,
+   "electrical": 0,
+   "physical": 4,
+   "phthalate": 21,
+   "lead": 24,
+   "cadmium": 11,
+   "formaldehyde": 18,
+   "nonylphenol": 9,
+   "mercury": 0
+  },
+  "water": {
+   "chemical": 4,
+   "electrical": 0,
+   "physical": 40,
+   "phthalate": 4,
+   "lead": 0,
+   "cadmium": 0,
+   "formaldehyde": 0,
+   "nonylphenol": 0,
+   "mercury": 0
+  },
+  "ride": {
+   "chemical": 9,
+   "electrical": 0,
+   "physical": 15,
+   "phthalate": 9,
+   "lead": 6,
+   "cadmium": 4,
+   "formaldehyde": 0,
+   "nonylphenol": 0,
+   "mercury": 0
+  },
+  "lighting": {
+   "chemical": 0,
+   "electrical": 20,
+   "physical": 0,
+   "phthalate": 0,
+   "lead": 0,
+   "cadmium": 0,
+   "formaldehyde": 0,
+   "nonylphenol": 0,
+   "mercury": 0
+  },
+  "power_supply": {
+   "chemical": 0,
+   "electrical": 18,
+   "physical": 0,
+   "phthalate": 0,
+   "lead": 0,
+   "cadmium": 0,
+   "formaldehyde": 0,
+   "nonylphenol": 0,
+   "mercury": 0
+  },
+  "toys": {
+   "chemical": 15,
+   "electrical": 0,
+   "physical": 2,
+   "phthalate": 10,
+   "lead": 11,
+   "cadmium": 2,
+   "formaldehyde": 0,
+   "nonylphenol": 0,
+   "mercury": 0
+  },
+  "kids_leather": {
+   "chemical": 13,
+   "electrical": 0,
+   "physical": 0,
+   "phthalate": 6,
+   "lead": 6,
+   "cadmium": 2,
+   "formaldehyde": 2,
+   "nonylphenol": 0,
+   "mercury": 0
+  },
+  "home_electric": {
+   "chemical": 0,
+   "electrical": 11,
+   "physical": 0,
+   "phthalate": 0,
+   "lead": 0,
+   "cadmium": 0,
+   "formaldehyde": 0,
+   "nonylphenol": 0,
+   "mercury": 0
+  },
+  "battery": {
+   "chemical": 3,
+   "electrical": 4,
+   "physical": 0,
+   "phthalate": 0,
+   "lead": 0,
+   "cadmium": 2,
+   "formaldehyde": 0,
+   "nonylphenol": 0,
+   "mercury": 1
+  },
+  "other": {
+   "chemical": 2,
+   "electrical": 0,
+   "physical": 1,
+   "phthalate": 2,
+   "lead": 0,
+   "cadmium": 0,
+   "formaldehyde": 0,
+   "nonylphenol": 0,
+   "mercury": 0
+  }
+ },
+ "two_or_more_substances": 36,
+ "most_serious": 32,
+ "most_serious_by_group": {
+  "lighting": 14,
+  "power_supply": 10,
+  "home_electric": 6,
+  "battery": 2
+ },
+ "making_country": {
+  "중국": 192,
+  "미국": 14,
+  "(empty)": 4
+ },
+ "us_by_group": {
+  "water": 7,
+  "lighting": 4,
+  "kids_wear": 2,
+  "kids_leather": 1
+ },
+ "brand_present": 75,
+ "brand_dash_or_empty": 135,
+ "brand_repeat": {
+  "CatXaa": 2
+ },
+ "model_len_over_30": 184,
+ "model_unique": 210,
+ "accident_field_present": 210
+}

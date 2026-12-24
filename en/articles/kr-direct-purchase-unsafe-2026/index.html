@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>210 products Korea flagged from overseas shopping sites in 2026 — check a listing by its words or brand</title><meta name="description" content="KATS published 210 overseas-bought products as unsafe in 2026: 101 on restricted chemicals (phthalates 52, lead 47), 62 on build (thin swim rings, weak helmets), 53 electrical (32 graded most serious). Search by listing words or brand. Data fetched 23 Dec 2026.">
+
+<style>
+/* VOICE: KO = a parent or shopper in Korea who buys from overseas shopping apps, checking a listing before buying or a thing already bought — data date first, then the search, then why things failed; everyday words. EN = written for foreign parents in Korea, cross-border sellers shipping into Korea and analysts (not a translation)
+   IDEA: the companion to direct-purchase-vs-domestic (that one = how often things fail; this one = the list itself). The "model name" is the seller's listing title, so the search works on listing words
+   COLOUR: same system as the other recall articles; accent teal #0f766e
+   TYPE: IBM Plex Sans KR + system; LAYOUT: single 820px column, group chips + result cards with the published reason inside <details> */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#0f766e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.asof{border-left:3px solid var(--acc);padding:6px 10px;margin:0 0 14px;font-size:15px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{border:2px solid var(--acc);border-radius:12px;padding:12px 18px;margin:18px 0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 6px}
+#q{min-height:44px;flex:1 1 260px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+#n{color:var(--mute);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.chips button{min-height:36px;padding:0 12px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);cursor:pointer;font-size:14px}
+.chips button[aria-pressed=true]{border-color:var(--acc);background:var(--acc);color:#fff}
+.rc{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.rc h3{margin:0 0 4px;font-size:17px;line-height:1.4}
+.sub{color:var(--mute);font-size:14px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:0 6px;font-size:13px;margin:2px 4px 2px 0;white-space:nowrap}
+.wa{border-color:var(--acc);color:light-dark(#0b5d57,#5eead4);font-weight:600}
+.hr{font-size:15px;margin:4px 0}
+details{border-top:1px solid var(--line);margin-top:6px;padding-top:4px}
+summary{cursor:pointer;padding:4px 0;font-size:15px}
+.why{white-space:pre-line;font-size:14px;background:var(--card);border-radius:8px;padding:8px 10px;margin:4px 0}
+#more{min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer;margin:8px 0}
+.dl{background:var(--card);border-radius:12px;padding:12px 16px;margin:16px 0;font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://datapottery.com/en/articles/kr-direct-purchase-unsafe-2026/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/kr-direct-purchase-unsafe-2026/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/kr-direct-purchase-unsafe-2026/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/en/articles/kr-direct-purchase-unsafe-2026/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/en/articles/kr-direct-purchase-unsafe-2026/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/kr-direct-purchase-unsafe-2026/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/en/articles/kr-direct-purchase-unsafe-2026/"><meta property="og:title" content="210 products Korea flagged from overseas shopping sites in 2026 — check a listing by its words or brand"><meta property="og:description" content="KATS published 210 overseas-bought products as unsafe in 2026: 101 on restricted chemicals (phthalates 52, lead 47), 62 on build (thin swim rings, weak helmets), 53 electrical (32 graded most serious). Search by listing words or brand. Data fetched 23 Dec 2026."><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-24"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "210 products Korea flagged from overseas shopping sites in 2026 — check a listing by its words or brand", "datePublished": "2026-12-24", "url": "https://datapottery.com/en/articles/kr-direct-purchase-unsafe-2026/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="en"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><!-- data-pottery-brand-v0.2 --><meta property="og:image" content="https://datapottery.com/assets/pottery/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Data Pottery Studio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/pottery/og.jpg"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/en/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="Journal"><a href="/en/#journal">Journal</a><a href="/en/#data">Open data</a><a href="/en/about.html">About</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/kr-direct-purchase-unsafe-2026/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">English</a><a href="../../../ko/articles/kr-direct-purchase-unsafe-2026/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../en/articles/kr-direct-purchase-unsafe-2026/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../en/articles/kr-direct-purchase-unsafe-2026/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+
+
+<div data-l="en" class="on" lang="en">
+<h1>210 products Korea flagged from overseas shopping sites in 2026 — check a listing by its words or brand</h1>
+<p class="asof"><b>Every number and the search list come from the 2026 "unsafe overseas direct-purchase products" list of SafetyKorea, the product-safety centre of Korea's Agency for Technology and Standards (KATS), re-downloaded through its open API on 23 December 2026 at 12:02 Korea time.</b> The newest entry was published on 26 November; anything announced later is not here.</p>
+<p class="meta">Scope: the 210 overseas-bought products KATS published as unsafe in 2026 · Source: KATS SafetyKorea (safetykorea.kr)</p>
+<p class="big">Three times this year (28 April, 6 August and 26 November) KATS bought products from overseas online platforms, tested them against Korean safety standards and published the 210 that failed. 101 failed on restricted chemicals such as phthalates and lead, 62 on how they were built (material too thin, parts too weak) and 53 on electrical safety such as shock and overheating; six failed on both chemicals and build.</p>
+<div class="kpi">
+<div><b>210</b><span>products published as unsafe in 2026 (85 in April, 94 in August, 31 in November)</span></div>
+<div><b>101</b><span>over a chemical limit (phthalates 52, lead 47)</span></div>
+<div><b>53</b><span>electrical failures, 32 graded "most serious defect"</span></div>
+<div><b>135</b><span>have no brand on record ("-" or blank)</span></div>
+</div>
+<p>How many products were tested, the failure rate and the comparison with goods sold through Korean shops are in <a href="../direct-purchase-vs-domestic/">our earlier article on overseas-bought vs domestic products</a>. This one is about the list itself: what was flagged, why, and whether the listing in front of you is on it. If you ship into Korea from a cross-border platform, the reasons below are also a fair map of what Korean tests catch.</p>
+</div>
+
+<section id="search">
+
+<h2 data-l="en" class="on" lang="en">Check a listing</h2>
+
+<p data-l="en" class="on" lang="en">Type a word from the listing title or a brand; spaces and hyphens are ignored. The "model" field mostly holds a long listing-style title, nearly all in Korean (184 of 210 run past 30 characters), so Korean product words work best: 샌들 (sandals), 튜브 (swim ring), 모자 (hat), 천장 조명 (ceiling light), 배터리 (battery). Latin brand words such as Intex, JOYIN, EIDISUNY or RC also match, because many brands appear only inside the title; just 75 records fill in the brand field.</p>
+<div class="ctl"><input id="q" type="search" autocomplete="off"><span id="n" aria-live="polite"></span></div>
+<div class="chips" id="chips" role="group"></div>
+<div id="list"></div>
+<button id="more" type="button" hidden></button>
+
+<p data-l="en" class="on" lang="en"><span class="sub">Not finding a listing does not mean it is safe. The list holds only what KATS chose to buy and found failing; the same item can be sold under another title or by another seller. Results published before 2026 and Korean domestic recalls are not in it. Photos are on the SafetyKorea site (safetykorea.kr, Korean) under 해외직구 위해제품.</span></p>
+<div class="dl"><span data-l="en" class="on" lang="en">Download this list: <a href="items.json" download>items.json</a> (210 records; publication date, item, listing title, brand, country of manufacture, the published failure and hazard text in Korean, photo URLs, plus our group and reason tags; fetched 2026-12-23 12:02 KST)</span></div>
+</section>
+
+
+
+<div data-l="en" class="on" lang="en">
+<h2>Why they failed</h2>
+<p>The product groups are ours, built from the official item names; the reasons are counted from words in the published failure text. A product that failed on two kinds of reason is counted under both.</p>
+<div class="tw"><table>
+<thead><tr><th>Product group (from the official item name)</th><th class="n">All</th><th class="n">Chemical</th><th class="n">Build</th><th class="n">Electrical</th></tr></thead>
+<tbody>
+<tr><td>Children's and baby clothes, hats, shoes and bags (textile products)</td><td class="n">58</td><td class="n">55</td><td class="n">4</td><td class="n">0</td></tr>
+<tr><td>Swim rings, inflatable pool toys and swim vests</td><td class="n">40</td><td class="n">4</td><td class="n">40</td><td class="n">0</td></tr>
+<tr><td>Bikes, scooters, prams, helmets and protective gear</td><td class="n">23</td><td class="n">9</td><td class="n">15</td><td class="n">0</td></tr>
+<tr><td>LED lights</td><td class="n">20</td><td class="n">0</td><td class="n">0</td><td class="n">20</td></tr>
+<tr><td>DC power supplies (adapters, chargers)</td><td class="n">18</td><td class="n">0</td><td class="n">0</td><td class="n">18</td></tr>
+<tr><td>Toys</td><td class="n">17</td><td class="n">15</td><td class="n">2</td><td class="n">0</td></tr>
+<tr><td>Children's and baby leather goods (mostly shoes)</td><td class="n">13</td><td class="n">13</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td>Household electrics (heat pads, electric blankets, plugs, a toaster and others)</td><td class="n">11</td><td class="n">0</td><td class="n">0</td><td class="n">11</td></tr>
+<tr><td>Batteries (rechargeable and disposable)</td><td class="n">7</td><td class="n">3</td><td class="n">0</td><td class="n">4</td></tr>
+<tr><td>Other (a child's umbrella, shoe charms, a plastic mat)</td><td class="n">3</td><td class="n">2</td><td class="n">1</td><td class="n">0</td></tr>
+<tr><td><b>Total</b></td><td class="n"><b>210</b></td><td class="n"><b>101</b></td><td class="n"><b>62</b></td><td class="n"><b>53</b></td></tr>
+</tbody></table></div>
+
+<p><b>Chemicals (101)</b> are almost entirely a children's-goods problem: 55 of the 58 clothes, hats, shoes and bags, all 13 leather shoes and bags, and 15 of the 17 toys. By substance: phthalate plasticisers 52, lead 47, cadmium 21, formaldehyde 20, nonylphenol 9 and mercury 1 (a button battery); 36 products exceeded two or more. The failing part is often small rather than the whole item. One pair of children's trainers had 36.51% DEHP in its logo patch, 365.7 times the limit of 0.1% in total; a pair of children's leather boots published in November had 6,326.4 mg/kg of lead in a brown coating, 70.2 times the 90 mg/kg limit. For sellers, that means trims, coatings, prints and soles are where Korean tests find trouble.</p>
+<p><b>Build (62)</b> is led by water toys: all 40 failed on construction, and 36 because the plastic was thinner than required (0.19 mm where at least 0.30 mm is needed, for example). Ten failed on air chambers: Korean rules require at least two independent chambers, so a single puncture does not sink the ring. Three of the 4 swim vests and armbands did not float a child well enough. Among the 23 bikes, scooters and similar, all 5 helmets failed on impact absorption, 2 e-scooters on top speed, kick scooters on brakes and the folding lock, and 2 prams on durability. All 5 children's bikes failed on lead or other chemicals, and one of them also on a saddle fatigue test.</p>
+<p><b>Electrical (53)</b>: 20 LED lights, 18 DC power supplies, 11 household electrics and 4 rechargeable batteries. 32 carry the top grade, "most serious defect" (최중결함): 14 LED lights, 10 power supplies, 6 household electrics and 2 batteries. Nine of the 20 LED lights had a cover that opens by hand and leaves live parts exposed; some ceiling lights had only 0.9 mm between live parts and touchable metal where 2.5 mm is required. Of the 4 rechargeable batteries, two power banks and an e-scooter battery failed the overcharge test and a portable fan's battery the external short-circuit test; the 3 disposable batteries failed on mercury or cadmium content.</p>
+
+<h2>What was flagged when</h2>
+<p>The three releases were seasonal surveys. SafetyKorea's own photo folders are named "1st (spring, outdoor activities)" for April, "2nd (summer goods)" for August and "3rd (winter goods)" for November. So April was heavy on children's clothes (22), ride-ons and bikes (19) and toys (13); August had all 40 water toys plus 23 children's clothes; November had 13 children's clothes, 6 power supplies and 5 household electrics such as heat pads and electric blankets. The month counts reflect what KATS chose to test, not a rise or fall in unsafe goods.</p>
+
+<h2>Where they were made, and who sold them</h2>
+<p>The country field says China for 192 products and the United States for 14; 4 are blank. The 14 US entries are 7 water toys, 4 LED ceiling lights, 2 children's garments and 1 pair of children's boots. That is the field as KATS published it; we have not checked it. Without sales figures, none of this says one country's products are riskier.</p>
+<p>135 of the 210 have no brand on record, and among the 75 that do, only one brand (CatXaa) appears twice. All 210 listing titles are different. The data shows no pattern of the same company being caught again and again; what it shows is mostly unbranded marketplace goods. The data does not name the shopping site they were bought from.</p>
+
+<h2>Before you buy, or if you already have one</h2>
+<p>Before buying, search above with two or three words from the listing title. If something close turns up, open "Failure details" to see which part failed and compare the photos on safetykorea.kr. For children's items, look at the small parts — trims, coatings, soles — since that is where many failed.</p>
+<p>If you already have one, "Hazard" says what the failure could lead to (all 210 have it). The list gives no refund or return procedure and, unlike domestic recalls, no company contact, so the place you bought it from is the only route.</p>
+
+<div class="rule">
+<p><b>What this data cannot tell you</b></p>
+<ul>
+<li><b>Which shopping site sold each product.</b> The seller or platform is not in the data.</li>
+<li><b>Whether it is still on sale, or was taken down.</b> The data shows the product was published as unsafe, not whether any platform removed it.</li>
+<li><b>How many were sold, or whether anyone was hurt.</b> The "hazard" text describes the possible risk from the failure; it is not an accident record.</li>
+<li><b>That anything missing from the list is safe.</b> KATS tested only the products it chose to buy.</li>
+<li><b>The product groups and reason counts are not an official classification.</b> We made them from the official item names and the words in the failure text.</li>
+</ul>
+</div>
+
+<h2>Data and method</h2>
+<p>We used the 210 records from the SafetyKorea open API (recall/overseasList.json, filtered by publication year 2026). A fresh download on 23 December 2026 at 12:02 Korea time matched the file we saved on 18 December (no rows added or removed), so we counted from that file, which differs from the raw response only by trimmed outer spaces and Unicode normalisation. Groups come from the official item names; reasons from words in the failure text (chemical: phthalate, lead, cadmium, formaldehyde, nonylphenol, mercury; electrical: creepage and clearance distance, insulation, temperature rise, electric shock, dielectric strength, withstand voltage, overcharge, short circuit, most serious defect; build: thickness, air chamber, buoyancy, strength, impact, cords, buckles, braking, speed, durability and similar). Every record falls under at least one reason. <a href="../direct-purchase-vs-domestic/">The earlier article</a> counts 48 children's and baby textile products because it takes only the outerwear item name (외의류); here the group is 58 because it also includes mid-layer garments and bags (중의류, 가방류). Likewise its 36 inflatable pool toys become 40 here, with the 4 swim vests and armbands added, and its 19 LED light fittings become 20 here, with one self-ballasted LED lamp (안정기 내장형램프) added. The numbers are produced by research/claude/r142/B215_direct_purchase_list.py.</p>
+</div>
+
+</article>
+<footer>
+
+<p data-l="en" class="on" lang="en">Source: KATS SafetyKorea open API — unsafe overseas direct-purchase products, published in 2026 (fetched 2026-12-23 12:02 KST; newest item 2026-11-26). See also: <a href="../direct-purchase-vs-domestic/">overseas-bought vs domestic safety results</a>, <a href="../kids-product-recalls-2026/">children's product recalls in 2026</a>.</p>
+</footer>
+</main>
+<script>
+{
+const G=['kids_wear','water','ride','lighting','power_supply','toys','kids_leather','home_electric','battery','other'];
+const RS=['phthalate','lead','cadmium','formaldehyde','nonylphenol','mercury','electrical','physical'];
+const T={ko:{q:'상품명에 나오는 말이나 브랜드로 찾기',n:(a,b,all)=>b===all?`전체 ${b}개 중 최근 발표순 ${a}개`:`${b}개 찾음`+(a<b?` · ${a}개 표시`:''),none:'찾는 결과가 없습니다. 상품 제목의 다른 낱말로 다시 찾아보세요.',more:'더 보기',all:'전체',pub:'발표',type:'제품 묶음',brand:'브랜드',made:'제조국',item:'품목',why:'부적합 내용 원문',haz:'위해 내용',ms:'최중결함',none_b:'없음',d:s=>{const [y,m,dd]=s.split('-').map(Number);return `${y}.${m}.${dd}`},
+ g:{kids_wear:'어린이 옷·모자·신발·가방',water:'물놀이용품',ride:'탈것·안전모',lighting:'LED 조명',power_supply:'어댑터·충전기',toys:'장난감',kids_leather:'어린이 가죽제품',home_electric:'생활 전기제품',battery:'전지',other:'그 밖'},
+ r:{phthalate:'프탈레이트',lead:'납',cadmium:'카드뮴',formaldehyde:'폼알데하이드',nonylphenol:'노닐페놀',mercury:'수은',electrical:'전기',physical:'구조'},c:{}},
+en:{q:'Search by a word from the listing title or the brand',n:(a,b,all)=>b===all?`Newest ${a} of all ${b} products`:`${b} found`+(a<b?` · showing ${a}`:''),none:'Nothing found. Try another word from the listing title, in Korean if you can.',more:'Show more',all:'All',pub:'Published',type:'Group',brand:'Brand',made:'Made in',item:'Item',why:'Failure details (Korean)',haz:'Hazard (Korean)',ms:'Most serious defect',none_b:'none',d:s=>new Date(s+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}),
+ g:{kids_wear:"Children's clothes, hats, shoes, bags",water:'Water toys',ride:'Bikes, scooters, helmets',lighting:'LED lights',power_supply:'Adapters & chargers',toys:'Toys',kids_leather:"Children's leather goods",home_electric:'Household electrics',battery:'Batteries',other:'Other'},
+ r:{phthalate:'Phthalates',lead:'Lead',cadmium:'Cadmium',formaldehyde:'Formaldehyde',nonylphenol:'Nonylphenol',mercury:'Mercury',electrical:'Electrical',physical:'Build'},c:{'중국':'China','미국':'USA'}}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const flat=s=>String(s||'').toLowerCase().replace(/[\s\-_.\/()·,:]/g,'');
+let L=window.__LANG||(()=>{try{return localStorage.getItem('kr26_lang')||''}catch(e){return''}})()||((navigator.language||'ko').startsWith('ko')?'ko':'en'),D=[],lim=20,grp='';
+const $=id=>document.getElementById(id);
+const has=s=>s&&s!=='-'&&s!=='없음';
+function card(r,t){const mc=(r.making_country||'').split('>').pop();
+ return `<section class="rc"><h3 lang="ko">${esc(r.model)}</h3>`
+ +`<div class="sub">${esc(t.pub)} ${esc(t.d(r.publish_date))} · <span class="tag wa">${esc(t.g[r.group])}</span>${r.most_serious?`<span class="tag wa">${esc(t.ms)}</span>`:''}${RS.filter(k=>r.reasons.includes(k)).map(k=>`<span class="tag">${esc(t.r[k])}</span>`).join('')}</div>`
+ +`<div class="hr">${esc(t.brand)}: <span lang="ko">${has(r.brand)?esc(r.brand):esc(t.none_b)}</span>${mc?` · ${esc(t.made)}: ${L==='ko'?esc(mc):esc(t.c[mc]||mc)}`:''}</div>`
+ +`<div class="hr sub">${esc(t.item)}: <span lang="ko">${esc(r.item)}</span></div>`
+ +`<details><summary>${esc(t.why)}</summary><div class="why" lang="ko">${esc(r.harm_dscr)}</div></details>`
+ +(r.hazard?`<details><summary>${esc(t.haz)}</summary><div class="why" lang="ko">${esc(r.hazard)}</div></details>`:'')+`</section>`}
+function chips(t){$('chips').innerHTML=[''].concat(G).map(g=>`<button type="button" data-g="${g}" aria-pressed="${g===grp}">${esc(g?t.g[g]:t.all)} (${g?D.filter(r=>r.group===g).length:D.length})</button>`).join('');
+ $('chips').querySelectorAll('button').forEach(b=>b.onclick=()=>{grp=b.dataset.g;lim=20;chips(T[L]);draw()})}
+function draw(){const q=$('q').value.trim().toLowerCase(),fq=flat(q),t=T[L];
+ const M=D.filter(r=>(!grp||r.group===grp)&&(!q||r._s.includes(q)||(fq&&r._f.includes(fq))));
+ $('list').innerHTML=M.length?M.slice(0,lim).map(r=>card(r,t)).join(''):`<p class="sub">${esc(t.none)}</p>`;
+ $('more').hidden=M.length<=lim;$('n').textContent=M.length?t.n(Math.min(lim,M.length),M.length,D.length):''}
+function lang(l){L=l;try{localStorage.setItem('kr26_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
+ $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('chips').setAttribute('aria-label',T[l].type);$('more').textContent=T[l].more;if(D.length)chips(T[l]);draw()}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+$('q').addEventListener('input',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
+fetch('items.json').then(r=>r.json()).then(j=>{D=j.rows.map(r=>{const h=[r.model,r.brand,r.item].join(' ');return Object.assign(r,{_s:h.toLowerCase(),_f:flat(h)})}).sort((a,b)=>b.publish_date.localeCompare(a.publish_date)||a.uid.localeCompare(b.uid));chips(T[L]);draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+lang(L);
+}
+</script>
+</body>
+</html>
