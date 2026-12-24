@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seoul and Sokcho apartment sales in 2026: 2,022 reported deals were later cancelled</title><meta name="description" content="Of 63,723 apartment sales contracted in Seoul and Sokcho in January–November 2026, 2,022 (3.2%) were later marked cancelled, a median 35 days after the contract, yet 1,452 of them have an identical uncancelled twin in the list. Jung-gu 6.0%, Gangnam 5.3%, Gangbuk 1.4%. In 53 building + size groups the year&#x27;s top price exists only in cancelled deals. Look up any building. Fetched 24 Dec 2026.">
+
+<style>
+/* VOICE: KO = someone in Seoul or Sokcho thinking about buying this winter who has seen a record price in their area and wonders if it held — fetch date first, then the district numbers, then the lookup; plain words, no reasons guessed for cancellations. EN = written for foreign residents in Seoul who rent and are weighing a purchase, and for analysts who use MOLIT price data (not a translation)
+   IDEA: the official price list keeps cancelled deals; how many there are, how long after the contract, and whether a record price was one of them
+   COLOUR: accent teal #0f766e; TYPE: IBM Plex Sans KR + system; LAYOUT: single 820px column, tables + lookup */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#0f766e;--x:light-dark(#b42318,#fda29b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.asof{border-left:3px solid var(--acc);padding:6px 10px;margin:0 0 14px;font-size:15px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:14px 0 6px}
+#q{min-height:44px;flex:1 1 260px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+#n{color:var(--mute);font-size:14px}
+.sub{color:var(--mute);font-size:14px}
+.dj{border:1px solid var(--line);border-radius:12px;margin:8px 0}
+.dj>button{display:block;width:100%;text-align:left;background:transparent;border:0;padding:10px 14px;cursor:pointer;min-height:44px}
+.dj>button b{font-size:17px}
+.dj .tr{padding:0 14px 10px}
+.x{color:var(--x);font-weight:600}
+tr.c td{background:light-dark(#fef3f2,#2a1618)}
+#more{min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer;margin:8px 0}
+.dl{background:var(--card);border-radius:12px;padding:12px 16px;margin:16px 0;font-size:15px}
+details{margin:10px 0}summary{cursor:pointer;font-weight:600;min-height:32px}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://datapottery.com/en/articles/kr-apt-cancelled-trades-2026/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/kr-apt-cancelled-trades-2026/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/kr-apt-cancelled-trades-2026/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/en/articles/kr-apt-cancelled-trades-2026/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/en/articles/kr-apt-cancelled-trades-2026/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/kr-apt-cancelled-trades-2026/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/en/articles/kr-apt-cancelled-trades-2026/"><meta property="og:title" content="Seoul and Sokcho apartment sales in 2026: 2,022 reported deals were later cancelled"><meta property="og:description" content="Of 63,723 apartment sales contracted in Seoul and Sokcho in January–November 2026, 2,022 (3.2%) were later marked cancelled, a median 35 days after the contract, yet 1,452 of them have an identical uncancelled twin in the list. Jung-gu 6.0%, Gangnam 5.3%, Gangbuk 1.4%. In 53 building + size groups the year&#x27;s top price exists only in cancelled deals. Look up any building. Fetched 24 Dec 2026."><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-24"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Seoul and Sokcho apartment sales in 2026: 2,022 reported deals were later cancelled", "datePublished": "2026-12-24", "url": "https://datapottery.com/en/articles/kr-apt-cancelled-trades-2026/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="en"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><!-- data-pottery-brand-v0.2 --><meta property="og:image" content="https://datapottery.com/assets/pottery/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Data Pottery Studio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/pottery/og.jpg"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/en/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="Journal"><a href="/en/#journal">Journal</a><a href="/en/#data">Open data</a><a href="/en/about.html">About</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/kr-apt-cancelled-trades-2026/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">English</a><a href="../../../ko/articles/kr-apt-cancelled-trades-2026/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../en/articles/kr-apt-cancelled-trades-2026/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../en/articles/kr-apt-cancelled-trades-2026/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+<div data-l="en" class="on" lang="en">
+<h1>Seoul and Sokcho apartment sales in 2026: 2,022 reported deals were later cancelled</h1>
+<p class="asof"><b>Every number and the building lookup come from the Ministry of Land, Infrastructure and Transport (MOLIT) dataset "apartment sale prices" (data.go.kr 15126469), downloaded on 24 December 2026 between 12:48 and 12:53 Korea time.</b> It covers 63,723 sales in Seoul's 25 districts and in Sokcho with a contract date from 1 January to 30 November 2026. Anything reported or cancelled after the download is not here.</p>
+<p class="meta">Scope: 62,828 sales in Seoul + 895 in Sokcho · contracts January–November 2026 · Source: MOLIT via data.go.kr</p>
+<p class="big">Apartment sales in Korea must be reported within 30 days of the contract, and the government publishes them. A published sale can later be cancelled, and the government list keeps it, flagged as cancelled (<span lang="ko">해제</span>). In 2026 that happened to 2,022 of 63,723 sales in Seoul and Sokcho (3.2%). The typical gap between contract and cancellation was 35 days. But for 1,452 of those 2,022, the list also holds an uncancelled sale with the same building, size, floor, contract date and price, so a cancellation flag does not by itself mean the deal disappeared. In 53 buildings, the highest price paid this year for a given flat size exists only in cancelled deals.</p>
+<div class="kpi">
+<div><b>2,022</b><span>sales later marked cancelled (3.2% of 63,723)</span></div>
+<div><b>35 days</b><span>median from contract to cancellation; one in four took more than 64 days</span></div>
+<div><b>53</b><span>building + flat-size groups whose 2026 top price is cancelled deals only (of 8,674 groups with two or more sales)</span></div>
+<div><b>1,452</b><span>cancelled sales with an uncancelled twin: same building, size, floor, contract date and price (71.8%)</span></div>
+</div>
+</div>
+
+<section id="search">
+
+<h2 data-l="en" class="on" lang="en">Look up a building</h2>
+
+<p data-l="en" class="on" lang="en">Type a building (complex) name or a neighbourhood (<span lang="ko">법정동</span>) name, in Korean: for example 헬리오시티, 압구정동, or 속초 교동 for Gyo-dong in Sokcho. The first few letters are enough; with several words, a building must match all of them. Click a building to see every 2026 sale there; cancelled sales are shown in red. Often a red row has an identical uncancelled row right next to it. Names are exactly as MOLIT records them, which is not always the name on the sign or in property apps.</p>
+<div class="ctl"><input id="q" type="search" autocomplete="off"><label><input id="oc" type="checkbox"> <span data-l="en" class="on" lang="en">Only buildings with a cancelled sale</span></label></div>
+<div id="n" aria-live="polite"></div>
+<div id="list"></div>
+<button id="more" type="button" hidden></button>
+
+<p data-l="en" class="on" lang="en"><span class="sub"><b>A cancellation flag does not tell you why.</b> The data gives the cancellation date and nothing else. A cancelled sale is not evidence of a false report. The data also has no unit number, so you cannot tell whether an identical row next to it is the same flat.</span></p>
+<div class="dl"><span data-l="en" class="on" lang="en">Download the cancelled sales: <a href="cancelled_2026.csv" download>cancelled_2026.csv</a> (2,022 rows: contract date, district, neighbourhood, lot number, building, block, year built, floor area in m², floor, price in 10,000 won, broker or direct, buyer and seller type, cancellation date, registration date, days from contract to cancellation; Korean values as published) · every number on this page: <a href="numbers.json" download>numbers.json</a> · fetched 2026-12-24 12:48–12:53 KST</span></div>
+</section>
+
+
+<div data-l="en" class="on" lang="en">
+<h2>72% of cancelled sales have an identical sale that was not cancelled</h2>
+<p>For 1,452 of the 2,022 cancelled sales (71.8%), the list also has an uncancelled sale with the same building, floor area, floor, contract date and price. In Dangsan Hyundai 3 (<span lang="ko">당산현대3차</span>, Yeongdeungpo), for example, a ₩1.475 billion sale of an 84.5 m² ground-floor flat contracted on 9 January appears twice: once cancelled, once not. Only 570 cancellations have no such twin; 19 more have an uncancelled sale on the same floor and date at a different price.</p>
+<p>With no unit number we cannot prove the two rows are the same flat, and the data does not say why there are two. What is clear is that <b>the 3.2% is not "one sale in 30 fell through".</b> When you see a red row in the lookup, check whether a row with the same date, floor and price sits next to it.</p>
+
+<h2>By district: Jung 6.0%, Gangnam 5.3%, Gangbuk 1.4%</h2>
+<p>Across Seoul, 3.2% of 2026 sales were later cancelled (1,982 of 62,828), but districts differ a lot. Jung-gu, the small central district around City Hall and Myeongdong, has the highest share (50 of 828, 6.0%), followed by Gangnam (131 of 2,469, 5.3%) and Mapo and Yongsan (4.9% each). Gangbuk (20 of 1,438, 1.4%) and Guro (1.7%) have the lowest. Nowon, with the most sales of any district, is at 172 of 7,467 (2.3%).</p>
+<p>Do not read a high share as "risky district": the data cannot tell us why the shares differ. The price per m² column is the median of 2026 reported prices with cancelled sales removed. It is not a valuation.</p>
+<div class="tw"><table><thead><tr><th>District</th><th class="n">Sales</th><th class="n">Cancelled</th><th class="n">Share</th><th class="n">Days to cancel (median)</th><th class="n">Median price per m² (10,000 won)</th></tr></thead><tbody>
+<tr><td>Jung <span class=sub lang=ko>중구</span></td><td class=n>828</td><td class=n>50</td><td class=n>6.0%</td><td class=n>23.5</td><td class=n>1,699</td></tr>
+<tr><td>Gangnam <span class=sub lang=ko>강남구</span></td><td class=n>2,469</td><td class=n>131</td><td class=n>5.3%</td><td class=n>38</td><td class=n>3,651</td></tr>
+<tr><td>Mapo <span class=sub lang=ko>마포구</span></td><td class=n>1,759</td><td class=n>86</td><td class=n>4.9%</td><td class=n>28.5</td><td class=n>1,851</td></tr>
+<tr><td>Yongsan <span class=sub lang=ko>용산구</span></td><td class=n>927</td><td class=n>45</td><td class=n>4.9%</td><td class=n>46</td><td class=n>2,410</td></tr>
+<tr><td>Gwangjin <span class=sub lang=ko>광진구</span></td><td class=n>917</td><td class=n>44</td><td class=n>4.8%</td><td class=n>47</td><td class=n>1,944</td></tr>
+<tr><td>Gwanak <span class=sub lang=ko>관악구</span></td><td class=n>2,250</td><td class=n>101</td><td class=n>4.5%</td><td class=n>21</td><td class=n>1,134</td></tr>
+<tr><td>Sokcho (city) <span class=sub lang=ko>속초시</span></td><td class=n>895</td><td class=n>40</td><td class=n>4.5%</td><td class=n>16</td><td class=n>269</td></tr>
+<tr><td>Jongno <span class=sub lang=ko>종로구</span></td><td class=n>523</td><td class=n>22</td><td class=n>4.2%</td><td class=n>34</td><td class=n>1,308</td></tr>
+<tr><td>Seocho <span class=sub lang=ko>서초구</span></td><td class=n>1,986</td><td class=n>76</td><td class=n>3.8%</td><td class=n>53.5</td><td class=n>2,644</td></tr>
+<tr><td>Dongdaemun <span class=sub lang=ko>동대문구</span></td><td class=n>2,959</td><td class=n>110</td><td class=n>3.7%</td><td class=n>42</td><td class=n>1,398</td></tr>
+<tr><td>Yangcheon <span class=sub lang=ko>양천구</span></td><td class=n>2,273</td><td class=n>84</td><td class=n>3.7%</td><td class=n>27</td><td class=n>1,406</td></tr>
+<tr><td>Seongdong <span class=sub lang=ko>성동구</span></td><td class=n>1,408</td><td class=n>50</td><td class=n>3.6%</td><td class=n>41</td><td class=n>2,303</td></tr>
+<tr><td>Gangseo <span class=sub lang=ko>강서구</span></td><td class=n>4,283</td><td class=n>140</td><td class=n>3.3%</td><td class=n>32</td><td class=n>1,336</td></tr>
+<tr><td>Eunpyeong <span class=sub lang=ko>은평구</span></td><td class=n>3,140</td><td class=n>102</td><td class=n>3.2%</td><td class=n>32.5</td><td class=n>1,142</td></tr>
+<tr><td>Gangdong <span class=sub lang=ko>강동구</span></td><td class=n>3,136</td><td class=n>97</td><td class=n>3.1%</td><td class=n>55</td><td class=n>1,811</td></tr>
+<tr><td>Yeongdeungpo <span class=sub lang=ko>영등포구</span></td><td class=n>2,701</td><td class=n>85</td><td class=n>3.1%</td><td class=n>37</td><td class=n>1,730</td></tr>
+<tr><td>Geumcheon <span class=sub lang=ko>금천구</span></td><td class=n>1,311</td><td class=n>39</td><td class=n>3.0%</td><td class=n>44</td><td class=n>848</td></tr>
+<tr><td>Songpa <span class=sub lang=ko>송파구</span></td><td class=n>3,770</td><td class=n>109</td><td class=n>2.9%</td><td class=n>37</td><td class=n>2,449</td></tr>
+<tr><td>Jungnang <span class=sub lang=ko>중랑구</span></td><td class=n>2,723</td><td class=n>80</td><td class=n>2.9%</td><td class=n>34</td><td class=n>1,000</td></tr>
+<tr><td>Dongjak <span class=sub lang=ko>동작구</span></td><td class=n>2,071</td><td class=n>58</td><td class=n>2.8%</td><td class=n>48.5</td><td class=n>1,871</td></tr>
+<tr><td>Seodaemun <span class=sub lang=ko>서대문구</span></td><td class=n>2,390</td><td class=n>67</td><td class=n>2.8%</td><td class=n>46</td><td class=n>1,347</td></tr>
+<tr><td>Dobong <span class=sub lang=ko>도봉구</span></td><td class=n>2,787</td><td class=n>68</td><td class=n>2.4%</td><td class=n>27.5</td><td class=n>789</td></tr>
+<tr><td>Seongbuk <span class=sub lang=ko>성북구</span></td><td class=n>3,561</td><td class=n>84</td><td class=n>2.4%</td><td class=n>38.5</td><td class=n>1,217</td></tr>
+<tr><td>Nowon <span class=sub lang=ko>노원구</span></td><td class=n>7,467</td><td class=n>172</td><td class=n>2.3%</td><td class=n>31</td><td class=n>1,070</td></tr>
+<tr><td>Guro <span class=sub lang=ko>구로구</span></td><td class=n>3,751</td><td class=n>62</td><td class=n>1.7%</td><td class=n>35</td><td class=n>1,036</td></tr>
+<tr><td>Gangbuk <span class=sub lang=ko>강북구</span></td><td class=n>1,438</td><td class=n>20</td><td class=n>1.4%</td><td class=n>30</td><td class=n>943</td></tr>
+</tbody></table></div>
+<p class="sub">Sorted by share. Sokcho is included for comparison; with 895 sales it is large enough for a percentage. 10,000 won (<span lang="ko">만원</span>) is the unit Korean price lists use: 1,500 means ₩15 million per m².</p>
+
+<h2>How long after the contract are sales cancelled?</h2>
+<p>The median is 35 days. Of the 2,022 cancelled sales, 882 (43.6%) were cancelled within 30 days, but one in four took more than 64 days and 251 (12.4%) more than 90. The longest took 321 days. Seoul's median is 35 days; Sokcho's is 16.</p>
+<p>So <b>a sale you saw on the government price site two or three months ago can still turn into a cancellation.</b> If a high price in a building you are watching catches your eye, check how old the contract is and whether any later sale came close to it.</p>
+
+<h2>The latest months will go up</h2>
+<p>For Seoul contracts signed in January–September, 3.3% have been cancelled (1,777 of 54,500); for October–November it is only 2.5% so far (205 of 8,328), and 1.9% for November alone. That is not because fewer recent deals are cancelled. Sales only have to be reported within 30 days of the contract, and cancellations arrive later still (median 35 days), so the October and November figures will keep rising after this download.</p>
+<div class="tw"><table><thead><tr><th>Contract month</th><th class="n">Seoul sales</th><th class="n">Seoul cancelled</th><th class="n">Seoul share</th><th class="n">Sokcho sales</th><th class="n">Sokcho cancelled</th></tr></thead><tbody>
+<tr><td>Jan</td><td class=n>5,553</td><td class=n>178</td><td class=n>3.2%</td><td class=n>87</td><td class=n>4</td></tr>
+<tr><td>Feb</td><td class=n>5,987</td><td class=n>189</td><td class=n>3.2%</td><td class=n>94</td><td class=n>8</td></tr>
+<tr><td>Mar</td><td class=n>5,723</td><td class=n>204</td><td class=n>3.6%</td><td class=n>115</td><td class=n>7</td></tr>
+<tr><td>Apr</td><td class=n>8,949</td><td class=n>266</td><td class=n>3.0%</td><td class=n>106</td><td class=n>3</td></tr>
+<tr><td>May</td><td class=n>9,314</td><td class=n>301</td><td class=n>3.2%</td><td class=n>78</td><td class=n>4</td></tr>
+<tr><td>Jun</td><td class=n>5,521</td><td class=n>174</td><td class=n>3.2%</td><td class=n>71</td><td class=n>0</td></tr>
+<tr><td>Jul</td><td class=n>6,068</td><td class=n>191</td><td class=n>3.1%</td><td class=n>69</td><td class=n>2</td></tr>
+<tr><td>Aug</td><td class=n>3,779</td><td class=n>161</td><td class=n>4.3%</td><td class=n>65</td><td class=n>2</td></tr>
+<tr><td>Sep</td><td class=n>3,606</td><td class=n>113</td><td class=n>3.1%</td><td class=n>60</td><td class=n>5</td></tr>
+<tr><td>Oct</td><td class=n>4,618</td><td class=n>134</td><td class=n>2.9%</td><td class=n>81</td><td class=n>4</td></tr>
+<tr><td>Nov</td><td class=n>3,710</td><td class=n>71</td><td class=n>1.9%</td><td class=n>69</td><td class=n>1</td></tr>
+</tbody></table></div>
+<p class="sub">Sokcho has 60 to 115 sales a month, so we give counts, not shares.</p>
+
+<h2>53 places where this year's top price was cancelled</h2>
+<p>Here is the list to check if a building's 2026 record price was later cancelled. We grouped sales by building and exact floor area. Of the 8,674 groups with at least two sales in 2026, 53 have their highest price only in cancelled deals. Thirteen are in Gangnam or Seocho, five of them in Apgujeong-dong. In three groups every 2026 sale was cancelled, so there is no uncancelled price to compare.</p>
+<p>The other way round, cancelled sales were not mostly the expensive ones. Of the 1,974 cancelled sales that have uncancelled sales in the same group, 736 were above that group's median, 366 equal to it and 872 below it.</p>
+</div>
+
+<details open>
+<summary><span data-l="en" class="on" lang="en">The 53 groups (by district and neighbourhood, names in Korean)</span></summary>
+<div class="tw"><table><thead><tr><th><span data-l="en" class="on" lang="en">District, neighbourhood</span></th><th><span data-l="en" class="on" lang="en">Building</span></th><th class="n"><span data-l="en" class="on" lang="en">m²</span></th><th class="n"><span data-l="en" class="on" lang="en">Sales</span></th><th class="n"><span data-l="en" class="on" lang="en">Cancelled top price (10,000 won)</span></th><th class="n"><span data-l="en" class="on" lang="en">Highest uncancelled (10,000 won)</span></th><th><span data-l="en" class="on" lang="en">Contract → cancelled</span></th></tr></thead><tbody lang="ko">
+<tr><td>강남구 삼성동</td><td lang=ko>현대힐스테이트2단지</td><td class=n>84.236</td><td class=n>4</td><td class=n>378,000</td><td class=n>350,000</td><td>2026-11-16 → 2026-11-30</td></tr>
+<tr><td>강남구 삼성동</td><td lang=ko>현대힐스테이트2단지</td><td class=n>84.679</td><td class=n>3</td><td class=n>356,000</td><td class=n>343,000</td><td>2026-01-31 → 2026-02-25</td></tr>
+<tr><td>강남구 압구정동</td><td lang=ko>신현대9차</td><td class=n>111.38</td><td class=n>5</td><td class=n>665,000</td><td class=n>662,500</td><td>2026-08-23 → 2026-12-03</td></tr>
+<tr><td>강남구 압구정동</td><td lang=ko>한양1차(영동한양)</td><td class=n>63.87</td><td class=n>3</td><td class=n>540,000</td><td class=n>393,000</td><td>2026-01-24 → 2026-04-03</td></tr>
+<tr><td>강남구 압구정동</td><td lang=ko>한양2</td><td class=n>175.92</td><td class=n>4</td><td class=n>845,000</td><td class=n>820,000</td><td>2026-01-22 → 2026-04-07</td></tr>
+<tr><td>강남구 압구정동</td><td lang=ko>한양4</td><td class=n>208.65</td><td class=n>2</td><td class=n>900,000</td><td class=n>870,000</td><td>2026-08-29 → 2026-12-14</td></tr>
+<tr><td>강남구 압구정동</td><td lang=ko>현대8차(성수현대:91~95동)</td><td class=n>163.67</td><td class=n>7</td><td class=n>715,000</td><td class=n>700,000</td><td>2026-10-17 → 2026-12-12</td></tr>
+<tr><td>강남구 역삼동</td><td lang=ko>금호어울림</td><td class=n>133.77</td><td class=n>2</td><td class=n>258,000</td><td class=n>234,000</td><td>2026-10-25 → 2026-11-30</td></tr>
+<tr><td>강북구 번동</td><td lang=ko>번동금호어울림</td><td class=n>59.9</td><td class=n>2</td><td class=n>54,500</td><td class=n>48,000</td><td>2026-10-29 → 2026-12-14</td></tr>
+<tr><td>강서구 내발산동</td><td lang=ko>마곡수명산파크2단지</td><td class=n>84.68</td><td class=n>10</td><td class=n>151,700</td><td class=n>138,750</td><td>2026-08-03 → 2026-10-24</td></tr>
+<tr><td>강서구 염창동</td><td lang=ko>염창3우성</td><td class=n>84.93</td><td class=n>2</td><td class=n>108,000</td><td class=n>75,000</td><td>2026-08-03 → 2026-11-20</td></tr>
+<tr><td>강서구 염창동</td><td lang=ko>현대아이파크</td><td class=n>84.84</td><td class=n>2</td><td class=n>142,000</td><td class=n>129,000</td><td>2026-10-02 → 2026-10-30</td></tr>
+<tr><td>강서구 화곡동</td><td lang=ko>삼익플로리아</td><td class=n>41.39</td><td class=n>2</td><td class=n>16,700</td><td class=n>—</td><td>2026-06-30 → 2026-07-07</td></tr>
+<tr><td>강서구 화곡동</td><td lang=ko>화곡동복지</td><td class=n>53.94</td><td class=n>4</td><td class=n>32,000</td><td class=n>31,900</td><td>2026-09-18 → 2026-12-07</td></tr>
+<tr><td>광진구 구의동</td><td lang=ko>광진파크하우스</td><td class=n>45.5821</td><td class=n>3</td><td class=n>80,000</td><td class=n>65,500</td><td>2026-09-23 → 2026-12-23</td></tr>
+<tr><td>광진구 중곡동</td><td lang=ko>중곡1단지</td><td class=n>58.71</td><td class=n>3</td><td class=n>50,000</td><td class=n>49,950</td><td>2026-01-16 → 2026-02-03</td></tr>
+<tr><td>노원구 월계동</td><td lang=ko>서광</td><td class=n>59.96</td><td class=n>3</td><td class=n>64,500</td><td class=n>61,500</td><td>2026-08-07 → 2026-08-11</td></tr>
+<tr><td>도봉구 창동</td><td lang=ko>대우</td><td class=n>59.86</td><td class=n>22</td><td class=n>68,000</td><td class=n>66,800</td><td>2026-11-05 → 2026-12-02</td></tr>
+<tr><td>동대문구 장안동</td><td lang=ko>광남캐스빌</td><td class=n>113.74</td><td class=n>2</td><td class=n>74,000</td><td class=n>72,500</td><td>2026-09-29 → 2026-11-20</td></tr>
+<tr><td>동대문구 전농동</td><td lang=ko>리베르떼</td><td class=n>27.23</td><td class=n>2</td><td class=n>32,800</td><td class=n>31,500</td><td>2026-07-07 → 2026-07-22</td></tr>
+<tr><td>동대문구 휘경동</td><td lang=ko>롯데</td><td class=n>114.96</td><td class=n>2</td><td class=n>92,000</td><td class=n>—</td><td>2026-08-09 → 2026-09-18</td></tr>
+<tr><td>동대문구 휘경동</td><td lang=ko>휘경베스트빌현대</td><td class=n>59.92</td><td class=n>13</td><td class=n>82,500</td><td class=n>79,000</td><td>2026-11-07 → 2026-12-15</td></tr>
+<tr><td>동작구 본동</td><td lang=ko>한신휴플러스</td><td class=n>84.84</td><td class=n>8</td><td class=n>159,000</td><td class=n>154,300</td><td>2026-10-31 → 2026-12-07</td></tr>
+<tr><td>마포구 도화동</td><td lang=ko>성지</td><td class=n>84.24</td><td class=n>3</td><td class=n>90,000</td><td class=n>89,500</td><td>2026-09-07 → 2026-11-17</td></tr>
+<tr><td>마포구 도화동</td><td lang=ko>정우상가맨션</td><td class=n>114.89</td><td class=n>2</td><td class=n>150,000</td><td class=n>147,000</td><td>2026-06-26 → 2026-09-04</td></tr>
+<tr><td>마포구 도화동</td><td lang=ko>정우상가맨션</td><td class=n>142.64</td><td class=n>2</td><td class=n>162,500</td><td class=n>159,000</td><td>2026-10-31 → 2026-12-21</td></tr>
+<tr><td>마포구 하중동</td><td lang=ko>한강밤섬자이</td><td class=n>168.63</td><td class=n>5</td><td class=n>340,000</td><td class=n>330,000</td><td>2026-10-16 → 2026-11-02</td></tr>
+<tr><td>마포구 현석동</td><td lang=ko>밤섬예가클래식</td><td class=n>85.48</td><td class=n>3</td><td class=n>200,000</td><td class=n>199,200</td><td>2026-01-27 → 2026-03-06</td></tr>
+<tr><td>서대문구 연희동</td><td lang=ko>시민</td><td class=n>57.69</td><td class=n>2</td><td class=n>16,141</td><td class=n>16,000</td><td>2026-02-25 → 2026-03-31</td></tr>
+<tr><td>서초구 반포동</td><td lang=ko>반포써밋</td><td class=n>84.9716</td><td class=n>3</td><td class=n>389,000</td><td class=n>385,000</td><td>2026-06-14 → 2026-09-04</td></tr>
+<tr><td>서초구 반포동</td><td lang=ko>반포자이</td><td class=n>84.998</td><td class=n>4</td><td class=n>510,000</td><td class=n>474,000</td><td>2026-03-31 → 2026-04-14</td></tr>
+<tr><td>서초구 반포동</td><td lang=ko>반포푸르지오</td><td class=n>84.82</td><td class=n>4</td><td class=n>340,000</td><td class=n>309,500</td><td>2026-07-17 → 2026-09-23</td></tr>
+<tr><td>서초구 반포동</td><td lang=ko>현대동궁아파트</td><td class=n>82.35</td><td class=n>2</td><td class=n>366,000</td><td class=n>335,000</td><td>2026-08-02 → 2026-09-23</td></tr>
+<tr><td>서초구 서초동</td><td lang=ko>서초파라곤</td><td class=n>84.98</td><td class=n>3</td><td class=n>139,000</td><td class=n>131,500</td><td>2026-02-13 → 2026-03-10</td></tr>
+<tr><td>성동구 하왕십리동</td><td lang=ko>센트라스</td><td class=n>84.99</td><td class=n>2</td><td class=n>245,000</td><td class=n>240,000</td><td>2026-07-31 → 2026-09-05</td></tr>
+<tr><td>성북구 종암동</td><td lang=ko>고려</td><td class=n>65.46</td><td class=n>4</td><td class=n>37,700</td><td class=n>32,240</td><td>2026-03-06 → 2026-05-21</td></tr>
+<tr><td>속초시 교동</td><td lang=ko>현대3</td><td class=n>84.975</td><td class=n>7</td><td class=n>24,000</td><td class=n>21,000</td><td>2026-02-06 → 2026-06-30</td></tr>
+<tr><td>송파구 가락동</td><td lang=ko>가락현대투웰브(101동)</td><td class=n>105.02</td><td class=n>2</td><td class=n>136,000</td><td class=n>120,000</td><td>2026-10-08 → 2026-12-10</td></tr>
+<tr><td>송파구 가락동</td><td lang=ko>헬리오시티</td><td class=n>49.32</td><td class=n>2</td><td class=n>247,000</td><td class=n>245,000</td><td>2026-11-06 → 2026-12-21</td></tr>
+<tr><td>송파구 방이동</td><td lang=ko>한양3</td><td class=n>126.9</td><td class=n>4</td><td class=n>257,000</td><td class=n>253,000</td><td>2026-01-20 → 2026-03-09</td></tr>
+<tr><td>양천구 목동</td><td lang=ko>극동늘푸른</td><td class=n>84.21</td><td class=n>2</td><td class=n>118,000</td><td class=n>115,000</td><td>2026-07-10 → 2026-07-31</td></tr>
+<tr><td>양천구 신월동</td><td lang=ko>서울가든</td><td class=n>81</td><td class=n>2</td><td class=n>60,000</td><td class=n>59,000</td><td>2026-08-04 → 2026-09-07</td></tr>
+<tr><td>양천구 신월동</td><td lang=ko>신안파크</td><td class=n>72.98</td><td class=n>2</td><td class=n>50,000</td><td class=n>47,300</td><td>2026-06-04 → 2026-06-06</td></tr>
+<tr><td>양천구 신정동</td><td lang=ko>로데오휘버스빌</td><td class=n>84.99</td><td class=n>3</td><td class=n>60,000</td><td class=n>51,000</td><td>2026-04-06 → 2026-04-15</td></tr>
+<tr><td>영등포구 대림동</td><td lang=ko>신대림자이2단지</td><td class=n>84.45</td><td class=n>2</td><td class=n>96,000</td><td class=n>84,500</td><td>2026-07-02 → 2026-07-28</td></tr>
+<tr><td>영등포구 신길동</td><td lang=ko>건영</td><td class=n>89.16</td><td class=n>5</td><td class=n>128,000</td><td class=n>118,000</td><td>2026-11-06 → 2026-11-26</td></tr>
+<tr><td>영등포구 양평동6가</td><td lang=ko>동양</td><td class=n>84.85</td><td class=n>3</td><td class=n>103,000</td><td class=n>100,000</td><td>2026-09-24 → 2026-12-21</td></tr>
+<tr><td>영등포구 여의도동</td><td lang=ko>삼부</td><td class=n>92.13</td><td class=n>11</td><td class=n>325,000</td><td class=n>310,000</td><td>2026-03-04 → 2026-04-27</td></tr>
+<tr><td>영등포구 영등포동2가</td><td lang=ko>여의도리미티오148</td><td class=n>38.441</td><td class=n>4</td><td class=n>59,000</td><td class=n>56,500</td><td>2026-07-25 → 2026-07-30</td></tr>
+<tr><td>영등포구 영등포동5가</td><td lang=ko>동남</td><td class=n>66.55</td><td class=n>2</td><td class=n>73,000</td><td class=n>72,900</td><td>2026-07-08 → 2026-07-13</td></tr>
+<tr><td>용산구 이촌동</td><td lang=ko>동부센트레빌</td><td class=n>101.14</td><td class=n>3</td><td class=n>262,000</td><td class=n>—</td><td>2026-10-14 → 2026-11-02</td></tr>
+<tr><td>은평구 진관동</td><td lang=ko>박석고개1단지힐스테이트(116~131동)BL2-1</td><td class=n>59.85</td><td class=n>10</td><td class=n>109,000</td><td class=n>105,000</td><td>2026-10-30 → 2026-12-01</td></tr>
+<tr><td>종로구 평창동</td><td lang=ko>일성빌라트</td><td class=n>84.99</td><td class=n>3</td><td class=n>86,300</td><td class=n>85,000</td><td>2026-07-07 → 2026-08-24</td></tr>
+</tbody></table></div>
+</details>
+
+
+<div data-l="en" class="on" lang="en">
+<h2>Sokcho: 40 of 895</h2>
+<p>Sokcho, the east-coast city, had 895 apartment sales with a contract date in January–November 2026, and 40 were cancelled. The median gap from contract to cancellation was 16 days, shorter than in Seoul. 113 were direct sales (no broker), six of them cancelled. With cancelled sales removed, the median price was ₩180 million, or ₩2.69 million per m². Only one Sokcho group had its top price in a cancelled deal: Hyundai 3 (<span lang="ko">현대3</span>) in Gyo-dong, 84.975 m², where a ₩240 million sale contracted on 6 February was cancelled on 30 June; the highest uncancelled sale there was ₩210 million. Monthly counts are in the table above; search 속초 or a neighbourhood name in the lookup for every building.</p>
+
+<h2>Broker and direct sales</h2>
+<p>Of the 2,022 cancelled sales, 1,858 went through a broker and 164 were direct sales. Direct sales are 5.8% of all sales (3,689) but 8.1% of cancelled ones. "Direct" is only the reporting type: the data does not say whether it was a family transfer or a cheap sale. By buyer, 1,999 cancelled sales were to individuals, 19 to companies and 4 to others.</p>
+
+<h2>What this data cannot tell you</h2>
+<ul>
+<li><b>Why a sale was cancelled.</b> There is a date and nothing more. Do not read a cancellation as price manipulation or a false report.</li>
+<li><b>Final numbers for recent months.</b> Sales are reported within 30 days and cancellations can come later, so October and November will rise.</li>
+<li><b>Market value.</b> A reported price is not an appraisal. There are no asking prices, listings or rents here (rents are a separate MOLIT dataset).</li>
+<li><b>What a direct sale means.</b> It is the reporting type, not proof of a family or below-market deal.</li>
+<li><b>Whether two rows are the same flat.</b> There is no unit number, so we cannot tell whether a cancelled row and its identical uncancelled twin (1,452 cases) are one flat, or match a cancelled flat that sold again. Also, 1,353 rows look identical to another row in the same area (for example several flats on one floor bought on the same day at the same price). With no evidence they are duplicates, every row is counted.</li>
+<li><b>Whether to buy.</b> This page makes no forecast and no recommendation.</li>
+</ul>
+</div>
+</article>
+
+<footer>
+
+<p data-l="en" class="on" lang="en">Source: MOLIT apartment sale prices (<a href="https://www.data.go.kr/data/15126469/openapi.do">data.go.kr 15126469</a>, no usage restrictions), fetched 2026-12-24 12:48–12:53 KST, Seoul's 25 districts + Sokcho, contract dates 2026-01-01 to 2026-11-30. "Cancelled" is the dataset's cancellation flag (cdealType = O) and the cancellation date is its cdealDay. Price figures exclude cancelled sales. A building + size group is sales with the same district, neighbourhood, lot number, building name and exact floor area.</p>
+</footer>
+</main>
+<script>
+{
+const T={ko:{q:'단지 이름이나 법정동 (예: 헬리오시티, 압구정동)',n:(a,b)=>`단지 ${b}곳 찾음`+(a<b?` · ${a}곳 표시`:''),none:'찾는 단지가 없습니다. 이름 앞부분만 넣거나 법정동 이름으로 찾아보세요.',more:'더 보기',start:'단지 이름이나 동 이름을 넣으면 결과가 나옵니다.',tr:(t,c)=>`거래 ${t}건`+(c?` · <span class="x">취소 ${c}건</span>`:''),built:'건축',h:['계약일','전용면적','층','거래금액','거래유형','취소일'],m2:'㎡',
+ p:v=>{const e=Math.floor(v/10000),r=v%10000;return (e?`${e}억`:'')+(r?`${e?' ':''}${r.toLocaleString('ko-KR')}만원`:'원')},dt:{'중개거래':'중개','직거래':'직거래'}},
+en:{q:'Building or neighbourhood name in Korean (e.g. 헬리오시티)',n:(a,b)=>`${b} building${b>1?'s':''} found`+(a<b?` · showing ${a}`:''),none:'No building found. Try the first few Korean letters, or the neighbourhood name.',more:'Show more',start:'Type a building or neighbourhood name to see results.',tr:(t,c)=>`${t} sale${t>1?'s':''}`+(c?` · <span class="x">${c} cancelled</span>`:''),built:'built',h:['Contract','m²','Floor','Price','Type','Cancelled'],m2:'m²',
+ p:v=>v>=100000?`₩${(v/100000).toLocaleString('en-GB',{maximumFractionDigits:2})}bn`:`₩${(v/100).toLocaleString('en-GB',{maximumFractionDigits:1})}m`,dt:{'중개거래':'Broker','직거래':'Direct'}}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const flat=s=>String(s||'').toLowerCase().replace(/[\s\-_.\/()·,:\[\]<>~]/g,'');
+let L=window.__LANG||(()=>{try{return localStorage.getItem('kr26_lang')||''}catch(e){return''}})()||((navigator.language||'ko').startsWith('ko')?'ko':'en'),D=[],lim=20,TR={},open=new Set();
+const $=id=>document.getElementById(id);
+function trades(d){const t=T[L],rs=(TR[d[1]]||[]).filter(r=>r[0]===d[0]);
+ return `<div class="tw"><table><thead><tr>${t.h.map((h,i)=>`<th${i===1||i===3?' class="n"':''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>`+rs.map(r=>`<tr${r[6]?' class="c"':''}><td>${esc(r[1])}</td><td class="n">${esc(r[2])}</td><td>${esc(r[3])}</td><td class="n">${esc(t.p(r[4]))}</td><td>${esc(t.dt[r[5]]||r[5])}</td><td>${r[6]?`<span class="x">${esc(r[6])}</span>`:''}</td></tr>`).join('')+`</tbody></table></div>`}
+function box(d){const t=T[L],o=open.has(d[0]);
+ return `<div class="dj"><button type="button" data-id="${d[0]}" aria-expanded="${o}"><b lang="ko">${esc(d[5])}</b> <span class="sub" lang="ko">${esc(d[2])} ${esc(d[3])} ${esc(d[4])}</span><br><span class="sub">${d[6]?esc(t.built)+' '+esc(d[6])+' · ':''}${t.tr(d[7],d[8])}</span></button>${o?`<div class="tr">${TR[d[1]]?trades(d):'…'}</div>`:''}</div>`}
+function draw(){const q=$('q').value.trim(),fq=flat(q),W=q.split(/\s+/).map(flat).filter(Boolean),oc=$('oc').checked,t=T[L];
+ if(!fq){$('list').innerHTML='';$('more').hidden=true;$('n').textContent=D.length?t.start:'';return}
+ const M=D.filter(d=>W.every(w=>d._f.includes(w))&&(!oc||d[8]>0)).sort((a,b)=>b[8]-a[8]||b[7]-a[7]);
+ $('list').innerHTML=M.length?M.slice(0,lim).map(box).join(''):`<p class="sub">${esc(t.none)}</p>`;
+ $('more').hidden=M.length<=lim;$('n').textContent=M.length?t.n(Math.min(lim,M.length),M.length):'';
+ $('list').querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{const id=+b.dataset.id,d=D.find(x=>x[0]===id);
+  if(open.has(id))open.delete(id);else{open.add(id);if(!TR[d[1]])fetch(`t/${d[1]}.json`).then(r=>r.json()).then(j=>{TR[d[1]]=j.rows;draw()}).catch(()=>{TR[d[1]]=[];draw()})}draw()})}
+function lang(l){L=l;try{localStorage.setItem('kr26_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
+ $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('more').textContent=T[l].more;draw()}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+$('q').addEventListener('input',()=>{lim=20;draw()});$('oc').addEventListener('change',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
+fetch('danji.json').then(r=>r.json()).then(j=>{D=j.rows.map(d=>(d._f=flat(d[2]+d[3]+d[5]),d));draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+lang(L);
+}
+</script>
+</body>
+</html>

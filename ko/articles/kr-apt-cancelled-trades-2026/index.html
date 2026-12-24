@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026년 서울·속초 아파트 거래, 신고 뒤 취소된 2,022건: 구별 비율과 단지 찾기</title><meta name="description" content="2026년 1~11월 계약된 서울·속초 아파트 매매 63,723건 중 2,022건(3.2%)이 신고 뒤 취소(해제)됐습니다. 계약부터 취소까지 중간값 35일이고, 그중 1,452건은 똑같은 거래가 취소 안 된 채로 따로 있습니다. 중구 6.0%, 강남구 5.3%, 강북구 1.4%. 올해 최고가가 취소된 거래뿐인 단지·면적 53곳. 단지 이름·법정동으로 찾아보세요. 2026년 12월 24일 수집.">
+
+<style>
+/* VOICE: KO = someone in Seoul or Sokcho thinking about buying this winter who has seen a record price in their area and wonders if it held — fetch date first, then the district numbers, then the lookup; plain words, no reasons guessed for cancellations. EN = written for foreign residents in Seoul who rent and are weighing a purchase, and for analysts who use MOLIT price data (not a translation)
+   IDEA: the official price list keeps cancelled deals; how many there are, how long after the contract, and whether a record price was one of them
+   COLOUR: accent teal #0f766e; TYPE: IBM Plex Sans KR + system; LAYOUT: single 820px column, tables + lookup */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#0f766e;--x:light-dark(#b42318,#fda29b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.asof{border-left:3px solid var(--acc);padding:6px 10px;margin:0 0 14px;font-size:15px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:14px 0 6px}
+#q{min-height:44px;flex:1 1 260px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+#n{color:var(--mute);font-size:14px}
+.sub{color:var(--mute);font-size:14px}
+.dj{border:1px solid var(--line);border-radius:12px;margin:8px 0}
+.dj>button{display:block;width:100%;text-align:left;background:transparent;border:0;padding:10px 14px;cursor:pointer;min-height:44px}
+.dj>button b{font-size:17px}
+.dj .tr{padding:0 14px 10px}
+.x{color:var(--x);font-weight:600}
+tr.c td{background:light-dark(#fef3f2,#2a1618)}
+#more{min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer;margin:8px 0}
+.dl{background:var(--card);border-radius:12px;padding:12px 16px;margin:16px 0;font-size:15px}
+details{margin:10px 0}summary{cursor:pointer;font-weight:600;min-height:32px}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://datapottery.com/ko/articles/kr-apt-cancelled-trades-2026/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/kr-apt-cancelled-trades-2026/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/kr-apt-cancelled-trades-2026/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/en/articles/kr-apt-cancelled-trades-2026/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/en/articles/kr-apt-cancelled-trades-2026/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/kr-apt-cancelled-trades-2026/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/ko/articles/kr-apt-cancelled-trades-2026/"><meta property="og:title" content="2026년 서울·속초 아파트 거래, 신고 뒤 취소된 2,022건: 구별 비율과 단지 찾기"><meta property="og:description" content="2026년 1~11월 계약된 서울·속초 아파트 매매 63,723건 중 2,022건(3.2%)이 신고 뒤 취소(해제)됐습니다. 계약부터 취소까지 중간값 35일이고, 그중 1,452건은 똑같은 거래가 취소 안 된 채로 따로 있습니다. 중구 6.0%, 강남구 5.3%, 강북구 1.4%. 올해 최고가가 취소된 거래뿐인 단지·면적 53곳. 단지 이름·법정동으로 찾아보세요. 2026년 12월 24일 수집."><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-24"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "2026년 서울·속초 아파트 거래, 신고 뒤 취소된 2,022건: 구별 비율과 단지 찾기", "datePublished": "2026-12-24", "url": "https://datapottery.com/ko/articles/kr-apt-cancelled-trades-2026/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="ko"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><!-- data-pottery-brand-v0.2 --><meta property="og:image" content="https://datapottery.com/assets/pottery/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Data Pottery Studio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/pottery/og.jpg"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/ko/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="저널"><a href="/ko/#journal">저널</a><a href="/ko/#data">공개 데이터</a><a href="/ko/about.html">소개</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/kr-apt-cancelled-trades-2026/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/kr-apt-cancelled-trades-2026/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">한국어</a><a href="../../../en/articles/kr-apt-cancelled-trades-2026/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../en/articles/kr-apt-cancelled-trades-2026/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+<div data-l="ko" lang="ko" class="on">
+<h1>2026년 서울·속초 아파트 거래, 신고 뒤 취소된 2,022건: 구별 비율과 단지 찾기</h1>
+<p class="asof"><b>이 글의 숫자와 단지 검색은 국토교통부 '아파트 매매 실거래가 자료'(공공데이터포털 15126469)에서 2026년 12월 24일 낮 12시 48~53분에 받은 것입니다.</b> 서울 25개 구와 속초시에서 계약일이 2026년 1월 1일~11월 30일인 거래 63,723건이고, 그 뒤에 들어온 신고나 취소는 반영되지 않았습니다.</p>
+<p class="meta">대상: 서울 25개 구 62,828건 + 속초시 895건 · 계약 2026년 1~11월 · 출처: 국토교통부(공공데이터포털)</p>
+<p class="big">실거래가 목록에 올라온 거래도 나중에 취소될 수 있습니다. 국토교통부 자료에는 취소된 거래가 지워지지 않고 '해제'로 표시된 채 남아 있습니다. 올해 서울·속초 아파트 거래 63,723건 중 2,022건(3.2%)이 그렇게 취소됐고, 계약일부터 취소일까지는 중간값으로 35일이 걸렸습니다. 다만 그중 1,452건은 단지·면적·층·계약일·금액이 똑같은데 취소되지 않은 거래가 목록에 따로 있어서, 취소 표시가 곧 거래가 없어졌다는 뜻은 아닙니다. 같은 단지·같은 면적에서 올해 가장 높은 값이 취소된 거래뿐이었던 곳은 53곳입니다.</p>
+<div class="kpi">
+<div><b>2,022</b><span>계약 뒤 취소(해제)로 표시된 거래(63,723건 중 3.2%)</span></div>
+<div><b>35일</b><span>계약일부터 취소일까지 중간값(4건 중 1건은 64일 넘게 걸림)</span></div>
+<div><b>53곳</b><span>단지·면적별 올해 최고가가 취소된 거래뿐인 곳(거래 2건 이상인 8,674곳 중)</span></div>
+<div><b>1,452건</b><span>취소 건 중 단지·면적·층·계약일·금액이 같은 취소 안 된 거래가 따로 있는 것(71.8%)</span></div>
+</div>
+</div>
+
+
+<section id="search">
+<h2 data-l="ko" lang="ko" class="on">단지 찾아보기</h2>
+
+<p data-l="ko" lang="ko" class="on">단지 이름이나 법정동 이름을 넣으세요(예: 헬리오시티, 압구정동, 속초 교동). 이름 앞부분만 넣어도 되고, 낱말을 띄어 쓰면 모두 들어간 단지만 나옵니다. 단지를 누르면 올해 그 단지의 거래가 모두 나오고, 취소된 거래는 붉게 표시됩니다. 취소된 줄 바로 옆에 날짜·층·금액이 같은 취소 안 된 줄이 있는 경우가 많습니다. 단지 이름은 국토교통부 자료에 적힌 그대로라서, 흔히 부르는 이름과 다를 수 있습니다.</p>
+
+<div class="ctl"><input id="q" type="search" autocomplete="off"><label><input id="oc" type="checkbox"> <span data-l="ko" lang="ko" class="on">취소된 거래가 있는 단지만</span></label></div>
+<div id="n" aria-live="polite"></div>
+<div id="list"></div>
+<button id="more" type="button" hidden></button>
+<p data-l="ko" lang="ko" class="on"><span class="sub"><b>취소 표시는 이유를 말해 주지 않습니다.</b> 자료에는 취소된 날짜만 있고 왜 취소됐는지는 없습니다. 거래가 취소됐다고 해서 거짓 신고였다는 뜻이 아닙니다. 또 이 자료에는 호수가 없어서, 취소된 줄 옆의 똑같은 줄이 같은 집인지도 알 수 없습니다.</span></p>
+
+<div class="dl"><span data-l="ko" lang="ko" class="on">취소된 거래 내려받기: <a href="cancelled_2026.csv" download>cancelled_2026.csv</a> (2,022건, 계약일·구·법정동·지번·단지명·동·건축년도·전용면적·층·거래금액(만원)·거래유형·매수자/매도자 구분·취소일·등기일·계약부터 취소까지 일수, 열 이름은 원본 정리본 그대로) · 숫자 전체: <a href="numbers.json" download>numbers.json</a> · 2026-12-24 12:48~12:53 수집</span></div>
+</section>
+
+<div data-l="ko" lang="ko" class="on">
+<h2>취소된 거래의 72%는 똑같은 거래가 취소 안 된 채로 남아 있습니다</h2>
+<p>취소된 2,022건 중 1,452건(71.8%)은 단지·전용면적·층·계약일·거래금액이 모두 같은데 취소되지 않은 거래가 목록에 따로 있습니다. 예를 들어 영등포구 당산동4가 당산현대3차는 1월 9일 계약된 1층 84.5㎡ 14억 7,500만원 거래가 취소된 줄과 취소되지 않은 줄로 두 번 나옵니다. 이런 짝이 없는 취소는 570건이고, 층과 날짜는 같은데 금액만 다른 취소 안 된 거래가 있는 경우가 19건 더 있습니다.</p>
+<p>호수가 없어서 두 줄이 같은 집이라고 증명할 수는 없고, 왜 두 줄이 됐는지도 이 자료로는 알 수 없습니다. 분명한 것은 <b>취소 비율 3.2%를 '30건 중 1건이 깨졌다'로 읽으면 안 된다</b>는 점입니다. 검색에서 취소 표시를 보면, 같은 날짜·층·금액의 줄이 아래위에 또 있는지 같이 보세요.</p>
+
+<h2>구별로 보면: 중구 6.0%, 강남구 5.3%, 강북구 1.4%</h2>
+<p>서울 전체 취소 비율은 3.2%(62,828건 중 1,982건)이지만 구마다 차이가 큽니다. 비율이 가장 높은 곳은 중구(828건 중 50건, 6.0%)이고, 강남구(2,469건 중 131건, 5.3%), 마포구·용산구(4.9%)가 뒤를 잇습니다. 가장 낮은 곳은 강북구(1,438건 중 20건, 1.4%)와 구로구(1.7%)입니다. 거래가 가장 많은 노원구는 7,467건 중 172건(2.3%)입니다.</p>
+<p>표만 보고 '취소가 많은 구는 위험하다'고 읽지는 마세요. 비율 차이가 왜 생기는지는 이 자료로 알 수 없습니다. ㎡당 가격은 취소된 거래를 빼고 낸 중간값이고, 시세가 아니라 올해 신고된 값의 가운데입니다.</p>
+<div class="tw"><table><thead><tr><th>구·시</th><th class="n">거래</th><th class="n">취소</th><th class="n">취소 비율</th><th class="n">취소까지 걸린 날(중간값)</th><th class="n">㎡당 가격 중간값(만원)</th></tr></thead><tbody>
+<tr><td>중구</td><td class=n>828</td><td class=n>50</td><td class=n>6.0%</td><td class=n>23.5일</td><td class=n>1,699</td></tr>
+<tr><td>강남구</td><td class=n>2,469</td><td class=n>131</td><td class=n>5.3%</td><td class=n>38일</td><td class=n>3,651</td></tr>
+<tr><td>마포구</td><td class=n>1,759</td><td class=n>86</td><td class=n>4.9%</td><td class=n>28.5일</td><td class=n>1,851</td></tr>
+<tr><td>용산구</td><td class=n>927</td><td class=n>45</td><td class=n>4.9%</td><td class=n>46일</td><td class=n>2,410</td></tr>
+<tr><td>광진구</td><td class=n>917</td><td class=n>44</td><td class=n>4.8%</td><td class=n>47일</td><td class=n>1,944</td></tr>
+<tr><td>관악구</td><td class=n>2,250</td><td class=n>101</td><td class=n>4.5%</td><td class=n>21일</td><td class=n>1,134</td></tr>
+<tr><td>속초시</td><td class=n>895</td><td class=n>40</td><td class=n>4.5%</td><td class=n>16일</td><td class=n>269</td></tr>
+<tr><td>종로구</td><td class=n>523</td><td class=n>22</td><td class=n>4.2%</td><td class=n>34일</td><td class=n>1,308</td></tr>
+<tr><td>서초구</td><td class=n>1,986</td><td class=n>76</td><td class=n>3.8%</td><td class=n>53.5일</td><td class=n>2,644</td></tr>
+<tr><td>동대문구</td><td class=n>2,959</td><td class=n>110</td><td class=n>3.7%</td><td class=n>42일</td><td class=n>1,398</td></tr>
+<tr><td>양천구</td><td class=n>2,273</td><td class=n>84</td><td class=n>3.7%</td><td class=n>27일</td><td class=n>1,406</td></tr>
+<tr><td>성동구</td><td class=n>1,408</td><td class=n>50</td><td class=n>3.6%</td><td class=n>41일</td><td class=n>2,303</td></tr>
+<tr><td>강서구</td><td class=n>4,283</td><td class=n>140</td><td class=n>3.3%</td><td class=n>32일</td><td class=n>1,336</td></tr>
+<tr><td>은평구</td><td class=n>3,140</td><td class=n>102</td><td class=n>3.2%</td><td class=n>32.5일</td><td class=n>1,142</td></tr>
+<tr><td>강동구</td><td class=n>3,136</td><td class=n>97</td><td class=n>3.1%</td><td class=n>55일</td><td class=n>1,811</td></tr>
+<tr><td>영등포구</td><td class=n>2,701</td><td class=n>85</td><td class=n>3.1%</td><td class=n>37일</td><td class=n>1,730</td></tr>
+<tr><td>금천구</td><td class=n>1,311</td><td class=n>39</td><td class=n>3.0%</td><td class=n>44일</td><td class=n>848</td></tr>
+<tr><td>송파구</td><td class=n>3,770</td><td class=n>109</td><td class=n>2.9%</td><td class=n>37일</td><td class=n>2,449</td></tr>
+<tr><td>중랑구</td><td class=n>2,723</td><td class=n>80</td><td class=n>2.9%</td><td class=n>34일</td><td class=n>1,000</td></tr>
+<tr><td>동작구</td><td class=n>2,071</td><td class=n>58</td><td class=n>2.8%</td><td class=n>48.5일</td><td class=n>1,871</td></tr>
+<tr><td>서대문구</td><td class=n>2,390</td><td class=n>67</td><td class=n>2.8%</td><td class=n>46일</td><td class=n>1,347</td></tr>
+<tr><td>도봉구</td><td class=n>2,787</td><td class=n>68</td><td class=n>2.4%</td><td class=n>27.5일</td><td class=n>789</td></tr>
+<tr><td>성북구</td><td class=n>3,561</td><td class=n>84</td><td class=n>2.4%</td><td class=n>38.5일</td><td class=n>1,217</td></tr>
+<tr><td>노원구</td><td class=n>7,467</td><td class=n>172</td><td class=n>2.3%</td><td class=n>31일</td><td class=n>1,070</td></tr>
+<tr><td>구로구</td><td class=n>3,751</td><td class=n>62</td><td class=n>1.7%</td><td class=n>35일</td><td class=n>1,036</td></tr>
+<tr><td>강북구</td><td class=n>1,438</td><td class=n>20</td><td class=n>1.4%</td><td class=n>30일</td><td class=n>943</td></tr>
+</tbody></table></div>
+<p class="sub">취소 비율 순. 속초시는 비교하려고 함께 넣었습니다. 거래가 895건이라 비율로 적어도 됩니다.</p>
+
+<h2>계약하고 얼마 뒤에 취소되나</h2>
+<p>계약일부터 취소일까지 걸린 날은 중간값이 35일입니다. 취소된 2,022건 중 882건(43.6%)은 30일 안에 취소됐지만, 4건 중 1건은 64일을 넘겼고 251건(12.4%)은 90일이 지나서 취소됐습니다. 가장 오래 걸린 건은 321일입니다. 서울은 중간값 35일, 속초는 16일입니다.</p>
+<p>그래서 <b>실거래가 목록에서 본 거래가 두세 달 뒤에 취소로 바뀌는 일도 드물지 않습니다.</b> 관심 있는 단지의 높은 값이 눈에 띄면, 계약일이 얼마나 지났는지와 그 뒤에 비슷한 값의 거래가 또 있었는지를 같이 보세요.</p>
+
+<h2>최근 몇 달은 숫자가 더 늘어납니다</h2>
+<p>서울에서 계약일이 1~9월인 거래는 3.3%(54,500건 중 1,777건)가 취소됐는데, 10~11월 계약은 아직 2.5%(8,328건 중 205건)입니다. 11월만 보면 1.9%입니다. 최근 거래에 취소가 적어서가 아니라, 취소는 계약 뒤 한참 지나서도 들어오고 거래 신고도 계약 뒤 30일 안에만 하면 되기 때문입니다(취소의 중간값 35일). 10~11월 숫자는 이 글을 쓴 뒤에도 늘어납니다.</p>
+<div class="tw"><table><thead><tr><th>계약 월</th><th class="n">서울 거래</th><th class="n">서울 취소</th><th class="n">서울 취소 비율</th><th class="n">속초 거래</th><th class="n">속초 취소</th></tr></thead><tbody>
+<tr><td>1월</td><td class=n>5,553</td><td class=n>178</td><td class=n>3.2%</td><td class=n>87</td><td class=n>4</td></tr>
+<tr><td>2월</td><td class=n>5,987</td><td class=n>189</td><td class=n>3.2%</td><td class=n>94</td><td class=n>8</td></tr>
+<tr><td>3월</td><td class=n>5,723</td><td class=n>204</td><td class=n>3.6%</td><td class=n>115</td><td class=n>7</td></tr>
+<tr><td>4월</td><td class=n>8,949</td><td class=n>266</td><td class=n>3.0%</td><td class=n>106</td><td class=n>3</td></tr>
+<tr><td>5월</td><td class=n>9,314</td><td class=n>301</td><td class=n>3.2%</td><td class=n>78</td><td class=n>4</td></tr>
+<tr><td>6월</td><td class=n>5,521</td><td class=n>174</td><td class=n>3.2%</td><td class=n>71</td><td class=n>0</td></tr>
+<tr><td>7월</td><td class=n>6,068</td><td class=n>191</td><td class=n>3.1%</td><td class=n>69</td><td class=n>2</td></tr>
+<tr><td>8월</td><td class=n>3,779</td><td class=n>161</td><td class=n>4.3%</td><td class=n>65</td><td class=n>2</td></tr>
+<tr><td>9월</td><td class=n>3,606</td><td class=n>113</td><td class=n>3.1%</td><td class=n>60</td><td class=n>5</td></tr>
+<tr><td>10월</td><td class=n>4,618</td><td class=n>134</td><td class=n>2.9%</td><td class=n>81</td><td class=n>4</td></tr>
+<tr><td>11월</td><td class=n>3,710</td><td class=n>71</td><td class=n>1.9%</td><td class=n>69</td><td class=n>1</td></tr>
+</tbody></table></div>
+<p class="sub">속초는 한 달 거래가 60~115건이라 비율 대신 건수만 적었습니다.</p>
+
+<h2>올해 최고가가 취소된 거래뿐인 곳 53곳</h2>
+<p>올해 최고가가 나중에 취소된 단지인지 궁금하면 이 표를 보세요. 같은 단지·같은 전용면적에서 올해 거래가 2건 이상 있었던 8,674곳 중, 가장 높은 값이 취소된 거래에만 있는 곳은 53곳입니다. 13곳이 강남구·서초구이고, 그중 5곳은 압구정동입니다. 3곳은 그 면적의 올해 거래가 모두 취소돼서, 취소되지 않은 비교 값이 없습니다.</p>
+<p>반대로, 취소된 거래가 대체로 비싼 값이었던 것은 아닙니다. 같은 단지·면적에 취소되지 않은 거래가 있는 취소 건 1,974건을 그 중간값과 비교하면, 더 비싼 건 736건, 같은 건 366건, 더 싼 건 872건입니다.</p>
+</div>
+
+
+<details open>
+<summary><span data-l="ko" lang="ko" class="on">53곳 목록 (구·동 순)</span></summary>
+<div class="tw"><table><thead><tr><th><span data-l="ko" lang="ko" class="on">구·법정동</span></th><th><span data-l="ko" lang="ko" class="on">단지</span></th><th class="n"><span data-l="ko" lang="ko" class="on">전용면적(㎡)</span></th><th class="n"><span data-l="ko" lang="ko" class="on">거래</span></th><th class="n"><span data-l="ko" lang="ko" class="on">취소된 최고가(만원)</span></th><th class="n"><span data-l="ko" lang="ko" class="on">취소 안 된 최고가(만원)</span></th><th><span data-l="ko" lang="ko" class="on">계약일 → 취소일</span></th></tr></thead><tbody lang="ko">
+<tr><td>강남구 삼성동</td><td lang=ko>현대힐스테이트2단지</td><td class=n>84.236</td><td class=n>4</td><td class=n>378,000</td><td class=n>350,000</td><td>2026-11-16 → 2026-11-30</td></tr>
+<tr><td>강남구 삼성동</td><td lang=ko>현대힐스테이트2단지</td><td class=n>84.679</td><td class=n>3</td><td class=n>356,000</td><td class=n>343,000</td><td>2026-01-31 → 2026-02-25</td></tr>
+<tr><td>강남구 압구정동</td><td lang=ko>신현대9차</td><td class=n>111.38</td><td class=n>5</td><td class=n>665,000</td><td class=n>662,500</td><td>2026-08-23 → 2026-12-03</td></tr>
+<tr><td>강남구 압구정동</td><td lang=ko>한양1차(영동한양)</td><td class=n>63.87</td><td class=n>3</td><td class=n>540,000</td><td class=n>393,000</td><td>2026-01-24 → 2026-04-03</td></tr>
+<tr><td>강남구 압구정동</td><td lang=ko>한양2</td><td class=n>175.92</td><td class=n>4</td><td class=n>845,000</td><td class=n>820,000</td><td>2026-01-22 → 2026-04-07</td></tr>
+<tr><td>강남구 압구정동</td><td lang=ko>한양4</td><td class=n>208.65</td><td class=n>2</td><td class=n>900,000</td><td class=n>870,000</td><td>2026-08-29 → 2026-12-14</td></tr>
+<tr><td>강남구 압구정동</td><td lang=ko>현대8차(성수현대:91~95동)</td><td class=n>163.67</td><td class=n>7</td><td class=n>715,000</td><td class=n>700,000</td><td>2026-10-17 → 2026-12-12</td></tr>
+<tr><td>강남구 역삼동</td><td lang=ko>금호어울림</td><td class=n>133.77</td><td class=n>2</td><td class=n>258,000</td><td class=n>234,000</td><td>2026-10-25 → 2026-11-30</td></tr>
+<tr><td>강북구 번동</td><td lang=ko>번동금호어울림</td><td class=n>59.9</td><td class=n>2</td><td class=n>54,500</td><td class=n>48,000</td><td>2026-10-29 → 2026-12-14</td></tr>
+<tr><td>강서구 내발산동</td><td lang=ko>마곡수명산파크2단지</td><td class=n>84.68</td><td class=n>10</td><td class=n>151,700</td><td class=n>138,750</td><td>2026-08-03 → 2026-10-24</td></tr>
+<tr><td>강서구 염창동</td><td lang=ko>염창3우성</td><td class=n>84.93</td><td class=n>2</td><td class=n>108,000</td><td class=n>75,000</td><td>2026-08-03 → 2026-11-20</td></tr>
+<tr><td>강서구 염창동</td><td lang=ko>현대아이파크</td><td class=n>84.84</td><td class=n>2</td><td class=n>142,000</td><td class=n>129,000</td><td>2026-10-02 → 2026-10-30</td></tr>
+<tr><td>강서구 화곡동</td><td lang=ko>삼익플로리아</td><td class=n>41.39</td><td class=n>2</td><td class=n>16,700</td><td class=n>—</td><td>2026-06-30 → 2026-07-07</td></tr>
+<tr><td>강서구 화곡동</td><td lang=ko>화곡동복지</td><td class=n>53.94</td><td class=n>4</td><td class=n>32,000</td><td class=n>31,900</td><td>2026-09-18 → 2026-12-07</td></tr>
+<tr><td>광진구 구의동</td><td lang=ko>광진파크하우스</td><td class=n>45.5821</td><td class=n>3</td><td class=n>80,000</td><td class=n>65,500</td><td>2026-09-23 → 2026-12-23</td></tr>
+<tr><td>광진구 중곡동</td><td lang=ko>중곡1단지</td><td class=n>58.71</td><td class=n>3</td><td class=n>50,000</td><td class=n>49,950</td><td>2026-01-16 → 2026-02-03</td></tr>
+<tr><td>노원구 월계동</td><td lang=ko>서광</td><td class=n>59.96</td><td class=n>3</td><td class=n>64,500</td><td class=n>61,500</td><td>2026-08-07 → 2026-08-11</td></tr>
+<tr><td>도봉구 창동</td><td lang=ko>대우</td><td class=n>59.86</td><td class=n>22</td><td class=n>68,000</td><td class=n>66,800</td><td>2026-11-05 → 2026-12-02</td></tr>
+<tr><td>동대문구 장안동</td><td lang=ko>광남캐스빌</td><td class=n>113.74</td><td class=n>2</td><td class=n>74,000</td><td class=n>72,500</td><td>2026-09-29 → 2026-11-20</td></tr>
+<tr><td>동대문구 전농동</td><td lang=ko>리베르떼</td><td class=n>27.23</td><td class=n>2</td><td class=n>32,800</td><td class=n>31,500</td><td>2026-07-07 → 2026-07-22</td></tr>
+<tr><td>동대문구 휘경동</td><td lang=ko>롯데</td><td class=n>114.96</td><td class=n>2</td><td class=n>92,000</td><td class=n>—</td><td>2026-08-09 → 2026-09-18</td></tr>
+<tr><td>동대문구 휘경동</td><td lang=ko>휘경베스트빌현대</td><td class=n>59.92</td><td class=n>13</td><td class=n>82,500</td><td class=n>79,000</td><td>2026-11-07 → 2026-12-15</td></tr>
+<tr><td>동작구 본동</td><td lang=ko>한신휴플러스</td><td class=n>84.84</td><td class=n>8</td><td class=n>159,000</td><td class=n>154,300</td><td>2026-10-31 → 2026-12-07</td></tr>
+<tr><td>마포구 도화동</td><td lang=ko>성지</td><td class=n>84.24</td><td class=n>3</td><td class=n>90,000</td><td class=n>89,500</td><td>2026-09-07 → 2026-11-17</td></tr>
+<tr><td>마포구 도화동</td><td lang=ko>정우상가맨션</td><td class=n>114.89</td><td class=n>2</td><td class=n>150,000</td><td class=n>147,000</td><td>2026-06-26 → 2026-09-04</td></tr>
+<tr><td>마포구 도화동</td><td lang=ko>정우상가맨션</td><td class=n>142.64</td><td class=n>2</td><td class=n>162,500</td><td class=n>159,000</td><td>2026-10-31 → 2026-12-21</td></tr>
+<tr><td>마포구 하중동</td><td lang=ko>한강밤섬자이</td><td class=n>168.63</td><td class=n>5</td><td class=n>340,000</td><td class=n>330,000</td><td>2026-10-16 → 2026-11-02</td></tr>
+<tr><td>마포구 현석동</td><td lang=ko>밤섬예가클래식</td><td class=n>85.48</td><td class=n>3</td><td class=n>200,000</td><td class=n>199,200</td><td>2026-01-27 → 2026-03-06</td></tr>
+<tr><td>서대문구 연희동</td><td lang=ko>시민</td><td class=n>57.69</td><td class=n>2</td><td class=n>16,141</td><td class=n>16,000</td><td>2026-02-25 → 2026-03-31</td></tr>
+<tr><td>서초구 반포동</td><td lang=ko>반포써밋</td><td class=n>84.9716</td><td class=n>3</td><td class=n>389,000</td><td class=n>385,000</td><td>2026-06-14 → 2026-09-04</td></tr>
+<tr><td>서초구 반포동</td><td lang=ko>반포자이</td><td class=n>84.998</td><td class=n>4</td><td class=n>510,000</td><td class=n>474,000</td><td>2026-03-31 → 2026-04-14</td></tr>
+<tr><td>서초구 반포동</td><td lang=ko>반포푸르지오</td><td class=n>84.82</td><td class=n>4</td><td class=n>340,000</td><td class=n>309,500</td><td>2026-07-17 → 2026-09-23</td></tr>
+<tr><td>서초구 반포동</td><td lang=ko>현대동궁아파트</td><td class=n>82.35</td><td class=n>2</td><td class=n>366,000</td><td class=n>335,000</td><td>2026-08-02 → 2026-09-23</td></tr>
+<tr><td>서초구 서초동</td><td lang=ko>서초파라곤</td><td class=n>84.98</td><td class=n>3</td><td class=n>139,000</td><td class=n>131,500</td><td>2026-02-13 → 2026-03-10</td></tr>
+<tr><td>성동구 하왕십리동</td><td lang=ko>센트라스</td><td class=n>84.99</td><td class=n>2</td><td class=n>245,000</td><td class=n>240,000</td><td>2026-07-31 → 2026-09-05</td></tr>
+<tr><td>성북구 종암동</td><td lang=ko>고려</td><td class=n>65.46</td><td class=n>4</td><td class=n>37,700</td><td class=n>32,240</td><td>2026-03-06 → 2026-05-21</td></tr>
+<tr><td>속초시 교동</td><td lang=ko>현대3</td><td class=n>84.975</td><td class=n>7</td><td class=n>24,000</td><td class=n>21,000</td><td>2026-02-06 → 2026-06-30</td></tr>
+<tr><td>송파구 가락동</td><td lang=ko>가락현대투웰브(101동)</td><td class=n>105.02</td><td class=n>2</td><td class=n>136,000</td><td class=n>120,000</td><td>2026-10-08 → 2026-12-10</td></tr>
+<tr><td>송파구 가락동</td><td lang=ko>헬리오시티</td><td class=n>49.32</td><td class=n>2</td><td class=n>247,000</td><td class=n>245,000</td><td>2026-11-06 → 2026-12-21</td></tr>
+<tr><td>송파구 방이동</td><td lang=ko>한양3</td><td class=n>126.9</td><td class=n>4</td><td class=n>257,000</td><td class=n>253,000</td><td>2026-01-20 → 2026-03-09</td></tr>
+<tr><td>양천구 목동</td><td lang=ko>극동늘푸른</td><td class=n>84.21</td><td class=n>2</td><td class=n>118,000</td><td class=n>115,000</td><td>2026-07-10 → 2026-07-31</td></tr>
+<tr><td>양천구 신월동</td><td lang=ko>서울가든</td><td class=n>81</td><td class=n>2</td><td class=n>60,000</td><td class=n>59,000</td><td>2026-08-04 → 2026-09-07</td></tr>
+<tr><td>양천구 신월동</td><td lang=ko>신안파크</td><td class=n>72.98</td><td class=n>2</td><td class=n>50,000</td><td class=n>47,300</td><td>2026-06-04 → 2026-06-06</td></tr>
+<tr><td>양천구 신정동</td><td lang=ko>로데오휘버스빌</td><td class=n>84.99</td><td class=n>3</td><td class=n>60,000</td><td class=n>51,000</td><td>2026-04-06 → 2026-04-15</td></tr>
+<tr><td>영등포구 대림동</td><td lang=ko>신대림자이2단지</td><td class=n>84.45</td><td class=n>2</td><td class=n>96,000</td><td class=n>84,500</td><td>2026-07-02 → 2026-07-28</td></tr>
+<tr><td>영등포구 신길동</td><td lang=ko>건영</td><td class=n>89.16</td><td class=n>5</td><td class=n>128,000</td><td class=n>118,000</td><td>2026-11-06 → 2026-11-26</td></tr>
+<tr><td>영등포구 양평동6가</td><td lang=ko>동양</td><td class=n>84.85</td><td class=n>3</td><td class=n>103,000</td><td class=n>100,000</td><td>2026-09-24 → 2026-12-21</td></tr>
+<tr><td>영등포구 여의도동</td><td lang=ko>삼부</td><td class=n>92.13</td><td class=n>11</td><td class=n>325,000</td><td class=n>310,000</td><td>2026-03-04 → 2026-04-27</td></tr>
+<tr><td>영등포구 영등포동2가</td><td lang=ko>여의도리미티오148</td><td class=n>38.441</td><td class=n>4</td><td class=n>59,000</td><td class=n>56,500</td><td>2026-07-25 → 2026-07-30</td></tr>
+<tr><td>영등포구 영등포동5가</td><td lang=ko>동남</td><td class=n>66.55</td><td class=n>2</td><td class=n>73,000</td><td class=n>72,900</td><td>2026-07-08 → 2026-07-13</td></tr>
+<tr><td>용산구 이촌동</td><td lang=ko>동부센트레빌</td><td class=n>101.14</td><td class=n>3</td><td class=n>262,000</td><td class=n>—</td><td>2026-10-14 → 2026-11-02</td></tr>
+<tr><td>은평구 진관동</td><td lang=ko>박석고개1단지힐스테이트(116~131동)BL2-1</td><td class=n>59.85</td><td class=n>10</td><td class=n>109,000</td><td class=n>105,000</td><td>2026-10-30 → 2026-12-01</td></tr>
+<tr><td>종로구 평창동</td><td lang=ko>일성빌라트</td><td class=n>84.99</td><td class=n>3</td><td class=n>86,300</td><td class=n>85,000</td><td>2026-07-07 → 2026-08-24</td></tr>
+</tbody></table></div>
+</details>
+
+<div data-l="ko" lang="ko" class="on">
+<h2>속초: 895건 중 40건</h2>
+<p>속초시는 올해 1~11월 계약된 아파트 거래가 895건이고, 그중 40건이 취소됐습니다. 계약부터 취소까지는 중간값 16일로 서울보다 짧습니다. 직거래는 113건이고 그중 6건이 취소됐습니다. 취소를 뺀 거래금액의 중간값은 1억 8,000만원, ㎡당 268.8만원입니다. 올해 최고가가 취소된 거래뿐인 곳은 교동 현대3 84.975㎡ 한 곳으로, 2월 6일 계약된 2억 4,000만원 거래가 6월 30일 취소됐고 취소되지 않은 거래 중 최고가는 2억 1,000만원입니다. 달별 건수는 위 표에 있고, 단지별 거래는 검색에서 '속초'나 동 이름으로 찾을 수 있습니다.</p>
+
+<h2>직거래와 중개거래</h2>
+<p>취소된 2,022건 중 중개거래는 1,858건, 직거래는 164건입니다. 전체 거래에서 직거래는 5.8%(3,689건)인데, 취소된 거래 안에서는 8.1%입니다. 직거래는 신고할 때 고르는 거래 방식일 뿐이라, 가족 간 거래인지 싸게 판 거래인지는 이 자료로 알 수 없습니다. 매수자로 보면 취소된 거래의 1,999건이 개인, 19건이 법인, 4건이 기타입니다.</p>
+
+<h2>이 자료로 알 수 없는 것</h2>
+<ul>
+<li><b>왜 취소됐는지.</b> 자료에는 취소된 날짜만 있습니다. 취소를 가격 조작이나 허위 신고로 읽으면 안 됩니다.</li>
+<li><b>최근 몇 달의 최종 숫자.</b> 거래 신고는 계약 뒤 30일 안에, 취소는 그보다 늦게도 들어옵니다. 10~11월 거래와 취소는 앞으로 더 늘어납니다.</li>
+<li><b>시세.</b> 신고된 거래금액은 감정가나 시세가 아닙니다. 매물·호가·전월세는 이 자료에 없습니다(전월세는 국토교통부의 다른 자료입니다).</li>
+<li><b>직거래의 성격.</b> 직거래는 신고 방식일 뿐, 가족 간 거래나 싼 거래라는 뜻이 아닙니다.</li>
+<li><b>같은 집인지.</b> 호수가 없어서 취소된 줄과 똑같은 취소 안 된 줄(1,452건)이 같은 집인지, 취소된 집이 다시 팔렸는지 알 수 없습니다. 또 전체 중 1,353건은 같은 지역에 모든 칸이 똑같은 거래가 하나 이상 더 있습니다(예: 같은 날 같은 층 같은 값으로 여러 채를 산 거래). 중복이라는 증거가 없어서 모두 따로 셌습니다.</li>
+<li><b>사도 되는지.</b> 이 글은 앞으로의 가격이나 매수 여부를 말하지 않습니다.</li>
+</ul>
+</div>
+
+</article>
+
+<footer>
+<p data-l="ko" lang="ko" class="on">출처: 국토교통부 아파트 매매 실거래가 자료(<a href="https://www.data.go.kr/data/15126469/openapi.do">공공데이터포털 15126469</a>, 이용허락범위 제한 없음), 2026-12-24 12:48~12:53 수집, 서울 25개 구 + 속초시, 계약일 2026-01-01~2026-11-30. '취소'는 자료의 해제 여부(cdealType = O)이고, 취소일은 해제사유 발생일입니다. 가격 통계는 취소된 거래를 뺐습니다. 단지·면적 묶음은 구·법정동·지번·단지명·전용면적이 모두 같은 거래입니다.</p>
+
+</footer>
+</main>
+<script>
+{
+const T={ko:{q:'단지 이름이나 법정동 (예: 헬리오시티, 압구정동)',n:(a,b)=>`단지 ${b}곳 찾음`+(a<b?` · ${a}곳 표시`:''),none:'찾는 단지가 없습니다. 이름 앞부분만 넣거나 법정동 이름으로 찾아보세요.',more:'더 보기',start:'단지 이름이나 동 이름을 넣으면 결과가 나옵니다.',tr:(t,c)=>`거래 ${t}건`+(c?` · <span class="x">취소 ${c}건</span>`:''),built:'건축',h:['계약일','전용면적','층','거래금액','거래유형','취소일'],m2:'㎡',
+ p:v=>{const e=Math.floor(v/10000),r=v%10000;return (e?`${e}억`:'')+(r?`${e?' ':''}${r.toLocaleString('ko-KR')}만원`:'원')},dt:{'중개거래':'중개','직거래':'직거래'}},
+en:{q:'Building or neighbourhood name in Korean (e.g. 헬리오시티)',n:(a,b)=>`${b} building${b>1?'s':''} found`+(a<b?` · showing ${a}`:''),none:'No building found. Try the first few Korean letters, or the neighbourhood name.',more:'Show more',start:'Type a building or neighbourhood name to see results.',tr:(t,c)=>`${t} sale${t>1?'s':''}`+(c?` · <span class="x">${c} cancelled</span>`:''),built:'built',h:['Contract','m²','Floor','Price','Type','Cancelled'],m2:'m²',
+ p:v=>v>=100000?`₩${(v/100000).toLocaleString('en-GB',{maximumFractionDigits:2})}bn`:`₩${(v/100).toLocaleString('en-GB',{maximumFractionDigits:1})}m`,dt:{'중개거래':'Broker','직거래':'Direct'}}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const flat=s=>String(s||'').toLowerCase().replace(/[\s\-_.\/()·,:\[\]<>~]/g,'');
+let L=window.__LANG||(()=>{try{return localStorage.getItem('kr26_lang')||''}catch(e){return''}})()||((navigator.language||'ko').startsWith('ko')?'ko':'en'),D=[],lim=20,TR={},open=new Set();
+const $=id=>document.getElementById(id);
+function trades(d){const t=T[L],rs=(TR[d[1]]||[]).filter(r=>r[0]===d[0]);
+ return `<div class="tw"><table><thead><tr>${t.h.map((h,i)=>`<th${i===1||i===3?' class="n"':''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>`+rs.map(r=>`<tr${r[6]?' class="c"':''}><td>${esc(r[1])}</td><td class="n">${esc(r[2])}</td><td>${esc(r[3])}</td><td class="n">${esc(t.p(r[4]))}</td><td>${esc(t.dt[r[5]]||r[5])}</td><td>${r[6]?`<span class="x">${esc(r[6])}</span>`:''}</td></tr>`).join('')+`</tbody></table></div>`}
+function box(d){const t=T[L],o=open.has(d[0]);
+ return `<div class="dj"><button type="button" data-id="${d[0]}" aria-expanded="${o}"><b lang="ko">${esc(d[5])}</b> <span class="sub" lang="ko">${esc(d[2])} ${esc(d[3])} ${esc(d[4])}</span><br><span class="sub">${d[6]?esc(t.built)+' '+esc(d[6])+' · ':''}${t.tr(d[7],d[8])}</span></button>${o?`<div class="tr">${TR[d[1]]?trades(d):'…'}</div>`:''}</div>`}
+function draw(){const q=$('q').value.trim(),fq=flat(q),W=q.split(/\s+/).map(flat).filter(Boolean),oc=$('oc').checked,t=T[L];
+ if(!fq){$('list').innerHTML='';$('more').hidden=true;$('n').textContent=D.length?t.start:'';return}
+ const M=D.filter(d=>W.every(w=>d._f.includes(w))&&(!oc||d[8]>0)).sort((a,b)=>b[8]-a[8]||b[7]-a[7]);
+ $('list').innerHTML=M.length?M.slice(0,lim).map(box).join(''):`<p class="sub">${esc(t.none)}</p>`;
+ $('more').hidden=M.length<=lim;$('n').textContent=M.length?t.n(Math.min(lim,M.length),M.length):'';
+ $('list').querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{const id=+b.dataset.id,d=D.find(x=>x[0]===id);
+  if(open.has(id))open.delete(id);else{open.add(id);if(!TR[d[1]])fetch(`t/${d[1]}.json`).then(r=>r.json()).then(j=>{TR[d[1]]=j.rows;draw()}).catch(()=>{TR[d[1]]=[];draw()})}draw()})}
+function lang(l){L=l;try{localStorage.setItem('kr26_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
+ $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('more').textContent=T[l].more;draw()}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+$('q').addEventListener('input',()=>{lim=20;draw()});$('oc').addEventListener('change',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
+fetch('danji.json').then(r=>r.json()).then(j=>{D=j.rows.map(d=>(d._f=flat(d[2]+d[3]+d[5]),d));draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+lang(L);
+}
+</script>
+</body>
+</html>
