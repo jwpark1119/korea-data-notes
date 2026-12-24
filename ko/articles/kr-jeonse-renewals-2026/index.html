@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>전세 갱신하면 보증금 얼마나 올랐나: 2026년 서울·속초 아파트 53,750건</title><meta name="description" content="2026년 1~11월 계약된 서울·속초 아파트 전세 갱신 53,750건의 보증금 인상률 중간값은 5.0%, 금액으로 2,500만원입니다. 계약갱신요구권을 썼다고 적힌 28,933건 중 5%를 넘긴 계약은 없고, 표시가 없는 계약은 41.4%가 5%를 넘었습니다. 구별·월별 비교와 단지 찾기. 2026년 12월 24일 수집.">
+
+<style>
+/* VOICE: KO = a tenant in Seoul or Sokcho whose jeonse ends in the next months and who wants to know what others agreed; answer first, then the 5% line, districts, lookup. EN = foreign tenants in Seoul on a jeonse lease and analysts who use MOLIT rent data (written separately, not a translation)
+   IDEA: among recorded renewals the usual rise is about 5%; above 5% happens only where the renewal right is not stated
+   COLOUR: accent blue #1d4ed8; TYPE: IBM Plex Sans KR + system; LAYOUT: same 820px column as kr-apt-cancelled-trades-2026 */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:light-dark(#1d4ed8,#93b4ff);--x:light-dark(#b42318,#fda29b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Noto Sans CJK KR",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.16;margin:0 0 12px;text-wrap:balance}
+h1:lang(ko),h2:lang(ko),.big:lang(ko),p:lang(ko),li:lang(ko),.kpi:lang(ko),th:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+.nw td:first-child{white-space:nowrap}
+h2{font-size:22px;margin:36px 0 8px}
+h3{font-size:16px;margin:16px 0 4px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.asof{border-left:3px solid var(--acc);padding:6px 10px;margin:0 0 14px;font-size:15px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:14px 0 6px}
+#q{min-height:44px;flex:1 1 260px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+#n{color:var(--mute);font-size:14px}
+.sub{color:var(--mute);font-size:14px}
+.dj{border:1px solid var(--line);border-radius:12px;margin:8px 0}
+.dj>button{display:block;width:100%;text-align:left;background:transparent;border:0;padding:10px 14px;cursor:pointer;min-height:44px}
+.dj>button b{font-size:17px}
+.dj .tr{padding:0 14px 10px}
+.x{color:var(--x);font-weight:600}
+.dj td{white-space:nowrap}
+#more{min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer;margin:8px 0}
+.dl{background:var(--card);border-radius:12px;padding:12px 16px;margin:16px 0;font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://datapottery.com/ko/articles/kr-jeonse-renewals-2026/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/kr-jeonse-renewals-2026/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/kr-jeonse-renewals-2026/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/en/articles/kr-jeonse-renewals-2026/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/en/articles/kr-jeonse-renewals-2026/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/kr-jeonse-renewals-2026/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/ko/articles/kr-jeonse-renewals-2026/"><meta property="og:title" content="전세 갱신하면 보증금 얼마나 올랐나: 2026년 서울·속초 아파트 53,750건"><meta property="og:description" content="2026년 1~11월 계약된 서울·속초 아파트 전세 갱신 53,750건의 보증금 인상률 중간값은 5.0%, 금액으로 2,500만원입니다. 계약갱신요구권을 썼다고 적힌 28,933건 중 5%를 넘긴 계약은 없고, 표시가 없는 계약은 41.4%가 5%를 넘었습니다. 구별·월별 비교와 단지 찾기. 2026년 12월 24일 수집."><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-24"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "전세 갱신하면 보증금 얼마나 올랐나: 2026년 서울·속초 아파트 53,750건", "datePublished": "2026-12-24", "url": "https://datapottery.com/ko/articles/kr-jeonse-renewals-2026/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="ko"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script defer src="/assets/pottery/analytics.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><!-- data-pottery-brand-v0.2 --><meta property="og:image" content="https://datapottery.com/assets/pottery/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Data Pottery Studio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/pottery/og.jpg"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/ko/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="저널"><a href="/ko/#journal">저널</a><a href="/ko/#data">공개 데이터</a><a href="/ko/about.html">소개</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/kr-jeonse-renewals-2026/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/kr-jeonse-renewals-2026/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">한국어</a><a href="../../../en/articles/kr-jeonse-renewals-2026/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../en/articles/kr-jeonse-renewals-2026/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+<div data-l="ko" lang="ko" class="on">
+<h1>전세 갱신하면 보증금 얼마나 올랐나: 2026년 서울·속초 아파트 53,750건</h1>
+<p class="asof"><b>이 글의 숫자와 단지 검색은 국토교통부 '아파트 전월세 실거래가 자료'(공공데이터포털 15126474)에서 2026년 12월 24일 오후 3시 12~20분에 받은 것입니다.</b> 계약일이 2026년 1월 1일~11월 30일인 서울 25개 구와 속초시의 전월세 계약이고, 그 뒤에 들어온 신고는 들어 있지 않습니다.</p>
+<p class="meta">대상: 전세를 전세로 갱신한 계약 53,750건(서울 53,495건, 속초 255건) · 출처: 국토교통부(공공데이터포털)</p>
+<p class="big">올해 국토교통부 자료에 실린 전세 갱신 계약에서 보증금 인상률의 중간값은 5.0%입니다. 늘어난 금액의 중간값은 2,500만원입니다. 계약갱신요구권을 썼다고 적힌 28,933건 가운데 5%를 넘게 올린 계약은 한 건도 없습니다. 요구권 표시가 없는 24,817건에서는 41.4%가 5%를 넘었습니다.</p>
+<div class="kpi">
+<div><b>5.0%</b><span>보증금 인상률 중간값(전세→전세 갱신 53,750건)</span></div>
+<div><b>2,500만원</b><span>늘어난 보증금의 중간값</span></div>
+<div><b>0건</b><span>요구권을 썼다고 적힌 28,933건 중 5%를 넘은 계약</span></div>
+<div><b>41.4%</b><span>요구권 표시가 없는 24,817건 중 5%를 넘은 계약(10,284건)</span></div>
+</div>
+<p><b>먼저 알아 둘 점이 있습니다.</b> 이 자료는 전월세 신고가 들어온 계약과 확정일자를 받은 계약을 모은 것입니다. 보증금과 월세를 그대로 두고 기간만 늘린 갱신은 <a href="https://www.law.go.kr/법령/부동산거래신고등에관한법률시행령/제4조의3">신고 대상이 아닙니다</a>. 그래서 '그대로 연장한 계약'이 실제보다 적게 들어 있을 수 있습니다. 위 숫자는 '갱신한 집 전체'가 아니라 '이 자료에 실린 갱신 계약'의 인상률로 읽어야 합니다.</p>
+</div>
+
+
+<section id="search">
+<h2 data-l="ko" lang="ko" class="on">우리 단지는 얼마나 올렸나</h2>
+
+<p data-l="ko" lang="ko" class="on">단지 이름이나 법정동 이름을 넣으세요(예: 헬리오시티, 상계동, 속초 교동). 단지를 누르면 올해 갱신 계약의 종전 금액과 새 금액이 한 줄씩 나옵니다. 그 아래에는 같은 단지에 올해 새로 들어온 전세의 면적별 보증금 중간값도 있습니다. 단지 이름은 국토교통부 자료에 적힌 그대로라서 흔히 부르는 이름과 다를 수 있습니다.</p>
+
+<div class="ctl"><input id="q" type="search" autocomplete="off"><label><input id="oc" type="checkbox"> <span data-l="ko" lang="ko" class="on">5% 넘게 올린 전세 갱신이 있는 단지만</span></label></div>
+<div id="n" aria-live="polite"></div>
+<div id="list"></div>
+<button id="more" type="button" hidden></button>
+<p data-l="ko" lang="ko" class="on"><span class="sub"><b>요구권 칸의 '표시 없음'은 '안 썼다'는 뜻이 아닙니다.</b> 원자료의 그 칸이 비어 있다는 뜻입니다. 층과 면적이 다르면 보증금도 다르니, 비교할 때는 같은 면적끼리 보세요.</span></p>
+
+<div class="dl"><span data-l="ko" lang="ko" class="on">전세 갱신 53,750건 내려받기: <a href="jeonse_renewals_2026.zip" download>jeonse_renewals_2026.zip</a> (CSV, 계약일·구·법정동·지번·단지명·전용면적·층·계약기간·요구권 사용 표시·종전 보증금·새 보증금·차이, 단위 만원) · 이 글의 숫자 전체: <a href="numbers.json" download>numbers.json</a> · 2026-12-24 15:12~15:20 수집</span></div>
+</section>
+
+<div data-l="ko" lang="ko" class="on">
+<h2>5%에 몰려 있습니다</h2>
+<p>전세 갱신 53,750건 중 24,049건(44.7%)이 보증금을 5%(4.95~5.05%) 올렸습니다. 5%보다 적게 올린 계약이 24.3%, 그대로 둔 계약이 10.7%, 내린 계약이 1.1%입니다. 5%를 넘긴 계약은 10,284건(19.1%)입니다.</p>
+<p>5%라는 숫자는 법에 나옵니다. 세입자는 계약갱신요구권을 한 번 쓸 수 있고, 이때 보증금과 월세는 주택임대차보호법 제7조의 범위에서만 올리거나 내릴 수 있습니다(<a href="https://www.law.go.kr/법령/주택임대차보호법/제6조의3">제6조의3</a>). 제7조가 정한 증액 상한이 약정한 금액의 20분의 1, 즉 5%입니다. 시·도는 이 범위 안에서 상한을 조례로 달리 정할 수 있습니다.</p>
+<div class="tw"><table><thead><tr><th>보증금 변화</th><th class="n">요구권 사용이라고 적힘</th><th class="n">요구권 표시 없음</th><th class="n">전체</th></tr></thead><tbody>
+<tr><td>내림</td><td class=n>157건 (0.5%)</td><td class=n>427건 (1.7%)</td><td class=n>584건 (1.1%)</td></tr>
+<tr><td>그대로</td><td class=n>2,827건 (9.8%)</td><td class=n>2,919건 (11.8%)</td><td class=n>5,746건 (10.7%)</td></tr>
+<tr><td>올림, 5%보다 적게</td><td class=n>9,749건 (33.7%)</td><td class=n>3,338건 (13.5%)</td><td class=n>13,087건 (24.3%)</td></tr>
+<tr><td>5% 올림</td><td class=n>16,200건 (56.0%)</td><td class=n>7,849건 (31.6%)</td><td class=n>24,049건 (44.7%)</td></tr>
+<tr><td>5% 넘게 ~ 10%</td><td class=n>0건 (0.0%)</td><td class=n>3,669건 (14.8%)</td><td class=n>3,669건 (6.8%)</td></tr>
+<tr><td>10% 넘게 ~ 20%</td><td class=n>0건 (0.0%)</td><td class=n>4,275건 (17.2%)</td><td class=n>4,275건 (8.0%)</td></tr>
+<tr><td>20% 넘게</td><td class=n>0건 (0.0%)</td><td class=n>2,340건 (9.4%)</td><td class=n>2,340건 (4.4%)</td></tr>
+</tbody></table></div>
+<p class="sub">보증금이 만원 단위라 5%를 맞춰 올려도 5.0%를 아주 조금 넘을 수 있습니다. 그래서 4.95~5.05%를 '5%'로, 5.05%를 넘는 것만 '5% 넘게'로 분류했습니다.</p>
+<p>요구권 표시가 없는 쪽에서는 17.2%가 10% 넘게 20%까지, 9.4%가 20% 넘게 올렸습니다. 다만 <b>표시가 없다고 해서 요구권을 쓰지 않은 계약이라고 단정할 수는 없습니다.</b> 5%를 넘긴 계약이 잘못된 계약인지도 이 자료로는 판단할 수 없습니다.</p>
+
+<h2>구별로 보면: 인상률은 같고, 5%를 넘긴 비율이 다릅니다</h2>
+<p>서울은 종로구(4.9%)를 뺀 24개 구의 인상률 중간값이 모두 5.0%입니다. 구마다 차이가 나는 것은 5%를 넘긴 계약의 비율입니다. 광진구와 도봉구가 25.4%로 가장 높고 용산구가 23.4%입니다. 서울에서 가장 낮은 곳은 은평구(14.2%)와 중랑구(14.8%)입니다.</p>
+<p>같은 5%라도 금액은 다릅니다. 늘어난 보증금의 중간값은 강남구가 4,000만원, 노원구가 1,300만원입니다.</p>
+<div class="tw"><table class="nw"><thead><tr><th>구·시</th><th class="n">전세 갱신(건)</th><th class="n">인상률 중간값</th><th class="n">5% 넘게 올린 비율</th><th class="n">요구권 사용으로 적힌 비율</th><th class="n">종전 보증금 중간값(만원)</th><th class="n">새 보증금 중간값(만원)</th><th class="n">늘어난 금액 중간값(만원)</th></tr></thead><tbody>
+<tr><td>광진구</td><td class=n>986</td><td class=n>5.0%</td><td class=n>25.4%</td><td class=n>57.4%</td><td class=n>64,000</td><td class=n>68,250</td><td class=n>3,250</td></tr>
+<tr><td>도봉구</td><td class=n>1,189</td><td class=n>5.0%</td><td class=n>25.4%</td><td class=n>58.2%</td><td class=n>30,000</td><td class=n>31,500</td><td class=n>1,500</td></tr>
+<tr><td>용산구</td><td class=n>1,276</td><td class=n>5.0%</td><td class=n>23.4%</td><td class=n>59.4%</td><td class=n>68,000</td><td class=n>71,400</td><td class=n>3,450</td></tr>
+<tr><td>노원구</td><td class=n>4,369</td><td class=n>5.0%</td><td class=n>22.5%</td><td class=n>54.7%</td><td class=n>26,000</td><td class=n>28,000</td><td class=n>1,300</td></tr>
+<tr><td>양천구</td><td class=n>2,763</td><td class=n>5.0%</td><td class=n>22.0%</td><td class=n>54.3%</td><td class=n>52,000</td><td class=n>55,000</td><td class=n>2,500</td></tr>
+<tr><td>서대문구</td><td class=n>1,507</td><td class=n>5.0%</td><td class=n>21.8%</td><td class=n>56.7%</td><td class=n>56,000</td><td class=n>60,000</td><td class=n>2,800</td></tr>
+<tr><td>마포구</td><td class=n>2,238</td><td class=n>5.0%</td><td class=n>21.1%</td><td class=n>54.1%</td><td class=n>61,225</td><td class=n>66,000</td><td class=n>3,000</td></tr>
+<tr><td>송파구</td><td class=n>4,589</td><td class=n>5.0%</td><td class=n>21.1%</td><td class=n>56.9%</td><td class=n>66,000</td><td class=n>71,000</td><td class=n>3,250</td></tr>
+<tr><td>강북구</td><td class=n>618</td><td class=n>5.0%</td><td class=n>21.0%</td><td class=n>58.9%</td><td class=n>42,000</td><td class=n>44,000</td><td class=n>2,000</td></tr>
+<tr><td>영등포구</td><td class=n>2,308</td><td class=n>5.0%</td><td class=n>21.0%</td><td class=n>59.6%</td><td class=n>56,650</td><td class=n>60,000</td><td class=n>2,883</td></tr>
+<tr><td>성동구</td><td class=n>2,089</td><td class=n>5.0%</td><td class=n>20.9%</td><td class=n>62.6%</td><td class=n>68,700</td><td class=n>72,450</td><td class=n>3,200</td></tr>
+<tr><td>관악구</td><td class=n>1,019</td><td class=n>5.0%</td><td class=n>19.8%</td><td class=n>61.3%</td><td class=n>47,000</td><td class=n>50,000</td><td class=n>2,200</td></tr>
+<tr><td>동작구</td><td class=n>1,987</td><td class=n>5.0%</td><td class=n>19.5%</td><td class=n>61.9%</td><td class=n>62,000</td><td class=n>65,625</td><td class=n>3,000</td></tr>
+<tr><td>금천구</td><td class=n>484</td><td class=n>5.0%</td><td class=n>19.4%</td><td class=n>53.5%</td><td class=n>38,600</td><td class=n>40,300</td><td class=n>1,900</td></tr>
+<tr><td>종로구</td><td class=n>284</td><td class=n>4.9%</td><td class=n>19.4%</td><td class=n>62.3%</td><td class=n>65,000</td><td class=n>68,125</td><td class=n>2,805.5</td></tr>
+<tr><td>동대문구</td><td class=n>1,478</td><td class=n>5.0%</td><td class=n>19.1%</td><td class=n>62.7%</td><td class=n>51,855</td><td class=n>54,600</td><td class=n>2,500</td></tr>
+<tr><td>성북구</td><td class=n>2,134</td><td class=n>5.0%</td><td class=n>19.1%</td><td class=n>61.1%</td><td class=n>50,000</td><td class=n>52,500</td><td class=n>2,500</td></tr>
+<tr><td>강남구</td><td class=n>4,646</td><td class=n>5.0%</td><td class=n>17.5%</td><td class=n>56.4%</td><td class=n>80,000</td><td class=n>85,000</td><td class=n>4,000</td></tr>
+<tr><td>서초구</td><td class=n>3,442</td><td class=n>5.0%</td><td class=n>17.0%</td><td class=n>41.5%</td><td class=n>75,000</td><td class=n>78,700</td><td class=n>3,493</td></tr>
+<tr><td>중구</td><td class=n>647</td><td class=n>5.0%</td><td class=n>16.7%</td><td class=n>66.6%</td><td class=n>62,300</td><td class=n>66,000</td><td class=n>3,000</td></tr>
+<tr><td>강서구</td><td class=n>3,884</td><td class=n>5.0%</td><td class=n>16.5%</td><td class=n>41.7%</td><td class=n>37,000</td><td class=n>39,288</td><td class=n>1,715</td></tr>
+<tr><td>구로구</td><td class=n>1,694</td><td class=n>5.0%</td><td class=n>15.4%</td><td class=n>44.7%</td><td class=n>37,000</td><td class=n>38,433.5</td><td class=n>1,533</td></tr>
+<tr><td>강동구</td><td class=n>3,948</td><td class=n>5.0%</td><td class=n>15.0%</td><td class=n>56.8%</td><td class=n>53,000</td><td class=n>56,700</td><td class=n>2,600</td></tr>
+<tr><td>중랑구</td><td class=n>1,556</td><td class=n>5.0%</td><td class=n>14.8%</td><td class=n>35.9%</td><td class=n>28,242.5</td><td class=n>29,777</td><td class=n>1,350</td></tr>
+<tr><td>은평구</td><td class=n>2,360</td><td class=n>5.0%</td><td class=n>14.2%</td><td class=n>42.4%</td><td class=n>41,000</td><td class=n>44,000</td><td class=n>1,900</td></tr>
+<tr><td>속초시</td><td class=n>255</td><td class=n>0.0%</td><td class=n>12.2%</td><td class=n>49.8%</td><td class=n>15,000</td><td class=n>15,500</td><td class=n>0</td></tr>
+</tbody></table></div>
+<p class="sub">5% 넘게 올린 비율 순. 늘어난 금액의 중간값은 계약마다 차이를 구한 뒤 가운데 값을 고른 것이라, 두 보증금 중간값의 차이와 같지 않습니다. 구마다 단지와 면적 구성이 달라서 이 표로 어느 구의 전세가 더 비싸졌는지 순위를 매길 수는 없습니다.</p>
+
+<h2>10~11월에는 5%를 넘긴 비율이 높아졌습니다</h2>
+<p>서울에서 5%를 넘게 올린 비율은 1~9월에 매달 17.8~19.3%였는데 10월 21.9%, 11월 23.4%입니다. 전월세 신고 기한은 계약 뒤 30일이라, 11월 하순 계약은 자료를 받은 날에도 아직 기한이 남아 있었습니다. 10월 계약은 기한이 지났지만 늦게 들어오는 신고가 있을 수 있습니다. 두 달의 비율은 바뀔 수 있으니, 오름세로 굳었다고 보기에는 이릅니다.</p>
+<div class="tw"><table><thead><tr><th>계약 월</th><th class="n">서울 전세 갱신(건)</th><th class="n">인상률 중간값</th><th class="n">5% 넘게 올림(건)</th><th class="n">5% 넘게 올린 비율</th><th class="n">요구권 사용으로 적힌 비율</th></tr></thead><tbody>
+<tr><td>1월</td><td class=n>6,073</td><td class=n>5.0%</td><td class=n>1,087</td><td class=n>17.9%</td><td class=n>58.2%</td></tr>
+<tr><td>2월</td><td class=n>5,239</td><td class=n>5.0%</td><td class=n>997</td><td class=n>19.0%</td><td class=n>52.3%</td></tr>
+<tr><td>3월</td><td class=n>5,535</td><td class=n>5.0%</td><td class=n>1,012</td><td class=n>18.3%</td><td class=n>51.0%</td></tr>
+<tr><td>4월</td><td class=n>4,641</td><td class=n>5.0%</td><td class=n>877</td><td class=n>18.9%</td><td class=n>53.3%</td></tr>
+<tr><td>5월</td><td class=n>4,739</td><td class=n>5.0%</td><td class=n>880</td><td class=n>18.6%</td><td class=n>52.4%</td></tr>
+<tr><td>6월</td><td class=n>4,721</td><td class=n>5.0%</td><td class=n>839</td><td class=n>17.8%</td><td class=n>54.6%</td></tr>
+<tr><td>7월</td><td class=n>4,974</td><td class=n>5.0%</td><td class=n>911</td><td class=n>18.3%</td><td class=n>53.7%</td></tr>
+<tr><td>8월</td><td class=n>4,722</td><td class=n>5.0%</td><td class=n>877</td><td class=n>18.6%</td><td class=n>50.5%</td></tr>
+<tr><td>9월</td><td class=n>4,022</td><td class=n>5.0%</td><td class=n>778</td><td class=n>19.3%</td><td class=n>52.8%</td></tr>
+<tr><td>10월</td><td class=n>4,830</td><td class=n>5.0%</td><td class=n>1,060</td><td class=n>21.9%</td><td class=n>56.2%</td></tr>
+<tr><td>11월</td><td class=n>3,999</td><td class=n>5.0%</td><td class=n>935</td><td class=n>23.4%</td><td class=n>56.9%</td></tr>
+</tbody></table></div>
+
+<h2>속초: 255건 중 111건은 보증금 그대로</h2>
+<p>속초시의 전세 갱신은 255건으로 서울의 구보다 적습니다. 보증금을 올린 계약이 118건, 그대로 둔 계약이 111건, 내린 계약이 26건이라 인상률 중간값은 0%입니다. 5%를 넘긴 계약은 31건입니다. 새 보증금의 중간값은 1억 5,500만원입니다.</p>
+
+<h2>월세가 낀 갱신은 따로 봐야 합니다</h2>
+<p>갱신 전이나 후에 월세가 있는 계약은 보증금만 비교하면 틀린 답이 나옵니다. 보증금은 그대로인데 월세만 오르는 일이 많기 때문입니다. 그래서 위 숫자에는 넣지 않았습니다.</p>
+<div class="tw"><table><thead><tr><th>갱신 전 → 후</th><th class="n">계약(건)</th><th>어떻게 바뀌었나</th></tr></thead><tbody>
+<tr><td>월세 → 월세</td><td class=n>40,824</td><td>23,282건(57.0%)은 보증금이 그대로입니다. 이 계약들의 월세 인상률 중간값은 6.4%, 금액으로 월 7만원입니다.</td></tr>
+<tr><td>전세 → 월세</td><td class=n>4,637</td><td>3,150건(67.9%)은 보증금을 그대로 두고 월세를 새로 붙였습니다. 붙은 월세의 중간값은 19만원입니다.</td></tr>
+<tr><td>월세 → 전세</td><td class=n>650</td><td>보증금 중간값이 4억 2,715만원에서 6억 4,715만원으로 커졌고, 종전 월세의 중간값은 50만원입니다.</td></tr>
+</tbody></table></div>
+
+<h2>갱신을 앞두고 있다면</h2>
+<ul>
+<li>종전 보증금의 5%가 얼마인지 먼저 계산해 두세요. 5억원이면 2,500만원, 3억원이면 1,500만원입니다.</li>
+<li>위 검색에서 같은 단지, 같은 면적의 갱신 계약과 새 전세 보증금을 함께 보세요. 집주인이 부른 금액이 어디쯤인지 가늠할 수 있습니다.</li>
+<li>보증금은 그대로 두고 월세를 붙이자는 제안이라면 보증금 인상률만 보지 말고 월세까지 합쳐 따져 보세요.</li>
+<li>이참에 집을 살지 고민 중이라면 <a href="../kr-apt-cancelled-trades-2026/">같은 단지의 2026년 매매 거래와 취소된 거래</a>도 찾아볼 수 있습니다.</li>
+</ul>
+
+<h2>어떤 계약을 넣고 뺐나</h2>
+<ul>
+<li>받은 전월세 계약은 221,423건입니다. 신규 116,398건, 갱신 100,050건이고, 4,975건은 신규인지 갱신인지 적혀 있지 않습니다.</li>
+<li>갱신 100,050건에서 갱신 전이나 후에 월세가 있는 46,111건과 종전 보증금이 빈칸인 월세 계약 189건을 빼면 53,750건이 남습니다.</li>
+<li>종전 월세 칸은 53,747건이 비어 있고 0으로 적힌 것은 3건뿐입니다. 이 글은 빈칸을 '종전에 월세가 없었다'로 읽었습니다. 자료에 그렇게 설명돼 있는 것이 아니라 우리의 해석입니다.</li>
+<li>종전 보증금이 4만원, 7만원처럼 적힌 줄도 있습니다. 단위를 잘못 적은 것으로 보이지만 고치거나 빼지 않았습니다. 두 배 넘게 오르거나 반 넘게 내린 66건을 빼도 중간값과 5% 초과 비율은 그대로입니다.</li>
+<li>모든 칸이 같은 계약이 하나 이상 더 있는 줄이 2,774건 있습니다. 호수가 없어 같은 집인지 알 수 없으므로 모두 셌습니다.</li>
+</ul>
+
+<h2>이 자료로 알 수 없는 것</h2>
+<ul>
+<li><b>갱신한 세입자 전체의 인상률.</b> 금액을 바꾸지 않은 갱신은 신고 대상이 아니고, 보증금 6,000만원 이하이면서 월세 30만원 이하인 계약도 신고 대상이 아닙니다.</li>
+<li><b>요구권을 쓰지 않은 계약의 수.</b> 빈칸은 '표시 없음'일 뿐입니다.</li>
+<li><b>왜 올랐는지.</b> 시세 때문인지, 수리 때문인지, 서로 합의한 것인지 적혀 있지 않습니다.</li>
+<li><b>안전한 집인지.</b> 집주인의 빚이나 보증금을 돌려받지 못할 위험은 이 자료에 없습니다.</li>
+<li><b>앞으로의 전세 가격.</b> 이 글은 예측하지 않습니다.</li>
+</ul>
+</div>
+
+
+</article>
+
+<footer>
+<p data-l="ko" lang="ko" class="on">출처: 국토교통부 아파트 전월세 실거래가 자료(<a href="https://www.data.go.kr/data/15126474/openapi.do">공공데이터포털 15126474</a>, 이용허락범위 제한 없음), 2026-12-24 15:12~15:20 수집, 서울 25개 구 + 속초시, 계약일 2026-01-01~2026-11-30. 법 조문: 국가법령정보센터 주택임대차보호법 <a href="https://www.law.go.kr/법령/주택임대차보호법/제6조의3">제6조의3</a>·<a href="https://www.law.go.kr/법령/주택임대차보호법/제7조">제7조</a>(시행 2026-01-02), 부동산 거래신고 등에 관한 법률 <a href="https://www.law.go.kr/법령/부동산거래신고등에관한법률/제6조의2">제6조의2</a>(시행 2026-12-17)와 시행령 <a href="https://www.law.go.kr/법령/부동산거래신고등에관한법률시행령/제4조의3">제4조의3</a>(시행 2026-10-01), 2026-12-24 확인. 법률 상담이 아닙니다.</p>
+
+</footer>
+</main>
+<script>
+{
+const T={ko:{q:'단지 이름이나 법정동 (예: 헬리오시티, 상계동)',n:(a,b)=>`단지 ${b}곳 찾음`+(a<b?` · ${a}곳 표시`:''),none:'찾는 단지가 없습니다. 이름 앞부분만 넣거나 법정동 이름으로 찾아보세요.',more:'더 보기',start:'단지 이름이나 동 이름을 넣으면 결과가 나옵니다.',fail:'목록을 불러오지 못했습니다. 새로고침해 주세요.',
+ s:d=>(d[7]?`전세 갱신 ${d[7]}건 · 인상률 중간값 ${d[8].toFixed(1)}%`+(d[9]?` · <span class="x">5% 넘게 ${d[9]}건</span>`:''):'전세 갱신 없음')+(d[10]?` · 월세 낀 갱신 ${d[10]}건`:'')+(d[11]?` · 새 전세 ${d[11]}건`:''),built:'건축',
+ h:['계약일','전용면적','층','종전','갱신','보증금 변화','요구권'],used:'사용',ns:'표시 없음',rent:'월세 있음',none2:'올해 갱신 계약이 없습니다.',nh:'올해 새로 들어온 전세(신규 계약)',nt:['전용면적','계약','보증금 중간값'],cnt:v=>`${v}건`,m:'월 ',blank:'빈칸',sale:'이 단지의 2026년 매매 거래 보기',m2:'㎡',
+ p:v=>{v=Math.round(v);const e=Math.floor(v/10000),r=v%10000;return (e?`${e}억`:'')+(r?`${e?' ':''}${r.toLocaleString('ko-KR')}만원`:e?'원':'0원')}},
+en:{q:'Building or neighbourhood name in Korean (e.g. 헬리오시티)',n:(a,b)=>`${b} building${b>1?'s':''} found`+(a<b?` · showing ${a}`:''),none:'No building found. Try the first few Korean letters, or the neighbourhood name.',more:'Show more',start:'Type a building or neighbourhood name to see results.',fail:'Could not load the list. Please reload.',
+ s:d=>(d[7]?`${d[7]} jeonse renewal${d[7]>1?'s':''} · median increase ${d[8].toFixed(1)}%`+(d[9]?` · <span class="x">${d[9]} above 5%</span>`:''):'no jeonse renewals')+(d[10]?` · ${d[10]} renewal${d[10]>1?'s':''} with rent`:'')+(d[11]?` · ${d[11]} new jeonse`:''),built:'built',
+ h:['Contract','Size','Floor','Before','After','Deposit change','Renewal right'],used:'Used',ns:'Not stated',rent:'has rent',none2:'No renewals in 2026.',nh:'New jeonse contracts in 2026',nt:['Size','Contracts','Median deposit'],cnt:v=>v,m:'rent ',blank:'blank',sale:'See 2026 sales in this building',m2:' m²',
+ p:v=>v>=100000?`₩${(v/100000).toLocaleString('en-GB',{maximumFractionDigits:2})}bn`:`₩${(v/100).toLocaleString('en-GB',{maximumFractionDigits:2})}m`}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const flat=s=>String(s||'').toLowerCase().replace(/[\s\-_.\/()·,:\[\]<>~]/g,'');
+let L=window.__LANG||(()=>{try{return localStorage.getItem('kr26_lang')||''}catch(e){return''}})()||((navigator.language||'ko').startsWith('ko')?'ko':'en'),D=[],lim=20,TR={},open=new Set();
+const $=id=>document.getElementById(id);
+const terms=(d,m)=>{const t=T[L];return d==null?t.blank:t.p(d)+(m?` + ${t.m}${t.p(m)}`:'')};
+function detail(d){const t=T[L],f=TR[d[1]],rs=f.rows.filter(r=>r[0]===d[0]),nw=f.new.filter(r=>r[0]===d[0]);
+ const head=a=>`<thead><tr>${a.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead>`;
+ const chg=r=>{if(r[4])return `<span class="sub">${esc(t.rent)}</span>`;const c=100*(r[7]-r[5])/r[5],s=(c>0?'+':'')+c.toFixed(1)+'%';return c>5.05?`<span class="x">${s}</span>`:s};
+ return (rs.length?`<div class="tw"><table>${head(t.h)}<tbody>`+rs.map(r=>`<tr><td>${esc(r[1])}</td><td>${esc(r[2])}${t.m2}</td><td>${esc(r[3])}</td><td>${esc(terms(r[5],r[6]))}</td><td>${esc(terms(r[7],r[8]))}</td><td>${chg(r)}</td><td>${r[9]?esc(t.used):`<span class="sub">${esc(t.ns)}</span>`}</td></tr>`).join('')+`</tbody></table></div>`:`<p class="sub">${esc(t.none2)}</p>`)
+ +(nw.length?`<h3>${esc(t.nh)}</h3><div class="tw"><table>${head(t.nt)}<tbody>`+nw.map(r=>`<tr><td>${esc(r[1])}${t.m2}</td><td>${esc(t.cnt(r[2]))}</td><td>${esc(t.p(r[3]))}</td></tr>`).join('')+`</tbody></table></div>`:'')
+ +(typeof d[0]==='number'?`<p><a href="../kr-apt-cancelled-trades-2026/#d=${d[0]}">${esc(t.sale)}</a></p>`:'')}
+function box(d){const t=T[L],o=open.has(d[0]);
+ return `<div class="dj"><button type="button" data-id="${esc(d[0])}" aria-expanded="${o}"><b lang="ko">${esc(d[5])}</b> <span class="sub" lang="ko">${esc(d[2])} ${esc(d[3])} ${esc(d[4])}</span><br><span class="sub">${d[6]?esc(t.built)+' '+esc(d[6])+' · ':''}${t.s(d)}</span></button>${o?`<div class="tr">${TR[d[1]]?detail(d):'…'}</div>`:''}</div>`}
+function load(d){if(!TR[d[1]])fetch(`t/${d[1]}.json`).then(r=>r.json()).then(j=>{TR[d[1]]=j;draw()}).catch(()=>{open.delete(d[0]);draw();$('n').textContent=T[L].fail})}
+function draw(){const q=$('q').value.trim(),W=q.split(/\s+/).map(flat).filter(Boolean),oc=$('oc').checked,t=T[L];
+ if(!W.length){$('list').innerHTML='';$('more').hidden=true;$('n').textContent=D.length?t.start:'';return}
+ const M=D.filter(d=>W.every(w=>d._f.includes(w))&&(!oc||d[9]>0)).sort((a,b)=>(b[0]===pin)-(a[0]===pin)||b[7]-a[7]||b[10]-a[10]);
+ $('list').innerHTML=M.length?M.slice(0,lim).map(box).join(''):`<p class="sub">${esc(t.none)}</p>`;
+ $('more').hidden=M.length<=lim;$('n').textContent=M.length?t.n(Math.min(lim,M.length),M.length):'';
+ $('list').querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{const d=D.find(x=>String(x[0])===b.dataset.id);
+  if(open.has(d[0]))open.delete(d[0]);else{open.add(d[0]);load(d)}draw()})}
+let pin=null;
+function fromHash(){const m=/^#d=([\w-]+)$/.exec(location.hash);if(!m)return;const d=D.find(x=>String(x[0])===m[1]);if(!d)return;
+ pin=d[0];$('oc').checked=false;$('q').value=`${d[2]} ${d[3]} ${d[5]}`;lim=20;open.add(d[0]);load(d);draw();$('search').scrollIntoView()}
+function lang(l){L=l;try{localStorage.setItem('kr26_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
+ $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('more').textContent=T[l].more;draw()}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+$('q').addEventListener('input',()=>{lim=20;draw()});$('oc').addEventListener('change',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
+fetch('danji.json').then(r=>r.json()).then(j=>{D=j.rows.map(d=>(d._f=flat(d[2]+d[3]+d[5]),d));draw();fromHash()}).catch(()=>{$('n').textContent=T[L].fail});
+addEventListener('hashchange',fromHash);
+lang(L);
+}
+</script>
+</body>
+</html>

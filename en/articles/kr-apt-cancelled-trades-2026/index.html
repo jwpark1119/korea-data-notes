@@ -213,7 +213,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <ul>
 <li><b>Why a sale was cancelled.</b> There is a date and nothing more. Do not read a cancellation as price manipulation or a false report.</li>
 <li><b>Final numbers for recent months.</b> Sales are reported within 30 days and cancellations can come later, so October and November will rise.</li>
-<li><b>Market value.</b> A reported price is not an appraisal. There are no asking prices, listings or rents here (rents are a separate MOLIT dataset).</li>
+<li><b>Market value.</b> A reported price is not an appraisal. There are no asking prices, listings or rents here (rents are a separate MOLIT dataset; see <a href="../kr-jeonse-renewals-2026/">how much jeonse deposits rose at renewal in 2026</a>).</li>
 <li><b>What a direct sale means.</b> It is the reporting type, not proof of a family or below-market deal.</li>
 <li><b>Whether two rows are the same flat.</b> There is no unit number, so we cannot tell whether a cancelled row and its identical uncancelled twin (1,452 cases) are one flat, or match a cancelled flat that sold again. Also, 1,353 rows look identical to another row in the same area (for example several flats on one floor bought on the same day at the same price). With no evidence they are duplicates, every row is counted.</li>
 <li><b>Whether to buy.</b> This page makes no forecast and no recommendation.</li>
@@ -247,30 +247,34 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 </main>
 <script>
 {
-const T={ko:{q:'단지 이름이나 법정동 (예: 헬리오시티, 압구정동)',n:(a,b)=>`단지 ${b}곳 찾음`+(a<b?` · ${a}곳 표시`:''),none:'찾는 단지가 없습니다. 이름 앞부분만 넣거나 법정동 이름으로 찾아보세요.',more:'더 보기',start:'단지 이름이나 동 이름을 넣으면 결과가 나옵니다.',tr:(t,c)=>`거래 ${t}건`+(c?` · <span class="x">취소 ${c}건</span>`:''),built:'건축',h:['계약일','전용면적','층','거래금액','거래유형','취소일'],m2:'㎡',
+const T={ko:{q:'단지 이름이나 법정동 (예: 헬리오시티, 압구정동)',n:(a,b)=>`단지 ${b}곳 찾음`+(a<b?` · ${a}곳 표시`:''),none:'찾는 단지가 없습니다. 이름 앞부분만 넣거나 법정동 이름으로 찾아보세요.',more:'더 보기',rent:n=>n?`이 단지의 2026년 전월세 갱신 보기 (전세 갱신 ${n}건)`:'이 단지의 2026년 전월세 갱신이 있는지 보기',start:'단지 이름이나 동 이름을 넣으면 결과가 나옵니다.',tr:(t,c)=>`거래 ${t}건`+(c?` · <span class="x">취소 ${c}건</span>`:''),built:'건축',h:['계약일','전용면적','층','거래금액','거래유형','취소일'],m2:'㎡',
  p:v=>{const e=Math.floor(v/10000),r=v%10000;return (e?`${e}억`:'')+(r?`${e?' ':''}${r.toLocaleString('ko-KR')}만원`:'원')},dt:{'중개거래':'중개','직거래':'직거래'}},
-en:{q:'Building or neighbourhood name in Korean (e.g. 헬리오시티)',n:(a,b)=>`${b} building${b>1?'s':''} found`+(a<b?` · showing ${a}`:''),none:'No building found. Try the first few Korean letters, or the neighbourhood name.',more:'Show more',start:'Type a building or neighbourhood name to see results.',tr:(t,c)=>`${t} sale${t>1?'s':''}`+(c?` · <span class="x">${c} cancelled</span>`:''),built:'built',h:['Contract','m²','Floor','Price','Type','Cancelled'],m2:'m²',
+en:{q:'Building or neighbourhood name in Korean (e.g. 헬리오시티)',n:(a,b)=>`${b} building${b>1?'s':''} found`+(a<b?` · showing ${a}`:''),none:'No building found. Try the first few Korean letters, or the neighbourhood name.',more:'Show more',rent:n=>n?`See 2026 lease renewals in this building (${n} jeonse)`:'Check for 2026 lease renewals in this building',start:'Type a building or neighbourhood name to see results.',tr:(t,c)=>`${t} sale${t>1?'s':''}`+(c?` · <span class="x">${c} cancelled</span>`:''),built:'built',h:['Contract','m²','Floor','Price','Type','Cancelled'],m2:'m²',
  p:v=>v>=100000?`₩${(v/100000).toLocaleString('en-GB',{maximumFractionDigits:2})}bn`:`₩${(v/100).toLocaleString('en-GB',{maximumFractionDigits:1})}m`,dt:{'중개거래':'Broker','직거래':'Direct'}}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const flat=s=>String(s||'').toLowerCase().replace(/[\s\-_.\/()·,:\[\]<>~]/g,'');
-let L=window.__LANG||(()=>{try{return localStorage.getItem('kr26_lang')||''}catch(e){return''}})()||((navigator.language||'ko').startsWith('ko')?'ko':'en'),D=[],lim=20,TR={},open=new Set();
+let L=window.__LANG||(()=>{try{return localStorage.getItem('kr26_lang')||''}catch(e){return''}})()||((navigator.language||'ko').startsWith('ko')?'ko':'en'),D=[],lim=20,TR={},open=new Set(),RI={},pin=null;
+fetch('../kr-jeonse-renewals-2026/trade_ids.json').then(r=>r.ok?r.json():{}).then(j=>{RI=j;draw()}).catch(()=>{});
 const $=id=>document.getElementById(id);
 function trades(d){const t=T[L],rs=(TR[d[1]]||[]).filter(r=>r[0]===d[0]);
- return `<div class="tw"><table><thead><tr>${t.h.map((h,i)=>`<th${i===1||i===3?' class="n"':''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>`+rs.map(r=>`<tr${r[6]?' class="c"':''}><td>${esc(r[1])}</td><td class="n">${esc(r[2])}</td><td>${esc(r[3])}</td><td class="n">${esc(t.p(r[4]))}</td><td>${esc(t.dt[r[5]]||r[5])}</td><td>${r[6]?`<span class="x">${esc(r[6])}</span>`:''}</td></tr>`).join('')+`</tbody></table></div>`}
+ return `<div class="tw"><table><thead><tr>${t.h.map((h,i)=>`<th${i===1||i===3?' class="n"':''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>`+rs.map(r=>`<tr${r[6]?' class="c"':''}><td>${esc(r[1])}</td><td class="n">${esc(r[2])}</td><td>${esc(r[3])}</td><td class="n">${esc(t.p(r[4]))}</td><td>${esc(t.dt[r[5]]||r[5])}</td><td>${r[6]?`<span class="x">${esc(r[6])}</span>`:''}</td></tr>`).join('')+`</tbody></table></div>`+(d[0] in RI?`<p><a href="../kr-jeonse-renewals-2026/#d=${d[0]}">${esc(t.rent(RI[d[0]]))}</a></p>`:'')}
 function box(d){const t=T[L],o=open.has(d[0]);
  return `<div class="dj"><button type="button" data-id="${d[0]}" aria-expanded="${o}"><b lang="ko">${esc(d[5])}</b> <span class="sub" lang="ko">${esc(d[2])} ${esc(d[3])} ${esc(d[4])}</span><br><span class="sub">${d[6]?esc(t.built)+' '+esc(d[6])+' · ':''}${t.tr(d[7],d[8])}</span></button>${o?`<div class="tr">${TR[d[1]]?trades(d):'…'}</div>`:''}</div>`}
 function draw(){const q=$('q').value.trim(),fq=flat(q),W=q.split(/\s+/).map(flat).filter(Boolean),oc=$('oc').checked,t=T[L];
  if(!fq){$('list').innerHTML='';$('more').hidden=true;$('n').textContent=D.length?t.start:'';return}
- const M=D.filter(d=>W.every(w=>d._f.includes(w))&&(!oc||d[8]>0)).sort((a,b)=>b[8]-a[8]||b[7]-a[7]);
+ const M=D.filter(d=>W.every(w=>d._f.includes(w))&&(!oc||d[8]>0)).sort((a,b)=>(b[0]===pin)-(a[0]===pin)||b[8]-a[8]||b[7]-a[7]);
  $('list').innerHTML=M.length?M.slice(0,lim).map(box).join(''):`<p class="sub">${esc(t.none)}</p>`;
  $('more').hidden=M.length<=lim;$('n').textContent=M.length?t.n(Math.min(lim,M.length),M.length):'';
  $('list').querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{const id=+b.dataset.id,d=D.find(x=>x[0]===id);
-  if(open.has(id))open.delete(id);else{open.add(id);if(!TR[d[1]])fetch(`t/${d[1]}.json`).then(r=>r.json()).then(j=>{TR[d[1]]=j.rows;draw()}).catch(()=>{TR[d[1]]=[];draw()})}draw()})}
+  if(open.has(id))open.delete(id);else{open.add(id);load(d)}draw()})}
+function load(d){if(!TR[d[1]])fetch(`t/${d[1]}.json`).then(r=>r.json()).then(j=>{TR[d[1]]=j.rows;draw()}).catch(()=>{TR[d[1]]=[];draw()})}
+function fromHash(){const m=/^#d=(\d+)$/.exec(location.hash),d=m&&D.find(x=>x[0]===+m[1]);if(!d)return;pin=d[0];$('oc').checked=false;$('q').value=`${d[2]} ${d[3]} ${d[5]}`;lim=20;open.add(d[0]);load(d);draw();$('search').scrollIntoView()}
+addEventListener('hashchange',fromHash);
 function lang(l){L=l;try{localStorage.setItem('kr26_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
  $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('more').textContent=T[l].more;draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',()=>{lim=20;draw()});$('oc').addEventListener('change',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
-fetch('danji.json').then(r=>r.json()).then(j=>{D=j.rows.map(d=>(d._f=flat(d[2]+d[3]+d[5]),d));draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('danji.json').then(r=>r.json()).then(j=>{D=j.rows.map(d=>(d._f=flat(d[2]+d[3]+d[5]),d));draw();fromHash()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
 lang(L);
 }
 </script>
