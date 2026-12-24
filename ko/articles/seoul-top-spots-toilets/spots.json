@@ -122,19 +122,19 @@
 "diaper": false
 },
 {
-"ko": "시청B 지하상가",
-"en": "SicheongB Jihasangga",
-"m": 307,
-"type": "p",
+"ko": "서울중부경찰서 본관",
+"en": "Seoul Jungbu Police Station, main building",
+"m": 319,
+"type": "o",
 "h": [
-"05:00–24:00",
-"05:00~24:00",
-"05:00–24:00",
-"05:00–24:00"
+"Hours not listed",
+"정시",
+"時間情報なし",
+"无时间信息"
 ],
 "allday": false,
 "acc": false,
-"diaper": true
+"diaper": false
 }
 ],
 "name": [
