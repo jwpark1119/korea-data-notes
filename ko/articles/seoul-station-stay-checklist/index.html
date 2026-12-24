@@ -129,7 +129,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 </main>
 <script>
 {
-let L='en';try{const s=localStorage.getItem('stay_lang');if(['en','ko','ja','zh'].includes(s))L=s}catch(e){}
+let L='en';try{const s=localStorage.getItem('stay_lang');if(['en','ko','ja','zh'].includes(s))L=s}catch(e){}if(window.__LANG)L=window.__LANG;
 function lang(l){L=l;try{localStorage.setItem('stay_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l))}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 lang(L);
