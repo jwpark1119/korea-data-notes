@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ソウル観光のトイレ事情：人気スポット12か所の近くにある無料トイレまとめ</title><meta name="description" content="ソウルの登録トイレ5,025か所に有料トイレはゼロ。明洞・Nソウルタワー・広蔵市場など12か所の近くのトイレと、駅トイレの改札内外、「開放トイレ」の使い方。">
@@ -132,7 +132,7 @@ function draw(){const t=T[L];let o='';
   o+=`</ul></section>`}
  $('cards').innerHTML=o}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
-fetch('spots.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('cards').textContent='Could not load the list. Please reload.'});
+fetch('spots.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('cards').textContent='一覧を読み込めませんでした。ページを再読み込みしてください。'});
 lang(L);
 }
 </script>

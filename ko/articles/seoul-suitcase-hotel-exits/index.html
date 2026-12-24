@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>캐리어 들고 호텔 가기: 호텔 이름이 붙은 출구에는 대개 엘리베이터가 없습니다</title><meta name="description" content="호텔 이름을 붙인 출구 18곳 중 지상 엘리베이터는 1곳. 역마다 실제 엘리베이터 출구, 물품보관함, 공항철도 환승 거리.">
@@ -132,7 +132,7 @@ function draw(){if(!D)return;const t=T[L];
  $('tw').tBodies[0].innerHTML=D.arex_transfers.map(r=>`<tr><td>${esc(sn(r.station))}</td><td>${esc(t.line(r.from))}</td><td>${esc((LN[r.to]||{})[L]||r.to)}</td><td>${r.m} m</td><td>${mm(r.s)}</td></tr>`).join('');}
 function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l==='zh'?'zh-Hans':l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
-fetch('exits.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('named').tBodies[0].innerHTML='<tr><td>Could not load the data. Please reload.</td></tr>'});
+fetch('exits.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('named').tBodies[0].innerHTML='<tr><td>자료를 불러오지 못했습니다. 새로고침해 주세요.</td></tr>'});
 lang(L);
 }
 </script>

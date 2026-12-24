@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>英国棕地开发：公布Article 4地图的地方政府里，46%的棕地落在限制区内</title><meta name="description" content="28,496块棕地×7,532个Article 4区域：全国23.6%，两份数据都公布的地方政府里46%。重叠主要来自全市HMO限制；办公、商业改住宅限制区内有770块。">
@@ -127,7 +127,7 @@ function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',draw);$('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};
-fetch('councils.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the table. Please reload.'});
+fetch('councils.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='表格加载失败，请刷新页面重试。'});
 lang(L);
 }
 </script>

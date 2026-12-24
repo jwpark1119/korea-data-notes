@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ソウルの駅近くで日曜・祝日・夜遅くに開いている薬局と総合病院</title><meta name="description" content="ソウルの薬局1,306軒が日曜、222軒が22時以降の営業時間を登録。駅ごとに近い薬局と救急室のある総合病院を検索できます。緊急時は119。">
@@ -177,7 +177,7 @@ function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{F[b.dataset.f]=!F[b.dataset.f];b.setAttribute('aria-pressed',F[b.dataset.f]);draw()});
 $('q').addEventListener('input',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
-fetch('medical.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('medical.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='一覧を読み込めませんでした。ページを再読み込みしてください。'});
 lang(L);
 }
 </script>

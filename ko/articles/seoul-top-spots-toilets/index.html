@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>외국인이 가장 많이 찾는 서울 12곳, 가까운 무료 화장실은 어디?</title><meta name="description" content="서울 공중화장실 5,025곳 중 유료는 0곳. 명동·N서울타워·코엑스·광장시장 등 12곳의 가까운 화장실과 역 화장실 개찰구 안팎.">
@@ -132,7 +132,7 @@ function draw(){const t=T[L];let o='';
   o+=`</ul></section>`}
  $('cards').innerHTML=o}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
-fetch('spots.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('cards').textContent='Could not load the list. Please reload.'});
+fetch('spots.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('cards').textContent='목록을 불러오지 못했습니다. 새로고침해 주세요.'});
 lang(L);
 }
 </script>

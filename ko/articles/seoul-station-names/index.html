@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>지하철역 영어 이름: 서울 315개 역 영문·일문·중문 공식 표기 (로마자 아닌 41곳)</title><meta name="description" content="1~9호선 315개 역의 공식 다국어 이름표. 서울교통공사 역 247곳 중 41곳은 영문명이 로마자가 아니라 번역된 이름입니다.">
@@ -133,7 +133,7 @@ function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',draw);$('tr').onclick=()=>{only=!only;$('tr').setAttribute('aria-pressed',only);draw()};
-fetch('stations.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the table. Please reload.'});
+fetch('stations.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='표를 불러오지 못했습니다. 새로고침해 주세요.'});
 lang(L);
 }
 </script>

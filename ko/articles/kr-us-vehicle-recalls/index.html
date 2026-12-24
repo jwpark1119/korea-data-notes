@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>자동차 리콜, 미국보다 한국이 늦었다 — 2025년 44건 중 35건, 중간값 28일</title><meta name="description" content="2025년 한국 자동차 리콜 1,045건을 미국 NHTSA와 대조: 양국 공통 44건 중 35건이 한국이 늦었고, 검토로 확인된 10건은 모두 한국이 늦음(중간값 34.5일).">
@@ -130,7 +130,7 @@ function draw(){const t=T[L];let n=0,o='';
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};
-fetch('campaigns.json').then(r=>r.json()).then(j=>{D=j.campaigns;draw()}).catch(()=>{$('n').textContent='Could not load the table. Please reload.'});
+fetch('campaigns.json').then(r=>r.json()).then(j=>{D=j.campaigns;draw()}).catch(()=>{$('n').textContent='표를 불러오지 못했습니다. 새로고침해 주세요.'});
 lang(L);
 }
 </script>

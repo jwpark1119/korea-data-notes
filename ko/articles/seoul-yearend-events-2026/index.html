@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2026년 12월 24일 ~ 2027년 1월 1일, 서울 지하철역 근처 무료 행사</title><meta name="description" content="2026.12.24~2027.1.1에 하루라도 진행 기간에 들어가는 서울시 등록 행사 138건, 이 중 무료 95건. 행사별 정확한 기간을 역으로 찾아보세요. 2026년 12월 22일 오후 5시 21분 기준.">
@@ -219,7 +219,7 @@ function table(){const t=T[L],E=D.e.map((e,i)=>i).filter(i=>ok(D.e[i])).sort((a,
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{F[b.dataset.f]=!F[b.dataset.f];b.setAttribute('aria-pressed',F[b.dataset.f]);draw();table()});
 $('q').addEventListener('input',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
-fetch('events.json').then(r=>r.json()).then(j=>{D=j;draw();table()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('events.json').then(r=>r.json()).then(j=>{D=j;draw();table()}).catch(()=>{$('n').textContent='목록을 불러오지 못했습니다. 새로고침해 주세요.'});
 lang(L);
 }
 </script>

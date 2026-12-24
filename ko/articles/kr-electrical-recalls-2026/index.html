@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2026년 리콜된 전기용품 44건, 보조배터리·충전기·콘센트·전기요 모델명으로 찾기</title><meta name="description" content="2026년 제품안전정보센터 국내 리콜 204건 중 44건이 전기용품. 배터리 11건, 콘센트·케이블릴 10건, 충전기·전원장치 8건, 전기요·매트 5건, LED등 5건이고 29건은 정부 명령입니다. 제품명·브랜드·모델명·회사로 찾아보세요. 2026년 12월 23일 수집.">
@@ -206,7 +206,7 @@ function lang(l){L=l;try{localStorage.setItem('kr26_lang',l)}catch(e){}document.
  $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('chips').setAttribute('aria-label',T[l].type);$('more').textContent=T[l].more;if(D.length)chips(T[l]);draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
-fetch('recalls.json').then(r=>r.json()).then(j=>{D=j.rows.map(r=>{const h=[r.product_name,r.brand,r.model,r.company,r.barcode].join(' ');return Object.assign(r,{_s:h.toLowerCase(),_f:flat(h)})}).sort((a,b)=>b.publish_date.localeCompare(a.publish_date)||a.recall_uid.localeCompare(b.recall_uid));chips(T[L]);draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('recalls.json').then(r=>r.json()).then(j=>{D=j.rows.map(r=>{const h=[r.product_name,r.brand,r.model,r.company,r.barcode].join(' ');return Object.assign(r,{_s:h.toLowerCase(),_f:flat(h)})}).sort((a,b)=>b.publish_date.localeCompare(a.publish_date)||a.recall_uid.localeCompare(b.recall_uid));chips(T[L]);draw()}).catch(()=>{$('n').textContent='목록을 불러오지 못했습니다. 새로고침해 주세요.'});
 lang(L);
 }
 </script>

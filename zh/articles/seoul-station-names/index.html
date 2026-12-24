@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>首尔地铁站名有两套汉字？弘大入口站的中文名其实叫&quot;弘益大学&quot;</title><meta name="description" content="站牌汉字和官方中文站名经常不一样。附1–9号线315个车站官方中、英、日、韩文名称一览。">
@@ -136,7 +136,7 @@ function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',draw);$('tr').onclick=()=>{only=!only;$('tr').setAttribute('aria-pressed',only);draw()};
-fetch('stations.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the table. Please reload.'});
+fetch('stations.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='表格加载失败，请刷新页面重试。'});
 lang(L);
 }
 </script>

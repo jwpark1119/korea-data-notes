@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>首尔地铁寄存柜怎么选：按尺寸和运营公司比价格，6个站还有人工行李寄存</title><meta name="description" content="首尔249个站至少6,730个寄存柜：按尺寸和运营公司比价格，同站不同价的15个站，6个人工行李寄存站，附车站查询表。">
@@ -190,7 +190,7 @@ function draw(){const t=T[L];$('q').placeholder=t.q;
 function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l==='zh'?'zh-Hans':l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').oninput=draw;
-fetch('lockers.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('lk').tBodies[0].innerHTML='<tr><td>Could not load the data. Please reload.</td></tr>'});
+fetch('lockers.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('lk').tBodies[0].innerHTML='<tr><td>数据加载失败，请刷新页面重试。</td></tr>'});
 lang(L);
 }
 </script>

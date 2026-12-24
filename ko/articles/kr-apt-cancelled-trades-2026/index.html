@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2026년 서울·속초 아파트 거래, 신고 뒤 취소된 2,022건: 구별 비율과 단지 찾기</title><meta name="description" content="2026년 1~11월 계약된 서울·속초 아파트 매매 63,723건 중 2,022건(3.2%)이 신고 뒤 취소(해제)됐습니다. 계약부터 취소까지 중간값 35일이고, 그중 1,452건은 똑같은 거래가 취소 안 된 채로 따로 있습니다. 중구 6.0%, 강남구 5.3%, 강북구 1.4%. 올해 최고가가 취소된 거래뿐인 단지·면적 53곳. 단지 이름·법정동으로 찾아보세요. 2026년 12월 24일 수집.">
@@ -274,7 +274,7 @@ function lang(l){L=l;try{localStorage.setItem('kr26_lang',l)}catch(e){}document.
  $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('more').textContent=T[l].more;draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',()=>{lim=20;draw()});$('oc').addEventListener('change',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
-fetch('danji.json').then(r=>r.json()).then(j=>{D=j.rows.map(d=>(d._f=flat(d[2]+d[3]+d[5]),d));draw();fromHash()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('danji.json').then(r=>r.json()).then(j=>{D=j.rows.map(d=>(d._f=flat(d[2]+d[3]+d[5]),d));draw();fromHash()}).catch(()=>{$('n').textContent='목록을 불러오지 못했습니다. 새로고침해 주세요.'});
 lang(L);
 }
 </script>

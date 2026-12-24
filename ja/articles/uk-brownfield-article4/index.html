@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>英国のブラウンフィールド用地、Article 4の地図を公開する自治体では46%が規制区域内</title><meta name="description" content="ブラウンフィールド28,496か所×Article 4区域7,532：全国23.6%、両方を公開する自治体では46%。市全体のHMO規制が大半で、オフィス・商業→住宅の規制区域内は770か所。">
@@ -127,7 +127,7 @@ function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',draw);$('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};
-fetch('councils.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the table. Please reload.'});
+fetch('councils.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='表を読み込めませんでした。ページを再読み込みしてください。'});
 lang(L);
 }
 </script>

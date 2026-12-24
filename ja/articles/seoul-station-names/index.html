@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ソウル地下鉄の駅名一覧（日本語・英語）：英語名が違う41駅</title><meta name="description" content="英語名が訳語になっている41駅は、日本語では韓国語の読みのまま。315駅の公式表記一覧つき。">
@@ -136,7 +136,7 @@ function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',draw);$('tr').onclick=()=>{only=!only;$('tr').setAttribute('aria-pressed',only);draw()};
-fetch('stations.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the table. Please reload.'});
+fetch('stations.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='表を読み込めませんでした。ページを再読み込みしてください。'});
 lang(L);
 }
 </script>

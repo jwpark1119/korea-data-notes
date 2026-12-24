@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>전세 갱신하면 보증금 얼마나 올랐나: 2026년 서울·속초 아파트 53,750건</title><meta name="description" content="2026년 1~11월 계약된 서울·속초 아파트 전세 갱신 53,750건의 보증금 인상률 중간값은 5.0%, 금액으로 2,500만원입니다. 계약갱신요구권을 썼다고 적힌 28,933건 중 5%를 넘긴 계약은 없고, 표시가 없는 계약은 41.4%가 5%를 넘었습니다. 구별·월별 비교와 단지 찾기. 2026년 12월 24일 수집.">
@@ -215,7 +215,7 @@ const T={ko:{q:'단지 이름이나 법정동 (예: 헬리오시티, 상계동)'
  s:d=>(d[7]?`전세 갱신 ${d[7]}건 · 인상률 중간값 ${d[8].toFixed(1)}%`+(d[9]?` · <span class="x">5% 넘게 ${d[9]}건</span>`:''):'전세 갱신 없음')+(d[10]?` · 월세 낀 갱신 ${d[10]}건`:'')+(d[11]?` · 새 전세 ${d[11]}건`:''),built:'건축',
  h:['계약일','전용면적','층','종전','갱신','보증금 변화','요구권'],used:'사용',ns:'표시 없음',rent:'월세 있음',none2:'올해 갱신 계약이 없습니다.',nh:'올해 새로 들어온 전세(신규 계약)',nt:['전용면적','계약','보증금 중간값'],cnt:v=>`${v}건`,m:'월 ',blank:'빈칸',sale:'이 단지의 2026년 매매 거래 보기',m2:'㎡',
  p:v=>{v=Math.round(v);const e=Math.floor(v/10000),r=v%10000;return (e?`${e}억`:'')+(r?`${e?' ':''}${r.toLocaleString('ko-KR')}만원`:e?'원':'0원')}},
-en:{q:'Building or neighbourhood name in Korean (e.g. 헬리오시티)',n:(a,b)=>`${b} building${b>1?'s':''} found`+(a<b?` · showing ${a}`:''),none:'No building found. Try the first few Korean letters, or the neighbourhood name.',more:'Show more',start:'Type a building or neighbourhood name to see results.',fail:'Could not load the list. Please reload.',
+en:{q:'Building or neighbourhood name in Korean (e.g. 헬리오시티)',n:(a,b)=>`${b} building${b>1?'s':''} found`+(a<b?` · showing ${a}`:''),none:'No building found. Try the first few Korean letters, or the neighbourhood name.',more:'Show more',start:'Type a building or neighbourhood name to see results.',fail:'목록을 불러오지 못했습니다. 새로고침해 주세요.',
  s:d=>(d[7]?`${d[7]} jeonse renewal${d[7]>1?'s':''} · median increase ${d[8].toFixed(1)}%`+(d[9]?` · <span class="x">${d[9]} above 5%</span>`:''):'no jeonse renewals')+(d[10]?` · ${d[10]} renewal${d[10]>1?'s':''} with rent`:'')+(d[11]?` · ${d[11]} new jeonse`:''),built:'built',
  h:['Contract','Size','Floor','Before','After','Deposit change','Renewal right'],used:'Used',ns:'Not stated',rent:'has rent',none2:'No renewals in 2026.',nh:'New jeonse contracts in 2026',nt:['Size','Contracts','Median deposit'],cnt:v=>v,m:'rent ',blank:'blank',sale:'See 2026 sales in this building',m2:' m²',
  p:v=>v>=100000?`₩${(v/100000).toLocaleString('en-GB',{maximumFractionDigits:2})}bn`:`₩${(v/100).toLocaleString('en-GB',{maximumFractionDigits:2})}m`}};

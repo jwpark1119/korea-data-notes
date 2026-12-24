@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2026년 해외직구 위해제품 210개, 상품명·브랜드로 찾아보기</title><meta name="description" content="국가기술표준원이 2026년 세 번 공개한 해외직구 위해제품 210개. 101개는 프탈레이트·납 같은 유해물질, 62개는 두께·강도 같은 구조, 53개는 감전·과열 위험으로 걸렸습니다. 상품명·브랜드로 찾아보세요. 2026년 12월 23일 수집.">
@@ -208,7 +208,7 @@ function lang(l){L=l;try{localStorage.setItem('kr26_lang',l)}catch(e){}document.
  $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('chips').setAttribute('aria-label',T[l].type);$('more').textContent=T[l].more;if(D.length)chips(T[l]);draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
-fetch('items.json').then(r=>r.json()).then(j=>{D=j.rows.map(r=>{const h=[r.model,r.brand,r.item].join(' ');return Object.assign(r,{_s:h.toLowerCase(),_f:flat(h)})}).sort((a,b)=>b.publish_date.localeCompare(a.publish_date)||a.uid.localeCompare(b.uid));chips(T[L]);draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('items.json').then(r=>r.json()).then(j=>{D=j.rows.map(r=>{const h=[r.model,r.brand,r.item].join(' ');return Object.assign(r,{_s:h.toLowerCase(),_f:flat(h)})}).sort((a,b)=>b.publish_date.localeCompare(a.publish_date)||a.uid.localeCompare(b.uid));chips(T[L]);draw()}).catch(()=>{$('n').textContent='목록을 불러오지 못했습니다. 새로고침해 주세요.'});
 lang(L);
 }
 </script>

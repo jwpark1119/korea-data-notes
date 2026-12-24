@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>同じ不具合のリコール、韓国は米国より約1か月遅れ：2025年の44件を照合しました</title><meta name="description" content="韓国の2025年の自動車リコール1,045件を米国NHTSAと照合：両国共通44件のうち35件は韓国が後。確認済み10件はすべて韓国が後（中央値34.5日）。">
@@ -130,7 +130,7 @@ function draw(){const t=T[L];let n=0,o='';
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};
-fetch('campaigns.json').then(r=>r.json()).then(j=>{D=j.campaigns;draw()}).catch(()=>{$('n').textContent='Could not load the table. Please reload.'});
+fetch('campaigns.json').then(r=>r.json()).then(j=>{D=j.campaigns;draw()}).catch(()=>{$('n').textContent='表を読み込めませんでした。ページを再読み込みしてください。'});
 lang(L);
 }
 </script>

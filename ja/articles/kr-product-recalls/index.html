@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>韓国の製品リコール4,330件：9割が政府命令、子ども用品は8割近くが化学物質</title><meta name="description" content="韓国の国内リコール全件（2012〜2026年）：89%が命令（海外は64%が自主）。子ども用品はフタル酸・鉛、電気製品は過熱が原因。中国製の割合は61%に上昇。">
@@ -115,7 +115,7 @@ function draw(){if(!S)return;const t=T[L];$('th').innerHTML=t.h.map((h,i)=>`<th$
  $('tb').innerHTML=Object.entries(S.by_year).filter(([y])=>y>'2012').map(([y,v])=>`<tr><td>${y}${y==='2026'?` <span style="color:var(--mute);font-size:13px">(${esc(t.p)})</span>`:''}</td><td class="n">${v.n}</td><td class="n">${pc(v.ordered,v.n)}</td><td class="n">${pc(v.china,v.n)}</td><td class="n">${pc(v.chem,v.n)}</td></tr>`).join('')}
 function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
-fetch('stats.json').then(r=>r.json()).then(j=>{S=j;draw()}).catch(()=>{$('tb').innerHTML='<tr><td>Could not load the table. Please reload.</td></tr>'});
+fetch('stats.json').then(r=>r.json()).then(j=>{S=j;draw()}).catch(()=>{$('tb').innerHTML='<tr><td>表を読み込めませんでした。ページを再読み込みしてください。</td></tr>'});
 lang(L);
 }
 </script>

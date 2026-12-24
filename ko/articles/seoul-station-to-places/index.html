@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>서울 관광지·숙소 4곳 중 3곳은 지하철역에서 걸어갈 수 있다</title><meta name="description" content="관광공사 1,848곳을 가장 가까운 역과 이어 보니 74%가 800m 안, 숙소는 91%. 버스·택시가 필요한 곳과 자치구별 차이까지.">
@@ -165,7 +165,7 @@ function draw(){const t=T[L],q=$('q').value.trim().toLowerCase(),g=$('gu').value
  $('more').hidden=F.length<=LIM}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',()=>{LIM=60;draw()});$('gu').addEventListener('change',()=>{LIM=60;draw()});$('more').onclick=()=>{LIM+=60;draw()};
-fetch('places.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('places.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='목록을 불러오지 못했습니다. 새로고침해 주세요.'});
 lang(L);
 }
 </script>

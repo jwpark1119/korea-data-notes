@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>제품 리콜 4,330건 분석: 89%는 정부 명령, 어린이용품은 78%가 유해물질</title><meta name="description" content="제품안전정보센터 국내 리콜 전체(2012~2026): 89%가 명령 리콜(해외는 64%가 자발적), 어린이용품은 프탈레이트·납, 전기용품은 과열이 원인. 중국산 비중은 61%까지 상승.">
@@ -125,7 +125,7 @@ function draw(){if(!S)return;const t=T[L];$('th').innerHTML=t.h.map((h,i)=>`<th$
  $('tb').innerHTML=Object.entries(S.by_year).filter(([y])=>y>'2012').map(([y,v])=>`<tr><td>${y}${y==='2026'?` <span style="color:var(--mute);font-size:13px">(${esc(t.p)})</span>`:''}</td><td class="n">${v.n}</td><td class="n">${pc(v.ordered,v.n)}</td><td class="n">${pc(v.china,v.n)}</td><td class="n">${pc(v.chem,v.n)}</td></tr>`).join('')}
 function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
-fetch('stats.json').then(r=>r.json()).then(j=>{S=j;draw()}).catch(()=>{$('tb').innerHTML='<tr><td>Could not load the table. Please reload.</td></tr>'});
+fetch('stats.json').then(r=>r.json()).then(j=>{S=j;draw()}).catch(()=>{$('tb').innerHTML='<tr><td>표를 불러오지 못했습니다. 새로고침해 주세요.</td></tr>'});
 lang(L);
 }
 </script>

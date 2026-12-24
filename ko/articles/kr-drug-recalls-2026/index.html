@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2026년 회수·판매중지된 의약품 321건, 약 이름·회사·바코드로 찾기</title><meta name="description" content="식약처가 2026년 회수·판매중지를 알린 321건 중 알약·주사 같은 의약품은 151건. 한약재 86건은 모두 강제 회수였고, 치약·마스크·반창고·렌즈액도 들어 있습니다. 니트로사민 불순물 회수 51건 중 34건은 트라마돌 진통제. 약 이름·회사·바코드 숫자로 찾아보세요. 2026년 12월 24일 수집.">
@@ -224,7 +224,7 @@ function lang(l){L=l;try{localStorage.setItem('kr26_lang',l)}catch(e){}document.
  $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('chips').setAttribute('aria-label',T[l].type);$('more').textContent=T[l].more;if(D.length)chips(T[l]);draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
-fetch('items.json').then(r=>r.json()).then(j=>{D=j.rows.map(r=>{const h=[r.product,r.company,r.std_codes.join(' ')].join(' ');return Object.assign(r,{_s:h.toLowerCase(),_f:flat(h)})}).sort((a,b)=>b.date.localeCompare(a.date)||a.item_seq.localeCompare(b.item_seq));chips(T[L]);draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('items.json').then(r=>r.json()).then(j=>{D=j.rows.map(r=>{const h=[r.product,r.company,r.std_codes.join(' ')].join(' ');return Object.assign(r,{_s:h.toLowerCase(),_f:flat(h)})}).sort((a,b)=>b.date.localeCompare(a.date)||a.item_seq.localeCompare(b.item_seq));chips(T[L]);draw()}).catch(()=>{$('n').textContent='목록을 불러오지 못했습니다. 새로고침해 주세요.'});
 lang(L);
 }
 </script>

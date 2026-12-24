@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>서울 지하철 화장실, 243개 역 중 175곳은 개찰구 밖에만 있다</title><meta name="description" content="서울교통공사 243개 역 화장실 위치를 역별로 검색: 개찰구 안팎·층·가까운 출구, 15분 재승차 제도.">
@@ -131,7 +131,7 @@ function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',draw);$('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};
-fetch('stations.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the table. Please reload.'});
+fetch('stations.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='표를 불러오지 못했습니다. 새로고침해 주세요.'});
 lang(L);
 }
 </script>

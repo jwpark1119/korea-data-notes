@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>서울 지하철 물품보관함 데이터: 249개 역 최소 6,730칸, 같은 역에서도 운영사마다 요금이 다릅니다</title><meta name="description" content="서울 249개 역 최소 6,730칸. 운영사 5곳의 요금, 서울교통공사 주말 요금·이용 시간·크기, 운영사마다 요금이 다른 15개 역. 역별 CSV 제공.">
@@ -197,7 +197,7 @@ function draw(){const t=T[L];$('q').placeholder=t.q;
 function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l==='zh'?'zh-Hans':l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').oninput=draw;
-fetch('lockers.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('lk').tBodies[0].innerHTML='<tr><td>Could not load the data. Please reload.</td></tr>'});
+fetch('lockers.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('lk').tBodies[0].innerHTML='<tr><td>자료를 불러오지 못했습니다. 새로고침해 주세요.</td></tr>'});
 lang(L);
 }
 </script>

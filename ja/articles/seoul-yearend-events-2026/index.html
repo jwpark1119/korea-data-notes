@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2026年12月24日〜2027年1月1日、ソウルの駅近くで楽しめる無料イベント</title><meta name="description" content="2026年12月24日〜2027年1月1日に1日でもかかるソウル市登録イベントは138件、うち無料95件。各イベントの正確な期間を駅から検索できます。2026年12月22日午後5時21分時点。">
@@ -206,7 +206,7 @@ function table(){const t=T[L],E=D.e.map((e,i)=>i).filter(i=>ok(D.e[i])).sort((a,
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{F[b.dataset.f]=!F[b.dataset.f];b.setAttribute('aria-pressed',F[b.dataset.f]);draw();table()});
 $('q').addEventListener('input',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
-fetch('events.json').then(r=>r.json()).then(j=>{D=j;draw();table()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('events.json').then(r=>r.json()).then(j=>{D=j;draw();table()}).catch(()=>{$('n').textContent='一覧を読み込めませんでした。ページを再読み込みしてください。'});
 lang(L);
 }
 </script>

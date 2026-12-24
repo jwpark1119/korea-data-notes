@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ソウルの地下鉄、階段を使わずに乗り換えるには：81駅・846ルートのエレベーター経路</title><meta name="description" content="ソウル81駅・846ルートの階段を使わない乗り換え手順。109ルートは車いす用リフト経由、5駅は全ルートがリフト経由。駅ごとに検索できます。">
@@ -171,7 +171,7 @@ function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,nr=0,o=
  $('list').innerHTML=o;$('more').hidden=n<=lim;$('n').textContent=t.n(n,D.length,nr)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',()=>{lim=20;draw()});$('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};$('more').onclick=()=>{lim+=40;draw()};
-fetch('transfers.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('transfers.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='一覧を読み込めませんでした。ページを再読み込みしてください。'});
 lang(L);
 }
 </script>

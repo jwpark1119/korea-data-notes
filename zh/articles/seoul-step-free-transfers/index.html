@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>首尔地铁无障碍换乘攻略：81个站、846条只坐电梯的换乘路线</title><meta name="description" content="首尔81个站、846条无台阶换乘路线，一步一步写清楚。109条要用轮椅升降平台，5个站全部路线都要用。可按车站查询。">
@@ -171,7 +171,7 @@ function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,nr=0,o=
  $('list').innerHTML=o;$('more').hidden=n<=lim;$('n').textContent=t.n(n,D.length,nr)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',()=>{lim=20;draw()});$('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};$('more').onclick=()=>{lim+=40;draw()};
-fetch('transfers.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('transfers.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='列表加载失败，请刷新页面重试。'});
 lang(L);
 }
 </script>

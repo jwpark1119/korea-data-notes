@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>영국 개발 유휴지(브라운필드), Article 4 지도를 공개한 지자체에서는 46%가 규제 구역 안</title><meta name="description" content="브라운필드 28,496곳 × Article 4 구역 7,532개: 전국 23.6%, 두 자료를 다 공개한 지자체만 보면 46%. 도시 전체 HMO 규제가 대부분이고, 사무실·상업→주거 규제 구역 안은 770곳.">
@@ -127,7 +127,7 @@ function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',draw);$('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};
-fetch('councils.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the table. Please reload.'});
+fetch('councils.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='표를 불러오지 못했습니다. 새로고침해 주세요.'});
 lang(L);
 }
 </script>

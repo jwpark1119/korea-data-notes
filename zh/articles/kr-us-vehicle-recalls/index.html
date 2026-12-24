@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>同一缺陷美国先召回：2025年44起案例，韩国召回中位数晚28天</title><meta name="description" content="韩国2025年1,045条汽车召回与美国NHTSA比对：两国共有44个召回，35个韩国在后；核实的10个全部韩国在后（中位数34.5天）。">
@@ -130,7 +130,7 @@ function draw(){const t=T[L];let n=0,o='';
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};
-fetch('campaigns.json').then(r=>r.json()).then(j=>{D=j.campaigns;draw()}).catch(()=>{$('n').textContent='Could not load the table. Please reload.'});
+fetch('campaigns.json').then(r=>r.json()).then(j=>{D=j.campaigns;draw()}).catch(()=>{$('n').textContent='表格加载失败，请刷新页面重试。'});
 lang(L);
 }
 </script>

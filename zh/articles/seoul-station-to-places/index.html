@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>首尔自由行：出了地铁站走几步就到？四分之三的景点和酒店在800米内</title><meta name="description" content="1,848个地点对应最近地铁站：74%在800米内，酒店达91%。哪些地方要换公交（含发车间隔）或打车，按区查。">
@@ -166,7 +166,7 @@ function draw(){const t=T[L],q=$('q').value.trim().toLowerCase(),g=$('gu').value
  $('more').hidden=F.length<=LIM}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',()=>{LIM=60;draw()});$('gu').addEventListener('change',()=>{LIM=60;draw()});$('more').onclick=()=>{LIM+=60;draw()};
-fetch('places.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('places.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='列表加载失败，请刷新页面重试。'});
 lang(L);
 }
 </script>

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>拖着行李箱去首尔酒店：写着酒店名的出口，大多没有电梯</title><meta name="description" content="首尔交通公社标注酒店全名的18个出口中只有1个有地面电梯（算上简称为37个中3个）。附各站电梯出口。">
@@ -132,7 +132,7 @@ function draw(){if(!D)return;const t=T[L];
  $('tw').tBodies[0].innerHTML=D.arex_transfers.map(r=>`<tr><td>${esc(sn(r.station))}</td><td>${esc(t.line(r.from))}</td><td>${esc((LN[r.to]||{})[L]||r.to)}</td><td>${r.m} m</td><td>${mm(r.s)}</td></tr>`).join('');}
 function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l==='zh'?'zh-Hans':l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
-fetch('exits.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('named').tBodies[0].innerHTML='<tr><td>Could not load the data. Please reload.</td></tr>'});
+fetch('exits.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('named').tBodies[0].innerHTML='<tr><td>数据加载失败，请刷新页面重试。</td></tr>'});
 lang(L);
 }
 </script>

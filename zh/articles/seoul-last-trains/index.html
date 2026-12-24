@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>首尔地铁末班车攻略：工作日0点45分左右，周末早一小时，还要看终点站</title><meta name="description" content="根据首尔交通公社时刻表：末班车中位数工作日0点44分、周末23点54分；末班车常常开不到终点（弘大入口0点49分只到乙支路入口）。可按站查询，附夜班公交。">
@@ -123,7 +123,7 @@ function draw(){if(!D)return;const t=T[L],q=$('q').value.trim().toLowerCase();
 function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));$('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',draw);
-fetch('last.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('cards').textContent='Could not load the data. Please reload.'});
+fetch('last.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('cards').textContent='数据加载失败，请刷新页面重试。'});
 lang(L);
 }
 </script>

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ソウルの地下鉄、トイレはどこ？ 7割の駅は「改札の外」です</title><meta name="description" content="243駅中175駅はトイレが改札の外だけ。駅ごとの場所（改札の内外・階・出口）と、15分以内なら運賃がかからない再乗車ルールをまとめました。">
@@ -137,7 +137,7 @@ function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',draw);$('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};
-fetch('stations.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='Could not load the table. Please reload.'});
+fetch('stations.json').then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('n').textContent='表を読み込めませんでした。ページを再読み込みしてください。'});
 lang(L);
 }
 </script>
