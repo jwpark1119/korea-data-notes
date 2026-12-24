@@ -1,0 +1,195 @@
+{
+ "source": "MFDS 의약품 회수·판매중지 정보, data.go.kr 15059114 (getMdcinRtrvlSleStpgelList05)",
+ "file": "research/claude/r142/mfds_drug_recalls_2026.csv",
+ "fetched_kst": "2026-12-24 10:42",
+ "date_basis": "recall_command_date (회수명령일자, B221)",
+ "rows": 321,
+ "by_month": {
+  "2026-01": 16,
+  "2026-02": 23,
+  "2026-03": 40,
+  "2026-04": 30,
+  "2026-05": 51,
+  "2026-06": 27,
+  "2026-07": 16,
+  "2026-08": 14,
+  "2026-09": 16,
+  "2026-10": 45,
+  "2026-11": 30,
+  "2026-12": 13
+ },
+ "last_date": "2026-12-23",
+ "enforced": {
+  "N": 164,
+  "Y": 157
+ },
+ "n_rows_saying_영업자": 133,
+ "y_rows_saying_영업자": 0,
+ "kind": {
+  "medicine": 151,
+  "herbal": 86,
+  "oral": 32,
+  "mask": 19,
+  "dressing": 14,
+  "lens": 11,
+  "oxygen": 4,
+  "disinfectant": 4
+ },
+ "kind_enforced": {
+  "medicine": {
+   "N": 137,
+   "Y": 14
+  },
+  "herbal": {
+   "Y": 86
+  },
+  "oral": {
+   "N": 16,
+   "Y": 16
+  },
+  "mask": {
+   "N": 2,
+   "Y": 17
+  },
+  "dressing": {
+   "Y": 10,
+   "N": 4
+  },
+  "lens": {
+   "N": 5,
+   "Y": 6
+  },
+  "oxygen": {
+   "Y": 4
+  },
+  "disinfectant": {
+   "Y": 4
+  }
+ },
+ "reason": {
+  "quality": 129,
+  "contaminant": 51,
+  "nitrosamine": 51,
+  "label": 31,
+  "stability": 29,
+  "foreign": 19,
+  "mixup": 5,
+  "other": 4,
+  "reeval": 2
+ },
+ "reason_enforced": {
+  "quality": {
+   "Y": 98,
+   "N": 31
+  },
+  "contaminant": {
+   "N": 3,
+   "Y": 48
+  },
+  "nitrosamine": {
+   "N": 51
+  },
+  "label": {
+   "N": 28,
+   "Y": 3
+  },
+  "stability": {
+   "N": 29
+  },
+  "foreign": {
+   "N": 13,
+   "Y": 6
+  },
+  "mixup": {
+   "N": 5
+  },
+  "other": {
+   "N": 3,
+   "Y": 1
+  },
+  "reeval": {
+   "Y": 1,
+   "N": 1
+  }
+ },
+ "medicine_reason": {
+  "nitrosamine": 51,
+  "stability": 29,
+  "label": 27,
+  "quality": 23,
+  "foreign": 9,
+  "mixup": 5,
+  "other": 3,
+  "contaminant": 2,
+  "reeval": 2
+ },
+ "herbal_tests": {
+  "look": 21,
+  "cadmium": 14,
+  "lead": 2,
+  "so2": 10,
+  "assay": 11,
+  "pesticide": 7,
+  "foreign": 6,
+  "ash": 5,
+  "benzopyrene": 4,
+  "identity": 4,
+  "mycotoxin": 1,
+  "dry_loss": 1
+ },
+ "herbal_companies": 24,
+ "herbal_names": 85,
+ "tramadol": {
+  "rows": 34,
+  "companies": 22,
+  "by_month": {
+   "2026-02": 3,
+   "2026-03": 2,
+   "2026-04": 12,
+   "2026-05": 16,
+   "2026-11": 1
+  },
+  "says_우려": 21
+ },
+ "meglumine": {
+  "rows": 13,
+  "companies": 6
+ },
+ "mask": {
+  "filter": 10,
+  "strap_or_shape": 7
+ },
+ "lens_microbe": 6,
+ "companies": 141,
+ "top_companies": [
+  [
+   "(주)현진제약",
+   19
+  ],
+  [
+   "(주)성원제약",
+   18
+  ],
+  [
+   "미래바이오제약(주)",
+   10
+  ],
+  [
+   "풍산주식회사",
+   8
+  ],
+  [
+   "(주)엔탭허브",
+   7
+  ],
+  [
+   "우리생활건강",
+   7
+  ]
+ ],
+ "multi_product_rows": 17,
+ "std_code_rows": 236,
+ "std_codes": 1029,
+ "approval_date_empty": 65,
+ "item_seq_distinct": 303
+}

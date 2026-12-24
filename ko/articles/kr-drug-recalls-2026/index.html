@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026년 회수·판매중지된 의약품 321건, 약 이름·회사·바코드로 찾기</title><meta name="description" content="식약처가 2026년 회수·판매중지를 알린 321건 중 알약·주사 같은 의약품은 151건. 한약재 86건은 모두 강제 회수였고, 치약·마스크·반창고·렌즈액도 들어 있습니다. 니트로사민 불순물 회수 51건 중 34건은 트라마돌 진통제. 약 이름·회사·바코드 숫자로 찾아보세요. 2026년 12월 24일 수집.">
+
+<style>
+/* VOICE: KO = someone in Korea holding a medicine box, a toothpaste or a mask and wondering whether it was recalled — data date first, then the search, then what kinds of things were recalled and why; everyday words, no health claims. EN = written for foreign residents who buy at Korean pharmacies, and for analysts and pharma people who follow MFDS recalls (not a translation)
+   IDEA: the MFDS "drug" recall list is not only pills: half of it is herbal materials and household health goods, and who forces the recall depends on the kind of product
+   COLOUR: same system as the other recall articles; accent blue #1d4ed8
+   TYPE: IBM Plex Sans KR + system; LAYOUT: single 820px column, kind chips + result cards */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#1d4ed8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.asof{border-left:3px solid var(--acc);padding:6px 10px;margin:0 0 14px;font-size:15px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{border:2px solid var(--acc);border-radius:12px;padding:12px 18px;margin:18px 0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 6px}
+#q{min-height:44px;flex:1 1 260px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+#n{color:var(--mute);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.chips button{min-height:36px;padding:0 12px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);cursor:pointer;font-size:14px}
+.chips button[aria-pressed=true]{border-color:var(--acc);background:var(--acc);color:#fff}
+.rc{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.rc h3{margin:0 0 4px;font-size:17px;line-height:1.4}
+.sub{color:var(--mute);font-size:14px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:0 6px;font-size:13px;margin:2px 4px 2px 0;white-space:nowrap}
+.wa{border-color:var(--acc);color:light-dark(#1e40af,#93c5fd);font-weight:600}
+.hr{font-size:15px;margin:4px 0}
+.why{font-size:14px;background:var(--card);border-radius:8px;padding:8px 10px;margin:6px 0 0}
+#more{min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer;margin:8px 0}
+.dl{background:var(--card);border-radius:12px;padding:12px 16px;margin:16px 0;font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+</style>
+<link rel="canonical" href="https://datapottery.com/ko/articles/kr-drug-recalls-2026/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/kr-drug-recalls-2026/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/kr-drug-recalls-2026/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/en/articles/kr-drug-recalls-2026/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/en/articles/kr-drug-recalls-2026/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/kr-drug-recalls-2026/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/ko/articles/kr-drug-recalls-2026/"><meta property="og:title" content="2026년 회수·판매중지된 의약품 321건, 약 이름·회사·바코드로 찾기"><meta property="og:description" content="식약처가 2026년 회수·판매중지를 알린 321건 중 알약·주사 같은 의약품은 151건. 한약재 86건은 모두 강제 회수였고, 치약·마스크·반창고·렌즈액도 들어 있습니다. 니트로사민 불순물 회수 51건 중 34건은 트라마돌 진통제. 약 이름·회사·바코드 숫자로 찾아보세요. 2026년 12월 24일 수집."><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-24"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "2026년 회수·판매중지된 의약품 321건, 약 이름·회사·바코드로 찾기", "datePublished": "2026-12-24", "url": "https://datapottery.com/ko/articles/kr-drug-recalls-2026/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="ko"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><!-- data-pottery-brand-v0.2 --><meta property="og:image" content="https://datapottery.com/assets/pottery/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Data Pottery Studio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/pottery/og.jpg"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/ko/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="저널"><a href="/ko/#journal">저널</a><a href="/ko/#data">공개 데이터</a><a href="/ko/about.html">소개</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/kr-drug-recalls-2026/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/kr-drug-recalls-2026/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">한국어</a><a href="../../../en/articles/kr-drug-recalls-2026/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../en/articles/kr-drug-recalls-2026/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+<div data-l="ko" lang="ko" class="on">
+<h1>2026년 회수·판매중지된 의약품 321건, 약 이름·회사·바코드로 찾기</h1>
+<p class="asof"><b>이 글의 숫자와 검색 목록은 식품의약품안전처의 '의약품 회수·판매중지 정보'(공공데이터포털 15059114)에서 2026년 12월 24일 오전 10시 42분에 받은 것입니다.</b> 회수명령일자가 2026년인 321건이고, 가장 최근 건은 12월 23일입니다. 그 뒤에 나온 회수는 들어 있지 않습니다.</p>
+<p class="meta">대상: 회수명령일자 2026년 1월 1일~12월 23일, 321건 · 출처: 식품의약품안전처(공공데이터포털)</p>
+<p class="big">이름은 '의약품' 회수 목록이지만, 알약·주사·시럽 같은 의약품은 321건 중 151건입니다. 86건은 당귀·시호·구기자 같은 한약재이고, 나머지 84건은 치약·가글, 마스크, 반창고·거즈, 렌즈 세척액, 소독용 에탄올, 휴대용 산소입니다. 강제 회수 여부도 종류에 따라 갈립니다. 한약재 86건은 모두 강제이고, 의약품 151건 중 강제는 14건뿐입니다.</p>
+<div class="kpi">
+<div><b>321</b><span>2026년 회수·판매중지 건수(한 건에 여러 제품이 묶이기도 함)</span></div>
+<div><b>157</b><span>강제 회수로 표시된 건(나머지 164건은 강제 아님)</span></div>
+<div><b>51</b><span>니트로사민류 불순물로 회수된 의약품(모두 강제 아님)</span></div>
+<div><b>141</b><span>회수한 회사 수</span></div>
+</div>
+</div>
+
+
+
+<section id="search">
+<h2 data-l="ko" lang="ko" class="on">약 찾아보기</h2>
+
+<p data-l="ko" lang="ko" class="on">약 이름, 회사 이름, 또는 상자 바코드 밑의 13자리 숫자(880으로 시작)를 넣으세요. 띄어쓰기와 '-'는 무시합니다. 이름은 '트라마펜'처럼 앞부분만 넣어도 됩니다. 바코드 숫자는 목록의 '표준코드'와 비교합니다. 표준코드가 적힌 건은 321건 중 236건이라, 숫자로 안 나오면 이름으로도 찾아보세요.</p>
+
+<div class="ctl"><input id="q" type="search" autocomplete="off"><span id="n" aria-live="polite"></span></div>
+<div class="chips" id="chips" role="group"></div>
+<div id="list"></div>
+<button id="more" type="button" hidden></button>
+<p data-l="ko" lang="ko" class="on"><span class="sub"><b>목록에 있다고 집에 있는 약이 회수 대상이라는 뜻은 아닙니다.</b> 이 자료에는 제조번호(로트 번호)가 없어서, 같은 이름이 있어도 집에 있는 상자가 회수 대상인지는 알 수 없습니다. 같은 이름이 나오면 산 약국이나 회사에 상자의 제조번호를 알려 주고 확인하세요. 처방받은 약이라면 먹던 약을 바꾸거나 끊기 전에 의사·약사와 먼저 상의하세요. 2025년 이전 회수와 식품·건강기능식품 회수는 들어 있지 않습니다.</span></p>
+
+<div class="dl"><span data-l="ko" lang="ko" class="on">이 목록 내려받기: <a href="drug_recalls_2026.csv" download>drug_recalls_2026.csv</a> · <a href="items.json" download>items.json</a> (321건, 회수명령일자·승인일자·제품명·회사·강제 여부·회수 사유 원문·표준코드, 우리가 붙인 종류·사유 묶음 포함, 2026-12-24 10:42 수집)</span></div>
+</section>
+
+<div data-l="ko" lang="ko" class="on">
+<h2>무엇이 회수됐나: 종류별 강제 여부</h2>
+<p>종류는 제품명과 회수 사유를 보고 우리가 나눈 것이며 공식 분류가 아닙니다. '강제'는 자료의 '구분(강제여부)' 칸이 Y인 건입니다. 강제가 아닌 164건 중 133건은 사유에 '영업자 회수'라고 적혀 있고, 강제 157건에는 그 말이 없습니다.</p>
+<div class="tw"><table>
+<thead><tr><th>종류(우리 분류)</th><th class="n">전체</th><th class="n">강제</th><th class="n">강제 아님</th></tr></thead>
+<tbody>
+<tr><td>의약품(알약·캡슐·주사·시럽·연고·점안액 등)</td><td class="n">151</td><td class="n">14</td><td class="n">137</td></tr>
+<tr><td>한약재(약재 이름으로 파는 생약)</td><td class="n">86</td><td class="n">86</td><td class="n">0</td></tr>
+<tr><td>치약·가글·구강장치 세정제·치아미백제</td><td class="n">32</td><td class="n">16</td><td class="n">16</td></tr>
+<tr><td>마스크(KF80·KF94·KF99)</td><td class="n">19</td><td class="n">17</td><td class="n">2</td></tr>
+<tr><td>반창고·밴드·거즈·탈지면</td><td class="n">14</td><td class="n">10</td><td class="n">4</td></tr>
+<tr><td>렌즈 세척·보존액</td><td class="n">11</td><td class="n">6</td><td class="n">5</td></tr>
+<tr><td>휴대용 산소</td><td class="n">4</td><td class="n">4</td><td class="n">0</td></tr>
+<tr><td>소독용 에탄올·손소독제</td><td class="n">4</td><td class="n">4</td><td class="n">0</td></tr>
+<tr><td><b>합계</b></td><td class="n"><b>321</b></td><td class="n"><b>157</b></td><td class="n"><b>164</b></td></tr>
+</tbody></table></div>
+<p>어느 쪽이 더 위험하다는 뜻은 아닙니다. 다만 자료에 보이는 모양은 분명합니다. 한약재·마스크·소독용 에탄올·휴대용 산소처럼 품질 검사에서 기준에 못 미친 것은 대부분 강제로, 알약·주사처럼 회사가 자체 시험이나 불순물 기준 때문에 거둬들인 것은 대부분 강제가 아닌 회수로 올라 있습니다.</p>
+
+<h2>알약·주사 151건: 불순물, 안정성 시험, 표시 오류</h2>
+<div class="tw"><table>
+<thead><tr><th>회수 사유(우리 묶음, 사유 원문 기준)</th><th class="n">건수</th></tr></thead>
+<tbody>
+<tr><td>니트로사민류 불순물이 기준을 넘었거나 넘을 우려</td><td class="n">51</td></tr>
+<tr><td>유통 중 안정성 시험에서 기준 벗어남(용출·함량·성상 등)</td><td class="n">29</td></tr>
+<tr><td>표시·포장 오류(사용기한·바코드·첨부문서·포장 불량 등)</td><td class="n">27</td></tr>
+<tr><td>품질 부적합 또는 우려(함량 미달 등)</td><td class="n">23</td></tr>
+<tr><td>이물 혼입 또는 우려</td><td class="n">9</td></tr>
+<tr><td>다른 제품이 섞이거나 바뀌어 들어감</td><td class="n">5</td></tr>
+<tr><td>미생물 기준 등(시럽 2건)</td><td class="n">2</td></tr>
+<tr><td>재평가에서 효과 입증 안 됨</td><td class="n">2</td></tr>
+<tr><td>그 밖(용기 누설, 시판 후 안전관리 정보, 수출용을 국내 판매)</td><td class="n">3</td></tr>
+<tr><td><b>합계</b></td><td class="n"><b>151</b></td></tr>
+</tbody></table></div>
+<p><b>가장 많은 것은 진통제입니다.</b> 니트로사민류 불순물 51건 중 34건이 'N-nitroso-desmethyl-tramadol' 때문이었고, 트라마돌이 든 진통제를 만드는 22개 회사가 회수했습니다. 4월 12건, 5월 16건으로 두 달에 몰렸습니다. 34건 중 21건은 사유에 '초과 검출 우려에 따른 사전예방적 조치'처럼 '우려'라고 적혀 있습니다. 다음은 'N-nitroso-meglumine' 13건(6개 회사)으로, 리나글립틴·메트포르민 복합제, 레파글리니드, 텔미사르탄 복합제 1건, 조영제 가스트로그라핀이 여기에 들어 있습니다. 51건 모두 강제가 아닌 회수입니다.</p>
+<p>의약품 중 강제 회수 14건 가운데 10건은 한 회사(미래바이오제약)의 알약·캡슐로, 사유는 주성분 함량 미달 또는 '유통제품 품질부적합 우려'입니다. 나머지 4건에는 재평가에서 효과가 입증되지 않은 약 1건과, 국가출하승인 없이 수출용 보툴리눔 톡신을 국내에서 판 1건이 들어 있습니다.</p>
+
+<h2>한약재 86건: 모두 강제 회수</h2>
+<p>24개 회사의 한약재 86건이 모두 강제 회수였습니다. 가장 많은 회사는 현진제약(19건)입니다. 사유 원문에 나온 시험 이름으로 세면(한 건이 여러 시험에 걸리면 모두 셈) 다음과 같습니다.</p>
+<ul>
+<li>성상·관능(생김새·냄새, 다른 부위나 기원 섞임): 21건</li>
+<li>중금속: 카드뮴 14건, 납 2건</li>
+<li>정량법(유효 성분이 기준보다 적음): 11건</li>
+<li>이산화황: 10건</li>
+<li>잔류농약: 7건</li>
+<li>그 밖: 이물(줄기·잎·씨) 6건, 회분 5건, 벤조피렌 4건, 확인시험 4건, 곰팡이독소 1건, 건조감량 1건</li>
+</ul>
+<p>달마다 오르내림도 한약재가 크게 좌우합니다. 10월 45건 중 21건, 5월 51건 중 15건이 한약재였습니다.</p>
+
+<h2>치약·마스크·반창고·렌즈액</h2>
+<ul>
+<li><b>치약·가글 32건</b>: 성원제약 18건, 우리생활건강 7건. 한 건에 치약 여러 개가 묶인 경우가 많습니다(321건 중 17건이 '1. ○○치약, 2. ○○치약'처럼 여러 제품). 사유는 pH, 함량, '품질부적합 우려' 같은 것입니다.</li>
+<li><b>마스크 19건</b>: 분진포집효율(먼지를 걸러 내는 성능) 부적합 10건, 끈 길이·모양 부적합 7건.</li>
+<li><b>렌즈 세척·보존액 11건</b>: 6건은 미생물(총호기성미생물수, 미생물한도) 부적합입니다.</li>
+<li><b>반창고·거즈 14건</b> 중 6건은 인장강도·점착력, <b>소독용 에탄올 4건</b>은 함량, <b>휴대용 산소 4건</b>은 순도(총휘발성유기화합물 등)입니다.</li>
+</ul>
+
+<h2>달별 건수</h2>
+<p>회수명령일자 기준입니다. 달마다 차이는 회수 명령이나 회사 자진 회수가 언제 몰렸는지에 따른 것이지, 약의 품질이 그 달에 나빠졌다는 뜻이 아닙니다.</p>
+<div class="tw"><table>
+<thead><tr><th>달</th><th class="n">1</th><th class="n">2</th><th class="n">3</th><th class="n">4</th><th class="n">5</th><th class="n">6</th><th class="n">7</th><th class="n">8</th><th class="n">9</th><th class="n">10</th><th class="n">11</th><th class="n">12*</th></tr></thead>
+<tbody><tr><td>건수</td><td class="n">16</td><td class="n">23</td><td class="n">40</td><td class="n">30</td><td class="n">51</td><td class="n">27</td><td class="n">16</td><td class="n">14</td><td class="n">16</td><td class="n">45</td><td class="n">30</td><td class="n">13</td></tr></tbody>
+</table></div>
+<p class="sub">* 12월은 23일까지.</p>
+
+<h2>이 자료로 알 수 없는 것</h2>
+<ul>
+<li>집에 있는 약이 회수된 제조번호인지. 제조번호가 자료에 없습니다.</li>
+<li>회수된 약을 먹었을 때 몸에 어떤 영향이 있는지. 자료는 회수 사유만 적습니다.</li>
+<li>얼마나 팔렸는지, 얼마나 거둬들였는지.</li>
+<li>왜 승인일자가 회수명령일자보다 늦은 경우가 많은지(두 날짜가 다 있는 256건 중 250건). 자료에 이유가 없어 이 글에서는 회수명령일자만 씁니다.</li>
+<li>종류와 사유 묶음은 우리가 제품명과 사유 원문을 보고 나눈 것이며 식약처의 공식 분류가 아닙니다. 321건은 공고 건수이고, 같은 제품이 두 번 나오기도 합니다(제품 번호로는 303개).</li>
+</ul>
+</div>
+
+
+</article>
+
+<footer>
+<p data-l="ko" lang="ko" class="on">출처: 식품의약품안전처 의약품 회수·판매중지 정보(공공데이터포털 15059114, 이용허락범위 제한 없음), 2026-12-24 10:42 수집, 회수명령일자 2026-01-01~2026-12-23. 날짜 칸의 뜻(회수명령일자·승인일자·강제여부)은 공공데이터포털의 공식 응답 명세를 따랐습니다. 함께 보기: <a href="../kids-product-recalls-2026/">2026년 어린이제품 리콜</a>, <a href="../kr-direct-purchase-unsafe-2026/">2026년 해외직구 위해제품</a>.</p>
+
+</footer>
+</main>
+<script>
+{
+const K=['medicine','herbal','oral','mask','dressing','lens','oxygen','disinfectant'];
+const T={ko:{q:'약 이름, 회사, 바코드 숫자로 찾기',n:(a,b,all)=>b===all?`전체 ${b}건 중 최근순 ${a}건`:`${b}건 찾음`+(a<b?` · ${a}건 표시`:''),none:'찾는 결과가 없습니다. 이름 앞부분만 넣거나 회사 이름으로 찾아보세요.',more:'더 보기',all:'전체',date:'회수명령',co:'회사',why:'회수 사유',code:'표준코드',Y:'강제',N:'강제 아님',type:'종류',d:s=>{const [y,m,dd]=s.split('-').map(Number);return `${y}.${m}.${dd}`},
+ k:{medicine:'의약품',herbal:'한약재',oral:'치약·가글',mask:'마스크',dressing:'반창고·거즈',lens:'렌즈액',oxygen:'휴대용 산소',disinfectant:'소독용 에탄올'}},
+en:{q:'Search by product name, company or barcode number',n:(a,b,all)=>b===all?`Newest ${a} of all ${b} entries`:`${b} found`+(a<b?` · showing ${a}`:''),none:'Nothing found. Try the first few Korean letters of the name, the company, or the 13-digit barcode number.',more:'Show more',all:'All',date:'Recall order',co:'Company',why:'Reason (Korean, as published)',code:'Standard codes',Y:'Forced',N:'Not forced',type:'Kind',d:s=>new Date(s+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}),
+ k:{medicine:'Medicine',herbal:'Herbal material',oral:'Toothpaste, mouthwash',mask:'Mask',dressing:'Plaster, gauze',lens:'Lens solution',oxygen:'Canned oxygen',disinfectant:'Disinfectant'}}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const flat=s=>String(s||'').toLowerCase().replace(/[\s\-_.\/()·,:\[\]<>%]/g,'');
+let L=window.__LANG||(()=>{try{return localStorage.getItem('kr26_lang')||''}catch(e){return''}})()||((navigator.language||'ko').startsWith('ko')?'ko':'en'),D=[],lim=20,kd='';
+const $=id=>document.getElementById(id);
+function card(r,t){
+ return `<section class="rc"><h3 lang="ko">${esc(r.product)}</h3>`
+ +`<div class="sub">${esc(t.date)} ${esc(t.d(r.date))} · <span class="tag wa">${esc(t.k[r.kind])}</span><span class="tag${r.enforced==='Y'?' wa':''}">${esc(t[r.enforced])}</span></div>`
+ +`<div class="hr">${esc(t.co)}: <span lang="ko">${esc(r.company)}</span></div>`
+ +`<div class="why"><span class="sub">${esc(t.why)}</span><br><span lang="ko">${esc(r.reason)}</span></div>`
+ +(r.std_codes.length?`<div class="hr sub">${esc(t.code)}: ${r.std_codes.slice(0,6).map(esc).join(', ')}${r.std_codes.length>6?` … (+${r.std_codes.length-6})`:''}</div>`:'')+`</section>`}
+function chips(t){$('chips').innerHTML=[''].concat(K).map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===kd}">${esc(k?t.k[k]:t.all)} (${k?D.filter(r=>r.kind===k).length:D.length})</button>`).join('');
+ $('chips').querySelectorAll('button').forEach(b=>b.onclick=()=>{kd=b.dataset.k;lim=20;chips(T[L]);draw()})}
+function draw(){const q=$('q').value.trim().toLowerCase(),fq=flat(q),t=T[L];
+ const M=D.filter(r=>(!kd||r.kind===kd)&&(!q||r._s.includes(q)||(fq&&r._f.includes(fq))));
+ $('list').innerHTML=M.length?M.slice(0,lim).map(r=>card(r,t)).join(''):`<p class="sub">${esc(t.none)}</p>`;
+ $('more').hidden=M.length<=lim;$('n').textContent=M.length?t.n(Math.min(lim,M.length),M.length,D.length):''}
+function lang(l){L=l;try{localStorage.setItem('kr26_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
+ $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('chips').setAttribute('aria-label',T[l].type);$('more').textContent=T[l].more;if(D.length)chips(T[l]);draw()}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+$('q').addEventListener('input',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
+fetch('items.json').then(r=>r.json()).then(j=>{D=j.rows.map(r=>{const h=[r.product,r.company,r.std_codes.join(' ')].join(' ');return Object.assign(r,{_s:h.toLowerCase(),_f:flat(h)})}).sort((a,b)=>b.date.localeCompare(a.date)||a.item_seq.localeCompare(b.item_seq));chips(T[L]);draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+lang(L);
+}
+</script>
+</body>
+</html>
