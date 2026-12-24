@@ -558,7 +558,7 @@
 "n300": 2,
 "pub300": 1,
 "open300": 1,
-"allday500": 0,
+"allday500": 4,
 "acc300": 1,
 "nearest_m": 85,
 "stations": [
@@ -651,7 +651,7 @@
 "1日24時間",
 "每天24小时"
 ],
-"allday": false,
+"allday": true,
 "acc": true,
 "diaper": true
 },
@@ -1024,7 +1024,7 @@
 "n300": 4,
 "pub300": 2,
 "open300": 2,
-"allday500": 2,
+"allday500": 4,
 "acc300": 3,
 "nearest_m": 70,
 "stations": [
@@ -1095,7 +1095,7 @@
 "1日24時間",
 "每天24小时"
 ],
-"allday": false,
+"allday": true,
 "acc": true,
 "diaper": true
 },
@@ -1110,7 +1110,7 @@
 "1日24時間",
 "每天24小时"
 ],
-"allday": false,
+"allday": true,
 "acc": true,
 "diaper": false
 },
@@ -1161,7 +1161,7 @@
 "n300": 15,
 "pub300": 4,
 "open300": 11,
-"allday500": 4,
+"allday500": 5,
 "acc300": 3,
 "nearest_m": 0,
 "stations": [
@@ -1488,7 +1488,7 @@
 "n300": 2,
 "pub300": 1,
 "open300": 1,
-"allday500": 2,
+"allday500": 3,
 "acc300": 0,
 "nearest_m": 276,
 "stations": [
@@ -1574,7 +1574,7 @@
 "1日24時間",
 "每天24小时"
 ],
-"allday": false,
+"allday": true,
 "acc": false,
 "diaper": false
 },
@@ -1625,7 +1625,7 @@
 "n300": 14,
 "pub300": 0,
 "open300": 14,
-"allday500": 14,
+"allday500": 12,
 "acc300": 8,
 "nearest_m": 0,
 "stations": [
@@ -1741,7 +1741,7 @@
 "08:00–17:00",
 "08:00–17:00"
 ],
-"allday": true,
+"allday": false,
 "acc": false,
 "diaper": false
 }
