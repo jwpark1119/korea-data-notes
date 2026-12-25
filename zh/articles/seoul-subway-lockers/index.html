@@ -183,8 +183,8 @@ const nm=s=>s[L]||s.ko;
 const fee=f=>f.map(x=>x.toLocaleString('en-US')).join('/');
 function draw(){const t=T[L];$('q').placeholder=t.q;
  $('lk').tHead.innerHTML='<tr>'+t.h.map(x=>`<th>${esc(x)}</th>`).join('')+'</tr>';
- if(!D)return;const q=$('q').value.trim().toLowerCase();
- const R=D.stations.filter(s=>!q||[s.ko,s.en,s.ja,s.zh].some(n=>(n||'').toLowerCase().includes(q)));
+ if(!D)return;const OLDN={'불암산':'danggogae 당고개','자양(뚝섬한강공원)':'ttukseom park 뚝섬유원지'};const q=$('q').value.trim().toLowerCase();
+ const R=D.stations.filter(s=>!q||[s.ko,s.en,s.ja,s.zh,OLDN[s.ko]].some(n=>(n||'').toLowerCase().includes(q)));
  $('lk').tBodies[0].innerHTML=R.length?R.map(s=>{const ops=Object.entries(s.ops);
   return `<tr><td>${esc(nm(s))}${L!=='ko'?`<small>${esc(s.ko)}</small>`:''}${s.staffed_page?`<small>${esc(t.st)}</small>`:''}</td><td class="n">${s.n}</td><td>${ops.map(([k,o])=>`${esc(t.op[k])} (${esc(o.lines.join(', '))}): ${['S','M','L','X'].filter(z=>o.sizes[z]).map(z=>`${esc(t.sz[z])} ${fee(o.sizes[z].fees)}`).join(' · ')}`).join('<br>')}</td><td>${ops.map(([k,o])=>esc(o.pos.join(' | '))).join('<br>')}</td></tr>`}).join(''):`<tr><td colspan="4">${esc(t.none)}</td></tr>`;}
 function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.documentElement.lang=l==='zh'?'zh-Hans':l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));draw()}

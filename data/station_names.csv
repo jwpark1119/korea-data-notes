@@ -140,7 +140,7 @@
 부천시청,부천시청,Bucheon City Hall,,,富川市廳,도시철도 7호선,official station standard data 2026-06-30 (EN/Hanja)
 부천종합운동장,부천종합운동장,Bucheon Stadium,,,富川綜合運動場,도시철도 7호선 서해선,official station standard data 2026-06-30 (EN/Hanja)
 불광,불광,Bulgwang,プルグァン,佛光,佛光,3호선 6호선,official OA-2751 (zh 20241101)
-불암산,불암산,Danggogae,,,-,4호선,official station standard data 2026-06-30 (EN/Hanja)
+불암산,불암산,Buramsan,プラムサン,佛岩山,,4호선,"official station standard data 2026-06-30 (EN/Hanja); 서울 열린데이터광장 OA-15442 서울교통공사_노선별 지하철역 정보, read 2026-12-25 (EN/JA/ZH); former name 당고개 / Danggogae, still the English name in the standard data (B299 2026-12-25)"
 사가정,사가정,Sagajeong,サガジョン,四佳亭,四佳亭,7호선,official OA-2751 (zh 20241101)
 사당,사당,Sadang,サダン,舍堂,舍堂,2호선 4호선,official OA-2751 (zh 20241101)
 사평,사평,Sapyeong,,,砂平,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
@@ -263,7 +263,7 @@
 이태원,이태원,Itaewon,イテウォン,梨泰院,梨泰院,6호선,official OA-2751 (zh 20241101)
 인덕원,인덕원역,Indeogwon,,,仁德院,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
 일원,일원,Irwon,イルォン,逸院,逸院,3호선,official OA-2751 (zh 20241101)
-자양,자양(뚝섬한강공원),Jayang (Ttukseom Hangang Park),チャヤン(トゥクソム ハンガン(漢江)公園),,紫陽(뚝섬漢江公園),7호선,official OA-2751 (zh missing)
+자양,자양(뚝섬한강공원),Jayang (Ttukseom Hangang Park),チャヤン(トゥクソム ハンガン(漢江)公園),紫阳,紫陽(뚝섬漢江公園),7호선,"official OA-2751 (zh missing); zh from 서울 열린데이터광장 OA-15442 서울교통공사_노선별 지하철역 정보, read 2026-12-25; the 2021 edition only has the former name 뚝섬유원지 (B299 2026-12-25)"
 잠실,잠실(송파구청),Jamsil (Songpa-gu Office),チャムシル,蚕室(松坡区厅),蠶室(松坡區廳),2호선 8호선,official OA-2751 (zh 20211215)
 잠실나루,잠실나루,Jamsillaru,チャムシルナル,蚕室渡口,蠶室나루,2호선,official OA-2751 (zh 20211215)
 잠실새내,잠실새내,Jamsilsaenae,チャムシルセネ,蚕室新川,,2호선,official OA-2751 (zh 20211215)
@@ -389,7 +389,7 @@
 대야미,대야미역,Daeyami,,,大夜味,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
 반월,반월역,Banwol,,,半 月,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
 상록수,상록수역,Sangnoksu,,,常綠樹,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-한대앞,한대앞역,Hangyang Univ. at Ansan,,,漢大앞,수인선 안산과천선,official station standard data 2026-06-30 (EN/Hanja)
+한대앞,한대앞역,Hanyang Univ. at Ansan,,,漢大앞,수인선 안산과천선,"official station standard data 2026-06-30 (EN/Hanja); en spelling from 서울 열린데이터광장 OA-15442 서울교통공사_노선별 지하철역 정보, read 2026-12-25; the standard data writes Hangyang (B299 2026-12-25)"
 중앙,중앙역,Jungang,,,中央,수인선 안산과천선,official station standard data 2026-06-30 (EN/Hanja)
 고잔,고잔역,Gojan,,,古棧,수인선 안산과천선,official station standard data 2026-06-30 (EN/Hanja)
 초지,초지역,Choji,,,草芝,수인선 안산과천선 서해선,official station standard data 2026-06-30 (EN/Hanja)

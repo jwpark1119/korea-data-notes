@@ -109,12 +109,12 @@ footer p{margin:0 0 8px}
 <p>首尔交通公社的最新文件（2024年11月版）用韩文编码保存，简体字变成了问号。因此146个车站的中文名取自同一数据的2021年12月版，有4个车站没有中文名。</p>
 <p>"意译站名"指去掉括号、空格和符号后，官方英文名与韩语读音的罗马字不一致的车站。</p>
 </div>
-<section class="stations" style="margin:2em 0;padding:1em 1.2em;border:1px solid #c9d3e0;border-radius:8px"><h2 style="margin-top:0">本文提到的车站</h2><p>文中提到的每个车站，电梯出口、寄存柜、厕所和末班车都整理在各站页面里。</p><p style="line-height:2"><a href="../../../zh/stations/hongik-univ/">弘益大学站</a> · <a href="../../../zh/stations/jamsil/">蚕室站</a> · <a href="../../../zh/stations/seoul-station/">首尔站</a> · <a href="../../../zh/stations/gangnam/">江南站</a></p><p style="font-size:.9em"><a href="../../../zh/stations/">查找首尔任意地铁站 →</a></p></section><section class="dl" style="margin:2em 0;padding:1em 1.2em;border:1px solid #c9d3e0;border-radius:8px"><h2 style="margin-top:0">数据下载</h2><p><a href="../../../data/station_names.csv" download onclick="window.va&&window.va('event',{name:'download',data:{file:'station_names.csv',lang:'zh'}})"><b>station_names.csv</b></a> · CSV格式，共406行，UTF-8编码。可免费使用，请注明原始出处。</p><p style="font-size:.9em">来源: 서울교통공사 역명다국어표기 (OA-2751); 전국 도시철도 역사정보 표준데이터; 국가철도공단 RAFIS 역 정보 (15132601). 许可：使用范围不受限制（公共数据门户）；站名适用韩国公共著作物许可（KOGL）第1类（须注明出处）。</p></section></article>
+<section class="stations" style="margin:2em 0;padding:1em 1.2em;border:1px solid #c9d3e0;border-radius:8px"><h2 style="margin-top:0">本文提到的车站</h2><p>文中提到的每个车站，电梯出口、寄存柜、厕所和末班车都整理在各站页面里。</p><p style="line-height:2"><a href="../../../zh/stations/hongik-univ/">弘益大学站</a> · <a href="../../../zh/stations/jamsil/">蚕室站</a> · <a href="../../../zh/stations/seoul-station/">首尔站</a></p><p style="font-size:.9em"><a href="../../../zh/stations/">查找首尔任意地铁站 →</a></p></section><section class="dl" style="margin:2em 0;padding:1em 1.2em;border:1px solid #c9d3e0;border-radius:8px"><h2 style="margin-top:0">数据下载</h2><p><a href="../../../data/station_names.csv" download onclick="window.va&&window.va('event',{name:'download',data:{file:'station_names.csv',lang:'zh'}})"><b>station_names.csv</b></a> · CSV格式，共406行，UTF-8编码。可免费使用，请注明原始出处。</p><p style="font-size:.9em">来源: 서울교통공사 역명다국어표기 (OA-2751); 전국 도시철도 역사정보 표준데이터; 국가철도공단 RAFIS 역 정보 (15132601). 许可：使用范围不受限制（公共数据门户）；站名适用韩国公共著作物许可（KOGL）第1类（须注明出处）。</p></section></article>
 
 <footer>
 
 
-<p data-l="zh" class="on" lang="zh-Hans">来源：首尔交通公社"站名多语言标记"（首尔开放数据广场 OA-2751，2024年11月版、2021年12月版，公共Nuri第1类）；国家铁道公团"全国城市铁路车站信息标准数据"（Rail Portal，截至2026年6月30日）、"RAFIS车站信息"（韩国公共数据门户 15132601，截至2024年8月16日）。基准日之后的站名变更未反映。</p>
+<p data-l="zh" class="on" lang="zh-Hans">来源：首尔交通公社"站名多语言标记"（首尔开放数据广场 OA-2751，2024年11月版、2021年12月版，公共Nuri第1类）；国家铁道公团"全国城市铁路车站信息标准数据"（Rail Portal，截至2026年6月30日）、"RAFIS车站信息"（韩国公共数据门户 15132601，截至2024年8月16日）。基准日之后的站名变更未反映，但4号线佛岩山站（原Danggogae站）除外，其站名取自首尔开放数据广场 OA-15442（2026年12月25日查看）。</p>
 
 </footer>
 </main>
@@ -130,8 +130,8 @@ let L=window.__LANG||(()=>{try{return localStorage.getItem('stn_lang')||''}catch
 const $=id=>document.getElementById(id);
 function lang(l){L=l;try{localStorage.setItem('stn_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
  $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('tr').textContent=T[l].tr;$('th').innerHTML=T[l].h.map(h=>`<th>${esc(h)}</th>`).join('');draw()}
-function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
- for(const r of D){if(only&&!r[7])continue;if(q&&!r.slice(0,5).concat(r[8]).some(x=>String(x).toLowerCase().includes(q)))continue;n++;
+const OLDN={'불암산':'danggogae 당고개','자양(뚝섬한강공원)':'ttukseom park 뚝섬유원지'};function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
+ for(const r of D){if(only&&!r[7])continue;if(q&&!r.slice(0,5).concat(r[8],OLDN[r[0]]||'').some(x=>String(x).toLowerCase().includes(q)))continue;n++;
   o+=`<tr><td lang="ko"${r[7]?' class="tr"':''}>${esc(r[0])}</td><td>${esc(r[1])}${r[7]?`<div class="src">${esc(t.auto)} ${esc(r[8])}</div>`:''}</td><td lang="ja">${esc(r[2])}</td><td lang="zh-Hans">${esc(r[3])}</td><td lang="ko-Hani">${esc(r[4])}</td><td>${r[5].split(' ').filter(Boolean).map(x=>`<span class="ln" style="background:${COL[x]||'#777'}">${esc(x)}</span>`).join('')}</td><td class="src">${esc(t.src[r[6]])}</td></tr>`}
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));

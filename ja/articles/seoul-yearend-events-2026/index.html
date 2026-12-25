@@ -194,8 +194,8 @@ function ev(x,t){const e=D.e[x[0]];return `<details><summary><span lang="ko">${e
  +`<div class="hr"><a href="${esc(e[11])}" rel="noopener" target="_blank">${esc(t.pg)}</a></div></details>`}
 function lang(l){L=l;try{localStorage.setItem('yev_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
  $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);document.querySelectorAll('[data-f]').forEach(b=>b.textContent=T[l].f[b.dataset.f]);$('more').textContent=T[l].more;draw();table()}
-function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
- for(const s of D.s){if(q&&!s.slice(0,4).some(x=>String(x).toLowerCase().includes(q)))continue;n++;if(n>lim)continue;
+const OLDN={'불암산':'danggogae 당고개','자양(뚝섬한강공원)':'ttukseom park 뚝섬유원지'};function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
+ for(const s of D.s){if(q&&!s.slice(0,4).concat(OLDN[s[0]]||'').some(x=>String(x).toLowerCase().includes(q)))continue;n++;if(n>lim)continue;
   const E=s[5].filter(x=>ok(D.e[x[0]]));
   const nm=L==='ko'?`<span lang="ko">${esc(s[0])}</span>`:L==='ja'?`<span lang="ja">${esc(s[2]||s[1])}</span>`:L==='zh'?`<span lang="zh-Hans">${esc(s[3]||s[1])}</span>`:esc(s[1]);
   const sub=L==='ko'?esc(s[1]):`<span lang="ko">${esc(s[0])}</span>${L==='en'?'':' · '+esc(s[1])}`;
