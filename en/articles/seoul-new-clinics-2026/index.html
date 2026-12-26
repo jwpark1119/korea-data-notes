@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New clinics and pharmacies near you in Seoul: search by neighbourhood or station (2026 opening dates)</title><meta name="description" content="908 Seoul clinics, hospitals and pharmacies have an opening date in January–September 2026; 815 were not on the official list at the end of 2025. Search by station, district or field, with specialists shown.">
+<style>
+/* same system as the pharmacy article; accent teal #0a7d78 */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#0a7d78}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+.sos{border:2px solid #d23;border-radius:12px;padding:12px 18px;margin:18px 0}
+.gl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:8px 0}
+.gl dt{font-weight:600}.gl dd{margin:0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+#q{min-height:44px;flex:1 1 220px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+.chip{min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+#n{color:var(--mute);font-size:14px}
+.st{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.st h3{margin:0 0 6px;font-size:19px}
+.sub{color:var(--mute);font-size:13px}
+details{border-top:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style-position:outside;padding:4px 0}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:0 6px;font-size:13px;margin-left:4px;white-space:nowrap}
+.ok{border-color:var(--acc);color:light-dark(#07625e,#6fd8d2);font-weight:600}
+.er{border-color:#d23;color:light-dark(#b01020,#ff8a95);font-weight:600}
+.hr{font-size:15px;margin:4px 0}
+#more{min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer;margin:8px 0}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+.ctl select{min-height:44px;max-width:100%;padding:0 12px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px;color:inherit}
+.ctl label{display:inline-flex;gap:6px;align-items:center;min-height:44px}.st p{margin:3px 0;font-size:15px}.st h3 .sub{font-weight:400}.warn{border-color:#c98a00;color:light-dark(#8a5a00,#ffc46b)}td.n{white-space:nowrap}
+</style>
+<link rel="canonical" href="https://datapottery.com/en/articles/seoul-new-clinics-2026/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/seoul-new-clinics-2026/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/seoul-new-clinics-2026/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/en/articles/seoul-new-clinics-2026/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/en/articles/seoul-new-clinics-2026/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/seoul-new-clinics-2026/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/en/articles/seoul-new-clinics-2026/"><meta property="og:title" content="New clinics and pharmacies near you in Seoul: search by neighbourhood or station (2026 opening dates)"><meta property="og:description" content="908 Seoul clinics, hospitals and pharmacies have an opening date in January–September 2026; 815 were not on the official list at the end of 2025. Search by station, district or field, with specialists shown."><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-26"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "New clinics and pharmacies near you in Seoul: search by neighbourhood or station (2026 opening dates)", "datePublished": "2026-12-26", "url": "https://datapottery.com/en/articles/seoul-new-clinics-2026/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="en"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script defer src="/assets/pottery/analytics.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><!-- data-pottery-brand-v0.2 --><meta property="og:image" content="https://datapottery.com/assets/pottery/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Data Pottery Studio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/pottery/og.jpg"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/en/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="Journal"><a href="/en/#journal">Journal</a><a href="/en/#data">Open data</a><a href="/en/about.html">About</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/seoul-new-clinics-2026/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">English</a><a href="../../../ko/articles/seoul-new-clinics-2026/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../en/articles/seoul-new-clinics-2026/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../en/articles/seoul-new-clinics-2026/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+<div data-l="en" class="on" lang="en">
+<h1>New clinics and pharmacies near you in Seoul: search by neighbourhood or station (2026 opening dates)</h1>
+<p class="meta">Official list of 30 September 2026, compared with the list of 31 December 2025 </p>
+<p>This list comes from Korea's health insurance review agency (HIRA). It has the 908 clinics, hospitals and pharmacies in Seoul with an opening date between 1 January and 29 September 2026. Anything that opened later is not in it.</p>
+<p>Of these, 815 were not on the agency's list at the end of 2025. The other 93 were already on it, most of them at a different address. The search also covers 281 places with an older opening date whose address changed between the two lists. Each result says which group it is in.</p>
+<p>The list does not say which clinics speak English. Call before you go.</p>
+<h2>Find a place near you</h2>
+<p>Type a station or district in English (Gangnam, Hankuk Univ., Songpa-gu), or a neighbourhood, road or clinic name in Korean. The newest opening dates come first; places that only changed address come after them. Names stay in Korean so you can match them with a map or show them to a taxi driver.</p>
+</div>
+
+
+<div class="ctl"><input id="q" type="search" autocomplete="off"></div>
+<div class="ctl" id="ex"></div>
+<div class="ctl"><select id="ty"></select><select id="sp"></select><label><input id="os" type="checkbox"><span id="only"></span></label></div>
+<p id="n" aria-live="polite"></p>
+<div id="list"></div>
+<button id="more" type="button" hidden></button>
+<div data-l="en" class="on" lang="en">
+<h2>Which kind of place do you need?</h2>
+<dl class="gl"><dt>의원 uiwon</dt><dd>neighbourhood clinic with doctors, the usual first stop (456 places)</dd><dt>병원 byeongwon</dt><dd>hospital, larger than a clinic; with dental and Korean medicine hospitals, 8 places</dd><dt>치과 chigwa</dt><dd>dentist (82 dental clinics)</dd><dt>한의원 hanuiwon</dt><dd>Korean medicine clinic: acupuncture and herbal medicine (104)</dd><dt>약국 yakguk</dt><dd>pharmacy (258)</dd></dl>
+<h2>Which ones treat what you need</h2>
+<p>A clinic can list a field without having a specialist in it. Among the 459 clinics and hospitals, 218 list dermatology and 29 of them have a dermatology specialist. For paediatrics it is 68 and 15; for psychiatry, 36 and 25. Tick "only with a specialist" in the search if that matters to you.</p>
+<div class="tw"><table><thead><tr><th>Field</th><th>Places that list it</th><th>With a specialist in it</th></tr></thead><tbody><tr><td>Dermatology <span lang="ko">피부과</span></td><td class="n">218</td><td class="n">29</td></tr><tr><td>Internal medicine <span lang="ko">내과</span></td><td class="n">147</td><td class="n">48</td></tr><tr><td>Family medicine <span lang="ko">가정의학과</span></td><td class="n">120</td><td class="n">40</td></tr><tr><td>Orthopaedics <span lang="ko">정형외과</span></td><td class="n">108</td><td class="n">37</td></tr><tr><td>ENT (ear, nose, throat) <span lang="ko">이비인후과</span></td><td class="n">77</td><td class="n">24</td></tr><tr><td>Paediatrics <span lang="ko">소아청소년과</span></td><td class="n">68</td><td class="n">15</td></tr><tr><td>Psychiatry <span lang="ko">정신건강의학과</span></td><td class="n">36</td><td class="n">25</td></tr><tr><td>Obstetrics and gynaecology <span lang="ko">산부인과</span></td><td class="n">24</td><td class="n">15</td></tr><tr><td>Ophthalmology <span lang="ko">안과</span></td><td class="n">23</td><td class="n">19</td></tr></tbody></table></div>
+<p class="sub">One clinic can list several fields, so do not add these numbers up. Specialist counts are from the September file and are not a quality rating.</p>
+<h2>Does a 2026 date mean it is new?</h2>
+<p>Not always. 72 of the 908 were on the 2025 list at another address. Of the 815 that were not on it, 50 have exactly the address, down to the floor or unit, where another clinic or pharmacy was listed in 2025, so some may have taken over from it.</p>
+<p>It also works the other way. 281 places moved to another building between the two lists but have an opening date before 2026. They are not among the 908, but they matter if you want to know what came to your building, so the search includes them, marked "Address changed to this one in 2026". The lists do not say when they moved. "Also at this address" under a result shows the places that were already there.</p>
+<p>The date is what each place reported to the agency; we found no published definition of it. It can differ from the first day of treatment. The city's Seobu dental hospital for disabled people (서부장애인치과병원) has the date 27 February, while a Seoul city notice of 19 March said treatment would start on 1 April. Seoul's notice gives 02-6256-3800 for bookings.</p>
+<h2>22 at one address: where they cluster</h2>
+<p>The largest group is in the shops of the Imun I-Park Xi apartments (이문아이파크자이) in Dongdaemun-gu: 22 places with a 2026 date, 21 of them not on the 2025 list. Two new complexes in Jamsil come next. Government housing data gives 2025 as the build year for all three. Still, 587 of the 908 are the only place with a 2026 date at their address.</p>
+<div class="tw"><table><thead><tr><th>Address</th><th>2026 date</th><th>Not on the end-2025 list</th><th>All places there on 30 Sept</th><th>Opening dates</th></tr></thead><tbody><tr><td><b>이문아이파크자이 상가</b><br><span lang="ko">동대문구 이문로 120</span></td><td class="n">22</td><td class="n">21</td><td class="n">23</td><td>27 Jan–2 Jun</td></tr><tr><td><b>잠실르엘 상가</b><br><span lang="ko">송파구 올림픽로 329</span></td><td class="n">20</td><td class="n">19</td><td class="n">22</td><td>27 Jan–15 Sep</td></tr><tr><td><b>잠실래미안아이파크 상가</b><br><span lang="ko">송파구 올림픽로35길 45</span></td><td class="n">13</td><td class="n">13</td><td class="n">13</td><td>20 Feb–17 Apr</td></tr><tr><td><span lang="ko">서초구 잠원로8길 25</span></td><td class="n">8</td><td class="n">8</td><td class="n">8</td><td>9 Feb–25 Mar</td></tr><tr><td><b>분데스강남</b><br><span lang="ko">강남구 강남대로94길 18</span></td><td class="n">7</td><td class="n">7</td><td class="n">10</td><td>26 Feb–17 Sep</td></tr><tr><td><b>포레온스테이션5</b><br><span lang="ko">강동구 양재대로 1360</span></td><td class="n">7</td><td class="n">6</td><td class="n">48</td><td>26 Mar–9 Jun</td></tr><tr><td><b>하이큐브구로</b><br><span lang="ko">구로구 경인로 367</span></td><td class="n">6</td><td class="n">6</td><td class="n">6</td><td>15 Apr–15 Sep</td></tr><tr><td><span lang="ko">중랑구 사가정로 386</span></td><td class="n">5</td><td class="n">5</td><td class="n">5</td><td>13 Feb–23 Mar</td></tr><tr><td><span lang="ko">강남구 봉은사로 110</span></td><td class="n">5</td><td class="n">4</td><td class="n">6</td><td>9 Apr–22 Sep</td></tr><tr><td><span lang="ko">동대문구 고산자로 435</span></td><td class="n">5</td><td class="n">4</td><td class="n">5</td><td>8 Jun–24 Aug</td></tr></tbody></table></div>
+<h2>By district</h2>
+<p>Gangnam-gu has the most, followed by Seocho-gu and Songpa-gu. These are plain counts, not adjusted for population. The search above covers all 25 districts.</p>
+<div class="tw"><table><thead><tr><th>District</th><th>2026 date</th><th>Not on the end-2025 list</th></tr></thead><tbody><tr><td>Gangnam-gu</td><td class="n">185</td><td class="n">163</td></tr><tr><td>Seocho-gu</td><td class="n">98</td><td class="n">93</td></tr><tr><td>Songpa-gu</td><td class="n">80</td><td class="n">73</td></tr><tr><td>Jung-gu</td><td class="n">56</td><td class="n">50</td></tr><tr><td>Dongdaemun-gu</td><td class="n">41</td><td class="n">38</td></tr></tbody></table></div>
+<h2>What this list cannot tell you</h2>
+<ul>
+<li>Whether a place is open today, or its hours. "365" in a name does not prove it opens every day.</li>
+<li>What opened or closed after 30 September 2026. Places that opened in 2026 and closed before then are missing too.</li>
+<li>Whether 2026 had more openings than earlier years. Counts for earlier years have lost the places that closed since.</li>
+<li>Why an address or date changed, or whether the owner did.</li>
+<li>Quality, price, waiting time, or languages spoken.</li>
+</ul>
+<h2>How this was made</h2>
+<p>We took every Seoul institution with a 2026 opening date from HIRA's September 2026 file and matched it with the file of 31 December 2025 by institution number, name and address.</p>
+<ul>
+<li>Of the 908, 213 have no building name, so only the address is shown. Where a place's own address had no name, some were filled from other official records of the same road address.</li>
+<li>Of the 908, 103 have no usable phone number in the file.</li>
+<li>Station distances are straight lines. No station is shown for places more than 1 km from one (23 of the 908).</li>
+<li>"Same address" means the same road name and number. A large complex can have several buildings under one number.</li>
+</ul>
+<p>For a pharmacy that is open on Sunday or late at night, use <a href="../seoul-pharmacies-open-sunday-night/">the Sunday and late-night pharmacy search</a>.</p>
+<p><a href="seoul_new_clinics_2026.csv" download>Download the list (CSV in Korean: 908 places with a 2026 date and 281 that changed address)</a></p>
+</div>
+
+
+</article>
+<footer>
+<p data-l="en" class="on" lang="en">Sources: Health Insurance Review and Assessment Service (HIRA), nationwide list of clinics, hospitals and pharmacies, September 2026 (data.go.kr 15051059, as of 2026-09-30, KOGL Type 1) and as of 2025-12-31 (15051057); some building names from the Small Enterprise and Market Service shop data (15083033, 2026-09-30); build years from Ministry of Land apartment data; dental hospital start date from the Seoul city news site (mediahub.seoul.go.kr, 2026-03-19).</p>
+
+</footer>
+</main>
+<script>
+{
+const X={ko:{q:'동, 역, 아파트, 병원 이름',ty:'종류',tys:['전체 종류','병원·의원','치과','한의원·한방병원','약국'],sp:'진료과목',all:'모든 진료과목',only:'전문의가 있는 곳만',ex:['이문동','잠실르엘','고척동 소아청소년과','외대앞'],n:(a,b,c)=>`${a}곳${c?` (개설일 2026년 ${a-c}곳, 주소만 바뀐 곳 ${c}곳)`:''}${b<a?` · ${b}곳까지 표시`:''}`,none:'2026년 1~9월에 개설했거나 주소가 바뀐 것으로 등록된 곳을 찾지 못했습니다. 동 이름이나 역 이름만 넣어 보세요. 역삼1동은 역삼동으로 찾으면 됩니다.',st:['2025년 말 명단에 없던 곳','2025년 말에는 다른 주소','2025년 말에도 이 주소에 있던 곳','2025년 말에도 같은 건물에 같은 이름이 있던 곳','2026년에 이 주소로 바뀐 곳(개설일은 그 전)'],d:d=>`개설일 ${d.replace(/-0?/g,'.')}`,doc:n=>`전문의 ${n}명`,list:'그 밖에 올린 과목',nosp:'자료에 진료과목이 없습니다',tel:'전화번호 없음',m:m=>`직선 ${m.toLocaleString('ko')}m`,oth:n=>`이 주소에 있는 다른 곳 ${n}곳`,same26:'2026년 개설일',came:'2026년에 이 주소로 바뀜',more:'더 보기',fail:'목록을 불러오지 못했습니다. 새로고침해 주세요.'},
+en:{q:'Station, district, or a name in Korean',ty:'Type',tys:['All types','Clinics and hospitals','Dentists','Korean medicine','Pharmacies'],sp:'Field',all:'All fields',only:'Only with a specialist',ex:['Gangnam','Songpa-gu','Paediatrics','이문동'],n:(a,b,c)=>`${a} place${a>1?'s':''}${c?` (${a-c} with a 2026 date, ${c} changed address)`:''}${b<a?`, showing ${b}`:''}`,none:'Nothing registered with a 2026 opening date or a changed address matches. Try only a station or district name.',st:['Not on the end-2025 list','At another address at the end of 2025','Already here at the end of 2025','Same name in this building at the end of 2025','Address changed to this one in 2026; older opening date'],d:d=>`Opening date ${d}`,doc:n=>`${n} specialist${n>1?'s':''}`,list:'Also lists',nosp:'No field given in the file',tel:'No phone number',m:m=>`${m.toLocaleString('en')} m in a straight line`,oth:n=>`Also at this address: ${n}`,same26:'2026 date',came:'address changed to this one in 2026',more:'Show more',fail:'Could not load the list. Please reload.'}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),$=id=>document.getElementById(id);
+const GRP=[1,4,3,2,1,3,2],AL={'소아':'소아청소년과','소아과':'소아청소년과','정신과':'정신건강의학과','비뇨기과':'비뇨의학과','통증의학과':'마취통증의학과','pediatrics':'소아청소년과','paediatrics':'소아청소년과','dermatology':'피부과','ent':'이비인후과','psychiatry':'정신건강의학과','orthopedics':'정형외과','orthopaedics':'정형외과','gynecology':'산부인과','gynaecology':'산부인과','ophthalmology':'안과','urology':'비뇨의학과'};
+const PH=[[/(?<!seoul) station\b/g,''],[/internal medicine/g,'내과'],[/family medicine/g,'가정의학과'],[/dermatologist/g,'피부과'],[/pa?ediatrician/g,'소아청소년과']],TW={'치과':2,'치과의원':2,'한의원':3,'약국':4,dentist:2,dentists:2,dental:2,pharmacy:4,pharmacies:4};
+let L=window.__LANG==='ko'?'ko':window.__LANG?'en':'en',D=null,A=[],H={},lim=15;
+function ui(){const t=X[L];$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);$('only').textContent=t.only;$('more').textContent=t.more;
+ const a=$('ty').value||'0',b=$('sp').value;$('ty').setAttribute('aria-label',t.ty);$('sp').setAttribute('aria-label',t.sp);
+ $('ty').innerHTML=t.tys.map((x,i)=>`<option value="${i}">${esc(x)}</option>`).join('');$('ty').value=a;
+ $('ex').innerHTML=t.ex.map(x=>`<button class="chip" type="button" data-x="${esc(x)}">${esc(x)}</button>`).join('');
+ if(D){$('sp').innerHTML=`<option value="">${esc(t.all)}</option>`+D.sp.slice(0,25).map((s,i)=>[L==='ko'?s[0]:s[1],i]).sort((x,y)=>x[0].localeCompare(y[0],L)).map(([n,i])=>`<option value="${i}">${esc(n)}</option>`).join('');$('sp').value=b}}
+function prep(){H={};A=D.p.map((p,i)=>{(H[p[13]]=H[p[13]]||[]).push(i);const s=p[11]<0?['','']:D.s[p[11]],g=D.g[p[15]];return [p[0],p[6],p[7],p[8],p[14],g[0],g[1],s[0],s[1],s[1].replace(/\((il|sam|o)\)ga/,'-ga')].join(' ').toLowerCase()})}
+function find(){let ty=+$('ty').value,s=$('q').value.trim().toLowerCase();for(const [a,b] of PH)s=s.replace(a,b);const ws=s.split(/\s+/).filter(Boolean),sp=$('sp').value,on=$('os').checked,need=sp===''?[]:[+sp],tx=[];
+ for(const w of ws){if(TW[w]){ty=ty||TW[w];continue}const k=AL[w]||w,i=D.sp.findIndex(s=>s[0]===k);if(i>=0)need.push(i);else tx.push(w)}
+ return D.p.map((p,i)=>i).filter(i=>{const p=D.p[i];return (!ty||GRP[p[1]]===ty)&&need.every(n=>p[2].includes(n)&&(!on||p[3][n]))&&(!on||need.length||Object.keys(p[3]).length)&&tx.every(w=>A[i].includes(w))})}
+function card(i){const t=X[L],p=D.p[i],k=L==='ko'?0:1,ty=D.t[p[1]][k],doc=p[2].filter(x=>p[3][x]),rest=p[2].filter(x=>!p[3][x]),st=p[11]<0?null:D.s[p[11]];
+ const ot=(H[p[13]]||[]).filter(j=>j!==i).map(j=>[D.p[j][0],D.p[j][1],D.p[j][5]===4?1:2]).concat(D.o[p[13]]||[]);
+ return `<section class="st"><h3><span lang="ko">${esc(p[0])}</span> <span class="sub">${esc(ty)}</span></h3><p>${esc(t.d(p[4]))} <span class="tag ${p[5]?'warn':'ok'}" style="white-space:normal">${esc(t.st[p[5]])}</span></p>`
+ +(doc.length?`<p>${doc.map(x=>`<b>${esc(D.sp[x][k])}</b> (${esc(t.doc(p[3][x]))})`).join(', ')}</p>`:'')
+ +(rest.length?`<p class="sub">${doc.length?esc(t.list)+': ':''}${rest.map(x=>esc(D.sp[x][k])).join(', ')}</p>`:'')+(!p[2].length&&p[1]!==1?`<p class="sub">${esc(t.nosp)}</p>`:'')
+ +`<p><span lang="ko">${esc(p[6])}</span>${p[7]&&!p[6].includes(p[7])?` · <span lang="ko">${esc(p[7])}</span>`:''}${k?` · ${esc(D.g[p[15]][1])}`:''}</p>`
+ +`<p>${p[9]?(p[10]?`<a href="tel:${esc(p[9])}">${esc(p[9])}</a>`:esc(p[9])):esc(t.tel)}${st?` · ${k&&st[1]?esc(st[1])+' ':''}<span lang="ko">${esc(st[0])}</span> ${esc(t.m(p[12]))}`:''}</p>`
+ +(ot.length?`<details><summary>${esc(t.oth(ot.length))}</summary>${ot.map(o=>`<div class="hr"><span lang="ko">${esc(o[0])}</span> · ${esc(typeof o[1]==='number'?D.t[o[1]][k]:o[1])}${o[2]?` <span class="tag">${esc(o[2]===2?t.same26:t.came)}</span>`:''}</div>`).join('')}</details>`:'')+'</section>'}
+function draw(){if(!D)return;const t=X[L],r=find();$('n').textContent=r.length?t.n(r.length,Math.min(lim,r.length),r.filter(i=>D.p[i][5]===4).length):t.none;$('list').innerHTML=r.slice(0,lim).map(card).join('');$('more').hidden=r.length<=lim}
+function hash(){const m=/^#q=(.+)$/.exec(location.hash);if(m){try{$('q').value=decodeURIComponent(m[1])}catch(e){}}lim=15;draw()}
+const go=()=>{lim=15;const v=$('q').value.trim();history.replaceState(null,'',v?'#q='+encodeURIComponent(v):location.pathname+location.search);draw()};
+$('q').oninput=go;$('ty').onchange=$('sp').onchange=$('os').onchange=()=>{lim=15;draw()};$('more').onclick=()=>{lim+=30;draw()};
+$('ex').onclick=e=>{const b=e.target.closest('[data-x]');if(b){$('q').value=b.dataset.x;go()}};addEventListener('hashchange',hash);
+function lang(l){L=l;document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));ui();draw()}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+lang(L);fetch('clinics.json').then(r=>r.json()).then(j=>{D=j;prep();ui();hash()}).catch(()=>{$('n').textContent=X[L].fail});
+}
+</script>
+</body>
+</html>
