@@ -49,7 +49,7 @@
 남성,Namseong Station,official (Seoul Metro OA-2751),ナムソン,南城,7,Inside fare gates,改札内,检票口内,B2,2 또는3,대합실 상선 내부계단 옆,05:00~24:00,True,True,True
 남위례,Namwirye Station,official (Seoul Metro OA-2751),ナムィレ,南慰礼,8,Outside fare gates,改札外,检票口外,2F,1,대합실 지상2층 주출입구 근처,05:00~24:00,True,True,True
 남태령,Namtaeryeong Station,official (Seoul Metro OA-2751),ナムテリョン,南泰岭,4,Inside fare gates,改札内,检票口内,B2,2,(지하2층 역무실 옆),05:00~24:00,True,True,True
-남한산성입구,Namhansanseong(Seongnam Court & Prosecutors' Office) Station,official (Seoul Metro OA-2751),ナムハンサンソンイック,,8,Outside fare gates,改札外,检票口外,B2,1 또는2,대합실 지하2층 에스컬레이터 근처,05:00~24:00,True,True,True
+남한산성입구,Namhansanseong(Seongnam Court & Prosecutors' Office) Station,official (Seoul Metro OA-2751),ナムハンサンソンイック,南汉山城,8,Outside fare gates,改札外,检票口外,B2,1 또는2,대합실 지하2층 에스컬레이터 근처,05:00~24:00,True,True,True
 내방,Naebang Station,official (Seoul Metro OA-2751),ネバン,內方,7,Outside fare gates,改札外,检票口外,B1,5 또는6 또는8,대합실 지하1층 5~8번출구방면,05:00~24:00,True,True,True
 노원,Nowon Station,official (Seoul Metro OA-2751),ノウォン,芦原,4,Inside fare gates,改札内,检票口内,2F,9,2층 대합실 나게이트 안,05:00~24:00,True,True,True
 노원,Nowon Station,official (Seoul Metro OA-2751),ノウォン,芦原,7,Outside fare gates,改札外,检票口外,B2,6,"지하2층대합실, 가아이센터앞",05:00~24:00,True,True,True
@@ -143,7 +143,7 @@
 삼전,Samjeon Station,official (Seoul Metro OA-2751),サムジョン,三田,9,Outside fare gates,改札外,检票口外,B1,3,대합실 B1층 3번출구 부근,05:00~24:00,True,True,True
 상계,Sanggye Station,official (Seoul Metro OA-2751),サンゲ,上溪,4,Inside fare gates,改札内,检票口内,2F,4,2층 대합실 나게이트 안,05:00~24:00,True,True,True
 상도,Sangdo Station,official (Seoul Metro OA-2751),サンド,上道,7,Outside fare gates,改札外,检票口外,B2,3 또는4 또는5,지하 2층 대합실 계단좌측,05:00~24:00,True,True,True
-상봉,Sangbong Station,official (Seoul Metro OA-2751),サンボン,,7,Inside fare gates,改札内,检票口内,B1,1 또는2 또는5 또는6,"B1층  1,2,5,6번출구앞",05:00~24:00,True,True,True
+상봉,Sangbong Station,official (Seoul Metro OA-2751),サンボン,上凤,7,Inside fare gates,改札内,检票口内,B1,1 또는2 또는5 또는6,"B1층  1,2,5,6번출구앞",05:00~24:00,True,True,True
 상수,Sangsu Station,official (Seoul Metro OA-2751),サンス,上水,6,Outside fare gates,改札外,检票口外,B2,1 또는2 또는3 또는4,B2 대합실 상가 미샤 옆,05:00~24:00,True,True,True
 상왕십리,Sangwangsimni Station,official (Seoul Metro OA-2751),サンワンシムニ,上往十里,2,Outside fare gates,改札外,检票口外,B1,5 또는6,"대합실 1층 5,6번출구 앞",05:00~24:00,True,True,True
 상월곡,Sangwolgok(KIST) Station,official (Seoul Metro OA-2751),サンウォルゴク,上月谷(韩国科学技术硏究院),6,Outside fare gates,改札外,检票口外,B2,1 또는4,"지하 2층 대합실(1, 4번출구방면)",05:00~24:00,True,True,True
@@ -202,7 +202,7 @@
 안암,Anam(Korea Univ. Hospital) Station,official (Seoul Metro OA-2751),アナム,安岩(高丽大学医院),6,Outside fare gates,改札外,检票口外,B1,3 또는4,"대합실 B1층 3,4번출구 계단 인근",05:00~24:00,False,True,True
 안암,Anam(Korea Univ. Hospital) Station,official (Seoul Metro OA-2751),アナム,安岩(高丽大学医院),6,Inside fare gates,改札内,检票口内,B2,3 또는4,대합실 B2층 봉화산방면 승강장 계단 인근,05:00~24:00,True,True,True
 암사,Amsa Station,official (Seoul Metro OA-2751),アムサ,岩寺,8,Outside fare gates,改札外,检票口外,B1,2,대합실 B1층 2번 출구 방향,05:00~24:00,True,True,True
-암사역사공원,Amsa History Park Station,official (Seoul Metro OA-2751),アムサヨクサゴンウォン,,8,Outside fare gates,改札外,检票口外,B1,3,대합실 B1층 3번 출구 방향,05:00~24:00,True,True,True
+암사역사공원,Amsa History Park Station,official (Seoul Metro OA-2751),アムサヨクサゴンウォン,岩寺历史公园,8,Outside fare gates,改札外,检票口外,B1,3,대합실 B1층 3번 출구 방향,05:00~24:00,True,True,True
 압구정,Apgujeong Station,official (Seoul Metro OA-2751),アックジョン,狎鸥亭,3,Outside fare gates,改札外,检票口外,B1,5,지하 1층,05:00~24:00,True,True,True
 애오개,Aeogae Station,official (Seoul Metro OA-2751),エオゲ,儿岭,5,Outside fare gates,改札外,检票口外,B1,3,대합실 1층 게이트 통과 후좌측,05:00~24:00,True,True,True
 약수,Yaksu Station,official (Seoul Metro OA-2751),ヤクス,药水,3,Inside fare gates,改札内,检票口内,B1,3,(지하1층 게이트 내 대합실),05:00~24:00,True,True,True

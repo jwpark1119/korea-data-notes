@@ -113,8 +113,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D=null;
 const $=id=>document.getElementById(id);
 const tm=s=>{const h=+s.slice(0,2);const t=(h>=24?String(h-24).padStart(2,'0'):s.slice(0,2))+s.slice(2);return h>=24?`<span class="mid">${t}</span>`:t};
-function dn(k){if(L==='ko')return k;const m=L==='ja'?D.dest_ja:L==='zh'?D.dest_zh:null;return (m&&m[k])||D.dest_names[k]||k}
-function sn(s){return L==='ko'?s.ko:L==='ja'&&s.ja?s.ja:L==='zh'&&s.zh?s.zh:s.en}
+function dn(k){if(L==='ko')return k;if(L==='zh'&&k==='한대앞')return '汉阳大学（安山）';const m=L==='ja'?D.dest_ja:L==='zh'?D.dest_zh:null;return (m&&m[k])||D.dest_names[k]||k}
+function sn(s){return L==='ko'?s.ko:L==='zh'&&s.ko==='한대앞'?'汉阳大学（安山）':L==='ja'&&s.ja?s.ja:L==='zh'&&s.zh?s.zh:s.en}
 function draw(){if(!D)return;const t=T[L],q=$('q').value.trim().toLowerCase();
  if(!q){$('cards').innerHTML=`<p class="sub">${esc(t.more)}</p>`;$('n').textContent='';return}
  const AL={'불암산':'danggogae 당고개','자양':'ttukseom park 뚝섬유원지','신길온천':'능길 neunggil singiloncheon','홍대입구':'hongdae 弘大 ホンデ','동대문역사문화공원':'ddp dongdaemun','서울역':'seoul station','이태원':'itaewon'};const M=D.stations.filter(s=>[s.ko,s.en,s.ja,s.zh,AL[s.ko]].some(x=>x&&x.toLowerCase().includes(q))).slice(0,30);

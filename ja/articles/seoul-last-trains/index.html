@@ -98,7 +98,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <footer>
 
 
-<p data-l="ja" class="on" lang="ja">出典：ソウル交通公社「<a href="https://www.data.go.kr/data/15098251/fileData.do">列車運行時刻表</a>」（公共データポータル15098251、2026年9月1日付ファイル）、ソウル特別市「<a href="https://www.data.go.kr/data/15000193/openapi.do">バス路線情報</a>」（公共データポータル15000193、2026年12月14日取得）、駅名：ソウル交通公社「<a href="https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do">駅名多言語表記</a>」（ソウル開かれたデータ広場OA-2751、利用制限なし）。その他の駅は自動ローマ字表記。</p>
+<p data-l="ja" class="on" lang="ja">出典：ソウル交通公社「<a href="https://www.data.go.kr/data/15098251/fileData.do">列車運行時刻表</a>」（公共データポータル15098251、2026年9月1日付ファイル）、ソウル特別市「<a href="https://www.data.go.kr/data/15000193/openapi.do">バス路線情報</a>」（公共データポータル15000193、2026年12月14日取得）、駅名：ソウル交通公社「<a href="https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do">駅名多言語表記</a>」（ソウル開かれたデータ広場OA-2751、利用制限なし）。ここにない駅名は、同公社「路線別 地下鉄駅情報」（ソウル開かれたデータ広場OA-15442）と日本語路線図（いずれも2026年12月26日確認）の表記です。</p>
 
 </footer>
 </main>
@@ -113,8 +113,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D=null;
 const $=id=>document.getElementById(id);
 const tm=s=>{const h=+s.slice(0,2);const t=(h>=24?String(h-24).padStart(2,'0'):s.slice(0,2))+s.slice(2);return h>=24?`<span class="mid">${t}</span>`:t};
-function dn(k){if(L==='ko')return k;const m=L==='ja'?D.dest_ja:L==='zh'?D.dest_zh:null;return (m&&m[k])||D.dest_names[k]||k}
-function sn(s){return L==='ko'?s.ko:L==='ja'&&s.ja?s.ja:L==='zh'&&s.zh?s.zh:s.en}
+function dn(k){if(L==='ko')return k;if(L==='zh'&&k==='한대앞')return '汉阳大学（安山）';const m=L==='ja'?D.dest_ja:L==='zh'?D.dest_zh:null;return (m&&m[k])||D.dest_names[k]||k}
+function sn(s){return L==='ko'?s.ko:L==='zh'&&s.ko==='한대앞'?'汉阳大学（安山）':L==='ja'&&s.ja?s.ja:L==='zh'&&s.zh?s.zh:s.en}
 function draw(){if(!D)return;const t=T[L],q=$('q').value.trim().toLowerCase();
  if(!q){$('cards').innerHTML=`<p class="sub">${esc(t.more)}</p>`;$('n').textContent='';return}
  const AL={'불암산':'danggogae 당고개','자양':'ttukseom park 뚝섬유원지','신길온천':'능길 neunggil singiloncheon','홍대입구':'hongdae 弘大 ホンデ','동대문역사문화공원':'ddp dongdaemun','서울역':'seoul station','이태원':'itaewon'};const M=D.stations.filter(s=>[s.ko,s.en,s.ja,s.zh,AL[s.ko]].some(x=>x&&x.toLowerCase().includes(q))).slice(0,30);

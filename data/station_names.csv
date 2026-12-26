@@ -1,7 +1,7 @@
 ﻿station_ko_graph,station_ko_official,en,ja,zh,hanja,lines_seoul_metro,basis
 가락시장,가락시장,Garak Market,カラク・シジャン,可乐市场,可樂市場,3호선 8호선,official OA-2751 (zh 20211215)
 가산디지털단지,가산디지털단지,Gasan Digital Complex,カサン・デジタルダンジ,加山数码园区,加山디지털團地,7호선 경부선,official OA-2751 (zh 20211215)
-가양,가양,Gayang,,,加陽,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+가양,가양,Gayang,カヤン,加阳,加陽,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 강남,강남,Gangnam,カンナム,江南,江南,2호선 신분당선,official OA-2751 (zh 20241101)
 강남구청,강남구청,Gangnam-gu Office,カンナムグチョン,江南区厅,江南區廳,7호선 분당선,official OA-2751 (zh 20211215)
 강동,강동,Gangdong,カンドン,江东,江東,5호선,official OA-2751 (zh 20211215)
@@ -9,12 +9,12 @@
 강변,강변(동서울터미널),Gangbyeon (Dongseoul Bus Terminal),カンビョン,江边(东首尔客运站),江邊(東서울터미널),2호선,official OA-2751 (zh 20211215)
 강일,강일,Gangil,カンイル,江一,江一,5호선,official OA-2751 (zh 20241101)
 개롱,개롱,Gaerong,ケロン,开笼,開籠,5호선,official OA-2751 (zh 20211215)
-개봉,개봉역,Gaebong,,,開峰,경인선,official station standard data 2026-06-30 (EN/Hanja)
-개화,개화,Gaehwa,,,開花,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+개봉,개봉역,Gaebong,ケボン,开峰,開峰,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+개화,개화,Gaehwa,ケファ,开花,開花,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh (OA-15442 writes 開化, but the standard data has 開花, OA-2751 writes 开花山 for 개화산 and VisitSeoul writes 开花 for the area) from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 개화산,개화산,Gaehwasan,ケファサン,开花山,開花山,5호선,official OA-2751 (zh 20211215)
 거여,거여,Geoyeo,コヨ,巨余,巨余,5호선,official OA-2751 (zh 20241101)
 건대입구,건대입구,Konkuk Univ.,コンデイック,建国大学,建大入口,2호선 7호선,official OA-2751 (zh 20211215)
-경마공원,경마공원역,Seoul Racecourse park,,,競 馬公 園,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
+경마공원,경마공원역,Seoul Racecourse park,キョンマゴンウォン,赛马公园,競馬公園,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 경복궁,경복궁(정부서울청사),Gyeongbokgung (Government Complex-Seoul),キョンボックン,景福宫(政府首尔厅舍),景福宮(政府中央廳舍),3호선,official OA-2751 (zh 20211215)
 경찰병원,경찰병원,National Police Hospital,キョンチャル・ピョンウォン,警察医院,警察病院,3호선,official OA-2751 (zh 20211215)
 고덕,고덕,Godeok,コドク,高德,高德,5호선,official OA-2751 (zh 20241101)
@@ -22,70 +22,70 @@
 고속터미널,고속터미널,Express Bus Terminal,コソクターミナル,高速巴士客运站,高速터미널,3호선 7호선 서울 도시철도 9호선,official OA-2751 (zh 20211215)
 공덕,공덕,Gongdeok,コンドク,孔德,孔德,5호선 6호선 인천국제공항선 경의중앙선,official OA-2751 (zh 20241101)
 공릉,공릉(서울과학기술대),Gongneung(Seoul National Univ. of Science & Technology),コンヌン,孔陵(首尔科学技术大学),孔陵(서울産業大入口),7호선,official OA-2751 (zh 20211215)
-공항시장,공항시장,Airport Market,,,空港市場,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
-과천,과천역,Gwacheon,,,果 川,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-관악,관악역,Gwanak,,,冠 岳,경부선,official station standard data 2026-06-30 (EN/Hanja)
+공항시장,공항시장,Airport Market,コンハンシジャン,空港市场,空港市場,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+과천,과천역,Gwacheon,クァチョン,果川,果川,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+관악,관악역,Gwanak,クァナク,冠岳,冠岳,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 광나루,광나루(장신대),Gwangnaru(Presbyterian University & Theological Seminary),クァンナル,广渡口(长神大学),광나루(長神大),5호선,official OA-2751 (zh 20211215)
-광명,광명역,Gwangmyeong,,,光 明,경부선,official station standard data 2026-06-30 (EN/Hanja)
+광명,광명역,Gwangmyeong,クァンミョン,光明,光明,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 광명사거리,광명사거리,Gwangmyeongsageori,クァンミョンサゴリ,光明十字路口,光明사거리,7호선,official OA-2751 (zh 20241101)
-광운대,광운대역,Kwangwoon Univ.,,,光云大,경원선 경의중앙선 경춘선,official station standard data 2026-06-30 (EN/Hanja)
+광운대,광운대역,Kwangwoon Univ.,クァンウンデ,光云大学,光云大,경원선 경의중앙선 경춘선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh (as on Seoul Metro's Chinese route map, read 2026-12-26, and in the 경춘선 row, the line 1 row of OA-15442 writes 光云大) from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 광화문,광화문(세종문화회관),Gwanghwamun(Sejong Center for the Performing Arts),クァンファムン,光化门(世宗文化会馆),光化門(世宗文化會館),5호선,official OA-2751 (zh 20211215)
 광흥창,광흥창(서강),Gwangheungchang(Seogang),クァンフンチャン,广兴仓(西江),廣興倉(西江),6호선,official OA-2751 (zh 20211215)
 교대,교대(법원·검찰청),Seoul Nat'l Univ. of Education(Court & Prosecutors’ Office),キョデ,首尔教育大学(法院·检察厅),敎大(法院·檢察廳),2호선 3호선,official OA-2751 (zh 20211215)
-구로,구로역,Guro,,,九 老,경부선,official station standard data 2026-06-30 (EN/Hanja)
+구로,구로역,Guro,クロ,九老,九老,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 구로디지털단지,구로디지털단지,Guro Digital Complex,クロ・デジタルダンジ,九老数码园区,九老디지털團地,2호선,official OA-2751 (zh 20211215)
-구리,구리역,Guri,,,九 里,경의중앙선,official station standard data 2026-06-30 (EN/Hanja)
-구반포,구반포,Gubanpo,,,舊盤浦,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+구리,구리역,Guri,クリ,九里,九里,경의중앙선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+구반포,구반포,Gubanpo,クバンポ,旧盘浦,舊盤浦,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 구산,구산,Gusan,クサン,龟山,龜山,6호선,official OA-2751 (zh 20211215)
 구의,구의(광진구청),Guui (Gwangjin-gu Office),クイ,九宜(广津区厅),九宜(廣津區廳),2호선,official OA-2751 (zh 20211215)
-구일,구일역,Guil,,,九 一,경인선,official station standard data 2026-06-30 (EN/Hanja)
+구일,구일역,Guil,クイル,九一,九一,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 구파발,구파발,Gupabal,クパバル,旧把拨,舊把撥,3호선,official OA-2751 (zh 20211215)
-국회의사당,국회의사당,National Assembly,,,國會議事堂,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+국회의사당,국회의사당,National Assembly,ククェウィサダン,国会议事堂,國會議事堂,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 군자,군자(능동),Gunja(Neung-dong),クンジャ,君子(陵洞),君子(陵洞),5호선 7호선,official OA-2751 (zh 20241101)
 굽은다리,굽은다리(강동구민회관앞),Gubeundari(Gangdong Community Center ),クブンダリ,曲桥(江东区民会馆),굽은다리(江東區民會館앞),5호선,official OA-2751 (zh 20211215)
-금천구청,금천구청역,Geumcheon-gu Office,,,衿川區廳,경부선,official station standard data 2026-06-30 (EN/Hanja)
+금천구청,금천구청역,Geumcheon-gu Office,クムチョングチョン,衿川区厅,衿川區廳,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 금호,금호,Geumho,クムホ,金湖,金湖,3호선,official OA-2751 (zh 20241101)
 길동,길동,Gil-dong,キルトン,吉洞,吉洞,5호선,official OA-2751 (zh 20241101)
 길음,길음,Gireum,キルム,吉音,吉音,4호선,official OA-2751 (zh 20241101)
 김포공항,김포공항,Gimpo Int'l Airport,キンポゴンハン,金浦机场,金浦空港,5호선 인천국제공항선 김포도시철도 서울 도시철도 9호선 서해선,official OA-2751 (zh 20211215)
 까치산,까치산,Kkachisan,カチサン,喜鹊山,까치山,2호선(지선) 5호선,official OA-2751 (zh 20211215)
-까치울,까치울,Kkachiul,,,-,도시철도 7호선,official station standard data 2026-06-30 (EN/Hanja)
+까치울,까치울,Kkachiul,カチウル,喜鹊屋,-,도시철도 7호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 낙성대,낙성대(강감찬),Nakseongdae(Ganggamchan),ナクソンデ(カン・ガムチャン),落星垈(姜邯赞),落星垈(姜邯贊),2호선,official OA-2751 (zh 20211215)
 남구로,남구로,Namguro,ナムグロ,南九老,南九老,7호선,official OA-2751 (zh 20241101)
 남부터미널,남부터미널(예술의전당),Nambu Bus Terminal (Seoul Arts Center),ナンブターミナル,南部客运站(艺术殿堂),南部터미널(藝術의殿堂),3호선,official OA-2751 (zh 20211215)
 남성,남성,Namseong,ナムソン,南城,南城,7호선,official OA-2751 (zh 20241101)
-남영,남영역,Namyeong,,,南 營,경부선,official station standard data 2026-06-30 (EN/Hanja)
+남영,남영역,Namyeong,ナミョン,南营,南營,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 남위례,남위례,Namwirye,ナムィレ,南慰礼,南慰禮,8호선,official OA-2751 (zh 20211215)
 남태령,남태령,Namtaeryeong,ナムテリョン,南泰岭,南泰嶺,4호선,official OA-2751 (zh 20211215)
-남한산성입구,남한산성입구(성남법원·검찰청),Namhansanseong(Seongnam Court & Prosecutors' Office),ナムハンサンソンイック,,南漢山城入口(城南法院檢察廳),8호선,official OA-2751 (zh missing)
+남한산성입구,남한산성입구(성남법원·검찰청),Namhansanseong(Seongnam Court & Prosecutors' Office),ナムハンサンソンイック,南汉山城,南漢山城入口(城南法院檢察廳),8호선,"official OA-2751 (zh missing); zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 내방,내방,Naebang,ネバン,內方,內方,7호선,official OA-2751 (zh 20241101)
-노들,노들,Nodeul,,,鹭得,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
-노량진,노량진,Noryangjin,,,鷺梁津,서울 도시철도 9호선 경부선,official station standard data 2026-06-30 (EN/Hanja)
+노들,노들,Nodeul,ノドゥル,鹭得,,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+노량진,노량진,Noryangjin,ノリャンジン,鹭梁津,鷺梁津,서울 도시철도 9호선 경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 노원,노원,Nowon,ノウォン,芦原,蘆原,4호선 7호선,official OA-2751 (zh 20241101)
 녹번,녹번,Nokbeon,ノッポン,碌磻,碌磻,3호선,official OA-2751 (zh 20241101)
 녹사평,녹사평(용산구청),Noksapyeong(Yongsan-gu Office),ノッサピョン,绿莎坪(龙山区厅),綠莎坪(龍山區廳),6호선,official OA-2751 (zh 20211215)
-녹천,녹천역,Nokcheon,,,鹿 川,경원선,official station standard data 2026-06-30 (EN/Hanja)
+녹천,녹천역,Nokcheon,ノクチョン,鹿川,鹿川,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 논현,논현,Nonhyeon,ノンヒョン,论岘,論峴,7호선 신분당선,official OA-2751 (zh 20211215)
-다산,다산역,Dasan,,,茶山,수도권 광역철도 8호선,official station standard data 2026-06-30 (EN/Hanja)
+다산,다산역,Dasan,タサン,茶山,茶山,수도권 광역철도 8호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 단대오거리,단대오거리,Dandaeogeori,タンデオゴリ,丹垈五岔路口,丹垈오거리,8호선,official OA-2751 (zh 20211215)
 답십리,답십리,Dapsimni,タプシムニ,踏十里,踏十里,5호선,official OA-2751 (zh 20241101)
 당산,당산,Dangsan,タンサン,堂山,堂山,2호선 서울 도시철도 9호선,official OA-2751 (zh 20241101)
-대곡,대곡역,Daegok,,,大 谷,경의중앙선 서해선 일산선,official station standard data 2026-06-30 (EN/Hanja)
-대공원,대공원역,Seoul Grand park,,,大公園,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
+대곡,대곡역,Daegok,テゴク,大谷,大谷,경의중앙선 서해선 일산선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+대공원,대공원역,Seoul Grand park,テゴンウォン,首尔大公园,大公園,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 대림,대림(구로구청),Daerim (Guro-gu Office),テリム,大林(九老区厅),大林(九老區廳),2호선 7호선,official OA-2751 (zh 20211215)
-대방,대방,Daebang,,,大方,수도권 경량도시철도 신림선 경부선,official station standard data 2026-06-30 (EN/Hanja)
+대방,대방,Daebang,テバン,大方,大方,수도권 경량도시철도 신림선 경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 대청,대청,Daecheong,テチョン,大厅,,3호선,official OA-2751 (zh 20211215)
 대치,대치,Daechi,テチ,大峙,大峙,3호선,official OA-2751 (zh 20241101)
 대흥,대흥(서강대앞),Daeheung(Sogang Univ.),テフン,大兴(西江大学),大興(西江大앞),6호선,official OA-2751 (zh 20211215)
 도곡,도곡,Dogok,トゴク,道谷,道谷,3호선 분당선,official OA-2751 (zh 20241101)
 도림천,도림천,Dorimcheon,トリムチョン,道林川,道林川,2호선(지선) 2호선,official OA-2751 (zh 20241101)
-도봉,도봉역,Dobong,,,道 峰,경원선,official station standard data 2026-06-30 (EN/Hanja)
+도봉,도봉역,Dobong,トボン,道峰,道峰,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 도봉산,도봉산,Dobongsan,トボンサン,道峰山,道峰山,7호선 경원선,official OA-2751 (zh 20241101)
 독립문,독립문,Dongnimmun,トンニンムン,独立门,獨立門,3호선,official OA-2751 (zh 20211215)
 독바위,독바위,Dokbawi,トッパウィ,瓮岩,독바위,6호선,official OA-2751 (zh 20241101)
-독산,독산역,Doksan,,,禿 山,경부선,official station standard data 2026-06-30 (EN/Hanja)
+독산,독산역,Doksan,トクサン,秃山,禿山,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja (as on Seoul Metro's Japanese route map, read 2026-12-26, OA-15442 writes トッサン) and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 돌곶이,돌곶이,Dolgoji,トルゴジ,石串,돌곶이,6호선,official OA-2751 (zh 20241101)
-동구릉,동구릉,Donggureung,,,东九陵,8호선,official station standard data 2026-06-30 (EN/Hanja)
+동구릉,동구릉,Donggureung,トングルン,东九陵,東九陵,8호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 동대문,동대문,Dongdaemun,トンデムン,东大门,東大門,1호선 4호선,official OA-2751 (zh 20211215)
 동대문역사문화공원,동대문역사문화공원(DDP),Dongdaemun History & Culture Park(DDP),トンデムンヨクサムンファゴンウォン(DDP),东大门历史文化公园(DDP),東大門歷史文化公園(DDP),2호선 4호선 5호선,official OA-2751 (zh 20211215)
 동대입구,동대입구,Dongguk Univ.,トンデイック,东国大学,東大入口,3호선,official OA-2751 (zh 20211215)
@@ -93,19 +93,19 @@
 동작,동작(현충원),Dongjak (Seoul National Cemetery),トンジャク,铜雀(显忠院),銅雀(顯忠院),4호선 서울 도시철도 9호선,official OA-2751 (zh 20211215)
 둔촌동,둔촌동,Dunchon-dong,トゥンチョンドン,遁村洞,遁村洞,5호선,official OA-2751 (zh 20241101)
 둔촌오륜,둔촌오륜,Dunchon Oryun,トゥンチョノリュン,遁村五轮,遁村五輪,9호선 수도권  도시철도 9호선,official OA-2751 (zh 20211215)
-등촌,등촌,Deungchon,,,登村,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+등촌,등촌,Deungchon,トゥンチョン,登村,登村,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 디지털미디어시티,디지털미디어시티,Digital Media City,デジタルメディアシティ,数码媒体城,,6호선 인천국제공항선 경의중앙선,official OA-2751 (zh 20211215)
 뚝섬,뚝섬,Ttukseom,トゥッソム,纛岛,,2호선,official OA-2751 (zh 20211215)
 마곡,마곡,Magok,マゴク,麻谷,麻谷,5호선,official OA-2751 (zh 20241101)
-마곡나루,마곡나루,Magongnaru,,,麻谷나루,인천국제공항선,official station standard data 2026-06-30 (EN/Hanja)
-마두,마두역,Madu,,,馬 頭,일산선,official station standard data 2026-06-30 (EN/Hanja)
+마곡나루,마곡나루,Magongnaru,マゴンナル,麻谷渡口,麻谷나루,인천국제공항선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+마두,마두역,Madu,マドゥ,马头,馬頭,일산선,"official station standard data 2026-06-30 (EN/Hanja); ja (as on Seoul Metro's Japanese route map, read 2026-12-26, OA-15442 writes 馬頭) and zh (OA-15442 writes 馬頭 (traditional characters)) from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 마들,마들,Madeul,マドゥル,马得,마들,7호선,official OA-2751 (zh 20211215)
 마장,마장,Majang,マジャン,马场,馬場,5호선,official OA-2751 (zh 20211215)
 마천,마천,Macheon,マチョン,马川,馬川,5호선,official OA-2751 (zh 20211215)
 마포,마포,Mapo,マポ,麻浦,麻浦,5호선,official OA-2751 (zh 20241101)
 마포구청,마포구청,Mapo-gu Office,マポグチョン,麻浦区厅,麻浦區廳,6호선,official OA-2751 (zh 20211215)
 망원,망원,Mangwon,マンウォン,望远,望遠,6호선,official OA-2751 (zh 20211215)
-망월사,망월사역,Mangwolsa,,,望月寺,경원선,official station standard data 2026-06-30 (EN/Hanja)
+망월사,망월사역,Mangwolsa,マンウォルサ,望月寺,望月寺,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 매봉,매봉,Maebong,メボン,梅峰,,3호선,official OA-2751 (zh 20241101)
 먹골,먹골,Meokgol,モッコル,墨谷,먹골,7호선,official OA-2751 (zh 20241101)
 면목,면목,Myeonmok,ミョンモク,面牧,面牧,7호선,official OA-2751 (zh 20241101)
@@ -124,56 +124,56 @@
 발산,발산,Balsan,パルサン,钵山,鉢山,5호선,official OA-2751 (zh 20211215)
 방배,방배,Bangbae,パンベ,方背,方背,2호선,official OA-2751 (zh 20241101)
 방이,방이,Bangi,パンイ,芳荑,芳荑,5호선,official OA-2751 (zh 20241101)
-방학,방학역,Banghak,,,放 鶴,경원선,official station standard data 2026-06-30 (EN/Hanja)
+방학,방학역,Banghak,パンハク,放鹤,放鶴,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 방화,방화,Banghwa,パンファ,傍花,傍花,5호선,official OA-2751 (zh 20241101)
-백석,백석역,Baekseok,,,白 石,일산선,official station standard data 2026-06-30 (EN/Hanja)
+백석,백석역,Baekseok,ペクソク,白石,白石,일산선,"official station standard data 2026-06-30 (EN/Hanja); ja (as on Seoul Metro's Japanese route map, read 2026-12-26, OA-15442 writes 白石) and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 버티고개,버티고개,Beotigogae,ポティゴゲ,波堤岭,버티고개,6호선,official OA-2751 (zh 20211215)
-별내,별내역,Byeollae,,,別內,수도권 광역철도 8호선 경춘선,official station standard data 2026-06-30 (EN/Hanja)
-별내별가람,별내별가람역,ByeollaeByeolgaram,,,別內별가람,진접선,official station standard data 2026-06-30 (EN/Hanja)
+별내,별내역,Byeollae,ピョルネ,别内,別內,수도권 광역철도 8호선 경춘선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh (OA-15442 writes 別內 (traditional characters)) from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+별내별가람,별내별가람역,ByeollaeByeolgaram,ピョルネビョルガラム,别内星江,別內별가람,진접선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh (OA-15442 writes 別內星江 (traditional characters)) from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 보라매,보라매,Boramae,ポラメ,波拉美,보라매,7호선 수도권 경량도시철도 신림선,official OA-2751 (zh 20241101)
 보문,보문,Bomun,ポムン,普门,普門,6호선 우이신설선,official OA-2751 (zh 20211215)
 복정,복정,Bokjeong,ポクチョン,福井,福井,8호선 분당선,official OA-2751 (zh 20241101)
 봉은사,봉은사,Bongeunsa,ポンウンサ,奉恩寺,奉恩寺,9호선 수도권  도시철도 9호선,official OA-2751 (zh 20241101)
 봉천,봉천,Bongcheon,ポンチョン,奉天,奉天,2호선,official OA-2751 (zh 20241101)
 봉화산,봉화산(서울의료원),Bonghwasan(Seoul Medical Center),ポンファサン,烽火山(首尔医疗院),烽火山(서울醫療院),6호선,official OA-2751 (zh 20211215)
-부천,부천역,Bucheon,,,富 川,경인선,official station standard data 2026-06-30 (EN/Hanja)
-부천시청,부천시청,Bucheon City Hall,,,富川市廳,도시철도 7호선,official station standard data 2026-06-30 (EN/Hanja)
-부천종합운동장,부천종합운동장,Bucheon Stadium,,,富川綜合運動場,도시철도 7호선 서해선,official station standard data 2026-06-30 (EN/Hanja)
+부천,부천역,Bucheon,プチョン,富川,富川,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+부천시청,부천시청,Bucheon City Hall,プチョンシチョン,富川市厅,富川市廳,도시철도 7호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+부천종합운동장,부천종합운동장,Bucheon Stadium,プチョンジョンハブンドンジャン,富川综合运动场,富川綜合運動場,도시철도 7호선 서해선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 불광,불광,Bulgwang,プルグァン,佛光,佛光,3호선 6호선,official OA-2751 (zh 20241101)
 불암산,불암산,Buramsan,プラムサン,佛岩山,,4호선,"official station standard data 2026-06-30 (EN/Hanja); 서울 열린데이터광장 OA-15442 서울교통공사_노선별 지하철역 정보, read 2026-12-25 (EN/JA/ZH); former name 당고개 / Danggogae, still the English name in the standard data (B299 2026-12-25)"
 사가정,사가정,Sagajeong,サガジョン,四佳亭,四佳亭,7호선,official OA-2751 (zh 20241101)
 사당,사당,Sadang,サダン,舍堂,舍堂,2호선 4호선,official OA-2751 (zh 20241101)
-사평,사평,Sapyeong,,,砂平,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+사평,사평,Sapyeong,サピョン,砂平,砂平,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 산성,산성,Sanseong,サンソン,山城,山城,8호선,official OA-2751 (zh 20241101)
 삼각지,삼각지,Samgakji,サムガクチ,三角地,三角地,4호선 6호선,official OA-2751 (zh 20241101)
 삼성,삼성(무역센터),Samseong (World Trade Center Seoul),サムソン(三成),三成(会展中心),三成(貿易센터),2호선,official OA-2751 (zh 20211215)
 삼성중앙,삼성중앙,Samseong Jungang,サムソン・チュンアン,三成中央,三成中央,9호선 수도권  도시철도 9호선,official OA-2751 (zh 20241101)
-삼송,삼송역,Samsong,,,三 松,일산선,official station standard data 2026-06-30 (EN/Hanja)
+삼송,삼송역,Samsong,サムソン,三松,三松,일산선,"official station standard data 2026-06-30 (EN/Hanja); ja (as on Seoul Metro's Japanese route map, read 2026-12-26, OA-15442 writes 三松) and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 삼전,삼전,Samjeon,サムジョン,三田,三田,9호선 수도권  도시철도 9호선,official OA-2751 (zh 20241101)
 상계,상계,Sanggye,サンゲ,上溪,上溪,4호선,official OA-2751 (zh 20241101)
 상도,상도,Sangdo,サンド,上道,上道,7호선,official OA-2751 (zh 20241101)
-상봉,상봉,Sangbong,サンボン,,上鳳,7호선 경의중앙선 경춘선,official OA-2751 (zh missing)
+상봉,상봉,Sangbong,サンボン,上凤,上鳳,7호선 경의중앙선 경춘선,"official OA-2751 (zh missing); zh (the line 7 row adds a sub-name (市外巴士客运站) that our Korean name does not have, and 上凤 is the 경의선 row and is used in our bike-station data) from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 상수,상수,Sangsu,サンス,上水,上水,6호선,official OA-2751 (zh 20241101)
 상왕십리,상왕십리,Sangwangsimni,サンワンシムニ,上往十里,上往十里,2호선,official OA-2751 (zh 20241101)
 상월곡,상월곡(한국과학기술연구원),Sangwolgok(KIST),サンウォルゴク,上月谷(韩国科学技术硏究院),上月谷(韓國科學技術硏究院),6호선,official OA-2751 (zh 20211215)
 상일동,상일동,Sangil-dong,サンイルトン,上一洞,上一洞,5호선,official OA-2751 (zh 20241101)
 새절,새절(신사),Saejeol(Sinsa),セジョル,赛折(新寺),새절(新寺),6호선,official OA-2751 (zh 20211215)
-샛강,샛강,Saetgang,,,赛江,수도권 경량도시철도 신림선 서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+샛강,샛강,Saetgang,セッカン,赛江,,수도권 경량도시철도 신림선 서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 서대문,서대문,Seodaemun,ソデムン,西大门,西大門,5호선,official OA-2751 (zh 20211215)
 서울,서울역,Seoul Station,ソウル,首尔站,,1호선 4호선 인천국제공항선,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)"
 서울대입구,서울대입구(관악구청),Seoul Nat‘l Univ. (Gwanak-gu Office),ソウルデイック,首尔大学(冠岳区厅),서울大入口(冠岳區廳),2호선,official OA-2751 (zh 20211215)
 서초,서초,Seocho,ソチョ,瑞草,瑞草,2호선,official OA-2751 (zh 20241101)
 석계,석계,Seokgye,ソッケ,石溪,石溪,6호선 경원선,official OA-2751 (zh 20241101)
-석수,석수역,Seoksu,,,石 水,경부선,official station standard data 2026-06-30 (EN/Hanja)
+석수,석수역,Seoksu,ソッス,石水,石水,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 석촌,석촌,Seokchon,ソクチョン,石村,石村,8호선 9호선 수도권  도시철도 9호선,official OA-2751 (zh 20241101)
 석촌고분,석촌고분,Seokchon Gobun,ソクチョンコブン,石村古坟,石村古墳,9호선 수도권  도시철도 9호선,official OA-2751 (zh 20211215)
 선릉,선릉,Seolleung,ソンルン,宣陵,宣陵,2호선 분당선,official OA-2751 (zh 20241101)
-선바위,선바위역,Seonbawi,,,선바위,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-선유도,선유도,Seonyudo,,,仙遊島,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+선바위,선바위역,Seonbawi,ソンバウィ,立岩,선바위,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+선유도,선유도,Seonyudo,ソニュド,仙游岛,仙遊島,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 선정릉,선정릉,Seonjeongneung,ソンジョンヌン,宣靖陵,宣靖陵,9호선 수도권  도시철도 9호선 분당선,official OA-2751 (zh 20241101)
 성수,성수,Seongsu,ソンス,圣水,聖水,2호선,official OA-2751 (zh 20211215)
 성신여대입구,성신여대입구(돈암),Sungshin Women's Univ. (Donam),ソンシンヨデイック,诚信女子大学(敦岩),誠信女大入口(敦岩),4호선 우이신설선,official OA-2751 (zh 20211215)
-소사,소사역,Sosa,,,素 砂,경인선 서해선,official station standard data 2026-06-30 (EN/Hanja)
+소사,소사역,Sosa,ソサ,素砂,素砂,경인선 서해선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 송정,송정,Songjeong,ソンジョン,松亭,松亭,5호선,official OA-2751 (zh 20241101)
 송파,송파,Songpa,ソンパ,松坡,松坡,8호선,official OA-2751 (zh 20241101)
 송파나루,송파나루,Songpanaru,ソンパナル,松坡渡口,松坡나루,9호선 수도권  도시철도 9호선,official OA-2751 (zh 20241101)
@@ -187,23 +187,23 @@
 신금호,신금호,Singeumho,シングムホ,新金湖,新金湖,5호선,official OA-2751 (zh 20241101)
 신길,신길,Singil,シンギル,新吉,新吉,5호선 경부선,official OA-2751 (zh 20241101)
 신내,신내,Sinnae,シンネ,新內,新內,6호선 경춘선,official OA-2751 (zh 20241101)
-신논현,신논현,Sinnonhyeon,,,新論峴,신분당선 서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+신논현,신논현,Sinnonhyeon,シンノンヒョン,新论岘,新論峴,신분당선 서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 신답,신답,Sindap,シンダプ,新踏,新踏,2호선(지선) 2호선,official OA-2751 (zh 20241101)
 신당,신당,Sindang,シンダン,新堂,新堂,2호선 6호선,official OA-2751 (zh 20241101)
 신대방,신대방,Sindaebang,シンデバン,新大方,新大方,2호선,official OA-2751 (zh 20241101)
 신대방삼거리,신대방삼거리,Sindaebangsamgeori,シンデバンサムゴリ,新大方丁字路口,新大方삼거리,7호선,official OA-2751 (zh 20241101)
 신도림,신도림,Sindorim,シンドリム,新道林,新道林,2호선 경부선,official OA-2751 (zh 20241101)
 신림,신림,Sillim,シンリム,新林,新林,2호선 수도권 경량도시철도 신림선,official OA-2751 (zh 20241101)
-신목동,신목동,Sinmokdong,,,新木洞,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
-신반포,신반포,Sinbanpo,,,新盤浦,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
-신방화,신방화,Sinbanghwa,,,新傍花,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+신목동,신목동,Sinmokdong,シンモクトン,新木洞,新木洞,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+신반포,신반포,Sinbanpo,シンバンポ,新盘浦,新盤浦,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+신방화,신방화,Sinbanghwa,シンバンファ,新傍花,新傍花,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 신사,신사,Sinsa,シンサ,新沙,新沙,3호선 신분당선,official OA-2751 (zh 20241101)
 신설동,신설동,Sinseoldong,シンソルトン,新设洞,新設洞,1호선 2호선(지선) 2호선 우이신설선,official OA-2751 (zh 20211215)
 신용산,신용산,Sinyongsan,シニョンサン,新龙山,新龍山,4호선,official OA-2751 (zh 20211215)
-신이문,신이문역,Sinimun,,,新里門,경원선,official station standard data 2026-06-30 (EN/Hanja)
+신이문,신이문역,Sinimun,シニムン,新里门,新里門,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 신정,신정(은행정),Sinjeong(Eunhaengjeong),シンジョン,新亭(银杏亭),新亭(銀杏亭),5호선,official OA-2751 (zh 20211215)
 신정네거리,신정네거리,Sinjeongnegeori,シンジョンネゴリ,新亭十字路口,新亭네거리,2호선(지선) 2호선,official OA-2751 (zh 20241101)
-신중동,신중동,Sinjung-dong,,,新中洞,도시철도 7호선,official station standard data 2026-06-30 (EN/Hanja)
+신중동,신중동,Sinjung-dong,シンジュンドン,新中洞,新中洞,도시철도 7호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 신촌,신촌(지하),Sinchon,シンチョン(新村),新村,新村,2호선 경의중앙선,official OA-2751 (zh 20241101)
 신풍,신풍,Sinpung,シンプン,新丰,新豊,7호선,official OA-2751 (zh 20211215)
 신흥,신흥,Sinheung,シンフン,新兴,新興,8호선,official OA-2751 (zh 20211215)
@@ -212,45 +212,45 @@
 아현,아현,Ahyeon,アヒョン,阿岘,阿峴,2호선,official OA-2751 (zh 20211215)
 안국,안국,Anguk,アングク,安国,安國,3호선,official OA-2751 (zh 20211215)
 안암,안암(고대병원앞),Anam(Korea Univ. Hospital),アナム,安岩(高丽大学医院),安岩(高大病院앞),6호선,official OA-2751 (zh 20211215)
-안양,안양역,Anyang,,,安 養,경부선,official station standard data 2026-06-30 (EN/Hanja)
+안양,안양역,Anyang,アニャン,安养,安養,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja (as on Seoul Metro's Japanese route map, read 2026-12-26, OA-15442 writes アニヤン) and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 암사,암사,Amsa,アムサ,岩寺,岩寺,8호선,official OA-2751 (zh 20241101)
-암사역사공원,암사역사공원,Amsa History Park,アムサヨクサゴンウォン,,岩寺歷史公園,8호선,official OA-2751 (zh missing)
+암사역사공원,암사역사공원,Amsa History Park,アムサヨクサゴンウォン,岩寺历史公园,岩寺歷史公園,8호선,"official OA-2751 (zh missing); zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 압구정,압구정,Apgujeong,アックジョン,狎鸥亭,狎鷗亭,3호선,official OA-2751 (zh 20211215)
 애오개,애오개,Aeogae,エオゲ,儿岭,애오개,5호선,official OA-2751 (zh 20211215)
 약수,약수,Yaksu,ヤクス,药水,藥水,3호선 6호선,official OA-2751 (zh 20211215)
 양재,양재(서초구청),Yangjae (Seocho-gu Office),ヤンジェ,良才(瑞草区厅),良才(瑞草區廳),3호선 신분당선,official OA-2751 (zh 20211215)
 양천구청,양천구청,Yangcheon-gu Office,ヤンチョングチョン,阳川区厅,陽川區廳,2호선(지선) 2호선,official OA-2751 (zh 20211215)
-양천향교,양천향교,Yangcheon Hyanggyo,,,陽川鄕校,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+양천향교,양천향교,Yangcheon Hyanggyo,ヤンチョンヒャンギョ,阳川乡校,陽川鄕校,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 양평,양평,Yangpyeong,ヤンピョン,杨坪,楊坪,5호선 경의중앙선,official OA-2751 (zh 20211215)
 어린이대공원,어린이대공원(세종대),Children's Grand Park(Sejong Univ.),オリニ・テゴンウォン,儿童大公园(世宗大学),어린이大公園(世宗大),7호선,official OA-2751 (zh 20211215)
 언주,언주,Eonju,オンジュ,彦州,彦州,9호선 수도권  도시철도 9호선,official OA-2751 (zh 20241101)
 여의나루,여의나루,Yeouinaru,ヨイナル,汝矣渡口,여의나루,5호선,official OA-2751 (zh 20241101)
 여의도,여의도,Yeouido,ヨイド,汝矣岛,汝矣島,5호선 서울 도시철도 9호선,official OA-2751 (zh 20211215)
-역곡,역곡역,Yeokgok,,,驛 谷,경인선,official station standard data 2026-06-30 (EN/Hanja)
+역곡,역곡역,Yeokgok,ヨッコク,驿谷,驛谷,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 역삼,역삼,Yeoksam,ヨッサム,驿三,驛三,2호선,official OA-2751 (zh 20211215)
 역촌,역촌,Yeokchon,ヨクチョン,驿村,驛村,6호선,official OA-2751 (zh 20211215)
 연신내,연신내,Yeonsinnae,ヨンシンネ,延新川,,3호선 6호선,official OA-2751 (zh 20241101)
-염창,염창,Yeomchang,,,鹽倉,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
-영등포,영등포역,Yeongdeungpo,,,永登浦,경부선,official station standard data 2026-06-30 (EN/Hanja)
+염창,염창,Yeomchang,ヨムチャン,盐仓,鹽倉,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+영등포,영등포역,Yeongdeungpo,ヨンドゥンポ,永登浦,永登浦,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 영등포구청,영등포구청,Yeongdeungpo-gu Office,ヨンドゥンポグチョン,永登浦区厅,永登浦區廳,2호선 5호선,official OA-2751 (zh 20211215)
 영등포시장,영등포시장,Yeongdeungpo Market,ヨンドゥンポシジャン,永登浦市场,永登浦市場,5호선,official OA-2751 (zh 20211215)
 오금,오금,Ogeum,オグム,梧琴,梧琴,3호선 5호선,official OA-2751 (zh 20241101)
-오남,오남역,Onam,,,梧南,진접선,official station standard data 2026-06-30 (EN/Hanja)
-오류동,오류동역,Oryu-dong,,,梧柳洞,경인선,official station standard data 2026-06-30 (EN/Hanja)
+오남,오남역,Onam,オナム,梧南,梧南,진접선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+오류동,오류동역,Oryu-dong,オリュドン,梧柳洞,梧柳洞,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 오목교,오목교(목동운동장앞),Omokgyo(Mokdong Stadium),オモッキョ,梧木桥(木洞运动场),梧木橋(木洞運動場앞),5호선,official OA-2751 (zh 20211215)
 옥수,옥수,Oksu,オクス,玉水,玉水,3호선 경원선,official OA-2751 (zh 20241101)
 온수,온수(성공회대입구),Onsu(Sungkonghoe Univ.),オンス,温水(圣公会大学),溫水(聖公會大入口),7호선 경인선,official OA-2751 (zh 20211215)
 올림픽공원,올림픽공원(한국체대),Olympic Park(Korea National Sport University),オリンピックゴンウォン,奥林匹克公园(韩国体育大学),올림픽公園(韓國體大),5호선 9호선 수도권  도시철도 9호선,official OA-2751 (zh 20211215)
 왕십리,왕십리(성동구청),Wangsimni(Seongdong-gu Office),ワンシムニ(ソンドン区庁),往十里(城东区厅),往十里(城東區廳),2호선 5호선 경원선 분당선,official OA-2751 (zh 20211215)
-외대앞,외대앞역,Hankuk Univ. of Foreign Studies,,,外大앞,경원선,official station standard data 2026-06-30 (EN/Hanja)
+외대앞,외대앞역,Hankuk Univ. of Foreign Studies,ウェデアプ,韩国外国语大学,外大앞,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 용답,용답,Yongdap,ヨンダプ,龙踏,龍踏,2호선(지선) 2호선,official OA-2751 (zh 20211215)
 용두,용두(동대문구청),Yongdu (Dongdaemun-gu Office),ヨンドゥ,龙头(东大门区厅),龍頭(東大門區廳),2호선(지선) 2호선,official OA-2751 (zh 20211215)
 용마산,용마산(용마폭포공원),Yongmasan(Yongma Falls Park),ヨンマサン(ヨンマポクポ公園),龙马山(龙马瀑布公園),龍馬山(龍馬瀑布公園),7호선,official OA-2751 (zh 20211215)
-용산,용산역,Yongsan,,,龍 山,경부선 경원선,official station standard data 2026-06-30 (EN/Hanja)
+용산,용산역,Yongsan,ヨンサン,龙山,龍山,경부선 경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 우장산,우장산,Ujangsan,ウジャンサン,雨装山,雨裝山,5호선,official OA-2751 (zh 20211215)
-원당,원당역,Wondang,,,元 堂,일산선,official station standard data 2026-06-30 (EN/Hanja)
-원흥,원흥역,Wonheung,,,元興,일산선,official station standard data 2026-06-30 (EN/Hanja)
-월계,월계역,Wolgye,,,月 溪,경원선,official station standard data 2026-06-30 (EN/Hanja)
+원당,원당역,Wondang,ウォンダン,元堂,元堂,일산선,"official station standard data 2026-06-30 (EN/Hanja); ja (as on Seoul Metro's Japanese route map, read 2026-12-26, OA-15442 writes 元堂) and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+원흥,원흥역,Wonheung,ウォンフン,元兴,元興,일산선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh (OA-15442 writes 元興 (traditional characters)) from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+월계,월계역,Wolgye,ウォルゲ,月溪,月溪,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 월곡,월곡(동덕여대),Wolgok(Dongduk Women's Univ.),ウォルゴク,月谷(同德女子大学),月谷(同德女大),6호선,official OA-2751 (zh 20211215)
 월드컵경기장,월드컵경기장(성산),World Cup Stadium(Seongsan),ワールドカップ・キョンギジャン,世界杯体育场(城山),월드컵競技場(城山),6호선,official OA-2751 (zh 20211215)
 을지로3가,을지로3가,Euljiro 3(sam)ga,ウルチロサムガ,乙支路三街,乙支路3街,2호선 3호선,official OA-2751 (zh 20241101)
@@ -261,7 +261,7 @@
 이수,이수,Isu,イス,梨水,梨水,7호선,official OA-2751 (zh 20241101)
 이촌,이촌(국립중앙박물관),Ichon (National Museum of Korea),イチョン,二村(国立中央博物馆),二村(國立中央博物館),4호선 경원선,official OA-2751 (zh 20211215)
 이태원,이태원,Itaewon,イテウォン,梨泰院,梨泰院,6호선,official OA-2751 (zh 20241101)
-인덕원,인덕원역,Indeogwon,,,仁德院,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
+인덕원,인덕원역,Indeogwon,インドグォン,仁德院,仁德院,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 일원,일원,Irwon,イルォン,逸院,逸院,3호선,official OA-2751 (zh 20241101)
 자양,자양(뚝섬한강공원),Jayang (Ttukseom Hangang Park),チャヤン(トゥクソム ハンガン(漢江)公園),紫阳,紫陽(뚝섬漢江公園),7호선,"official OA-2751 (zh missing); zh from 서울 열린데이터광장 OA-15442 서울교통공사_노선별 지하철역 정보, read 2026-12-25; the 2021 edition only has the former name 뚝섬유원지 (B299 2026-12-25)"
 잠실,잠실(송파구청),Jamsil (Songpa-gu Office),チャムシル,蚕室(松坡区厅),蠶室(松坡區廳),2호선 8호선,official OA-2751 (zh 20211215)
@@ -270,23 +270,23 @@
 잠원,잠원,Jamwon,チャムォン,蚕院,蠶院,3호선,official OA-2751 (zh 20211215)
 장승배기,장승배기,Jangseungbaegi,チャンスンベギ,长丞拜基,장승배기,7호선,official OA-2751 (zh 20211215)
 장암,장암,Jangam,チャンアム,长岩,長岩,7호선,official OA-2751 (zh 20211215)
-장자호수공원,장자호수공원,Jangja Lake Park,,,长者湖水公园,8호선,official station standard data 2026-06-30 (EN/Hanja)
+장자호수공원,장자호수공원,Jangja Lake Park,チャンジャホスゴンウォン,长者湖水公园,長者湖水公園,8호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 장지,장지,Jangji,チャンジ,长旨,長旨,8호선,official OA-2751 (zh 20211215)
 장한평,장한평,Janghanpyeong,チャンハンピョン,长汉坪,長漢坪,5호선,official OA-2751 (zh 20211215)
-정발산,정발산역,Jeongbalsan,,,鼎鉢山,일산선,official station standard data 2026-06-30 (EN/Hanja)
-정부과천청사,정부과천청사역,Government Complex Gwacheon,,,政府果川廳舍,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
+정발산,정발산역,Jeongbalsan,チョンバルサン,鼎钵山,鼎鉢山,일산선,"official station standard data 2026-06-30 (EN/Hanja); ja (as on Seoul Metro's Japanese route map, read 2026-12-26, OA-15442 writes 鼎鉢山) and zh (OA-15442 writes 鼎鉢山 (traditional characters)) from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+정부과천청사,정부과천청사역,Government Complex Gwacheon,チョンブ・クァチョンチョンサ,政府果川厅舍,政府果川廳舍,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 제기동,제기동,Jegidong,チェギドン,祭基洞,祭基洞,1호선,official OA-2751 (zh 20241101)
 종각,종각,Jonggak,チョンガク,钟阁,鐘閣,1호선,official OA-2751 (zh 20211215)
 종로3가,종로3가,Jongno 3(sam)ga,チョンノサムガ,钟路三街,鍾路3街,1호선 3호선,official OA-2751 (zh 20211215)
 종로5가,종로5가,Jongno 5(o)ga,チョンノオガ,钟路五街,鍾路5街,1호선,official OA-2751 (zh 20211215)
 종합운동장,종합운동장,Sports Complex,チョンハブンドンジャン,综合运动场,綜合運動場,2호선 9호선 수도권  도시철도 9호선,official OA-2751 (zh 20211215)
-주엽,주엽역,Juyeop,,,注 葉,일산선,official station standard data 2026-06-30 (EN/Hanja)
+주엽,주엽역,Juyeop,チュヨプ,注叶,注葉,일산선,"official station standard data 2026-06-30 (EN/Hanja); ja (as on Seoul Metro's Japanese route map, read 2026-12-26, OA-15442 writes 注葉) and zh (OA-15442 writes 注葉 (traditional characters)) from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 중계,중계,Junggye,チュンゲ,中溪,中溪,7호선,official OA-2751 (zh 20241101)
 중곡,중곡,Junggok,チュンゴク,中谷,中谷,7호선,official OA-2751 (zh 20241101)
-중동,중동역,Jung-dong,,,中 洞,경인선,official station standard data 2026-06-30 (EN/Hanja)
+중동,중동역,Jung-dong,チュンドン,中洞,中洞,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 중앙보훈병원,중앙보훈병원,VHS Medical Center,チュンアンボフンビョンウォン,中央报勋医院,中央報勲病院,9호선 수도권  도시철도 9호선,official OA-2751 (zh 20211215)
 중화,중화,Junghwa,チュンファ,中和,中和,7호선,official OA-2751 (zh 20241101)
-증미,증미,Jeungmi,,,曾米,서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+증미,증미,Jeungmi,チュンミ,曾米,曾米,서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 증산,증산(명지대앞),Jeungsan(Myongji Univ.),チュンサン,缯山(明知大学),繒山(明知大앞),6호선,official OA-2751 (zh 20211215)
 지축,지축,Jichuk,チチュク,纸杻,紙木丑,3호선 일산선,official OA-2751 (zh 20211215)
 창동,창동,Changdong,チャンドン,仓洞,倉洞,4호선 경원선,official OA-2751 (zh 20211215)
@@ -298,7 +298,7 @@
 청담,청담,Cheongdam,チョンダム,清潭,淸潭,7호선,official OA-2751 (zh 20211215)
 청량리,청량리(서울시립대입구),Cheongnyangni(University of Seoul),チョンニャンニ,清凉里(首尔市立大学),淸凉里(서울市立大入口),1호선 경원선 경의중앙선,official OA-2751 (zh 20211215)
 총신대입구,총신대입구(이수),Chongshin Univ. (Isu),チョンシンデイック,总神大学(梨水),總神大入口(梨水),4호선 7호선,official OA-2751 (zh 20211215)
-춘의,춘의,Chunui,,,春衣,도시철도 7호선,official station standard data 2026-06-30 (EN/Hanja)
+춘의,춘의,Chunui,チュニ,春衣,春衣,도시철도 7호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 충무로,충무로,Chungmuro,チュンムロ,忠武路,忠武路,3호선 4호선,official OA-2751 (zh 20241101)
 충정로,충정로(경기대입구),Chungjeongno (Kyonggi Univ.),チュンジョンノ,忠正路(京畿大学),忠正路(京畿大入口),2호선 5호선,official OA-2751 (zh 20211215)
 태릉입구,태릉입구,Taereung,テルンイック,泰陵,泰陵入口,6호선 7호선,official OA-2751 (zh 20241101)
@@ -316,92 +316,92 @@
 홍제,홍제,Hongje,ホンジェ,弘济,弘濟,3호선,official OA-2751 (zh 20211215)
 화곡,화곡,Hwagok,ファゴク,禾谷,禾谷,5호선,official OA-2751 (zh 20241101)
 화랑대,화랑대 (서울여대입구),Hwarangdae(Seoul Women's Univ.),ファランデ,花郞台(首尔女子大学),花郞臺(서울女大入口),6호선,official OA-2751 (zh 20211215)
-화정,화정역,Hwajeong,,,花 井,일산선,official station standard data 2026-06-30 (EN/Hanja)
-회기,회기역,Hoegi,,,回 基,경원선 경의중앙선,official station standard data 2026-06-30 (EN/Hanja)
+화정,화정역,Hwajeong,ファジョン,花井,花井,일산선,"official station standard data 2026-06-30 (EN/Hanja); ja (as on Seoul Metro's Japanese route map, read 2026-12-26, OA-15442 writes 花井) and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+회기,회기역,Hoegi,フェギ,回基,回基,경원선 경의중앙선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 회현,회현(남대문시장),Hoehyeon (Namdaemun Market),フェヒョン,会贤(南大门市场),會賢(南大門市場),4호선,official OA-2751 (zh 20211215)
 효창공원앞,효창공원앞,Hyochang Park,ヒョチャンゴンウォンアプ,孝昌公园,孝昌公園앞,6호선 경의중앙선,official OA-2751 (zh 20211215)
-흑석,흑석(중앙대입구),Heukseok(Chung-Ang Univ.),,,黑石(中央大入口),서울 도시철도 9호선,official station standard data 2026-06-30 (EN/Hanja)
+흑석,흑석(중앙대입구),Heukseok(Chung-Ang Univ.),フッソク,黑石,黑石(中央大入口),서울 도시철도 9호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 서울역,서울역,Seoul Station,ソウル,首尔站,,1호선 4호선 인천국제공항선,"official OA-2751 (zh 20211215); ja base ソウル (ヨク cut as for every station; pages add 駅 -> ソウル駅, KTO JpnService2); OA-2751 alias ソウルヨク (B072 2026-12-16)"
-동두천,동두천역,Dongducheon,,,東豆川,경원선,official station standard data 2026-06-30 (EN/Hanja)
-의정부,의정부역,Uijeongbu,,,議政府,경원선,official station standard data 2026-06-30 (EN/Hanja)
-양주,양주역,Yangju,,,楊州,경원선,official station standard data 2026-06-30 (EN/Hanja)
-연천,연천,Yeoncheon,,,漣川,,official RAFIS (EN/Hanja only)
-소요산,소요산역,Soyosan,,,逍遙山,경원선,official station standard data 2026-06-30 (EN/Hanja)
-서동탄,서동탄역,Seodongtan,,,西東灘,경부선,official station standard data 2026-06-30 (EN/Hanja)
-인천,인천역,Incheon,,,仁 川,경인선 수인선,official station standard data 2026-06-30 (EN/Hanja)
-신창,신창,Sinchang,,,신창,,official RAFIS (EN/Hanja only)
-천안,천안역,Cheonan,,,天 安,경부선,official station standard data 2026-06-30 (EN/Hanja)
-병점,병점역,Byeongjeom,,,餠 店,경부선,official station standard data 2026-06-30 (EN/Hanja)
-부평,부평,Bupyeong,,,富平,인천지하철 1호선 경인선,official station standard data 2026-06-30 (EN/Hanja)
-동인천,동인천역,Dongincheon,,,東仁川,경인선,official station standard data 2026-06-30 (EN/Hanja)
-봉명,봉명역,Bongmyeong,,,鳳鳴,장항선,official station standard data 2026-06-30 (EN/Hanja)
-쌍용,쌍용(나사렛대)역,Ssangyong(Korea Nazarene Univ.),,,雙龍(拿撒勒大),장항선,official station standard data 2026-06-30 (EN/Hanja)
-아산,아산역,Asan,,,牙 山,장항선,official station standard data 2026-06-30 (EN/Hanja)
-탕정,탕정역,Tangjeong,,,湯井,장항선,official station standard data 2026-06-30 (EN/Hanja)
-배방,배방역,Baebang,,,排 芳,장항선,official station standard data 2026-06-30 (EN/Hanja)
-온양온천,온양온천역,Onyangoncheon,,,溫陽溫泉,장항선,official station standard data 2026-06-30 (EN/Hanja)
-명학,명학역,Myeonghak,,,鳴 鶴,경부선,official station standard data 2026-06-30 (EN/Hanja)
-금정,금정역,Geumjeong,,,衿 井,경부선 안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-군포,군포역,Gunpo,,,軍 浦,경부선,official station standard data 2026-06-30 (EN/Hanja)
-의왕,의왕역,Uiwang,,,義 王,경부선,official station standard data 2026-06-30 (EN/Hanja)
-성균관대,성균관대역,Sungkyunkwan Univ.,,,成 均 館 大,경부선,official station standard data 2026-06-30 (EN/Hanja)
-화서,화서역,Hwaseo,,,華 西,경부선,official station standard data 2026-06-30 (EN/Hanja)
-수원,수원역,Suwon,,,水 原,경부선,official station standard data 2026-06-30 (EN/Hanja)
-세류,세류역,Seryu,,,細 柳,경부선,official station standard data 2026-06-30 (EN/Hanja)
-세마,세마역,Sema,,,洗 馬,경부선,official station standard data 2026-06-30 (EN/Hanja)
-오산대,오산대역,Osan College,,,烏山大,경부선,official station standard data 2026-06-30 (EN/Hanja)
-오산,오산역,Osan,,,烏 山,경부선,official station standard data 2026-06-30 (EN/Hanja)
-진위,진위역,Jinwi,,,振 威,경부선,official station standard data 2026-06-30 (EN/Hanja)
-송탄,송탄역,Songtan,,,松 炭,경부선,official station standard data 2026-06-30 (EN/Hanja)
-서정리,서정리역,Seojeong-ri,,,西井里,경부선,official station standard data 2026-06-30 (EN/Hanja)
-평택지제,평택지제역,PyeongtaekJije,,,平澤芝制,경부선,official station standard data 2026-06-30 (EN/Hanja)
-평택,평택역,Pyeongtaek,,,平 澤,경부선,official station standard data 2026-06-30 (EN/Hanja)
-성환,성환역,Seonghwan,,,成 歡,경부선,official station standard data 2026-06-30 (EN/Hanja)
-직산,직산역,Jiksan,,,稷 山,경부선,official station standard data 2026-06-30 (EN/Hanja)
-두정,두정역,Dujeong,,,斗 井,경부선,official station standard data 2026-06-30 (EN/Hanja)
-당정,당정역,Dangjeong,,,當井,경부선,official station standard data 2026-06-30 (EN/Hanja)
-송내,송내역,Songnae,,,松 內,경인선,official station standard data 2026-06-30 (EN/Hanja)
-백운,백운역,Baegun,,,白 雲,경인선,official station standard data 2026-06-30 (EN/Hanja)
-동암,동암역,Dongam,,,銅 岩,경인선,official station standard data 2026-06-30 (EN/Hanja)
-주안,주안,Juan,,,朱安,인천지하철 2호선 경인선,official station standard data 2026-06-30 (EN/Hanja)
-제물포,제물포역,Jemulpo,,,濟物浦,경인선,official station standard data 2026-06-30 (EN/Hanja)
-부개,부개역,Bugae,,,富 開,경인선,official station standard data 2026-06-30 (EN/Hanja)
-간석,간석역,Ganseok,,,間 石,경인선,official station standard data 2026-06-30 (EN/Hanja)
-도원,도원역,Dowon,,,桃 源,경인선,official station standard data 2026-06-30 (EN/Hanja)
-도화,도화역,Dohwa,,,道 禾,경인선,official station standard data 2026-06-30 (EN/Hanja)
-회룡,회룡,Hoeryong,,,回龙,의정부 경원선,official station standard data 2026-06-30 (EN/Hanja)
-가능,가능역,Ganeung,,,佳 陵,경원선,official station standard data 2026-06-30 (EN/Hanja)
-녹양,녹양역,Nogyang,,,綠 楊,경원선,official station standard data 2026-06-30 (EN/Hanja)
-덕계,덕계역,Deokgye,,,德溪,경원선,official station standard data 2026-06-30 (EN/Hanja)
-덕정,덕정역,Deokjeong,,,德亭,경원선,official station standard data 2026-06-30 (EN/Hanja)
-지행,지행역,Jihaeng,,,紙杏,경원선,official station standard data 2026-06-30 (EN/Hanja)
-동두천중앙,동두천중앙역,Dongducheon jungang,,,東豆川中央,경원선,official station standard data 2026-06-30 (EN/Hanja)
-보산,보산역,Bosan,,,保 山,경원선,official station standard data 2026-06-30 (EN/Hanja)
-청산,청산역,Cheongsan,,,靑山,경원선,official station standard data 2026-06-30 (EN/Hanja)
-전곡,전곡역,Jeongok,,,全谷,경원선,official station standard data 2026-06-30 (EN/Hanja)
-대화,대화역,Daehwa,,,大 化,일산선,official station standard data 2026-06-30 (EN/Hanja)
-진접,진접역,Jinjeop,,,榛接,진접선,official station standard data 2026-06-30 (EN/Hanja)
-오이도,오이도역,Oido,,,烏耳島,수인선 안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-안산,안산역,Ansan,,,安山,수인선 안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-산본,산본역,Sanbon,,,山 本,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-평촌,평촌역,Pyeongchon,,,坪 村,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-범계,범계역,Beomgye,,,범계,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-대야미,대야미역,Daeyami,,,大夜味,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-반월,반월역,Banwol,,,半 月,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-상록수,상록수역,Sangnoksu,,,常綠樹,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-한대앞,한대앞역,Hanyang Univ. at Ansan,,,漢大앞,수인선 안산과천선,"official station standard data 2026-06-30 (EN/Hanja); en spelling from 서울 열린데이터광장 OA-15442 서울교통공사_노선별 지하철역 정보, read 2026-12-25; the standard data writes Hangyang (B299 2026-12-25)"
-중앙,중앙역,Jungang,,,中央,수인선 안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-고잔,고잔역,Gojan,,,古棧,수인선 안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-초지,초지역,Choji,,,草芝,수인선 안산과천선 서해선,official station standard data 2026-06-30 (EN/Hanja)
-신길온천,신길온천,Singil oncheon,,,新吉溫泉,,official RAFIS (EN/Hanja only)
-정왕,정왕역,Jeongwang,,,正往,수인선 안산과천선,official station standard data 2026-06-30 (EN/Hanja)
-수리산,수리산역,Surisan,,,修理山,안산과천선,official station standard data 2026-06-30 (EN/Hanja)
+동두천,동두천역,Dongducheon,トンドゥチョン,东豆川,東豆川,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+의정부,의정부역,Uijeongbu,ウィジョンブ,议政府,議政府,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+양주,양주역,Yangju,ヤンジュ,杨州,楊州,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+연천,연천,Yeoncheon,ヨンチョン,涟川,漣川,,"official RAFIS (EN/Hanja only); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+소요산,소요산역,Soyosan,ソヨサン,逍遥山,逍遙山,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+서동탄,서동탄역,Seodongtan,ソドンタン,西东滩,西東灘,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+인천,인천역,Incheon,インチョン,仁川,仁川,경인선 수인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+신창,신창,Sinchang,シンチャン,新昌,신창,,"official RAFIS (EN/Hanja only); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+천안,천안역,Cheonan,チョナン,天安,天安,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+병점,병점역,Byeongjeom,ピョンチョム,饼店,餠店,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+부평,부평,Bupyeong,プピョン,富平,富平,인천지하철 1호선 경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+동인천,동인천역,Dongincheon,トンインチョン,东仁川,東仁川,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+봉명,봉명역,Bongmyeong,ポンミョン,凤鸣,鳳鳴,장항선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+쌍용,쌍용(나사렛대)역,Ssangyong(Korea Nazarene Univ.),サンヨン,双龙,雙龍(拿撒勒大),장항선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+아산,아산역,Asan,アサン,牙山,牙山,장항선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+탕정,탕정역,Tangjeong,タンジョン,汤井,湯井,장항선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+배방,배방역,Baebang,ペバン,排芳,排芳,장항선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+온양온천,온양온천역,Onyangoncheon,オニャンオンチョン,温阳温泉,溫陽溫泉,장항선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+명학,명학역,Myeonghak,ミョンハク,鸣鹤,鳴鶴,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+금정,금정역,Geumjeong,クムジョン,衿井,衿井,경부선 안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+군포,군포역,Gunpo,クンポ,军浦,軍浦,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+의왕,의왕역,Uiwang,ウィワン,义王,義王,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh (OA-15442 writes 儀王, but the standard data has 義王 and the city's own site (uiwang.go.kr) writes 义王) from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+성균관대,성균관대역,Sungkyunkwan Univ.,ソンギュングァンデ,成均馆大学,成均館大,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+화서,화서역,Hwaseo,ファソ,华西,華西,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+수원,수원역,Suwon,スウォン,水原,水原,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+세류,세류역,Seryu,セリュ,细柳,細柳,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+세마,세마역,Sema,セマ,洗马,洗馬,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+오산대,오산대역,Osan College,オサンデ,乌山大学,烏山大,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+오산,오산역,Osan,オサン,乌山,烏山,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+진위,진위역,Jinwi,チヌィ,振威,振威,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+송탄,송탄역,Songtan,ソンタン,松炭,松炭,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+서정리,서정리역,Seojeong-ri,ソジョンニ,西井里,西井里,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+평택지제,평택지제역,PyeongtaekJije,ピョンテクチジェ,平泽芝制,平澤芝制,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+평택,평택역,Pyeongtaek,ピョンテク,平泽,平澤,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+성환,성환역,Seonghwan,ソンファン,成欢,成歡,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+직산,직산역,Jiksan,チッサン,稷山,稷山,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+두정,두정역,Dujeong,トゥジョン,斗井,斗井,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+당정,당정역,Dangjeong,タンジョン,堂井,當井,경부선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+송내,송내역,Songnae,ソンネ,松内,松內,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+백운,백운역,Baegun,ペグン,白云,白雲,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+동암,동암역,Dongam,トンアム,铜岩,銅岩,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+주안,주안,Juan,チュアン,朱安,朱安,인천지하철 2호선 경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+제물포,제물포역,Jemulpo,チェムルポ,济物浦,濟物浦,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+부개,부개역,Bugae,プゲ,富开,富開,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+간석,간석역,Ganseok,カンソク,间石,間石,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+도원,도원역,Dowon,トウォン,桃源,桃源,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+도화,도화역,Dohwa,トファ,道禾,道禾,경인선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+회룡,회룡,Hoeryong,フェリョン,回龙,回龍,의정부 경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+가능,가능역,Ganeung,カヌン,佳陵,佳陵,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+녹양,녹양역,Nogyang,ノギャン,绿杨,綠楊,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+덕계,덕계역,Deokgye,トッケ,德溪,德溪,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+덕정,덕정역,Deokjeong,トクチョン,德亭,德亭,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+지행,지행역,Jihaeng,チヘン,纸杏,紙杏,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+동두천중앙,동두천중앙역,Dongducheon jungang,トンドゥチョン・チュンアン,东豆川中央,東豆川中央,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+보산,보산역,Bosan,ポサン,保山,保山,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+청산,청산역,Cheongsan,チョンサン,青山,靑山,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+전곡,전곡역,Jeongok,チョンゴク,全谷,全谷,경원선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+대화,대화역,Daehwa,テファ,大化,大化,일산선,"official station standard data 2026-06-30 (EN/Hanja); ja (as on Seoul Metro's Japanese route map, read 2026-12-26, OA-15442 writes 大化) and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+진접,진접역,Jinjeop,チンジョプ,榛接,榛接,진접선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+오이도,오이도역,Oido,オイド,乌耳岛,烏耳島,수인선 안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+안산,안산역,Ansan,アンサン,安山,安山,수인선 안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+산본,산본역,Sanbon,サンボン,山本,山本,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+평촌,평촌역,Pyeongchon,ピョンチョン,坪村,坪村,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+범계,범계역,Beomgye,ポムゲ,凡溪,범계,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+대야미,대야미역,Daeyami,テヤミ,大夜味,大夜味,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+반월,반월역,Banwol,パヌォル,半月,半月,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+상록수,상록수역,Sangnoksu,サンロッス,常绿树,常綠樹,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+한대앞,한대앞역,Hanyang Univ. at Ansan,ハンデアプ,汉阳大学,漢大앞,수인선 안산과천선,"official station standard data 2026-06-30 (EN/Hanja); en spelling from 서울 열린데이터광장 OA-15442 서울교통공사_노선별 지하철역 정보, read 2026-12-25; the standard data writes Hangyang (B299 2026-12-25); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+중앙,중앙역,Jungang,チュンアン,中央,中央,수인선 안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+고잔,고잔역,Gojan,コジャン,古栈,古棧,수인선 안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+초지,초지역,Choji,チョジ,草芝,草芝,수인선 안산과천선 서해선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+신길온천,신길온천,Singil oncheon,シンギル・オンチョン,新吉温泉,新吉溫泉,,"official RAFIS (EN/Hanja only); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+정왕,정왕역,Jeongwang,チョンワン,正往,正往,수인선 안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+수리산,수리산역,Surisan,スリサン,修理山,修理山,안산과천선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
 하남검단산,하남검단산,Hanam Geomdansan,ハナムゴムダンサン,河南黔丹山,河南黔丹山,5호선,official OA-2751 (zh 20241101)
 하남풍산,하남풍산,Hanam Pungsan,ハナンプンサン,河南丰山,河南豊山,5호선,official OA-2751 (zh 20211215)
 하남시청,하남시청(덕풍·신장),Hanam City Hall (Deokpung&Sinjang),ハナムシチョン (トクプン∙シンジャン),河南市厅(德丰·新长),河南市廳(德豊·新長),5호선,official OA-2751 (zh 20211215)
-석남,석남(거북시장),Seongnam(Geobuk Market),,,石南(거북市場),인천지하철 2호선 도시철도 7호선,official station standard data 2026-06-30 (EN/Hanja)
-상동,상동,Sang-dong,,,上洞,도시철도 7호선,official station standard data 2026-06-30 (EN/Hanja)
-삼산체육관,삼산체육관,Samsan Gymnasium,,,三山體育館,도시철도 7호선,official station standard data 2026-06-30 (EN/Hanja)
-굴포천,굴포천,Gulpocheon,,,掘浦川,도시철도 7호선,official station standard data 2026-06-30 (EN/Hanja)
-부평구청,부평구청,Bupyeong-gu Office,,,富平區廳,인천지하철 1호선 도시철도 7호선,official station standard data 2026-06-30 (EN/Hanja)
-산곡,산곡,Sangok,,,山谷,도시철도 7호선,official station standard data 2026-06-30 (EN/Hanja)
+석남,석남(거북시장),Seongnam(Geobuk Market),石南,石南,石南(거북市場),인천지하철 2호선 도시철도 7호선,"official station standard data 2026-06-30 (EN/Hanja); ja (kanji only, the table gives no reading) and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+상동,상동,Sang-dong,サンドン,上洞,上洞,도시철도 7호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+삼산체육관,삼산체육관,Samsan Gymnasium,サムサン・チェユックァン,三山体育馆,三山體育館,도시철도 7호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+굴포천,굴포천,Gulpocheon,クルポチョン,掘浦川,掘浦川,도시철도 7호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+부평구청,부평구청,Bupyeong-gu Office,プピョングチョン,富平区厅,富平區廳,인천지하철 1호선 도시철도 7호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
+산곡,산곡,Sangok,サンゴク,山谷,山谷,도시철도 7호선,"official station standard data 2026-06-30 (EN/Hanja); ja and zh from 서울 열린데이터광장 OA-15442, read 2026-12-26"
