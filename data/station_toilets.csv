@@ -129,6 +129,8 @@
 불광,Bulgwang Station,official (Seoul Metro OA-2751),プルグァン,佛光,3,Outside fare gates,改札外,检票口外,B1,3,지하1층 대합실 나 게이트 외부,05:00~24:00,True,True,True
 불광,Bulgwang Station,official (Seoul Metro OA-2751),プルグァン,佛光,6,Outside fare gates,改札外,检票口外,B1,6 또는7,"지하1층 가 대합실
 ( 6,7번출구 아래)",05:00~24:00,True,True,True
+불암산,Buramsan Station,"official (station standard data 2026-06-30, EN/Hanja); 서울 열린데이터광장 OA-15442 서울교통공사_노선별 지하철역 정보, read 2026-12-25 (EN/JA/ZH); former name 당고개 / Danggogae, still the English name in the standard data (B299 2026-12-25)",プラムサン,佛岩山,4,Outside fare gates,改札外,检票口外,1F,4,"대합실 1층 (1,4 출구방향)",05:00~24:00,True,True,True
+불암산,Buramsan Station,"official (station standard data 2026-06-30, EN/Hanja); 서울 열린데이터광장 OA-15442 서울교통공사_노선별 지하철역 정보, read 2026-12-25 (EN/JA/ZH); former name 당고개 / Danggogae, still the English name in the standard data (B299 2026-12-25)",プラムサン,佛岩山,4,Outside fare gates,改札外,检票口外,2F,3,대합실 2층 역무실 앞,05:00~24:00,False,True,True
 사가정,Sagajeong Station,official (Seoul Metro OA-2751),サガジョン,四佳亭,7,Outside fare gates,改札外,检票口外,B1,1,B1층  1번출구 앞,05:00~24:00,True,True,True
 사당,Sadang Station,official (Seoul Metro OA-2751),サダン,舍堂,2,Outside fare gates,改札外,检票口外,B1,1,"지하1층 대합실 1,2번 출구 쪽(방배측)",05:00~24:00,False,True,True
 사당,Sadang Station,official (Seoul Metro OA-2751),サダン,舍堂,2,Outside fare gates,改札外,检票口外,B1,7,"지하1층 대합실 7,8번 출구 쪽(낙성대측)",05:00~24:00,True,True,True
@@ -256,6 +258,7 @@ B2층 내려가는 계단 앞",05:00~24:00,True,True,True
 이촌,Ichon (National Museum of Korea) Station,official (Seoul Metro OA-2751),イチョン,二村(国立中央博物馆),4,Inside fare gates,改札内,检票口内,B1,3,지하1층 3번출구 앞,05:00~24:00,True,True,True
 이태원,Itaewon Station,official (Seoul Metro OA-2751),イテウォン,梨泰院,6,Outside fare gates,改札外,检票口外,B1,3,B1 대합실 E/S 옆,05:00~24:00,True,True,True
 일원,Irwon Station,official (Seoul Metro OA-2751),イルォン,逸院,3,Outside fare gates,改札外,检票口外,B2,7,"대합실 B2층 7번출구옆, 역무실 앞",05:00~24:00,True,True,True
+자양,Jayang (Ttukseom Hangang Park) Station,"official (Seoul Metro OA-2751); zh from 서울 열린데이터광장 OA-15442 서울교통공사_노선별 지하철역 정보, read 2026-12-25; the 2021 edition only has the former name 뚝섬유원지 (B299 2026-12-25)",チャヤン(トゥクソム ハンガン(漢江)公園),紫阳,7,Inside fare gates,改札内,检票口内,2F,1 또는4,지상2층 대합실,05:00~24:00,True,True,True
 잠실,Jamsil (Songpa-gu Office) Station,official (Seoul Metro OA-2751),チャムシル,蚕室(松坡区厅),2,Outside fare gates,改札外,检票口外,B1,1,"대합실 1층 1,2번출구 앞",05:00~24:00,True,True,True
 잠실,Jamsil (Songpa-gu Office) Station,official (Seoul Metro OA-2751),チャムシル,蚕室(松坡区厅),8,Outside fare gates,改札外,检票口外,B1,11,B1층 11번 출구 옆,05:00~24:00,True,True,True
 잠실나루,Jamsillaru Station,official (Seoul Metro OA-2751),チャムシルナル,蚕室渡口,2,Outside fare gates,改札外,检票口外,1F,2,대합실 1층 통로 중앙,05:00~24:00,True,True,True
@@ -299,6 +302,9 @@ B2층 내려가는 계단 앞",05:00~24:00,True,True,True
 태릉입구,Taereung Station,official (Seoul Metro OA-2751),テルンイック,泰陵,6,Outside fare gates,改札外,检票口外,B1,1,대합실 지하1층 아이센터 옆,05:00~24:00,True,True,True
 태릉입구,Taereung Station,official (Seoul Metro OA-2751),テルンイック,泰陵,7,Outside fare gates,改札外,检票口外,B3,2 또는3,대합실 지하3층 고객상담실 앞,05:00~24:00,True,True,True
 하계,Hagye Station,official (Seoul Metro OA-2751),ハゲ,下溪,7,Outside fare gates,改札外,检票口外,B1,4,지하1층 4번출구,05:00~24:00,True,True,True
+하남검단산,Hanam Geomdansan Station,official (Seoul Metro OA-2751),ハナムゴムダンサン,河南黔丹山,5,Outside fare gates,改札外,检票口外,B1,1 또는2,"대합실 지하1층 #1,2출구 앞",05:00~24:00,True,True,True
+하남시청,Hanam City Hall (Deokpung&Sinjang) Station,official (Seoul Metro OA-2751),ハナムシチョン (トクプン∙シンジャン),河南市厅(德丰·新长),5,Outside fare gates,改札外,检票口外,B1,1 또는2 또는3,대합실 지하1층 #1~3출구 앞,05:00~24:00,True,True,True
+하남풍산,Hanam Pungsan Station,official (Seoul Metro OA-2751),ハナンプンサン,河南丰山,5,Outside fare gates,改札外,检票口外,B1,1 또는2,"대합실 지하1층 #1,2출구 앞",05:00~24:00,True,True,True
 학동,Hak-dong Station,official (Seoul Metro OA-2751),ハクトン,鹤洞,7,Outside fare gates,改札外,检票口外,B2,1 또는2,"B2 1,2번 출구 계단 옆",05:00~24:00,True,True,True
 학여울,Hangnyeoul Station,official (Seoul Metro OA-2751),ハンニョウル,鹤滩,3,Outside fare gates,改札外,检票口外,B4,1,대합실 B4층 외부 E/V 옆 (게이트외),05:00~24:00,True,True,True
 한강진,Hangangjin Station,official (Seoul Metro OA-2751),ハンガンジン,汉江镇,6,Inside fare gates,改札内,检票口内,B1,1 또는2 또는3,대합실 B1층 임대상가(gs25)옆,05:00~24:00,True,True,True
