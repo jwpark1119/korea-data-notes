@@ -118,8 +118,14 @@
     {
      "date": "2026-12-28",
      "file": "station_aliases.csv",
-     "ko": "처음 공개했습니다. 1,854행입니다.",
-     "en": "First published, 1,854 rows."
+     "ko": "옛 이름 등 16행을 더해 1,838행에서 1,854행이 됐습니다. 역마다 위치(위도, 경도, 출처)와 일본어·중국어 이름 열을 넣고, 비어 있던 영어 이름 404행을 채웠습니다.",
+     "en": "16 rows added, mostly former names: 1,838 to 1,854. New columns with the position of each station (latitude, longitude, source) and its Japanese and Chinese names; 404 empty English names filled."
+    },
+    {
+     "date": "2026-12-28",
+     "file": "station_aliases.csv",
+     "ko": "처음 공개했습니다. 1,838행입니다.",
+     "en": "First published, 1,838 rows."
     }
    ],
    "region_en": "Seoul and the capital region, South Korea",
@@ -818,15 +824,15 @@
    "changes": [
     {
      "date": "2026-12-28",
-     "file": "station_toilets.csv",
-     "ko": "station_toilets.csv: 역 자료끼리 연결할 수 있도록 station_key 열을 넣었습니다. 다른 내용은 그대로입니다.",
-     "en": "station_toilets.csv: Column station_key added, so that the station files can be joined. Nothing else changed."
-    },
-    {
-     "date": "2026-12-28",
      "file": "seoul_station_diaper_tables.csv",
      "ko": "seoul_station_diaper_tables.csv: 처음 공개했습니다. 317행입니다.",
      "en": "seoul_station_diaper_tables.csv: First published, 317 rows."
+    },
+    {
+     "date": "2026-12-28",
+     "file": "station_toilets.csv",
+     "ko": "station_toilets.csv: 역 자료끼리 연결할 수 있도록 station_key 열을 넣었습니다. 다른 내용은 그대로입니다.",
+     "en": "station_toilets.csv: Column station_key added, so that the station files can be joined. Nothing else changed."
     },
     {
      "date": "2026-12-26",
@@ -2338,17 +2344,17 @@
    "id": "seoul-pharmacy-hours",
    "title_en": "Seoul pharmacy and general hospital hours, with Sundays and holidays",
    "title_ko": "서울 약국·종합병원 운영시간 (일요일·공휴일·야간)",
-   "description_en": "One row is one pharmacy or general hospital in Seoul: 5,646 pharmacies and 59 hospitals, with the hours listed for each weekday, Sunday and public holidays, the address, phone number and position. Collected on 17 December 2026.",
-   "description_ko": "한 행이 서울의 약국 또는 종합병원 한 곳입니다. 약국 5,646곳과 종합병원 59곳의 요일별, 일요일, 공휴일 운영시간과 주소, 전화번호, 위치가 있습니다. 2026년 12월 17일에 받은 자료입니다.",
+   "description_en": "One row is one pharmacy or general hospital in Seoul: 5,652 pharmacies and 59 hospitals, with the hours listed for each weekday, Sunday and public holidays, the address, phone number and position. Collected on 28 December 2026.",
+   "description_ko": "한 행이 서울의 약국 또는 종합병원 한 곳입니다. 약국 5,652곳과 종합병원 59곳의 요일별, 일요일, 공휴일 운영시간과 주소, 전화번호, 위치가 있습니다. 2026년 12월 28일에 받은 자료입니다.",
    "page_en": "https://datapottery.com/en/data/seoul-pharmacy-hours/",
    "page_ko": "https://datapottery.com/ko/data/seoul-pharmacy-hours/",
    "files": [
     {
      "download": "https://datapottery.com/data/medical_hours_public.csv",
      "format": "text/csv",
-     "bytes": 3867638,
-     "sha256": "43ecc975eeebf9571ca9fa739f1d9d16ae18c900a9e92f06681a3d055cfb0185",
-     "rows": 5705,
+     "bytes": 3856981,
+     "sha256": "fa49b574325c6be5302b1e3fb03b7fb3570817e8b55300cab2f2b418351d7498",
+     "rows": 5711,
      "about_en": "",
      "about_ko": "",
      "columns": [
@@ -2580,11 +2586,11 @@
      ]
     }
    ],
-   "data_date_en": "as listed on 2026-12-17",
-   "data_date_ko": "2026-12-17 등록 내용",
-   "fetched_at": "2026-12-17",
+   "data_date_en": "as listed on 2026-12-28",
+   "data_date_ko": "2026-12-28 등록 내용",
+   "fetched_at": "2026-12-28",
    "updated": "2026-12-28",
-   "fetched_last": "2026-12-17",
+   "fetched_last": "2026-12-28",
    "source_cycle_en": "continuous (the portal says: real time)",
    "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
    "cycle_note_en": "",
@@ -2606,17 +2612,17 @@
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
-    "4,103 of the 5,705 rows list no holiday hours. Not listed does not mean closed.",
+    "4,101 of the 5,711 rows list no holiday hours. Not listed does not mean closed.",
     "Pharmacies enter their own hours and can change them. Call before you go. In an emergency call 119.",
-    "180 rows for Sunday and 102 for holidays are marked conflict because the sources disagree.",
-    "188 pharmacies have weekday and Saturday hours only.",
+    "181 rows for Sunday and 103 for holidays are marked conflict because the sources disagree.",
+    "195 pharmacies have weekday and Saturday hours only.",
     "Closing times after midnight continue past 2400: 2500 is 01:00 the next day."
    ],
    "limits_ko": [
-    "5,705행 중 4,103행은 공휴일 시간이 적혀 있지 않습니다. 쉰다는 뜻은 아닙니다.",
+    "5,711행 중 4,101행은 공휴일 시간이 적혀 있지 않습니다. 쉰다는 뜻은 아닙니다.",
     "약국이 직접 등록한 시간이라 바뀔 수 있습니다. 가기 전에 전화로 확인하세요. 응급 상황은 119입니다.",
-    "일요일 180행, 공휴일 102행은 자료끼리 달라서 conflict로 표시했습니다.",
-    "약국 188곳은 평일과 토요일 시간만 있습니다.",
+    "일요일 181행, 공휴일 103행은 자료끼리 달라서 conflict로 표시했습니다.",
+    "약국 195곳은 평일과 토요일 시간만 있습니다.",
     "자정을 넘겨 닫는 시각은 2400을 넘겨 적습니다. 2500은 다음 날 01:00입니다."
    ],
    "sources": [
@@ -2825,8 +2831,8 @@
     {
      "download": "https://datapottery.com/data/seoul_emergency_rooms.csv",
      "format": "text/csv",
-     "bytes": 28241,
-     "sha256": "269fcbc31258526d9a1745cba40635f5123d2e4ebf717bb94013dd5c9a84fcac",
+     "bytes": 28239,
+     "sha256": "b99adcbe9a5258b05d3247d873c27801ebe636dfcec8508e560c6128c5950db6",
      "rows": 75,
      "about_en": "",
      "about_ko": "",
@@ -3310,8 +3316,14 @@
     {
      "date": "2026-12-28",
      "file": "korea_drug_recalls_2026.csv",
-     "ko": "처음 공개했습니다. 325행입니다.",
-     "en": "First published, 325 rows."
+     "ko": "회수 4건을 더해 321행에서 325행이 됐고, 3행의 승인일이 달라졌습니다. 유효성분 열 3개도 넣었습니다.",
+     "en": "Four recalls added, 321 to 325 rows, and approval dates changed in three rows. Three columns on the active ingredient added."
+    },
+    {
+     "date": "2026-12-28",
+     "file": "korea_drug_recalls_2026.csv",
+     "ko": "처음 공개했습니다. 321행입니다.",
+     "en": "First published, 321 rows."
     }
    ],
    "region_en": "South Korea",
@@ -3956,15 +3968,15 @@
    "changes": [
     {
      "date": "2026-12-28",
-     "file": "seoul_sokcho_cancelled_apartment_sales_2026.csv",
-     "ko": "seoul_sokcho_cancelled_apartment_sales_2026.csv: 처음 공개했습니다. 2,022행입니다.",
-     "en": "seoul_sokcho_cancelled_apartment_sales_2026.csv: First published, 2,022 rows."
-    },
-    {
-     "date": "2026-12-28",
      "file": "seoul_sokcho_apartment_sales_2026.zip",
      "ko": "seoul_sokcho_apartment_sales_2026.zip: 처음 공개했습니다. 63,723행입니다.",
      "en": "seoul_sokcho_apartment_sales_2026.zip: First published, 63,723 rows."
+    },
+    {
+     "date": "2026-12-28",
+     "file": "seoul_sokcho_cancelled_apartment_sales_2026.csv",
+     "ko": "seoul_sokcho_cancelled_apartment_sales_2026.csv: 처음 공개했습니다. 2,022행입니다.",
+     "en": "seoul_sokcho_cancelled_apartment_sales_2026.csv: First published, 2,022 rows."
     }
    ],
    "region_en": "Seoul and Sokcho, South Korea",
@@ -4263,8 +4275,14 @@
     {
      "date": "2026-12-28",
      "file": "kr_product_recalls.csv",
-     "ko": "처음 공개했습니다. 4,331행입니다.",
-     "en": "First published, 4,331 rows."
+     "ko": "리콜 1건(전기요)을 더해 4,330행에서 4,331행이 됐습니다. 다른 1행은 원자료에서 인증번호가 지워져 빈칸이 됐습니다.",
+     "en": "One recall added (an electric blanket), 4,330 to 4,331 rows. In one other row the source removed the certificate number."
+    },
+    {
+     "date": "2026-12-28",
+     "file": "kr_product_recalls.csv",
+     "ko": "처음 공개했습니다. 4,330행입니다.",
+     "en": "First published, 4,330 rows."
     }
    ],
    "region_en": "South Korea",
@@ -4413,8 +4431,14 @@
     {
      "date": "2026-12-28",
      "file": "kr_listed_overseas_recalls.zip",
-     "ko": "처음 공개했습니다. 34,529행입니다.",
-     "en": "First published, 34,529 rows."
+     "ko": "새로 등록된 리콜 26건을 더해 34,503행에서 34,529행이 됐습니다.",
+     "en": "26 newly listed recalls added, 34,503 to 34,529 rows."
+    },
+    {
+     "date": "2026-12-28",
+     "file": "kr_listed_overseas_recalls.zip",
+     "ko": "처음 공개했습니다. 34,503행입니다.",
+     "en": "First published, 34,503 rows."
     }
    ],
    "region_en": "Recalls from other countries, listed in South Korea",
@@ -4641,19 +4665,19 @@
   },
   {
    "id": "seoul-visitseoul-places",
-   "title_en": "Seoul sights, restaurants and shops in five languages: 2,725 VisitSeoul places",
-   "title_ko": "서울 관광지·음식점·쇼핑 2,725곳의 5개 언어 이름과 주소",
-   "description_en": "One row is one place in one language, from VisitSeoul, the city's official travel site: 581 sights, 1,774 restaurants and 370 shopping places in 11,077 rows, fetched on 17 December 2026. The same place has the same place_id in Korean, English, Japanese, simplified and traditional Chinese.",
-   "description_ko": "서울시 공식 관광 사이트 비짓서울에 실린 장소입니다. 한 행이 장소 한 곳의 한 언어이고, 관광지 581곳, 음식점 1,774곳, 쇼핑 370곳이 11,077행에 들어 있습니다. 같은 장소는 한국어, 영어, 일본어, 중국어 간체·번체에서 place_id가 같습니다. 2026년 12월 17일에 받았습니다.",
+   "title_en": "Seoul sights, restaurants and shops in five languages: 2,765 VisitSeoul places",
+   "title_ko": "서울 관광지·음식점·쇼핑 2,765곳의 5개 언어 이름과 주소",
+   "description_en": "One row is one place in one language, from VisitSeoul, the city's official travel site: 585 sights, 1,799 restaurants and 381 shopping places in 11,242 rows, fetched on 28 December 2026. The same place has the same place_id in Korean, English, Japanese, simplified and traditional Chinese.",
+   "description_ko": "서울시 공식 관광 사이트 비짓서울에 실린 장소입니다. 한 행이 장소 한 곳의 한 언어이고, 관광지 585곳, 음식점 1,799곳, 쇼핑 381곳이 11,242행에 들어 있습니다. 같은 장소는 한국어, 영어, 일본어, 중국어 간체·번체에서 place_id가 같습니다. 2026년 12월 28일에 받았습니다.",
    "page_en": "https://datapottery.com/en/data/seoul-visitseoul-places/",
    "page_ko": "https://datapottery.com/ko/data/seoul-visitseoul-places/",
    "files": [
     {
      "download": "https://datapottery.com/data/seoul_visitseoul_places.csv",
      "format": "text/csv",
-     "bytes": 5457223,
-     "sha256": "8f4cebc0d2343486c66c2dfc6dccd2ffa80aad4722698cd50c3c4f307c76b241",
-     "rows": 11077,
+     "bytes": 5561494,
+     "sha256": "74e36a54856a7656653ece263a5486c2a898877dd3e3303fc48cc866a6f39403",
+     "rows": 11242,
      "about_en": "",
      "about_ko": "",
      "columns": [
@@ -4785,16 +4809,22 @@
      ]
     }
    ],
-   "data_date_en": "2026-12-17",
-   "data_date_ko": "2026-12-17",
-   "fetched_at": "2026-12-17",
+   "data_date_en": "2026-12-28",
+   "data_date_ko": "2026-12-28",
+   "fetched_at": "2026-12-28",
    "updated": "2026-12-28",
-   "fetched_last": "2026-12-17",
+   "fetched_last": "2026-12-28",
    "source_cycle_en": "on the 7th of each month",
    "source_cycle_ko": "매월 7일",
    "cycle_note_en": "The portal says the 7th of each month, but on 2026-12-28 it gave that same day as the last update, so the data probably changes more often.",
    "cycle_note_ko": "포털에 적힌 주기는 매월 7일이지만, 2026-12-28에 본 데이터 갱신일은 같은 날이었습니다. 실제로는 더 자주 바뀌는 것으로 보입니다.",
    "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_visitseoul_places.csv",
+     "ko": "버스를 타고 가는 38곳(173행)의 station_m을 비웠습니다. 역이 아니라 버스 정류장에서 잰 거리였습니다.",
+     "en": "station_m emptied for 38 places reached by bus (173 rows): the distance was measured from the bus stop, not from the station."
+    },
     {
      "date": "2026-12-28",
      "file": "seoul_visitseoul_places.csv",
@@ -4805,21 +4835,21 @@
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
-    "1,692 of the 2,725 places have all five languages.",
+    "1,714 of the 2,765 places have all five languages.",
     "No positions (latitude and longitude).",
-    "Only sights have opening and closing days, and not all of them. For restaurants and shops both columns are always empty: that does not mean they open every day. Some give days in the hours column. Hours are VisitSeoul's own text as of 17 December 2026; check with the place before you go.",
+    "Only sights have opening and closing days, and not all of them. For restaurants and shops both columns are always empty: that does not mean they open every day. Some give days in the hours column. Hours are VisitSeoul's own text as of 28 December 2026; check with the place before you go.",
     "station_m is the distance given in VisitSeoul's subway directions. Where the way goes by bus it is empty; station_m_basis says why.",
-    "VisitSeoul masks the phone number as *** in 2,232 rows. We removed 216 mobile numbers; the cell says [연락처 삭제].",
+    "VisitSeoul masks the phone number as *** in 2,272 rows. We removed 222 mobile numbers; the cell says [연락처 삭제].",
     "Some cells have line breaks, so open the file with a program that reads CSV properly.",
     "15 rows are outside Seoul and 8 are not settled; see the column in_seoul.",
     "Some addresses in page_url no longer open, although VisitSeoul's data still lists them."
    ],
    "limits_ko": [
-    "2,725곳 중 다섯 언어가 모두 있는 곳은 1,692곳입니다.",
+    "2,765곳 중 다섯 언어가 모두 있는 곳은 1,714곳입니다.",
     "위도와 경도는 없습니다.",
-    "운영일과 쉬는 날은 관광지에만 있고, 관광지도 일부는 비어 있습니다. 음식점과 쇼핑은 두 열이 모두 빈칸인데, 매일 연다는 뜻이 아닙니다. 요일이 이용 시간 열에 적힌 곳도 있습니다. 이용 시간은 2026년 12월 17일에 비짓서울에 적혀 있던 글 그대로이니 가기 전에 확인하세요.",
+    "운영일과 쉬는 날은 관광지에만 있고, 관광지도 일부는 비어 있습니다. 음식점과 쇼핑은 두 열이 모두 빈칸인데, 매일 연다는 뜻이 아닙니다. 요일이 이용 시간 열에 적힌 곳도 있습니다. 이용 시간은 2026년 12월 28일에 비짓서울에 적혀 있던 글 그대로이니 가기 전에 확인하세요.",
     "station_m은 비짓서울의 지하철 안내에 적힌 거리입니다. 역에서 버스를 타고 가는 곳은 비워 두었고, 이유는 station_m_basis에 있습니다.",
-    "2,232행은 비짓서울이 전화번호를 ***로 가렸습니다. 휴대전화 번호 216개는 저희가 지우고 [연락처 삭제]로 적었습니다.",
+    "2,272행은 비짓서울이 전화번호를 ***로 가렸습니다. 휴대전화 번호 222개는 저희가 지우고 [연락처 삭제]로 적었습니다.",
     "줄바꿈이 들어 있는 칸이 있습니다. CSV를 제대로 읽는 프로그램으로 여세요.",
     "15행은 서울 밖이고 8행은 확인하지 못했습니다. in_seoul 열에 표시했습니다.",
     "page_url 주소 중에는 비짓서울 자료에 남아 있지만 열리지 않는 것이 있습니다."
@@ -5007,19 +5037,19 @@
   },
   {
    "id": "seoul-public-wifi",
-   "title_en": "Free public Wi-Fi in Seoul: 26,295 access points with place and nearest station",
-   "title_ko": "서울 무료 공공와이파이 26,295대: 설치 장소와 가까운 역",
-   "description_en": "One row is one access point of the city's free public Wi-Fi, from Seoul Open Data Plaza, fetched on 17 December 2026: 13,334 indoors and 12,961 outdoors, in streets, parks, bus stops, community centers and public buildings. We added the nearest subway station.",
-   "description_ko": "한 행이 서울시 무료 공공와이파이 공유기 한 대입니다. 2026년 12월 17일에 서울 열린데이터광장에서 받았고 실내 13,334대, 실외 12,961대입니다. 거리, 공원, 버스정류소, 주민센터, 공공건물 등에 있습니다. 가까운 지하철역은 저희가 계산해 넣었습니다.",
+   "title_en": "Free public Wi-Fi in Seoul: 26,599 access points with place and nearest station",
+   "title_ko": "서울 무료 공공와이파이 26,599대: 설치 장소와 가까운 역",
+   "description_en": "One row is one access point of the city's free public Wi-Fi, from Seoul Open Data Plaza, fetched on 28 December 2026: 13,452 indoors and 13,147 outdoors, in streets, parks, bus stops, community centers and public buildings. We added the nearest subway station.",
+   "description_ko": "한 행이 서울시 무료 공공와이파이 공유기 한 대입니다. 2026년 12월 28일에 서울 열린데이터광장에서 받았고 실내 13,452대, 실외 13,147대입니다. 거리, 공원, 버스정류소, 주민센터, 공공건물 등에 있습니다. 가까운 지하철역은 저희가 계산해 넣었습니다.",
    "page_en": "https://datapottery.com/en/data/seoul-public-wifi/",
    "page_ko": "https://datapottery.com/ko/data/seoul-public-wifi/",
    "files": [
     {
      "download": "https://datapottery.com/data/seoul_public_wifi.zip",
      "format": "application/zip",
-     "bytes": 446101,
-     "sha256": "4586d8cf6dc175149023de9ba2f1dc41fa136026211ac8e9a80734d980e76f35",
-     "rows": 26295,
+     "bytes": 451091,
+     "sha256": "b7c273a7970723475f4adae8707d998a50e65720245fefa048fa83dba5a06987",
+     "rows": 26599,
      "about_en": "",
      "about_ko": "",
      "columns": [
@@ -5111,11 +5141,11 @@
      ]
     }
    ],
-   "data_date_en": "2026-12-17",
-   "data_date_ko": "2026-12-17",
-   "fetched_at": "2026-12-17",
+   "data_date_en": "2026-12-28",
+   "data_date_ko": "2026-12-28",
+   "fetched_at": "2026-12-28",
    "updated": "2026-12-28",
-   "fetched_last": "2026-12-17",
+   "fetched_last": "2026-12-28",
    "source_cycle_en": "once a week",
    "source_cycle_ko": "매주 1회",
    "cycle_note_en": "",
