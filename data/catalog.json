@@ -1,0 +1,2583 @@
+{
+ "name": "Seoul and Korea open data, cleaned and ready to use",
+ "publisher": "Data Pottery Studio",
+ "url": "https://datapottery.com/en/data/",
+ "updated": "2026-12-28",
+ "datasets": [
+  {
+   "id": "seoul-station-keys",
+   "title_en": "Seoul station name key: match every spelling to one station",
+   "title_ko": "서울 지하철역 이름 연결표: 표기가 달라도 같은 역 찾기",
+   "description_en": "One row is one Korean spelling of a station name in one source: 1,838 rows with 626 different spellings of 404 stations in Seoul and the surrounding area. Every spelling points to one station_key, and the station numbers from the national standard data are included. Use it to join station files that write names differently.",
+   "description_ko": "한 행은 자료 하나에 적힌 역 이름 표기 하나입니다. 서울과 수도권 404개 역의 서로 다른 표기 626가지가 1,838행에 들어 있습니다. 표기마다 역 하나를 가리키는 station_key가 있고, 전국 표준데이터의 역번호도 함께 있습니다. 역 이름을 다르게 적은 자료들을 연결할 때 씁니다.",
+   "page_en": "https://datapottery.com/en/data/seoul-station-keys/",
+   "page_ko": "https://datapottery.com/ko/data/seoul-station-keys/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/station_aliases.csv",
+     "format": "text/csv",
+     "bytes": 234504,
+     "sha256": "528152bd9702b87db59d0b12a63b34f21364f550518ee89eeb85b5d7fb21d0c9",
+     "rows": 1838,
+     "about_en": "",
+     "about_ko": "",
+     "columns": [
+      {
+       "name": "station_key",
+       "en": "Our key for one station, the same in every station file",
+       "ko": "역 하나를 가리키는 키. 모든 역 파일에서 같음"
+      },
+      {
+       "name": "station_ids",
+       "en": "Station numbers (not unique nationwide; do not join on them alone)",
+       "ko": "역번호 (전국에서 겹치므로 단독 사용 금지)"
+      },
+      {
+       "name": "station_line_ids",
+       "en": "Station number@line name",
+       "ko": "역번호@노선명"
+      },
+      {
+       "name": "name_ko",
+       "en": "Name (Korean)",
+       "ko": "이름"
+      },
+      {
+       "name": "name_key",
+       "en": "Name normalised for matching",
+       "ko": "비교용으로 정리한 이름"
+      },
+      {
+       "name": "source",
+       "en": "standard, official, timetable: spelling in that official file. renamed: former or new name. card: our key. search: search form made by us",
+       "ko": "standard·official·timetable은 해당 공식 자료의 표기, renamed는 바뀐 이름, card는 저희 키, search는 저희가 만든 검색용 표기"
+      },
+      {
+       "name": "role",
+       "en": "primary name or alias",
+       "ko": "대표 이름(primary)·별칭(alias)"
+      },
+      {
+       "name": "field_checked",
+       "en": "Checked on site",
+       "ko": "현장 확인 여부"
+      },
+      {
+       "name": "note",
+       "en": "Note",
+       "ko": "메모"
+      },
+      {
+       "name": "checked",
+       "en": "Date checked",
+       "ko": "확인일"
+      },
+      {
+       "name": "name_en",
+       "en": "Former English name (only on those rows)",
+       "ko": "예전 영어 이름 (해당 행만)"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "2026-06-30 (standard data), 2026-09-01 (timetable)",
+   "data_date_ko": "2026-06-30 (표준데이터), 2026-09-01 (시각표)",
+   "fetched_at": "2026-12-14 ~ 2026-12-25",
+   "updated": "2026-12-28",
+   "region_en": "Seoul and the capital region, South Korea",
+   "region_ko": "서울과 수도권",
+   "limits_en": [
+    "Station numbers repeat between cities. Use station_line_ids (number@line) and capital-region stations only.",
+    "We compared files, not the signs at the stations.",
+    "Stations that opened after the source dates are missing."
+   ],
+   "limits_ko": [
+    "역번호는 다른 도시의 역과 겹칩니다. 수도권 역에만, 노선까지 적힌 station_line_ids로 연결하세요.",
+    "자료끼리 비교한 결과이며 역 간판을 확인하지는 않았습니다.",
+    "자료 날짜 뒤에 문을 연 역은 없습니다."
+   ],
+   "sources": [
+    {
+     "name": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "id": "OA-2751",
+     "url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: station names in several languages (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "id": "OA-15442",
+     "url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: stations by line (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "전국도시철도역사정보표준데이터",
+     "id": "data.go.kr 15013205",
+     "url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "전국도시철도역사정보표준데이터",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "National standard data on urban rail stations",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "국가철도공단_RAFIS_역 정보_20240816",
+     "id": "data.go.kr 15132601",
+     "url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국가철도공단_RAFIS_역 정보_20240816",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Korea National Railway: RAFIS station information, file of 2024-08-16",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울교통공사_서울 도시철도 열차운행시각표_20260901",
+     "id": "data.go.kr 15098251",
+     "url": "https://www.data.go.kr/data/15098251/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15098251/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울교통공사_서울 도시철도 열차운행시각표_20260901",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: urban rail timetable, file of 2026-09-01",
+     "licence_en": "no restriction on use"
+    }
+   ],
+   "licence": {
+    "en": "No restriction on use, as stated on the source pages",
+    "ko": "이용허락범위 제한 없음(출처 페이지 표기)",
+    "url": "https://www.data.go.kr/data/15013205/standard.do"
+   }
+  },
+  {
+   "id": "seoul-station-names",
+   "title_en": "Seoul subway station names in English, Japanese and Chinese",
+   "title_ko": "서울 지하철역 영어·일본어·중국어 이름",
+   "description_en": "One row is one station: its Korean name with the official English, Japanese and Chinese names and, for most stations, the hanja. 405 stations in 406 rows, because Seoul Station is listed twice (서울 and 서울역). Stations outside the city limits that Seoul's lines reach are included. The basis column names the source of each row.",
+   "description_ko": "한 행이 역 하나입니다. 한국어 역명에 공식 영어·일본어·중국어 이름을 붙였고, 대부분은 한자도 있습니다. 405개 역이 406행에 있습니다. 서울역이 '서울'과 '서울역' 두 행으로 들어 있기 때문입니다. 서울 밖 수도권 역도 포함됩니다. 행마다 어느 자료의 이름인지 basis 열에 적었습니다.",
+   "page_en": "https://datapottery.com/en/data/seoul-station-names/",
+   "page_ko": "https://datapottery.com/ko/data/seoul-station-names/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/station_names.csv",
+     "format": "text/csv",
+     "bytes": 66745,
+     "sha256": "eb855b891dd152cda2269a27b7ca6b0e1a6235649acf213f5e4749061cc46b85",
+     "rows": 406,
+     "about_en": "",
+     "about_ko": "",
+     "columns": [
+      {
+       "name": "station_ko_graph",
+       "en": "Short station name; every value is in the station name key",
+       "ko": "짧은 역 이름. 모두 역 이름 연결표에 있음"
+      },
+      {
+       "name": "station_ko_official",
+       "en": "Station name as in the source; every value is in the station name key",
+       "ko": "원자료의 역 이름. 모두 역 이름 연결표에 있음"
+      },
+      {
+       "name": "en",
+       "en": "Station name (English)",
+       "ko": "역 이름 (영어)"
+      },
+      {
+       "name": "ja",
+       "en": "Station name (Japanese, katakana)",
+       "ko": "역 이름 (일본어 가타카나)"
+      },
+      {
+       "name": "zh",
+       "en": "Station name (Chinese)",
+       "ko": "역 이름 (중국어)"
+      },
+      {
+       "name": "hanja",
+       "en": "Station name (Hanja)",
+       "ko": "역 이름 (한자)"
+      },
+      {
+       "name": "lines_seoul_metro",
+       "en": "Lines",
+       "ko": "노선"
+      },
+      {
+       "name": "basis",
+       "en": "Source of the names in this row",
+       "ko": "이 행의 이름이 나온 자료"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "2026-06-30 (standard data); other names differ, see the basis column",
+   "data_date_ko": "2026-06-30 (표준데이터), 나머지 이름은 basis 열 참고",
+   "fetched_at": "2026-12-14 ~ 2026-12-26",
+   "updated": "2026-12-28",
+   "region_en": "Seoul and the capital region, South Korea",
+   "region_ko": "서울과 수도권",
+   "limits_en": [
+    "Names come from published files; we have not compared them with the signs.",
+    "Hanja is empty where no official source gives it.",
+    "Some names were read in December 2026, others come from files of 2021 and 2024. The basis column says which.",
+    "11 stations have no hanja name. Japanese names are in katakana, a few with kanji in brackets; Seongnam (석남) is in kanji only."
+   ],
+   "limits_ko": [
+    "공개된 자료의 이름이며 역 간판과 비교하지는 않았습니다.",
+    "공식 자료에 한자가 없는 역은 빈칸입니다.",
+    "2026년 12월에 확인한 이름도 있고 2021년, 2024년 파일에서 온 이름도 있습니다. basis 열에서 구분할 수 있습니다.",
+    "한자 이름이 없는 역은 11곳입니다. 일본어 이름은 가타카나이고, 몇 곳은 괄호 안에 한자가 함께 있습니다. 석남은 한자만 있습니다."
+   ],
+   "sources": [
+    {
+     "name": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "id": "OA-2751",
+     "url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: station names in several languages (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "id": "OA-15442",
+     "url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: stations by line (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "전국도시철도역사정보표준데이터",
+     "id": "data.go.kr 15013205",
+     "url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "전국도시철도역사정보표준데이터",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "National standard data on urban rail stations",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "국가철도공단_RAFIS_역 정보_20240816",
+     "id": "data.go.kr 15132601",
+     "url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국가철도공단_RAFIS_역 정보_20240816",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Korea National Railway: RAFIS station information, file of 2024-08-16",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울교통공사 일본어·중국어 노선도 (11개 이름의 표기 확인)",
+     "id": "seoulmetro-map",
+     "url": "http://www.seoulmetro.co.kr/kr/cyberStation.do",
+     "licence": "이용 조건 표시를 찾지 못함 (홈페이지 하단: Copyright 2017. 서울교통공사 All right reserved.)",
+     "licence_url": "http://www.seoulmetro.co.kr/kr/page.do?menuIdx=897",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울교통공사 일본어·중국어 노선도 (11개 이름의 표기 확인)",
+     "licence_ko": "이용 조건 표시를 찾지 못함 (홈페이지 하단: Copyright 2017. 서울교통공사 All right reserved.)",
+     "note": {
+      "en": "Seoul Metro's Japanese and Chinese route maps. Used only to settle the spelling of 11 names; no licence is stated there.",
+      "ko": "서울교통공사 일본어·중국어 노선도. 이름 11개의 표기를 확인하는 데만 썼습니다. 이용 조건은 적혀 있지 않습니다."
+     },
+     "name_en": "Seoul Metro's Japanese and Chinese route maps. Used only to settle the spelling of 11 names; no licence is stated there."
+    }
+   ],
+   "licence": {
+    "en": "No restriction on use, as stated on the source pages",
+    "ko": "이용허락범위 제한 없음(출처 페이지 표기)",
+    "url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do"
+   }
+  },
+  {
+   "id": "seoul-last-trains",
+   "title_en": "Seoul subway last trains by station, line and day",
+   "title_ko": "서울 지하철 막차 시간 데이터 (평일·토요일·휴일)",
+   "description_en": "One row is one of the last three trains at a station, for one line, direction and type of day (weekday, Saturday, Sunday and holiday), with the time and where the train ends. 8,019 rows for lines 1 to 9, from the regular timetable file dated 1 September 2026.",
+   "description_ko": "한 행은 어느 역의 마지막 열차 3편 중 하나입니다. 노선, 방향, 요일 구분(평일·토요일·일요일과 공휴일)마다 출발 시각과 종착역이 있습니다. 1~9호선 8,019행이며, 2026년 9월 1일 자 정규 시간표 파일로 만들었습니다.",
+   "page_en": "https://datapottery.com/en/data/seoul-last-trains/",
+   "page_ko": "https://datapottery.com/ko/data/seoul-last-trains/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/last_trains.csv",
+     "format": "text/csv",
+     "bytes": 902760,
+     "sha256": "a8b03adc642dcddd5f17f75dfaf45153c724ac0b7eeb02a74d264b2a85535066",
+     "rows": 8019,
+     "about_en": "",
+     "about_ko": "",
+     "columns": [
+      {
+       "name": "station_ko",
+       "en": "Station name",
+       "ko": "역 이름"
+      },
+      {
+       "name": "station_en",
+       "en": "Station name (English)",
+       "ko": "역 이름 (영어)"
+      },
+      {
+       "name": "station_en_basis",
+       "en": "Basis of the English station name",
+       "ko": "영어 역 이름의 근거"
+      },
+      {
+       "name": "line",
+       "en": "Line number",
+       "ko": "호선 번호"
+      },
+      {
+       "name": "direction_code",
+       "en": "Direction code (UP, DOWN; line 2 loop: IN inner, OUT outer)",
+       "ko": "방향 코드 (UP 상행, DOWN 하행, 2호선 순환은 IN 내선·OUT 외선)"
+      },
+      {
+       "name": "next_station_ko",
+       "en": "Next station",
+       "ko": "다음 역"
+      },
+      {
+       "name": "day_type",
+       "en": "Day type (DAY weekday, SAT Saturday, END Sunday and holidays)",
+       "ko": "요일 구분 (DAY 평일, SAT 토요일, END 일요일·공휴일)"
+      },
+      {
+       "name": "rank_from_last",
+       "en": "Rank from the end (1 = last train)",
+       "ko": "뒤에서 몇 번째 열차인지 (1 = 막차)"
+      },
+      {
+       "name": "departure_hhmm_24plus",
+       "en": "Departure time (after midnight as 24:xx or 25:xx)",
+       "ko": "출발 시각 (자정 뒤는 24:xx, 25:xx)"
+      },
+      {
+       "name": "destination_ko",
+       "en": "Destination",
+       "ko": "종착역"
+      },
+      {
+       "name": "destination_en",
+       "en": "Destination (English)",
+       "ko": "종착역 (영어)"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "2026-09-01",
+   "data_date_ko": "2026-09-01",
+   "fetched_at": "2026-12-10",
+   "updated": "2026-12-28",
+   "region_en": "Seoul and the capital region, South Korea",
+   "region_ko": "서울과 수도권",
+   "limits_en": [
+    "This is the regular timetable. It does not show extra trains or changes around the end of the year or on special days.",
+    "Times after midnight are written 24:xx or 25:xx and belong to the day before.",
+    "Lines other than 1 to 9 are not in the file.",
+    "At stations shared with KORAIL we could not confirm that KORAIL's trains are in the source file, so a later train may exist."
+   ],
+   "limits_ko": [
+    "정규 시간표입니다. 연말이나 특별한 날의 연장·변경 운행은 나오지 않습니다.",
+    "자정이 지난 시각은 24:xx, 25:xx로 적었습니다. 전날 운행에 속합니다.",
+    "1~9호선이 아닌 노선은 없습니다.",
+    "코레일과 함께 쓰는 역은 코레일이 운행하는 열차까지 원자료에 들어 있는지 확인하지 못했습니다. 더 늦은 열차가 있을 수 있습니다."
+   ],
+   "sources": [
+    {
+     "name": "서울교통공사_서울 도시철도 열차운행시각표_20260901",
+     "id": "data.go.kr 15098251",
+     "url": "https://www.data.go.kr/data/15098251/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15098251/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울교통공사_서울 도시철도 열차운행시각표_20260901",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: urban rail timetable, file of 2026-09-01",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "id": "OA-2751",
+     "url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: station names in several languages (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "id": "OA-15442",
+     "url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: stations by line (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "전국도시철도역사정보표준데이터",
+     "id": "data.go.kr 15013205",
+     "url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "전국도시철도역사정보표준데이터",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "National standard data on urban rail stations",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "국가철도공단_RAFIS_역 정보_20240816",
+     "id": "data.go.kr 15132601",
+     "url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국가철도공단_RAFIS_역 정보_20240816",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Korea National Railway: RAFIS station information, file of 2024-08-16",
+     "licence_en": "no restriction on use"
+    }
+   ],
+   "licence": {
+    "en": "No restriction on use, as stated on the source pages",
+    "ko": "이용허락범위 제한 없음(출처 페이지 표기)",
+    "url": "https://www.data.go.kr/data/15098251/fileData.do"
+   }
+  },
+  {
+   "id": "seoul-station-toilets",
+   "title_en": "Seoul subway station toilets and changing tables",
+   "title_ko": "서울 지하철역 화장실과 기저귀 교환대 위치",
+   "description_en": "Two files with one row per station toilet, 317 toilets on lines 1 to 8 and part of line 9. The first gives the place: inside or outside the fare gates, floor, nearest exit, hours and accessible stall. The second says whether the changing table is in the men's room, the women's room or an accessible toilet.",
+   "description_ko": "역 화장실 하나가 한 행인 파일 두 개입니다. 1~8호선과 9호선 일부의 화장실 317곳이 들어 있습니다. 첫 번째 파일에는 개찰구 안팎, 층, 가까운 출구, 여는 시간, 장애인 칸이 있습니다. 두 번째 파일에는 기저귀 교환대가 남자화장실, 여자화장실, 장애인화장실 중 어디에 있는지 나옵니다.",
+   "page_en": "https://datapottery.com/en/data/seoul-station-toilets/",
+   "page_ko": "https://datapottery.com/ko/data/seoul-station-toilets/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/station_toilets.csv",
+     "format": "text/csv",
+     "bytes": 68306,
+     "sha256": "3042ade6fac4fad69b8694dcd75f315522632d51fe5b66ab04fd494bc7c4cef1",
+     "rows": 317,
+     "about_en": "location, hours, accessible stall",
+     "about_ko": "위치·시간·장애인 칸",
+     "columns": [
+      {
+       "name": "station_ko",
+       "en": "Station name",
+       "ko": "역 이름"
+      },
+      {
+       "name": "station_en",
+       "en": "Station name (English)",
+       "ko": "역 이름 (영어)"
+      },
+      {
+       "name": "station_name_basis",
+       "en": "Basis of the station name",
+       "ko": "역 이름의 근거"
+      },
+      {
+       "name": "station_ja",
+       "en": "Station name (Japanese)",
+       "ko": "역 이름 (일본어)"
+      },
+      {
+       "name": "station_zh",
+       "en": "Station name (Chinese)",
+       "ko": "역 이름 (중국어)"
+      },
+      {
+       "name": "line",
+       "en": "Line number",
+       "ko": "호선 번호"
+      },
+      {
+       "name": "gate_en",
+       "en": "Inside or outside the fare gates (English)",
+       "ko": "개찰구 안·밖 (영어)"
+      },
+      {
+       "name": "gate_ja",
+       "en": "Inside or outside the fare gates (Japanese)",
+       "ko": "개찰구 안·밖 (일본어)"
+      },
+      {
+       "name": "gate_zh",
+       "en": "Inside or outside the fare gates (Chinese)",
+       "ko": "개찰구 안·밖 (중국어)"
+      },
+      {
+       "name": "floor",
+       "en": "Floor",
+       "ko": "층"
+      },
+      {
+       "name": "near_exit",
+       "en": "Nearest exit number",
+       "ko": "가까운 출구 번호"
+      },
+      {
+       "name": "position_ko",
+       "en": "Position text as published (Korean)",
+       "ko": "위치 설명 (원문)"
+      },
+      {
+       "name": "hours",
+       "en": "Hours as published",
+       "ko": "이용 시간"
+      },
+      {
+       "name": "accessible_stall",
+       "en": "Accessible stall",
+       "ko": "장애인 화장실 여부"
+      },
+      {
+       "name": "diaper_table",
+       "en": "Baby-changing table",
+       "ko": "기저귀 교환대 여부"
+      },
+      {
+       "name": "emergency_bell",
+       "en": "Emergency bell",
+       "ko": "비상벨 여부"
+      }
+     ]
+    },
+    {
+     "download": "https://datapottery.com/data/seoul_station_diaper_tables.csv",
+     "format": "text/csv",
+     "bytes": 44105,
+     "sha256": "a760e43185839d0015a47810d8c296d719cfc8cb963bdd24ce5791365e5089ad",
+     "rows": 317,
+     "about_en": "which room has a changing table",
+     "about_ko": "기저귀 교환대가 있는 곳",
+     "columns": [
+      {
+       "name": "station_ko",
+       "en": "Station name in Korean",
+       "ko": "역 이름"
+      },
+      {
+       "name": "station_en",
+       "en": "Station name in English",
+       "ko": "영어 역 이름"
+      },
+      {
+       "name": "station_key",
+       "en": "Our key for one station, the same in every station file",
+       "ko": "역 하나를 가리키는 키. 모든 역 파일에서 같음"
+      },
+      {
+       "name": "line",
+       "en": "Line number",
+       "ko": "호선"
+      },
+      {
+       "name": "gate",
+       "en": "Inside or outside the fare gates",
+       "ko": "개찰구 안(inside) 또는 밖(outside)"
+      },
+      {
+       "name": "floor",
+       "en": "Floor: B1 is the first basement level, 1F is ground level",
+       "ko": "층. B1은 지하 1층, 1F는 지상 1층"
+      },
+      {
+       "name": "near_exit",
+       "en": "Nearest exit number",
+       "ko": "가까운 출구 번호"
+      },
+      {
+       "name": "position_ko",
+       "en": "Position note as published, in Korean",
+       "ko": "위치 설명(원자료 그대로)"
+      },
+      {
+       "name": "hours",
+       "en": "Opening hours",
+       "ko": "여는 시간"
+      },
+      {
+       "name": "men",
+       "en": "Y if there is a changing table in the men's room, N if not",
+       "ko": "남자화장실 안에 기저귀 교환대가 있으면 Y, 없으면 N"
+      },
+      {
+       "name": "men_accessible",
+       "en": "Y if there is one in the men's accessible toilet, N if not",
+       "ko": "남자 장애인화장실에 있으면 Y, 없으면 N"
+      },
+      {
+       "name": "women",
+       "en": "Y if there is one in the women's room, N if not",
+       "ko": "여자화장실 안에 있으면 Y, 없으면 N"
+      },
+      {
+       "name": "women_accessible",
+       "en": "Y if there is one in the women's accessible toilet, N if not",
+       "ko": "여자 장애인화장실에 있으면 Y, 없으면 N"
+      },
+      {
+       "name": "data_date",
+       "en": "Date of the source data",
+       "ko": "원자료의 기준 날짜"
+      },
+      {
+       "name": "source",
+       "en": "Source dataset number",
+       "ko": "원자료 번호"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "2026-02-12 (lines 1 to 8), 2026-01-31 (line 9)",
+   "data_date_ko": "2026-02-12 (1~8호선), 2026-01-31 (9호선)",
+   "fetched_at": "2026-12-11 ~ 2026-12-14",
+   "updated": "2026-12-28",
+   "region_en": "Seoul subway lines 1 to 9, South Korea",
+   "region_ko": "서울 지하철 1~9호선",
+   "limits_en": [
+    "Line 9 is covered only in the part run by Seoul Metro (15 toilets). Airport Railroad, Shinbundang and Korail stations are not in the file.",
+    "In the first file diaper_table is True on every row; use the second file to see which room.",
+    "Closures for repair are not shown."
+   ],
+   "limits_ko": [
+    "9호선은 서울교통공사가 운영하는 구간만 있습니다(15곳). 공항철도, 신분당선, 코레일 역은 없습니다.",
+    "첫 번째 파일의 diaper_table은 모든 행이 True입니다. 어느 화장실인지는 두 번째 파일에서 보세요.",
+    "공사로 닫은 화장실은 표시되지 않습니다."
+   ],
+   "sources": [
+    {
+     "name": "서울교통공사_역사공중화장실정보_20260212",
+     "id": "data.go.kr 15044453",
+     "url": "https://www.data.go.kr/data/15044453/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15044453/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울교통공사_역사공중화장실정보_20260212",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: station toilets, file of 2026-02-12",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울교통공사_9호선2_3단계 역사공중화장실정보_20260131",
+     "id": "data.go.kr 15120811",
+     "url": "https://www.data.go.kr/data/15120811/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15120811/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울교통공사_9호선2_3단계 역사공중화장실정보_20260131",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: station toilets on line 9 phases 2 and 3, file of 2026-01-31",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "id": "OA-2751",
+     "url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: station names in several languages (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "id": "OA-15442",
+     "url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: stations by line (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "전국도시철도역사정보표준데이터",
+     "id": "data.go.kr 15013205",
+     "url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "전국도시철도역사정보표준데이터",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "National standard data on urban rail stations",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "국가철도공단_RAFIS_역 정보_20240816",
+     "id": "data.go.kr 15132601",
+     "url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국가철도공단_RAFIS_역 정보_20240816",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Korea National Railway: RAFIS station information, file of 2024-08-16",
+     "licence_en": "no restriction on use"
+    }
+   ],
+   "licence": {
+    "en": "No restriction on use, as stated on the source pages",
+    "ko": "이용허락범위 제한 없음(출처 페이지 표기)",
+    "url": "https://www.data.go.kr/data/15044453/fileData.do"
+   }
+  },
+  {
+   "id": "seoul-station-lockers",
+   "title_en": "Seoul subway lockers: sizes, fees and numbers",
+   "title_ko": "서울 지하철역 물품보관함 크기·요금·개수",
+   "description_en": "One row is one size of locker with one fee at a station, for one operator and line: 886 rows, 6,730 lockers at 249 Seoul stations. It has the fee, the number of lockers, where they stand and whether the station has a staffed luggage counter.",
+   "description_ko": "한 행은 역, 운영 기관, 노선, 크기, 요금이 같은 보관함 묶음입니다. 서울 249개 역의 보관함 6,730개가 886행에 들어 있습니다. 요금, 개수, 위치, 직원이 있는 짐 보관소가 있는지 나옵니다.",
+   "page_en": "https://datapottery.com/en/data/seoul-station-lockers/",
+   "page_ko": "https://datapottery.com/ko/data/seoul-station-lockers/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/station_lockers.csv",
+     "format": "text/csv",
+     "bytes": 547625,
+     "sha256": "83d4e2dc09a085c84d2f035724f725a400147071af6de125d42f01f2abca927e",
+     "rows": 886,
+     "about_en": "",
+     "about_ko": "",
+     "columns": [
+      {
+       "name": "station_key",
+       "en": "Our key for one station, the same in every station file",
+       "ko": "역 하나를 가리키는 키. 모든 역 파일에서 같음"
+      },
+      {
+       "name": "station_line_ids",
+       "en": "Station number@line name",
+       "ko": "역번호@노선명"
+      },
+      {
+       "name": "name_ko",
+       "en": "Name (Korean)",
+       "ko": "이름"
+      },
+      {
+       "name": "name_en",
+       "en": "Name (English)",
+       "ko": "이름 (영어)"
+      },
+      {
+       "name": "name_ja",
+       "en": "Name (Japanese)",
+       "ko": "이름 (일본어)"
+      },
+      {
+       "name": "name_zh",
+       "en": "Name (Chinese, simplified)",
+       "ko": "이름 (중국어 간체)"
+      },
+      {
+       "name": "operator_ko",
+       "en": "Operator",
+       "ko": "운영 기관"
+      },
+      {
+       "name": "line_ko",
+       "en": "Line name as published",
+       "ko": "노선 이름"
+      },
+      {
+       "name": "size_ko",
+       "en": "Size as published (소 small, 중 medium, 대 large, 기타 other)",
+       "ko": "크기 (소·중·대·기타)"
+      },
+      {
+       "name": "size_code",
+       "en": "Size code (S, M, L)",
+       "ko": "크기 코드 (S·M·L)"
+      },
+      {
+       "name": "fee_krw",
+       "en": "Fee (KRW)",
+       "ko": "요금 (원)"
+      },
+      {
+       "name": "fee_basis",
+       "en": "What the fee covers and how it was checked",
+       "ko": "몇 시간 요금인지, 어떻게 확인했는지"
+      },
+      {
+       "name": "fee_source",
+       "en": "Source of the fee",
+       "ko": "요금의 출처"
+      },
+      {
+       "name": "lockers",
+       "en": "Number of lockers",
+       "ko": "보관함 칸 수"
+      },
+      {
+       "name": "banks",
+       "en": "Number of locker banks",
+       "ko": "보관함 묶음 수"
+      },
+      {
+       "name": "positions_ko",
+       "en": "Positions as published",
+       "ko": "위치 설명 (원문)"
+      },
+      {
+       "name": "staffed_luggage_15044443",
+       "en": "Staffed luggage service (amenity file)",
+       "ko": "유인 짐 보관 여부 (편의시설 파일)"
+      },
+      {
+       "name": "currency_exchange_kiosk_15044443",
+       "en": "Currency exchange machine (amenity file)",
+       "ko": "무인 환전기 여부 (편의시설 파일)"
+      },
+      {
+       "name": "source",
+       "en": "Source",
+       "ko": "출처"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "2025-09-23 (lockers), 2026-12-16 (Seoul Metro fees)",
+   "data_date_ko": "2025-09-23 (보관함), 2026-12-16 (서울교통공사 요금)",
+   "fetched_at": "2026-12-15 ~ 2026-12-16",
+   "updated": "2026-12-28",
+   "region_en": "Seoul, South Korea",
+   "region_ko": "서울",
+   "limits_en": [
+    "It does not show whether a locker is free now.",
+    "The locker list is dated 23 September 2025. We compared Seoul Metro fees with the operator's page on 16 December 2026; other operators' fees are as of the file.",
+    "fee_basis says what the fee covers. For Seoul Metro it is the first 4 hours on a weekday.",
+    "Weekend fees and the charge for extra hours are not in the file.",
+    "The source column still names a Seoul Metro luggage page; the column taken from that page is not in this file.",
+    "The staffed luggage flag comes from the 2026-09-01 amenity file. It marks 8 stations; two of them, Suseo and Sports Complex, were not on the operator's own page on 16 December 2026."
+   ],
+   "limits_ko": [
+    "지금 비어 있는지는 나오지 않습니다.",
+    "보관함 목록은 2025년 9월 23일 자 파일입니다. 서울교통공사 요금은 2026년 12월 16일에 안내 페이지와 비교했고, 다른 기관 요금은 파일에 적힌 그대로입니다.",
+    "요금이 몇 시간 기준인지는 fee_basis 열에 있습니다. 서울교통공사는 평일 첫 4시간 요금입니다.",
+    "주말 요금과 추가 시간 요금은 들어 있지 않습니다.",
+    "source 열에는 서울교통공사 짐 보관 안내 페이지도 적혀 있지만, 그 페이지에서 옮긴 열은 이 파일에 없습니다.",
+    "직원이 있는 짐 보관소 표시는 2026년 9월 1일 자 편의시설 파일에서 왔습니다. 8개 역에 표시가 있지만, 그중 수서역과 종합운동장역은 2026년 12월 16일 운영 기관 안내 페이지에 없었습니다."
+   ],
+   "sources": [
+    {
+     "name": "국토교통부_철도역 무인 편의시설_20250923",
+     "id": "data.go.kr 15151815",
+     "url": "https://www.data.go.kr/data/15151815/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15151815/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국토교통부_철도역 무인 편의시설_20250923",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "MOLIT: unstaffed facilities at rail stations (lockers), file of 2025-09-23",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울교통공사_편의시설 현황_20260901",
+     "id": "data.go.kr 15044443",
+     "url": "https://www.data.go.kr/data/15044443/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15044443/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울교통공사_편의시설 현황_20260901",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: convenience facilities, file of 2026-09-01",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "id": "OA-2751",
+     "url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: station names in several languages (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "id": "OA-15442",
+     "url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: stations by line (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "전국도시철도역사정보표준데이터",
+     "id": "data.go.kr 15013205",
+     "url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "전국도시철도역사정보표준데이터",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "National standard data on urban rail stations",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "국가철도공단_RAFIS_역 정보_20240816",
+     "id": "data.go.kr 15132601",
+     "url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국가철도공단_RAFIS_역 정보_20240816",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Korea National Railway: RAFIS station information, file of 2024-08-16",
+     "licence_en": "no restriction on use"
+    }
+   ],
+   "licence": {
+    "en": "No restriction on use, as stated on the source pages",
+    "ko": "이용허락범위 제한 없음(출처 페이지 표기)",
+    "url": "https://www.data.go.kr/data/15151815/fileData.do"
+   }
+  },
+  {
+   "id": "seoul-step-free-transfers",
+   "title_en": "Step-free transfer routes at 81 Seoul stations",
+   "title_ko": "서울 지하철 계단 없는 환승 경로 (81개 역)",
+   "description_en": "One row is one published route from one platform to another without stairs: 846 routes at 81 stations. The steps are in Korean, with floors, and columns say whether the route uses a lift or a wheelchair platform lift.",
+   "description_ko": "한 행은 한 승강장에서 다른 노선 승강장까지 계단 없이 가는 경로 하나입니다. 81개 역의 경로 846개가 있습니다. 이동 순서가 층과 함께 적혀 있고, 엘리베이터를 타는지 휠체어 리프트를 타는지 따로 표시했습니다.",
+   "page_en": "https://datapottery.com/en/data/seoul-step-free-transfers/",
+   "page_ko": "https://datapottery.com/ko/data/seoul-step-free-transfers/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/step_free_transfers.csv",
+     "format": "text/csv",
+     "bytes": 492696,
+     "sha256": "00a5cb1f803deefa2ce11c33d068eba2d76b4bc6fcbc53b75d2d4ac6d8021b00",
+     "rows": 846,
+     "about_en": "",
+     "about_ko": "",
+     "columns": [
+      {
+       "name": "route_no",
+       "en": "Route number",
+       "ko": "경로 번호"
+      },
+      {
+       "name": "station_key",
+       "en": "Our key for one station, the same in every station file",
+       "ko": "역 하나를 가리키는 키. 모든 역 파일에서 같음"
+      },
+      {
+       "name": "station_line_ids",
+       "en": "Station number@line name",
+       "ko": "역번호@노선명"
+      },
+      {
+       "name": "name_ko",
+       "en": "Name (Korean)",
+       "ko": "이름"
+      },
+      {
+       "name": "name_en",
+       "en": "Name (English)",
+       "ko": "이름 (영어)"
+      },
+      {
+       "name": "name_ja",
+       "en": "Name (Japanese)",
+       "ko": "이름 (일본어)"
+      },
+      {
+       "name": "name_zh",
+       "en": "Name (Chinese, simplified)",
+       "ko": "이름 (중국어 간체)"
+      },
+      {
+       "name": "operator_ko",
+       "en": "Operator",
+       "ko": "운영 기관"
+      },
+      {
+       "name": "line_ko",
+       "en": "Line name as published",
+       "ko": "노선 이름"
+      },
+      {
+       "name": "from_ko",
+       "en": "Platform where you get off",
+       "ko": "내리는 승강장 (방면)"
+      },
+      {
+       "name": "to_ko",
+       "en": "Platform you change to",
+       "ko": "갈아타는 승강장 (방면)"
+      },
+      {
+       "name": "n_steps",
+       "en": "Number of steps",
+       "ko": "이동 단계 수"
+      },
+      {
+       "name": "uses",
+       "en": "elevator, wheelchair_lift or both; empty if the steps name neither",
+       "ko": "elevator 엘리베이터, wheelchair_lift 휠체어리프트. 이동 순서에 둘 다 없으면 빈칸"
+      },
+      {
+       "name": "step_free",
+       "en": "Step-free",
+       "ko": "계단 없이 갈 수 있는지"
+      },
+      {
+       "name": "needs_wheelchair_lift",
+       "en": "Needs a wheelchair platform lift",
+       "ko": "휠체어리프트가 필요한지"
+      },
+      {
+       "name": "boards_wheelchair_car",
+       "en": "True if the last step is boarding at the wheelchair space",
+       "ko": "마지막 단계가 휠체어칸 승차이면 True"
+      },
+      {
+       "name": "steps_ko",
+       "en": "Steps as published (Korean)",
+       "ko": "이동 순서 (한국어 원문)"
+      },
+      {
+       "name": "src_rows",
+       "en": "Rows in the source file",
+       "ko": "원본 행 번호"
+      },
+      {
+       "name": "source",
+       "en": "Source",
+       "ko": "출처"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "2026-08-11",
+   "data_date_ko": "2026-08-11",
+   "fetched_at": "2026-12-15",
+   "updated": "2026-12-28",
+   "region_en": "Seoul, South Korea",
+   "region_ko": "서울",
+   "limits_en": [
+    "The steps are in Korean, as published.",
+    "Broken or closed lifts are not shown.",
+    "A station that is not listed may still have a step-free route.",
+    "Routes we could not match to a station, such as those to GTX-A, are left out."
+   ],
+   "limits_ko": [
+    "이동 순서는 원자료의 문장 그대로입니다.",
+    "고장이나 점검으로 멈춘 엘리베이터는 나오지 않습니다.",
+    "목록에 없는 역에도 계단 없는 길이 있을 수 있습니다.",
+    "역과 연결하지 못한 경로(GTX-A 등)는 뺐습니다."
+   ],
+   "sources": [
+    {
+     "name": "국토교통부_철도역 환승 이동경로 정보_20260811",
+     "id": "data.go.kr 15130556",
+     "url": "https://www.data.go.kr/data/15130556/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15130556/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국토교통부_철도역 환승 이동경로 정보_20260811",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "MOLIT: transfer routes at rail stations, file of 2026-08-11",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "id": "OA-2751",
+     "url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: station names in several languages (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "id": "OA-15442",
+     "url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: stations by line (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "전국도시철도역사정보표준데이터",
+     "id": "data.go.kr 15013205",
+     "url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "전국도시철도역사정보표준데이터",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "National standard data on urban rail stations",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "국가철도공단_RAFIS_역 정보_20240816",
+     "id": "data.go.kr 15132601",
+     "url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국가철도공단_RAFIS_역 정보_20240816",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Korea National Railway: RAFIS station information, file of 2024-08-16",
+     "licence_en": "no restriction on use"
+    }
+   ],
+   "licence": {
+    "en": "No restriction on use, as stated on the source pages",
+    "ko": "이용허락범위 제한 없음(출처 페이지 표기)",
+    "url": "https://www.data.go.kr/data/15130556/fileData.do"
+   }
+  },
+  {
+   "id": "seoul-station-bicycle-racks",
+   "title_en": "Bicycle racks at Seoul stations, by exit",
+   "title_ko": "서울 지하철역 자전거 보관대, 출구별 대수",
+   "description_en": "One row is one bicycle rack at a station exit, as published by the Ministry of Land, Infrastructure and Transport: 1,191 rows at 267 stations. We added a column with the spaces for your own bicycle, without those marked as bike-share docks.",
+   "description_ko": "한 행은 역 출구에 있는 자전거 보관대 하나입니다. 국토교통부 자료로 만들었고 267개 역의 1,191행이 있습니다. 따릉이 거치대로 적힌 자리를 뺀 '내 자전거를 세울 수 있는 대수'를 열로 추가했습니다.",
+   "page_en": "https://datapottery.com/en/data/seoul-station-bicycle-racks/",
+   "page_ko": "https://datapottery.com/ko/data/seoul-station-bicycle-racks/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/seoul_station_bike_racks.csv",
+     "format": "text/csv",
+     "bytes": 196788,
+     "sha256": "c5efbea36b2e71648bb938655da277d49cdde0f64ba53ad76204936df2b370be",
+     "rows": 1191,
+     "about_en": "",
+     "about_ko": "",
+     "columns": [
+      {
+       "name": "station_key",
+       "en": "Our key for one station, the same in every station file",
+       "ko": "역 하나를 가리키는 키. 모든 역 파일에서 같음"
+      },
+      {
+       "name": "name_en",
+       "en": "Station name in English",
+       "ko": "영어 역 이름"
+      },
+      {
+       "name": "line_ko",
+       "en": "Line name as published",
+       "ko": "노선 이름"
+      },
+      {
+       "name": "exit",
+       "en": "Exit number, tidied",
+       "ko": "출구 번호(표기를 정리한 값)"
+      },
+      {
+       "name": "exit_raw",
+       "en": "Exit number as published",
+       "ko": "출구 번호(원자료 그대로)"
+      },
+      {
+       "name": "spaces",
+       "en": "Rack spaces",
+       "ko": "거치 대수"
+      },
+      {
+       "name": "own_bicycle_spaces",
+       "en": "Spaces for your own bicycle, without those the note gives to the city's bike share",
+       "ko": "내 자전거를 세울 수 있는 대수. 설명에 따릉이라고 적힌 자리는 뺐음"
+      },
+      {
+       "name": "location_ko",
+       "en": "Place note as published",
+       "ko": "위치 설명 (원문)"
+      },
+      {
+       "name": "counted",
+       "en": "Counted in totals",
+       "ko": "합계에 넣는 행인지"
+      },
+      {
+       "name": "overlap",
+       "en": "Same place as a row of another line: same, separate or unclear",
+       "ko": "다른 노선 행과 같은 곳인지: same 같음, separate 다름, unclear 불명확"
+      },
+      {
+       "name": "overlap_with",
+       "en": "The row it may overlap with",
+       "ko": "겹칠 수 있는 행"
+      },
+      {
+       "name": "ttareungyi",
+       "en": "Bike-share docks: only, part, not_counted or unclear; empty if the note does not mention them",
+       "ko": "따릉이 거치대 여부: only 전부, part 일부, not_counted 대수에 안 넣음, unclear 불명확. 언급이 없으면 빈칸"
+      },
+      {
+       "name": "ttareungyi_spaces",
+       "en": "City bike spaces in the row",
+       "ko": "그 행의 따릉이 대수"
+      },
+      {
+       "name": "exit_check",
+       "en": "The place note names another exit",
+       "ko": "위치 설명의 출구가 다를 때 표시"
+      },
+      {
+       "name": "state_note",
+       "en": "Note on closing or removal",
+       "ko": "폐쇄·철거 예정 메모"
+      },
+      {
+       "name": "source",
+       "en": "Source",
+       "ko": "출처"
+      },
+      {
+       "name": "file_date",
+       "en": "Date of the source file",
+       "ko": "원본 파일 기준일"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "2026-11-13",
+   "data_date_ko": "2026-11-13",
+   "fetched_at": "2026-12-15",
+   "updated": "2026-12-28",
+   "region_en": "Seoul, South Korea",
+   "region_ko": "서울",
+   "limits_en": [
+    "Mostly stations on lines 1 to 9. A station that is not listed may still have racks.",
+    "To add up a station, use only rows with counted = yes.",
+    "The file does not show free spaces, fees or whether a lot needs registration."
+   ],
+   "limits_ko": [
+    "1~9호선 역이 중심입니다. 목록에 없는 역에도 보관대가 있을 수 있습니다.",
+    "역별로 더할 때는 counted가 yes인 행만 쓰세요.",
+    "지금 빈자리가 있는지, 요금이나 회원 가입이 필요한지는 나오지 않습니다."
+   ],
+   "sources": [
+    {
+     "name": "국토교통부_철도역 자전거보관장소_20261113",
+     "id": "data.go.kr 15130669",
+     "url": "https://www.data.go.kr/data/15130669/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15130669/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국토교통부_철도역 자전거보관장소_20261113",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Ministry of Land, Infrastructure and Transport (MOLIT): bicycle racks at rail stations, file of 2026-11-13",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울시 공공자전거 대여소 정보",
+     "id": "OA-13252",
+     "url": "https://data.seoul.go.kr/dataList/OA-13252/A/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-13252/A/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울시 공공자전거 대여소 정보",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul: public bicycle rental stations (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "id": "OA-2751",
+     "url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-2751/F/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사 역명다국어표기",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: station names in several languages (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "id": "OA-15442",
+     "url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-15442/S/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사_노선별 지하철역 정보",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: stations by line (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "전국도시철도역사정보표준데이터",
+     "id": "data.go.kr 15013205",
+     "url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "전국도시철도역사정보표준데이터",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "National standard data on urban rail stations",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "국가철도공단_RAFIS_역 정보_20240816",
+     "id": "data.go.kr 15132601",
+     "url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15132601/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국가철도공단_RAFIS_역 정보_20240816",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Korea National Railway: RAFIS station information, file of 2024-08-16",
+     "licence_en": "no restriction on use"
+    }
+   ],
+   "licence": {
+    "en": "No restriction on use, as stated on the source pages",
+    "ko": "이용허락범위 제한 없음(출처 페이지 표기)",
+    "url": "https://www.data.go.kr/data/15130669/fileData.do"
+   }
+  },
+  {
+   "id": "seoul-pharmacy-hours",
+   "title_en": "Seoul pharmacy and general hospital hours, with Sundays and holidays",
+   "title_ko": "서울 약국·종합병원 운영시간 (일요일·공휴일·야간)",
+   "description_en": "One row is one pharmacy or general hospital in Seoul: 5,646 pharmacies and 59 hospitals, with the hours listed for each weekday, Sunday and public holidays, the address, phone number and position. Collected on 17 December 2026.",
+   "description_ko": "한 행이 서울의 약국 또는 종합병원 한 곳입니다. 약국 5,646곳과 종합병원 59곳의 요일별, 일요일, 공휴일 운영시간과 주소, 전화번호, 위치가 있습니다. 2026년 12월 17일에 받은 자료입니다.",
+   "page_en": "https://datapottery.com/en/data/seoul-pharmacy-hours/",
+   "page_ko": "https://datapottery.com/ko/data/seoul-pharmacy-hours/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/medical_hours_public.csv",
+     "format": "text/csv",
+     "bytes": 3873344,
+     "sha256": "8112ea5dee58b7698cd8cdbee985663dd7468cfd31c7617640e012311419ba00",
+     "rows": 5705,
+     "about_en": "",
+     "about_ko": "",
+     "columns": [
+      {
+       "name": "hpid",
+       "en": "Institution ID (National Medical Center)",
+       "ko": "의료기관 ID (국립중앙의료원)"
+      },
+      {
+       "name": "kind",
+       "en": "Pharmacy (약국) or general hospital (종합병원)",
+       "ko": "종류 (약국·종합병원)"
+      },
+      {
+       "name": "category",
+       "en": "Category",
+       "ko": "분류"
+      },
+      {
+       "name": "name",
+       "en": "Name",
+       "ko": "이름"
+      },
+      {
+       "name": "address",
+       "en": "Address",
+       "ko": "주소"
+      },
+      {
+       "name": "lat",
+       "en": "Latitude",
+       "ko": "위도"
+      },
+      {
+       "name": "lon",
+       "en": "Longitude",
+       "ko": "경도"
+      },
+      {
+       "name": "tel",
+       "en": "Phone",
+       "ko": "전화번호"
+      },
+      {
+       "name": "er",
+       "en": "Emergency room",
+       "ko": "응급실 여부"
+      },
+      {
+       "name": "er_class",
+       "en": "Emergency class",
+       "ko": "응급의료기관 종별"
+      },
+      {
+       "name": "mon_open",
+       "en": "Monday opening time (HHMM)",
+       "ko": "월요일 여는 시각 (HHMM)"
+      },
+      {
+       "name": "mon_close",
+       "en": "Monday closing time (HHMM)",
+       "ko": "월요일 닫는 시각 (HHMM)"
+      },
+      {
+       "name": "tue_open",
+       "en": "Tuesday opening time (HHMM)",
+       "ko": "화요일 여는 시각 (HHMM)"
+      },
+      {
+       "name": "tue_close",
+       "en": "Tuesday closing time (HHMM)",
+       "ko": "화요일 닫는 시각 (HHMM)"
+      },
+      {
+       "name": "wed_open",
+       "en": "Wednesday opening time (HHMM)",
+       "ko": "수요일 여는 시각 (HHMM)"
+      },
+      {
+       "name": "wed_close",
+       "en": "Wednesday closing time (HHMM)",
+       "ko": "수요일 닫는 시각 (HHMM)"
+      },
+      {
+       "name": "thu_open",
+       "en": "Thursday opening time (HHMM)",
+       "ko": "목요일 여는 시각 (HHMM)"
+      },
+      {
+       "name": "thu_close",
+       "en": "Thursday closing time (HHMM)",
+       "ko": "목요일 닫는 시각 (HHMM)"
+      },
+      {
+       "name": "fri_open",
+       "en": "Friday opening time (HHMM)",
+       "ko": "금요일 여는 시각 (HHMM)"
+      },
+      {
+       "name": "fri_close",
+       "en": "Friday closing time (HHMM)",
+       "ko": "금요일 닫는 시각 (HHMM)"
+      },
+      {
+       "name": "sat_open",
+       "en": "Saturday opening time (HHMM)",
+       "ko": "토요일 여는 시각 (HHMM)"
+      },
+      {
+       "name": "sat_close",
+       "en": "Saturday closing time (HHMM)",
+       "ko": "토요일 닫는 시각 (HHMM)"
+      },
+      {
+       "name": "sun_open",
+       "en": "Sunday opening time (HHMM)",
+       "ko": "일요일 여는 시각 (HHMM)"
+      },
+      {
+       "name": "sun_close",
+       "en": "Sunday closing time (HHMM)",
+       "ko": "일요일 닫는 시각 (HHMM)"
+      },
+      {
+       "name": "hol_open",
+       "en": "Public holiday opening time (HHMM)",
+       "ko": "공휴일 여는 시각 (HHMM)"
+      },
+      {
+       "name": "hol_close",
+       "en": "Public holiday closing time (HHMM)",
+       "ko": "공휴일 닫는 시각 (HHMM)"
+      },
+      {
+       "name": "open_sun",
+       "en": "yes: hours listed. not_listed: no hours listed, may still open. unknown: the source has no such field. conflict: sources disagree",
+       "ko": "yes 시간이 등록됨, not_listed 등록 없음(쉰다는 뜻 아님), unknown 자료에 항목이 없음, conflict 자료끼리 다름"
+      },
+      {
+       "name": "open_hol",
+       "en": "yes: hours listed. not_listed: no hours listed, may still open. unknown: the source has no such field. conflict: sources disagree",
+       "ko": "yes 시간이 등록됨, not_listed 등록 없음(쉰다는 뜻 아님), unknown 자료에 항목이 없음, conflict 자료끼리 다름"
+      },
+      {
+       "name": "after_22_days",
+       "en": "Days open after 22:00",
+       "ko": "밤 10시 뒤에도 여는 요일"
+      },
+      {
+       "name": "after_22",
+       "en": "Open after 22:00",
+       "ko": "밤 10시 뒤에도 여는지"
+      },
+      {
+       "name": "note_ko",
+       "en": "Note, partly as published",
+       "ko": "메모 (원문 포함)"
+      },
+      {
+       "name": "hours_source",
+       "en": "Source of the hours",
+       "ko": "시간의 출처"
+      },
+      {
+       "name": "source_url",
+       "en": "Address of the source page",
+       "ko": "출처 페이지 주소"
+      },
+      {
+       "name": "source_updated",
+       "en": "Date updated at the source",
+       "ko": "원본 갱신일"
+      },
+      {
+       "name": "fetched",
+       "en": "Date fetched",
+       "ko": "수집일"
+      },
+      {
+       "name": "raw_sha256",
+       "en": "Hash of the raw file fetched",
+       "ko": "받은 원본 파일의 해시"
+      },
+      {
+       "name": "alt_seoul_openapi",
+       "en": "Hours in the Seoul city feed (for comparison)",
+       "ko": "서울시 자료의 시간 (비교용)"
+      },
+      {
+       "name": "medical_name",
+       "en": "The same place in the HIRA list (15051059): name",
+       "ko": "건강보험심사평가원 명단(15051059)에 있는 같은 곳의 이름"
+      },
+      {
+       "name": "medical_kind",
+       "en": "The same place in the HIRA list (15051059): type",
+       "ko": "건강보험심사평가원 명단(15051059)에 있는 같은 곳의 종류"
+      },
+      {
+       "name": "medical_lat",
+       "en": "The same place in the HIRA list (15051059): latitude",
+       "ko": "건강보험심사평가원 명단(15051059)에 있는 같은 곳의 위도"
+      },
+      {
+       "name": "medical_lon",
+       "en": "The same place in the HIRA list (15051059): longitude",
+       "ko": "건강보험심사평가원 명단(15051059)에 있는 같은 곳의 경도"
+      },
+      {
+       "name": "medical_match",
+       "en": "How the two records were matched; none = no match",
+       "ko": "두 기록을 이은 방법. none은 짝을 찾지 못함"
+      },
+      {
+       "name": "match_dist_m",
+       "en": "Distance between the linked records (m)",
+       "ko": "이은 두 기록의 거리 (m)"
+      },
+      {
+       "name": "match_addr_same",
+       "en": "Same address",
+       "ko": "주소가 같은지"
+      },
+      {
+       "name": "coord_note",
+       "en": "Note on the point",
+       "ko": "좌표 메모"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "as listed on 2026-12-17",
+   "data_date_ko": "2026-12-17 등록 내용",
+   "fetched_at": "2026-12-17",
+   "updated": "2026-12-28",
+   "region_en": "Seoul, South Korea",
+   "region_ko": "서울",
+   "limits_en": [
+    "4,103 of the 5,705 rows list no holiday hours. Not listed does not mean closed.",
+    "Pharmacies enter their own hours and can change them. Call before you go. In an emergency call 119.",
+    "180 rows for Sunday and 102 for holidays are marked conflict because the sources disagree.",
+    "188 pharmacies have weekday and Saturday hours only."
+   ],
+   "limits_ko": [
+    "5,705행 중 4,103행은 공휴일 시간이 적혀 있지 않습니다. 쉰다는 뜻은 아닙니다.",
+    "약국이 직접 등록한 시간이라 바뀔 수 있습니다. 가기 전에 전화로 확인하세요. 응급 상황은 119입니다.",
+    "일요일 180행, 공휴일 102행은 자료끼리 달라서 conflict로 표시했습니다.",
+    "약국 188곳은 평일과 토요일 시간만 있습니다."
+   ],
+   "sources": [
+    {
+     "name": "국립중앙의료원_전국 약국 정보 조회 서비스",
+     "id": "data.go.kr 15000576",
+     "url": "https://www.data.go.kr/data/15000576/openapi.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15000576/openapi.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국립중앙의료원_전국 약국 정보 조회 서비스",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "National Medical Center: pharmacy information service",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "국립중앙의료원_전국 병·의원 찾기 서비스",
+     "id": "data.go.kr 15000736",
+     "url": "https://www.data.go.kr/data/15000736/openapi.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15000736/openapi.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국립중앙의료원_전국 병·의원 찾기 서비스",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "National Medical Center: hospital and clinic search service",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울시 약국 운영시간 정보",
+     "id": "OA-20402",
+     "url": "https://data.seoul.go.kr/dataList/OA-20402/S/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-20402/S/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울시 약국 운영시간 정보",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul: pharmacy opening hours (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "건강보험심사평가원_전국 병의원 및 약국 현황_20260930",
+     "id": "data.go.kr 15051059",
+     "url": "https://www.data.go.kr/data/15051059/fileData.do",
+     "licence": "공공저작물 : 출처표시 (제 1유형)",
+     "licence_url": "https://www.data.go.kr/data/15051059/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "건강보험심사평가원_전국 병의원 및 약국 현황_20260930",
+     "licence_ko": "공공저작물 : 출처표시 (제 1유형)",
+     "name_en": "Health Insurance Review and Assessment Service (HIRA): hospitals, clinics and pharmacies, September 2026",
+     "licence_en": "KOGL Type 1, attribution required"
+    },
+    {
+     "name": "서울 열린데이터광장 서울시 병의원 위치 정보",
+     "id": "OA-20337",
+     "url": "https://data.seoul.go.kr/dataList/OA-20337/S/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-20337/S/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울시 병의원 위치 정보",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul: hospitals and clinics (Seoul Open Data Plaza), for two hospitals",
+     "licence_en": "no restriction on use"
+    }
+   ],
+   "licence": {
+    "en": "No restriction on use; the medical_ columns under KOGL Type 1, attribution required",
+    "ko": "이용허락범위 제한 없음. medical_로 시작하는 열은 공공누리 제1유형(출처 표시)",
+    "url": "https://www.kogl.or.kr/info/licenseType1.do"
+   }
+  },
+  {
+   "id": "seoul-new-clinics-2026",
+   "title_en": "Seoul clinics and pharmacies that opened or moved in 2026",
+   "title_ko": "2026년 서울에 새로 열거나 옮긴 병원·약국 명단",
+   "description_en": "One row is one clinic, hospital or pharmacy in Seoul: 908 with an opening date from January to September 2026, and 281 with an older opening date whose address changed. It has the type, departments, address and nearest station, as of 30 September 2026.",
+   "description_ko": "한 행이 서울의 병원, 의원 또는 약국 한 곳입니다. 개설일이 2026년 1~9월인 908곳과, 개설일은 그 전이지만 주소가 바뀐 281곳이 있습니다. 종류, 진료과목, 주소, 가까운 역이 나오며 2026년 9월 30일 기준입니다.",
+   "page_en": "https://datapottery.com/en/data/seoul-new-clinics-2026/",
+   "page_ko": "https://datapottery.com/ko/data/seoul-new-clinics-2026/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/seoul_new_clinics_2026.csv",
+     "format": "text/csv",
+     "bytes": 510326,
+     "sha256": "68d228b75db8ab6e74731ab8d364df28cbcb047e232a3ab54cc7a73dd769fcfa",
+     "rows": 1189,
+     "about_en": "",
+     "about_ko": "",
+     "columns": [
+      {
+       "name": "name",
+       "en": "Name",
+       "ko": "이름"
+      },
+      {
+       "name": "type",
+       "en": "Type: clinic, pharmacy, dental clinic and so on",
+       "ko": "종류(의원, 약국, 치과의원 등)"
+      },
+      {
+       "name": "specialties",
+       "en": "Departments",
+       "ko": "진료과목"
+      },
+      {
+       "name": "specialties_with_specialist",
+       "en": "Departments with a specialist and the number of specialists",
+       "ko": "전문의가 있는 과목과 전문의 수"
+      },
+      {
+       "name": "opening_date",
+       "en": "Opening date",
+       "ko": "개설일"
+      },
+      {
+       "name": "status_end_2025",
+       "en": "Compared with the list of the end of 2025. not_in_2025_list: not there. moved_older_opening_date: older place, new address. same_id_other_address, same_id_same_address: the same institution number was there. same_name_same_building: the same name was in the same building",
+       "ko": "2025년 말 목록과 비교한 결과. not_in_2025_list: 없던 곳. moved_older_opening_date: 전부터 있었고 주소가 바뀐 곳. same_id_other_address, same_id_same_address: 같은 기관 번호가 있던 곳. same_name_same_building: 같은 건물에 같은 이름이 있던 곳"
+      },
+      {
+       "name": "gu",
+       "en": "District",
+       "ko": "구"
+      },
+      {
+       "name": "dong",
+       "en": "Neighbourhood",
+       "ko": "동"
+      },
+      {
+       "name": "address",
+       "en": "Address",
+       "ko": "주소"
+      },
+      {
+       "name": "building",
+       "en": "Building name",
+       "ko": "건물 이름"
+      },
+      {
+       "name": "phone",
+       "en": "Phone of the institution",
+       "ko": "기관 대표 전화"
+      },
+      {
+       "name": "nearest_station",
+       "en": "Nearest subway station",
+       "ko": "가까운 지하철역"
+      },
+      {
+       "name": "metres_straight_line",
+       "en": "Straight-line distance to the station, m",
+       "ko": "역까지 직선거리(m)"
+      },
+      {
+       "name": "lat",
+       "en": "Latitude",
+       "ko": "위도"
+      },
+      {
+       "name": "lon",
+       "en": "Longitude",
+       "ko": "경도"
+      },
+      {
+       "name": "source",
+       "en": "Source",
+       "ko": "출처"
+      },
+      {
+       "name": "data_date",
+       "en": "Date of the source file",
+       "ko": "자료 기준일"
+      },
+      {
+       "name": "licence",
+       "en": "Licence",
+       "ko": "이용 조건"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "2026-09-30",
+   "data_date_ko": "2026-09-30",
+   "fetched_at": "2026-12-24",
+   "updated": "2026-12-28",
+   "region_en": "Seoul, South Korea",
+   "region_ko": "서울",
+   "limits_en": [
+    "1,189 is not the number of new places. 815 were not on the list at the end of 2025; the other rows moved or changed registration. See status_end_2025.",
+    "Places that opened or closed after September 2026 are not in the file.",
+    "Pharmacies have no departments."
+   ],
+   "limits_ko": [
+    "1,189곳이 모두 새로 생긴 곳은 아닙니다. 2025년 말 명단에 없던 곳은 815곳이고, 나머지는 옮기거나 등록이 바뀐 곳입니다. status_end_2025 열을 보세요.",
+    "2026년 9월 뒤에 열거나 닫은 곳은 나오지 않습니다.",
+    "약국은 진료과목이 없습니다."
+   ],
+   "sources": [
+    {
+     "name": "건강보험심사평가원_전국 병의원 및 약국 현황 (2026년 9월)",
+     "id": "data.go.kr 15051059",
+     "url": "https://www.data.go.kr/data/15051059/fileData.do",
+     "licence": "공공저작물 : 출처표시 (제 1유형)",
+     "licence_url": "https://www.data.go.kr/data/15051059/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "건강보험심사평가원_전국 병의원 및 약국 현황 (2026년 9월)",
+     "licence_ko": "공공저작물 : 출처표시 (제 1유형)",
+     "name_en": "Health Insurance Review and Assessment Service (HIRA): hospitals, clinics and pharmacies, September 2026",
+     "licence_en": "KOGL Type 1, attribution required"
+    },
+    {
+     "name": "건강보험심사평가원_요양기관 개설 현황_20251231 (2025년 말, 비교용)",
+     "id": "data.go.kr 15051057",
+     "url": "https://www.data.go.kr/data/15051057/fileData.do",
+     "licence": "공공저작물 : 출처표시 (제 1유형)",
+     "licence_url": "https://www.data.go.kr/data/15051057/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "건강보험심사평가원_요양기관 개설 현황_20251231 (2025년 말, 비교용)",
+     "licence_ko": "공공저작물 : 출처표시 (제 1유형)",
+     "name_en": "HIRA: medical institutions at the end of 2025, for comparison",
+     "licence_en": "KOGL Type 1, attribution required"
+    },
+    {
+     "name": "소상공인시장진흥공단_상가(상권)정보 (일부 건물 이름과 위치)",
+     "id": "data.go.kr 15083033",
+     "url": "https://www.data.go.kr/data/15083033/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15083033/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "소상공인시장진흥공단_상가(상권)정보 (일부 건물 이름과 위치)",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Small Enterprise and Market Service: shops and businesses, for some building names and positions",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "전국도시철도역사정보표준데이터 (역 위치)",
+     "id": "data.go.kr 15013205",
+     "url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "전국도시철도역사정보표준데이터 (역 위치)",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "National standard data on urban rail stations",
+     "licence_en": "no restriction on use"
+    }
+   ],
+   "licence": {
+    "en": "Korea Open Government License (KOGL) Type 1, attribution required",
+    "ko": "공공누리 제1유형(출처 표시)",
+    "url": "https://www.kogl.or.kr/info/licenseType1.do"
+   }
+  },
+  {
+   "id": "korea-drug-recalls-2026",
+   "title_en": "Medicines and related products recalled in Korea in 2026",
+   "title_ko": "2026년 의약품 회수 목록 (321건)",
+   "description_en": "One row is one recall published by the Ministry of Food and Drug Safety (MFDS): 321 recalls with orders dated from 5 January to 23 December 2026. It has the product, company, reason, whether the recall was forced, and barcodes where given. Besides medicines it includes herbal materials, masks, toothpaste and lens solutions.",
+   "description_ko": "한 행이 식품의약품안전처가 공개한 회수 한 건입니다. 회수명령일이 2026년 1월 5일부터 12월 23일까지인 321건이 있습니다. 제품명, 업체, 사유, 강제 회수인지와 일부 바코드가 나옵니다. 약뿐 아니라 한약재, 마스크, 치약, 렌즈 관리용품도 들어 있습니다.",
+   "page_en": "https://datapottery.com/en/data/korea-drug-recalls-2026/",
+   "page_ko": "https://datapottery.com/ko/data/korea-drug-recalls-2026/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/korea_drug_recalls_2026.csv",
+     "format": "text/csv",
+     "bytes": 76251,
+     "sha256": "c263ce37a2f40f08351a26cec5989c73928c4ed16bea97f970358afe343e1bef",
+     "rows": 321,
+     "about_en": "",
+     "about_ko": "",
+     "columns": [
+      {
+       "name": "recall_command_date",
+       "en": "Date of the recall order",
+       "ko": "회수명령일"
+      },
+      {
+       "name": "approval_date",
+       "en": "승인일 (approval date) in the source",
+       "ko": "승인일(원자료 항목명)"
+      },
+      {
+       "name": "product_name",
+       "en": "Product name; one cell can hold several products",
+       "ko": "제품명. 한 칸에 여러 제품이 있을 수 있음"
+      },
+      {
+       "name": "company",
+       "en": "Company",
+       "ko": "업체명"
+      },
+      {
+       "name": "enforced_yn",
+       "en": "Compulsory recall, Y or N",
+       "ko": "강제 회수 여부. Y 또는 N"
+      },
+      {
+       "name": "recall_reason",
+       "en": "Reason",
+       "ko": "회수 사유"
+      },
+      {
+       "name": "kind_ours",
+       "en": "Kind, grouped by us from the name and reason: medicine, herbal, oral (toothpaste and mouth care), mask, dressing, lens (lens care), oxygen (portable oxygen), disinfectant",
+       "ko": "저희가 제품명과 사유로 나눈 종류. medicine 의약품, herbal 한약재, oral 치약 등 구강용품, mask 마스크, dressing 반창고·거즈, lens 렌즈 관리용품, oxygen 휴대용 산소, disinfectant 소독제"
+      },
+      {
+       "name": "reason_group_ours",
+       "en": "Reason, grouped by us: quality (quality test), nitrosamine, contaminant (metals, pesticides, microbes), label (label or pack), stability, foreign (foreign matter), mixup (wrong product), reeval (re-evaluation), other",
+       "ko": "저희가 사유 글로 나눈 묶음. quality 품질 시험, nitrosamine 니트로사민 불순물, contaminant 중금속·농약·미생물 등, label 표시·포장, stability 안정성, foreign 이물, mixup 다른 제품 섞임, reeval 재평가, other 그 밖"
+      },
+      {
+       "name": "std_cd",
+       "en": "Standard codes, split by spaces",
+       "ko": "표준코드. 여러 개면 빈칸으로 구분"
+      },
+      {
+       "name": "item_seq",
+       "en": "MFDS product code",
+       "ko": "품목기준코드"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "2026-12-23",
+   "data_date_ko": "2026-12-23",
+   "fetched_at": "2026-12-24",
+   "updated": "2026-12-28",
+   "region_en": "South Korea",
+   "region_ko": "대한민국",
+   "limits_en": [
+    "The source has no batch numbers or expiry dates. Check the ministry's notice before judging a pack you own.",
+    "Do not stop a prescribed medicine because of this list; ask a pharmacist or doctor.",
+    "Texts are in Korean.",
+    "The columns kind_ours and reason_group_ours are our own grouping, not an official one. By it, 151 of the 321 are medicines."
+   ],
+   "limits_ko": [
+    "제조번호와 유통기한은 원자료에 없습니다. 가진 약이 해당하는지는 식약처 공지에서 확인해야 합니다.",
+    "이 목록만 보고 처방약을 끊지 마세요. 약사나 의사에게 물어보세요.",
+    "kind_ours와 reason_group_ours 열은 저희가 나눈 것이며 공식 분류가 아닙니다. 이 기준으로 의약품은 321건 중 151건입니다."
+   ],
+   "sources": [
+    {
+     "name": "식품의약품안전처_의약품 회수·판매중지 정보",
+     "id": "data.go.kr 15059114",
+     "url": "https://www.data.go.kr/data/15059114/openapi.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15059114/openapi.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "식품의약품안전처_의약품 회수·판매중지 정보",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Ministry of Food and Drug Safety: medicine recalls and sales stops",
+     "licence_en": "no restriction on use"
+    }
+   ],
+   "licence": {
+    "en": "No restriction on use, as stated on the source pages",
+    "ko": "이용허락범위 제한 없음(출처 페이지 표기)",
+    "url": "https://www.data.go.kr/data/15059114/openapi.do"
+   }
+  },
+  {
+   "id": "seoul-sokcho-cancelled-apartment-sales-2026",
+   "title_en": "Cancelled apartment sales in Seoul and Sokcho, 2026",
+   "title_ko": "2026년 취소된 아파트 매매 신고 (서울·속초)",
+   "description_en": "One row is one apartment sale that was reported to the Ministry of Land, Infrastructure and Transport and later cancelled: 2,022 contracts in Seoul's 25 districts and the city of Sokcho, dated January to November 2026, with the building, floor area, floor, price, contract date and cancellation date. A second file has all 63,723 reported sales of the same period, so you can work out shares.",
+   "description_ko": "한 행이 국토교통부에 신고된 뒤 취소된 아파트 매매 계약 한 건입니다. 서울 25개 구와 속초시의 2026년 1~11월 계약 중 2,022건이며, 단지, 면적, 층, 가격, 계약일, 취소일이 나옵니다. 같은 기간에 신고된 매매 63,723건 전체도 두 번째 파일로 받을 수 있어 취소 비율을 계산할 수 있습니다.",
+   "page_en": "https://datapottery.com/en/data/seoul-sokcho-cancelled-apartment-sales-2026/",
+   "page_ko": "https://datapottery.com/ko/data/seoul-sokcho-cancelled-apartment-sales-2026/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/seoul_sokcho_cancelled_apartment_sales_2026.csv",
+     "format": "text/csv",
+     "bytes": 311442,
+     "sha256": "97f88bc6025d466056b5298ba730b6601d435c9ef18e6be5b3e6a75477209d09",
+     "rows": 2022,
+     "about_en": "cancelled sales only",
+     "about_ko": "취소된 거래만",
+     "columns": [
+      {
+       "name": "deal_date",
+       "en": "Contract date",
+       "ko": "계약일"
+      },
+      {
+       "name": "lawd_cd",
+       "en": "District code, 5 digits",
+       "ko": "시군구 코드 5자리"
+      },
+      {
+       "name": "sgg_ko",
+       "en": "District",
+       "ko": "구·시"
+      },
+      {
+       "name": "umd_ko",
+       "en": "Legal neighbourhood",
+       "ko": "법정동"
+      },
+      {
+       "name": "jibun",
+       "en": "Lot number",
+       "ko": "지번"
+      },
+      {
+       "name": "apt_name",
+       "en": "Apartment complex",
+       "ko": "아파트 이름"
+      },
+      {
+       "name": "apt_dong",
+       "en": "Building number; empty for every cancelled sale",
+       "ko": "동. 해제된 거래에는 모두 비어 있음"
+      },
+      {
+       "name": "build_year",
+       "en": "Year built",
+       "ko": "건축년도"
+      },
+      {
+       "name": "area_m2",
+       "en": "Net floor area, m²",
+       "ko": "전용면적(㎡)"
+      },
+      {
+       "name": "floor",
+       "en": "Floor",
+       "ko": "층"
+      },
+      {
+       "name": "price_10k_krw",
+       "en": "Price in units of 10,000 won",
+       "ko": "거래금액(만원)"
+      },
+      {
+       "name": "dealing_type",
+       "en": "Through an agent (중개거래) or direct (직거래)",
+       "ko": "거래 유형(중개거래, 직거래)"
+      },
+      {
+       "name": "buyer_type",
+       "en": "Buyer: person, company, other",
+       "ko": "매수자 구분(개인, 법인, 기타)"
+      },
+      {
+       "name": "seller_type",
+       "en": "Seller, same groups",
+       "ko": "매도자 구분"
+      },
+      {
+       "name": "cancelled",
+       "en": "yes in every row",
+       "ko": "모두 yes"
+      },
+      {
+       "name": "cancel_date",
+       "en": "Cancellation date",
+       "ko": "해제 사유 발생일"
+      },
+      {
+       "name": "registration_date",
+       "en": "Date of registration; empty in every row",
+       "ko": "등기일. 모두 비어 있음"
+      },
+      {
+       "name": "fetched_kst",
+       "en": "Time fetched, Korean time",
+       "ko": "받은 시각(한국 시간)"
+      },
+      {
+       "name": "days_to_cancel",
+       "en": "Days from contract to cancellation",
+       "ko": "계약일부터 해제까지의 날수"
+      }
+     ]
+    },
+    {
+     "download": "https://datapottery.com/data/seoul_sokcho_apartment_sales_2026.zip",
+     "format": "application/zip",
+     "bytes": 1122172,
+     "sha256": "bce2b76232ef5b2755d6713869981829e69bc2c3af178fda4ed6e65d328ca4c3",
+     "rows": 63723,
+     "about_en": "all reported sales",
+     "about_ko": "신고된 매매 전체",
+     "columns": [
+      {
+       "name": "deal_date",
+       "en": "Contract date",
+       "ko": "계약일"
+      },
+      {
+       "name": "lawd_cd",
+       "en": "District code, 5 digits",
+       "ko": "시군구 코드 5자리"
+      },
+      {
+       "name": "sgg_ko",
+       "en": "District",
+       "ko": "구·시"
+      },
+      {
+       "name": "umd_ko",
+       "en": "Legal neighbourhood",
+       "ko": "법정동"
+      },
+      {
+       "name": "jibun",
+       "en": "Lot number",
+       "ko": "지번"
+      },
+      {
+       "name": "road_name",
+       "en": "Road address",
+       "ko": "도로명 주소"
+      },
+      {
+       "name": "apt_name",
+       "en": "Apartment complex",
+       "ko": "아파트 이름"
+      },
+      {
+       "name": "apt_seq",
+       "en": "Complex number; links the sale and rent files",
+       "ko": "단지 번호. 매매 파일과 전월세 파일을 잇는 데 씀"
+      },
+      {
+       "name": "build_year",
+       "en": "Year built",
+       "ko": "건축년도"
+      },
+      {
+       "name": "area_m2",
+       "en": "Net floor area, m²",
+       "ko": "전용면적(㎡)"
+      },
+      {
+       "name": "floor",
+       "en": "Floor",
+       "ko": "층"
+      },
+      {
+       "name": "price_10k_krw",
+       "en": "Price in units of 10,000 won",
+       "ko": "거래금액(만원)"
+      },
+      {
+       "name": "dealing_type",
+       "en": "Through an agent (중개거래) or direct (직거래)",
+       "ko": "거래 유형(중개거래, 직거래)"
+      },
+      {
+       "name": "buyer_type",
+       "en": "Buyer: person, company, public body, other",
+       "ko": "매수자 구분(개인, 법인, 공공기관, 기타)"
+      },
+      {
+       "name": "seller_type",
+       "en": "Seller, same groups",
+       "ko": "매도자 구분"
+      },
+      {
+       "name": "cancelled",
+       "en": "yes when the contract was reported as cancelled",
+       "ko": "해제 신고된 거래면 yes"
+      },
+      {
+       "name": "cancel_date",
+       "en": "Cancellation date",
+       "ko": "해제 사유 발생일"
+      },
+      {
+       "name": "registration_date",
+       "en": "Date of registration",
+       "ko": "등기일"
+      },
+      {
+       "name": "same_fields_rows",
+       "en": "How many rows share all these values; 2 or more can be a repeat or separate contracts on equal terms",
+       "ko": "모든 항목이 같은 행의 수. 2 이상이면 중복 신고일 수도, 같은 조건의 다른 계약일 수도 있음"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "contracts from 2026-01-01 to 2026-11-30",
+   "data_date_ko": "2026-01-01~2026-11-30 계약",
+   "fetched_at": "2026-12-24",
+   "updated": "2026-12-28",
+   "region_en": "Seoul and Sokcho, South Korea",
+   "region_ko": "서울 25개 구, 속초시",
+   "limits_en": [
+    "Collected on 24 December 2026, while November contracts could still be reported. Later reports and cancellations are missing.",
+    "The reason for a cancellation is not in the source.",
+    "For prices, use only rows with cancelled = no. Prices are in units of 10,000 won.",
+    "Some rows are equal in every field: 3 pairs in the cancelled file, 372 groups in the full file. They can be repeats or separate contracts on equal terms."
+   ],
+   "limits_ko": [
+    "2026년 12월 24일에 받았습니다. 11월 계약은 신고 기한이 남아 있던 때라, 그 뒤의 신고와 취소는 없습니다.",
+    "취소 이유는 원자료에 없습니다.",
+    "가격을 볼 때는 cancelled가 no인 행만 쓰세요. 가격 단위는 만 원입니다.",
+    "모든 항목이 똑같은 행이 있습니다. 취소 파일에 3쌍, 전체 파일에 372묶음입니다. 중복 신고일 수도 있고, 같은 조건의 다른 계약일 수도 있습니다."
+   ],
+   "sources": [
+    {
+     "name": "국토교통부_아파트 매매 실거래가 자료",
+     "id": "data.go.kr 15126469",
+     "url": "https://www.data.go.kr/data/15126469/openapi.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15126469/openapi.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국토교통부_아파트 매매 실거래가 자료",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "MOLIT: apartment sale prices",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "국토교통부_아파트 매매 실거래가 상세 자료",
+     "id": "data.go.kr 15126468",
+     "url": "https://www.data.go.kr/data/15126468/openapi.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15126468/openapi.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "국토교통부_아파트 매매 실거래가 상세 자료",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "MOLIT: apartment sale prices, detailed",
+     "licence_en": "no restriction on use"
+    }
+   ],
+   "licence": {
+    "en": "No restriction on use, as stated on the source pages",
+    "ko": "이용허락범위 제한 없음(출처 페이지 표기)",
+    "url": "https://www.data.go.kr/data/15126468/openapi.do"
+   }
+  },
+  {
+   "id": "korea-product-recalls",
+   "title_en": "Product recalls in Korea, 2012 to 2026",
+   "title_ko": "한국 제품 리콜 목록 (2012~2026년)",
+   "description_en": "One row is one recall published by the Korean Agency for Technology and Standards (KATS) on SafetyKorea: 4,330 recalls from March 2012 to December 2026. It has the product, brand, model, company, the defect and what to do, and says whether the recall was ordered, recommended or voluntary. Texts are in Korean.",
+   "description_ko": "한 행이 국가기술표준원이 제품안전정보센터에 공표한 리콜 한 건입니다. 2012년 3월부터 2026년 12월까지 4,330건이 있습니다. 제품명, 브랜드, 모델, 업체, 결함 내용, 소비자가 할 일과 함께 명령, 권고, 자발적 리콜 중 무엇인지 나옵니다.",
+   "page_en": "https://datapottery.com/en/data/korea-product-recalls/",
+   "page_ko": "https://datapottery.com/ko/data/korea-product-recalls/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/kr_product_recalls.csv",
+     "format": "text/csv",
+     "bytes": 3012321,
+     "sha256": "b22997072921fbce0a0084d898e62cdfea69a8ddafd9af83c6a0a0a34526012b",
+     "rows": 4330,
+     "about_en": "",
+     "about_ko": "",
+     "columns": [
+      {
+       "name": "recall_id",
+       "en": "Recall number at SafetyKorea",
+       "ko": "제품안전정보센터의 리콜 번호"
+      },
+      {
+       "name": "publish_date",
+       "en": "Date published",
+       "ko": "공표일"
+      },
+      {
+       "name": "recall_type",
+       "en": "Type: ordered (명령), recommended (권고) or voluntary (자발적)",
+       "ko": "리콜 종류(명령에따른리콜, 권고에따른리콜, 자발적리콜)"
+      },
+      {
+       "name": "item_group",
+       "en": "Official item group",
+       "ko": "품목 분류"
+      },
+      {
+       "name": "product_name",
+       "en": "Product name",
+       "ko": "제품명"
+      },
+      {
+       "name": "brand",
+       "en": "Brand",
+       "ko": "상표명"
+      },
+      {
+       "name": "model",
+       "en": "Model; one cell can hold several",
+       "ko": "모델명. 여러 개가 한 칸에 있을 수 있음"
+      },
+      {
+       "name": "barcode",
+       "en": "Value of the barcode field; not always a real barcode",
+       "ko": "바코드 칸에 적힌 값. 바코드가 아닌 번호도 있음"
+      },
+      {
+       "name": "certificate_no",
+       "en": "Safety certificate number",
+       "ko": "인증번호"
+      },
+      {
+       "name": "company",
+       "en": "Company that recalls",
+       "ko": "리콜 사업자"
+      },
+      {
+       "name": "company_role",
+       "en": "Role of the company: maker, importer, seller",
+       "ko": "사업자 구분(제조, 수입, 판매 등)"
+      },
+      {
+       "name": "maker",
+       "en": "Maker",
+       "ko": "제조사"
+      },
+      {
+       "name": "made_in",
+       "en": "Country of manufacture",
+       "ko": "제조국"
+      },
+      {
+       "name": "remedy",
+       "en": "Remedy: collect, exchange, refund, repair",
+       "ko": "조치 방법(수거, 교환, 환불, 수리)"
+      },
+      {
+       "name": "recall_start",
+       "en": "Recall start",
+       "ko": "리콜 시작일"
+      },
+      {
+       "name": "recall_end",
+       "en": "Recall end",
+       "ko": "리콜 종료일"
+      },
+      {
+       "name": "defect",
+       "en": "Defect and test result",
+       "ko": "결함 내용과 시험 결과"
+      },
+      {
+       "name": "hazard",
+       "en": "Hazard: accidents or possible harm",
+       "ko": "위해 정보(사고 사례나 생길 수 있는 피해)"
+      },
+      {
+       "name": "consumer_action",
+       "en": "What owners should do",
+       "ko": "소비자 행동 요령"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "2026-12-08",
+   "data_date_ko": "2026-12-08",
+   "fetched_at": "2026-12-18",
+   "updated": "2026-12-28",
+   "region_en": "South Korea",
+   "region_ko": "대한민국",
+   "limits_en": [
+    "No cars, food, medicines or cosmetics.",
+    "2,069 rows have no end date. That does not mean the recall is still open.",
+    "Company phone numbers are left out."
+   ],
+   "limits_ko": [
+    "자동차, 식품, 의약품, 화장품 리콜은 없습니다.",
+    "종료일이 빈 행이 2,069개입니다. 리콜이 진행 중이라는 뜻은 아닙니다.",
+    "업체 전화번호는 뺐습니다."
+   ],
+   "sources": [
+    {
+     "name": "산업통상부 국가기술표준원_제품 안전인증 및 리콜 정보 (제품안전정보센터 SafetyKorea Open API)",
+     "id": "data.go.kr 15116894",
+     "url": "https://www.data.go.kr/data/15116894/openapi.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15116894/openapi.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "산업통상부 국가기술표준원_제품 안전인증 및 리콜 정보 (제품안전정보센터 SafetyKorea Open API)",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Korean Agency for Technology and Standards: product safety certification and recalls (SafetyKorea)",
+     "licence_en": "no restriction on use"
+    }
+   ],
+   "licence": {
+    "en": "No restriction on use, as stated on the source pages",
+    "ko": "이용허락범위 제한 없음(출처 페이지 표기)",
+    "url": "https://www.data.go.kr/data/15116894/openapi.do"
+   }
+  },
+  {
+   "id": "korea-listed-overseas-recalls",
+   "title_en": "Foreign product recalls listed by Korea",
+   "title_ko": "한국이 모은 해외 제품 리콜 목록",
+   "description_en": "One row is one foreign recall that KATS put on Korea's own list: 34,503 rows listed from June 2012 to December 2026. It has the country, the product, the defect in Korean, the date of the foreign notice, the date it was listed in Korea and, for about half the rows, the address of the original.",
+   "description_ko": "한 행이 국가기술표준원이 국외 리콜 목록에 올린 해외 리콜 한 건입니다. 2012년 6월부터 2026년 12월까지 등록된 34,503건이 있습니다. 나라, 제품, 결함 내용, 해외 공표일, 한국 등록일이 나오고, 절반 정도는 원문 주소도 있습니다.",
+   "page_en": "https://datapottery.com/en/data/korea-listed-overseas-recalls/",
+   "page_ko": "https://datapottery.com/ko/data/korea-listed-overseas-recalls/",
+   "files": [
+    {
+     "download": "https://datapottery.com/data/kr_listed_overseas_recalls.zip",
+     "format": "application/zip",
+     "bytes": 4782576,
+     "sha256": "bf549a7d7ec90812017e865cb984cc17005b026a93021b0c1277c4b8a620024d",
+     "rows": 34503,
+     "about_en": "",
+     "about_ko": "",
+     "columns": [
+      {
+       "name": "record_id",
+       "en": "Record number at SafetyKorea",
+       "ko": "제품안전정보센터의 국외 리콜 번호"
+      },
+      {
+       "name": "foreign_publish_date",
+       "en": "Date of the foreign notice as recorded in Korea",
+       "ko": "해외 공표일(한국 기록 기준)"
+      },
+      {
+       "name": "listed_in_korea",
+       "en": "Date listed in Korea",
+       "ko": "한국 목록 등록일"
+      },
+      {
+       "name": "country",
+       "en": "Country that published the recall",
+       "ko": "공표 국가"
+      },
+      {
+       "name": "authority",
+       "en": "Authority that published it",
+       "ko": "공표 기관"
+      },
+      {
+       "name": "recall_type",
+       "en": "Type of recall",
+       "ko": "리콜 종류"
+      },
+      {
+       "name": "product_name",
+       "en": "Product name in Korean",
+       "ko": "제품명(한국어)"
+      },
+      {
+       "name": "brand",
+       "en": "Brand",
+       "ko": "상표명"
+      },
+      {
+       "name": "model",
+       "en": "Model; sometimes holds a barcode",
+       "ko": "모델명. 바코드가 적힌 경우도 있음"
+      },
+      {
+       "name": "maker",
+       "en": "Maker",
+       "ko": "제조사"
+      },
+      {
+       "name": "made_in",
+       "en": "Country of manufacture",
+       "ko": "제조국"
+      },
+      {
+       "name": "defect",
+       "en": "Defect or violation",
+       "ko": "위반·결함 내용"
+      },
+      {
+       "name": "consumer_action",
+       "en": "What owners should do; older rows hold accident reports instead",
+       "ko": "소비자 행동 요령. 오래된 행에는 사고 사례가 적혀 있음"
+      },
+      {
+       "name": "action",
+       "en": "Action taken",
+       "ko": "조치 내용"
+      },
+      {
+       "name": "product_description",
+       "en": "Product description",
+       "ko": "제품 설명"
+      },
+      {
+       "name": "original_url",
+       "en": "Address of the foreign notice; several are split by |",
+       "ko": "해외 원문 주소. 여러 개면 | 로 구분"
+      }
+     ]
+    }
+   ],
+   "data_date_en": "2026-12-17",
+   "data_date_ko": "2026-12-17",
+   "fetched_at": "2026-12-18",
+   "updated": "2026-12-28",
+   "region_en": "Recalls from other countries, listed in South Korea",
+   "region_ko": "해외 리콜, 한국 등록",
+   "limits_en": [
+    "Only recalls that Korea listed, not every foreign recall.",
+    "A product recalled in several countries has several rows.",
+    "The Korean texts are the agency's own summaries and can differ from the original.",
+    "17,532 rows have no address of the original. Rows listed up to 2019 never have one; since 2024 almost all do."
+   ],
+   "limits_ko": [
+    "한국이 목록에 올린 것만 있습니다. 해외 리콜 전체가 아닙니다.",
+    "같은 제품이 여러 나라에서 리콜되면 여러 행입니다.",
+    "한국어 설명은 기관이 정리한 글이라 원문과 다를 수 있습니다.",
+    "17,532행에는 원문 주소가 없습니다. 2019년까지 등록된 행에는 모두 없고, 2024년부터는 거의 다 있습니다."
+   ],
+   "sources": [
+    {
+     "name": "산업통상부 국가기술표준원_제품 안전인증 및 리콜 정보 (제품안전정보센터 SafetyKorea Open API)",
+     "id": "data.go.kr 15116894",
+     "url": "https://www.data.go.kr/data/15116894/openapi.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15116894/openapi.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "산업통상부 국가기술표준원_제품 안전인증 및 리콜 정보 (제품안전정보센터 SafetyKorea Open API)",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Korean Agency for Technology and Standards: product safety certification and recalls (SafetyKorea)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "산업통상부_국가기술표준원_제품안전_국외리콜정보 (2021년 파일. 같은 목록의 이용 조건 확인용)",
+     "id": "data.go.kr 15040707",
+     "url": "https://www.data.go.kr/data/15040707/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15040707/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "산업통상부_국가기술표준원_제품안전_국외리콜정보 (2021년 파일. 같은 목록의 이용 조건 확인용)",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Korean Agency for Technology and Standards: foreign recalls",
+     "licence_en": "no restriction on use"
+    }
+   ],
+   "licence": {
+    "en": "No restriction on use, as stated on the source pages",
+    "ko": "이용허락범위 제한 없음(출처 페이지 표기)",
+    "url": "https://www.data.go.kr/data/15116894/openapi.do"
+   }
+  }
+ ]
+}
