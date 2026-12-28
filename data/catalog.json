@@ -2613,8 +2613,8 @@
     {
      "date": "2026-12-28",
      "file": "medical_hours_public.csv",
-     "ko": "2026년 12월 28일 자료로 바꿨습니다. 약국 6곳이 늘어 5,705행에서 5,711행이 됐고, 19곳의 운영시간이 달라졌습니다. 국립중앙의료원 목록에서 빠진 7곳은 이제 서울시 목록의 시간을 씁니다.",
-     "en": "Replaced with the data of 28 December 2026. Six pharmacies added, 5,705 to 5,711 rows, and hours changed at 19. Seven pharmacies are no longer in the National Medical Center's list; their hours now come from Seoul's list."
+     "ko": "2026년 12월 28일 자료로 바꿨습니다. 약국 6곳이 늘어 5,705행에서 5,711행이 됐고, 19곳의 운영시간이 달라졌습니다. 국립중앙의료원 목록에서 빠진 7곳은 이제 서울시 목록의 시간을 씁니다. 5,560행에는 기관 번호(hira_id)와 연결한 근거(hira_id_basis) 열을 넣었습니다.",
+     "en": "Replaced with the data of 28 December 2026. Six pharmacies added, 5,705 to 5,711 rows, and hours changed at 19. Seven pharmacies are no longer in the National Medical Center's list; their hours now come from Seoul's list. Columns added with the institution number (hira_id) and how it was matched (hira_id_basis), filled in 5,560 rows."
     },
     {
      "date": "2026-12-25",
@@ -2806,6 +2806,12 @@
    "cycle_note_en": "",
    "cycle_note_ko": "",
    "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_hospitals_clinics_pharmacies.csv",
+     "ko": "모든 행에 기관 번호(hira_id), 구, 동을 넣었습니다. 이 번호로 운영시간, 응급실, 새로 생긴 병원 데이터와 연결할 수 있습니다. 원자료에 번호 두 개로 실린 11곳은 다른 번호를 hira_id_other에 적었습니다.",
+     "en": "Institution number (hira_id), district (gu) and neighbourhood (dong) added in every row. The number joins this file to the opening hours, emergency rooms and new clinics. For 11 places that the source lists under two numbers, the other one is in hira_id_other."
+    },
     {
      "date": "2026-12-28",
      "file": "seoul_hospitals_clinics_pharmacies.csv",
@@ -3017,8 +3023,8 @@
     {
      "date": "2026-12-28",
      "file": "seoul_emergency_rooms.csv",
-     "ko": "병원 2곳(서울아산병원, 여의도성모병원)의 medical_hours_name에서 띄어쓰기가 원자료를 따라 달라졌습니다. 빠져 있던 역을 넣고 다시 계산해 병원 5곳의 가장 가까운 역을 고쳤고, 1km 안의 역 목록은 12곳에서 달라졌습니다. station_key 열도 넣었습니다.",
-     "en": "Two hospitals (Asan Medical Center, Yeouido St. Mary's Hospital): the spacing in medical_hours_name follows the new source file. Stations that were missing are now included: the nearest station is corrected at five hospitals, and the list of stations within 1 km changed at 12. Column station_key added."
+     "ko": "병원 2곳(서울아산병원, 여의도성모병원)의 medical_hours_name에서 띄어쓰기가 원자료를 따라 달라졌습니다. 빠져 있던 역을 넣고 다시 계산해 병원 5곳의 가장 가까운 역을 고쳤고, 1km 안의 역 목록은 12곳에서 달라졌습니다. station_key 열도 넣었습니다. 75곳 중 74곳에는 기관 번호(hira_id)와 연결한 근거(hira_id_basis)도 넣었습니다.",
+     "en": "Two hospitals (Asan Medical Center, Yeouido St. Mary's Hospital): the spacing in medical_hours_name follows the new source file. Stations that were missing are now included: the nearest station is corrected at five hospitals, and the list of stations within 1 km changed at 12. Column station_key added. Columns added with the institution number (hira_id) and how it was matched (hira_id_basis), filled for 74 of 75 hospitals."
     },
     {
      "date": "2026-12-28",
@@ -3222,8 +3228,8 @@
     {
      "date": "2026-12-28",
      "file": "seoul_new_clinics_2026.csv",
-     "ko": "양원한의원의 가까운 역을 신내역에서 양원역으로 고치고, station_key 열을 넣었습니다.",
-     "en": "Nearest station of one clinic (양원한의원) corrected from Sinnae to Yangwon. Column station_key added."
+     "ko": "양원한의원의 가까운 역을 신내역에서 양원역으로 고치고, station_key 열을 넣었습니다. 1,189행 모두에 기관 번호(hira_id)도 넣었습니다.",
+     "en": "Nearest station of one clinic (양원한의원) corrected from Sinnae to Yangwon. Column station_key added. The institution number (hira_id) added in all 1,189 rows."
     },
     {
      "date": "2026-12-28",
@@ -4060,6 +4066,12 @@
     {
      "date": "2026-12-28",
      "file": "seoul_sokcho_cancelled_apartment_sales_2026.csv",
+     "ko": "seoul_sokcho_cancelled_apartment_sales_2026.csv: 2,022행 모두에 단지 번호(apt_seq)를 넣어 매매 데이터와 연결할 수 있습니다. 도로명(road_name)도 넣었고, 4행은 원자료에도 없어 비어 있습니다. 모든 행이 비어 있던 열 2개(동, 등기일)는 뺐습니다.",
+     "en": "seoul_sokcho_cancelled_apartment_sales_2026.csv: Complex number (apt_seq) added in all 2,022 rows, so that the file can be joined to the apartment sales. Street name (road_name) added too; four rows are empty, as in the source. Two columns that were empty in every row (block, registration date) removed."
+    },
+    {
+     "date": "2026-12-28",
+     "file": "seoul_sokcho_cancelled_apartment_sales_2026.csv",
      "ko": "seoul_sokcho_cancelled_apartment_sales_2026.csv: 처음 공개했습니다. 2,022행입니다.",
      "en": "seoul_sokcho_cancelled_apartment_sales_2026.csv: First published, 2,022 rows."
     }
@@ -4370,8 +4382,8 @@
     {
      "date": "2026-12-28",
      "file": "kr_product_recalls.csv",
-     "ko": "리콜 1건(전기요)을 더해 4,330행에서 4,331행이 됐습니다. 다른 1행은 원자료에서 인증번호가 지워져 빈칸이 됐습니다.",
-     "en": "One recall added (an electric blanket), 4,330 to 4,331 rows. In one other row the source removed the certificate number."
+     "ko": "리콜 1건(전기요)을 더해 4,330행에서 4,331행이 됐습니다. 다른 1행은 원자료에서 인증번호가 지워져 빈칸이 됐습니다. 리콜 종류와 품목의 영어 표기 열 2개를 넣었습니다.",
+     "en": "One recall added (an electric blanket), 4,330 to 4,331 rows. In one other row the source removed the certificate number. Two columns added with English labels for the type of recall and the product group."
     },
     {
      "date": "2026-12-28",
@@ -4546,8 +4558,8 @@
     {
      "date": "2026-12-28",
      "file": "kr_listed_overseas_recalls.zip",
-     "ko": "새로 등록된 리콜 26건을 더해 34,503행에서 34,529행이 됐습니다.",
-     "en": "26 newly listed recalls added, 34,503 to 34,529 rows."
+     "ko": "새로 등록된 리콜 26건을 더해 34,503행에서 34,529행이 됐습니다. 국가 코드(country_code)와 나라, 기관, 리콜 종류의 영어 표기 열을 넣었습니다. 나라별로 셀 때는 국가 코드를 쓰면 됩니다.",
+     "en": "26 newly listed recalls added, 34,503 to 34,529 rows. Four columns added: country_code and the English names of the country, the authority and the type of recall. Use country_code to count by country."
     },
     {
      "date": "2026-12-28",
@@ -4800,8 +4812,8 @@
     {
      "download": "https://datapottery.com/data/seoul_visitseoul_places.csv",
      "format": "text/csv",
-     "bytes": 5561494,
-     "sha256": "74e36a54856a7656653ece263a5486c2a898877dd3e3303fc48cc866a6f39403",
+     "bytes": 5584090,
+     "sha256": "af9ba3001736fae17cf45667287cf1902af8c3218d57fa5862268ece3adc49a1",
      "rows": 11242,
      "about_en": "",
      "about_ko": "",
