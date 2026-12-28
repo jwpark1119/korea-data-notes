@@ -132,7 +132,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 </div>
 
 <h2>Data and method</h2>
-<p>On 23 December 2026 at 08:54 Korea time we downloaded the 204 domestic recalls published in 2026 from the SafetyKorea open API (recall/recallList.json, filtered by publication year). We kept the 43 whose item group is 전기용품 (electrical products), plus one record published on 14 December whose item group is blank but whose product is an electric blanket (전기요): 44 in all. Names, brands, models, companies and reasons are kept as published; only surrounding spaces were trimmed. The 2022–2025 comparison uses an earlier pull from the same API. For recalls of every year by product group, see <a href="../kr-product-recalls/">Korea's product recalls</a>; for this year's children's products, see <a href="../kids-product-recalls-2026/">children's products recalled in 2026</a>.</p>
+<p>On 23 December 2026 at 08:54 Korea time we downloaded the 204 domestic recalls published in 2026 from the SafetyKorea open API (recall/recallList.json, filtered by publication year). We kept the 43 whose item group is 전기용품 (electrical products), plus one record published on 14 December whose item group is blank but whose product is an electric blanket (전기요): 44 in all. Names, brands, models, companies and reasons are kept as published; surrounding spaces were trimmed. On 28 December 2026 we replaced mobile numbers and e-mail addresses with [연락처 삭제] (contact removed); look them up in the SafetyKorea notice. The 2022–2025 comparison uses an earlier pull from the same API. For recalls of every year by product group, see <a href="../kr-product-recalls/">Korea's product recalls</a>; for this year's children's products, see <a href="../kids-product-recalls-2026/">children's products recalled in 2026</a>.</p>
 </div>
 
 <section id="slides">
@@ -178,9 +178,9 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <script>
 {
 const G=['battery','plug','charger_power','heating','lighting','other'];
-const T={ko:{q:'제품명·브랜드·모델명·회사로 찾기',n:(a,b,all)=>b===all?`전체 ${b}건 중 최근 발표순 ${a}건`:`${b}건 찾음`+(a<b?` · ${a}건 표시`:''),none:'찾는 결과가 없습니다. 브랜드나 회사 이름으로 다시 찾아보세요.',more:'더 보기',all:'전체',pub:'발표',ord:'정부 명령 리콜',vol:'자발적 리콜',type:'제품',co:'회사',brand:'브랜드',model:'모델',bc:'바코드',made:'제조국',why:'리콜 사유 원문',act:'조치 원문',tel:'문의',d:s=>{const [y,m,dd]=s.split('-').map(Number);return `${y}.${m}.${dd}`},
+const T={ko:{q:'제품명·브랜드·모델명·회사로 찾기',n:(a,b,all)=>b===all?`전체 ${b}건 중 최근 발표순 ${a}건`:`${b}건 찾음`+(a<b?` · ${a}건 표시`:''),none:'찾는 결과가 없습니다. 브랜드나 회사 이름으로 다시 찾아보세요.',more:'더 보기',all:'전체',pub:'발표',ord:'정부 명령 리콜',vol:'자발적 리콜',type:'제품',co:'회사',brand:'브랜드',model:'모델',bc:'바코드',made:'제조국',why:'리콜 사유 원문',act:'조치 원문',tel:'문의',telx:'휴대전화 번호라 뺐습니다. 제품안전정보센터 공고에서 확인하세요',d:s=>{const [y,m,dd]=s.split('-').map(Number);return `${y}.${m}.${dd}`},
  g:{battery:'배터리',plug:'콘센트·케이블릴',charger_power:'충전기·전원장치',heating:'전기요·매트·찜질기',lighting:'LED등',other:'그 밖'},c:{}},
-en:{q:'Search by product, brand, model or company',n:(a,b,all)=>b===all?`Newest ${a} of all ${b} recalls`:`${b} found`+(a<b?` · showing ${a}`:''),none:'Nothing found. Try the brand or the company instead.',more:'Show more',all:'All',pub:'Published',ord:'Government-ordered recall',vol:'Voluntary recall',type:'Product',co:'Company',brand:'Brand',model:'Model',bc:'Barcode',made:'Made in',why:'Published reason (Korean)',act:'Action (Korean)',tel:'Contact',d:s=>{const [y,m,dd]=s.split('-').map(Number);return `${dd} ${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m-1]} ${y}`},
+en:{q:'Search by product, brand, model or company',n:(a,b,all)=>b===all?`Newest ${a} of all ${b} recalls`:`${b} found`+(a<b?` · showing ${a}`:''),none:'Nothing found. Try the brand or the company instead.',more:'Show more',all:'All',pub:'Published',ord:'Government-ordered recall',vol:'Voluntary recall',type:'Product',co:'Company',brand:'Brand',model:'Model',bc:'Barcode',made:'Made in',why:'Published reason (Korean)',act:'Action (Korean)',tel:'Contact',telx:'mobile number removed, see the SafetyKorea notice',d:s=>{const [y,m,dd]=s.split('-').map(Number);return `${dd} ${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m-1]} ${y}`},
  g:{battery:'Batteries',plug:'Sockets & reels',charger_power:'Chargers & power supplies',heating:'Heated mats & pads',lighting:'LED lights',other:'Other'},c:{'중국':'China','대한민국':'Korea'}}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const flat=s=>String(s||'').toLowerCase().replace(/[\s\-_.\/()·,:]/g,'');
@@ -191,7 +191,7 @@ function card(r,t){const mc=(r.making_country||'').split('>').pop();
  return `<section class="rc"><h3 lang="ko">${esc(r.product_name)}</h3>`
  +`<div class="sub">${esc(t.pub)} ${esc(t.d(r.publish_date))} · ${esc(r.recall_type==='자발적리콜'?t.vol:t.ord)} · <span class="tag wa">${esc(t.g[r.group])}</span></div>`
  +`<div class="hr">${esc(t.brand)}: <span lang="ko">${esc(r.brand)}</span> · ${esc(t.model)}: <span lang="ko">${esc(r.model)}</span></div>`
- +`<div class="hr">${esc(t.co)}: <span lang="ko">${esc(r.company)}</span>${r.tel?` · ${esc(t.tel)}: <span class="bc">${esc(r.tel)}</span>`:''}</div>`
+ +`<div class="hr">${esc(t.co)}: <span lang="ko">${esc(r.company)}</span>${r.tel?` · ${esc(t.tel)}: <span class="bc">${esc(r.tel==='[연락처 삭제]'?t.telx:r.tel)}</span>`:''}</div>`
  +(has(r.barcode)?`<div class="hr">${esc(t.bc)}: <span class="bc">${esc(r.barcode)}</span></div>`:'')
  +(mc?`<div class="hr">${esc(t.made)}: ${L==='ko'?esc(mc):esc(t.c[mc]||mc)}</div>`:'')
  +`<details><summary>${esc(t.why)}</summary><div class="why" lang="ko">${esc(r.harm_dscr)}</div></details>`
