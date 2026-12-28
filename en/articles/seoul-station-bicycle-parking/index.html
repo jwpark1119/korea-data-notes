@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bicycle parking at Seoul subway stations: which exit, and how many spaces?</title><meta name="description" content="Official records list racks for your own bicycle at 264 of 273 Seoul stations; 108 have 100 spaces or more. Search a station for the exit, the number of spaces and the Ttareungyi bike-share docks within 250 m. Data from November and December 2026, not checked on site.">
+<style>
+/* same system as the new-clinics article */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#0a7d78}
+:lang(ko){word-break:keep-all}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+.sos{border:2px solid #d23;border-radius:12px;padding:12px 18px;margin:18px 0}
+.gl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:8px 0}
+.gl dt{font-weight:600}.gl dd{margin:0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+#q{min-height:44px;flex:1 1 220px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+.chip{min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+#n{color:var(--mute);font-size:14px}
+.st{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.st h3{margin:0 0 6px;font-size:19px}
+.sub{color:var(--mute);font-size:13px}
+details{border-top:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style-position:outside;padding:4px 0}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:0 6px;font-size:13px;margin-left:4px;white-space:nowrap}
+.ok{border-color:var(--acc);color:light-dark(#07625e,#6fd8d2);font-weight:600}
+.er{border-color:#d23;color:light-dark(#b01020,#ff8a95);font-weight:600}
+.hr{font-size:15px;margin:4px 0}
+#more{min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer;margin:8px 0}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+.ctl select{min-height:44px;max-width:100%;padding:0 12px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px;color:inherit}
+.ctl label{display:inline-flex;gap:6px;align-items:center;min-height:44px}.st p{margin:3px 0;font-size:15px}.st h3 .sub{font-weight:400}.warn{border-color:#c98a00;color:light-dark(#8a5a00,#ffc46b)}td.n{white-space:nowrap}
+.st ul{margin:6px 0;padding-left:18px}.st li{margin:4px 0;font-size:15px}
+</style>
+<link rel="canonical" href="https://datapottery.com/en/articles/seoul-station-bicycle-parking/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/seoul-station-bicycle-parking/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/seoul-station-bicycle-parking/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/en/articles/seoul-station-bicycle-parking/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/en/articles/seoul-station-bicycle-parking/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/seoul-station-bicycle-parking/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/en/articles/seoul-station-bicycle-parking/"><meta property="og:title" content="Bicycle parking at Seoul subway stations: which exit, and how many spaces?"><meta property="og:description" content="Official records list racks for your own bicycle at 264 of 273 Seoul stations; 108 have 100 spaces or more. Search a station for the exit, the number of spaces and the Ttareungyi bike-share docks within 250 m. Data from November and December 2026, not checked on site."><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-28"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Bicycle parking at Seoul subway stations: which exit, and how many spaces?", "datePublished": "2026-12-28", "url": "https://datapottery.com/en/articles/seoul-station-bicycle-parking/", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="en"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script defer src="/assets/pottery/analytics.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><meta property="og:image" content="https://datapottery.com/assets/slides/seoul-station-bicycle-parking/cover.jpg"><meta property="og:image:width" content="1344"><meta property="og:image:height" content="756"><meta property="og:image:alt" content="Bicycle parking at Seoul subway stations: which exit, and how many spaces?"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/slides/seoul-station-bicycle-parking/cover.jpg"><!-- data-pottery-brand-v0.2 --><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/en/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="Journal"><a href="/en/#journal">Journal</a><a href="/en/#data">Open data</a><a href="/en/about.html">About</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/seoul-station-bicycle-parking/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">English</a><a href="../../../ko/articles/seoul-station-bicycle-parking/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">한국어</a><a href="../../../en/articles/seoul-station-bicycle-parking/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../en/articles/seoul-station-bicycle-parking/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+<div data-l="en" class="on" lang="en">
+<h1>Bicycle parking at Seoul subway stations: which exit, and how many spaces?</h1>
+<p class="meta">Racks: Ministry of Land, Infrastructure and Transport, file dated 13 November 2026. Public bikes: Seoul city, downloaded 18 December 2026. Not checked on site</p>
+<p>We looked at 273 subway stations in Seoul, and 264 have spaces on record for your own bicycle. The size varies a lot: Jamsil has 1,020 spaces, while 20 stations have fewer than 20 on record.</p>
+<p>These 273 are not every station in the city. The list is built around lines 1 to 9. On the Ui-Sinseol and Sillim lines it has only the transfer stations, and Apgujeong Rodeo, Seoul Forest, Hanti, Sogang University and Hannam are missing too. If a station does not come up in the search, that does not mean it has no racks.</p>
+<h2>Find your station</h2>
+<p>Type a station to see the spaces at each exit, and the stations of Seoul's public bike scheme, Ttareungyi (따릉이), within 250 metres.</p>
+</div>
+
+
+<div class="ctl"><input id="q" type="search" autocomplete="off"></div>
+<div class="ctl" id="ex"></div>
+<p id="n" aria-live="polite"></p>
+<div id="list"></div><button id="more" class="chip" type="button" hidden></button>
+<div data-l="en" class="on" lang="en">
+<h2>Stations with the most spaces</h2>
+<p>108 stations have 100 spaces or more. Some keep them in one large lot and others spread them over several exits, so check which exit has the biggest one.</p>
+<div class="tw"><table><thead><tr><th>Station</th><th>Spaces</th><th>Largest rack</th><th>Where it is</th></tr></thead><tbody><tr><td>Jamsil <span lang="ko">잠실</span></td><td class="n">1,020</td><td>Exit 1, 300 spaces</td><td>bicycle parking tower, 5 m from the exit</td></tr><tr><td>Sindorim <span lang="ko">신도림</span></td><td class="n">846</td><td>Exit 2, 470 spaces</td><td>staffed parking lot, 30 m from the exit</td></tr><tr><td>Gupabal <span lang="ko">구파발</span></td><td class="n">700</td><td>Exit 1, 470 spaces</td><td>in the transfer centre, 80 m ahead of the exit</td></tr><tr><td>Daerim <span lang="ko">대림</span></td><td class="n">658</td><td>Exit 10, 255 spaces</td><td>outside the exit</td></tr><tr><td>Suyu <span lang="ko">수유</span></td><td class="n">578</td><td>Exit 6, 578 spaces</td><td>bicycle parking lot, 60 m from the exit</td></tr><tr><td>Sindaebang <span lang="ko">신대방</span></td><td class="n">532</td><td>Exit 2, 240 spaces</td><td>on the Dorimcheon stream embankment path</td></tr><tr><td>Jamsillaru <span lang="ko">잠실나루</span></td><td class="n">525</td><td>Exit 1, 170 spaces</td><td>near the designated parking area between Exits 1 and 4</td></tr><tr><td>Nowon <span lang="ko">노원</span></td><td class="n">523</td><td>Exit 9, 170 spaces</td><td>two places: between Exits 1 and 2, and between Exits 9 and 10</td></tr><tr><td>Magok <span lang="ko">마곡</span></td><td class="n">494</td><td>Exit 2, 180 spaces</td><td>behind the air-conditioning units on the exit passage, some two-tier</td></tr><tr><td>Konkuk Univ. <span lang="ko">건대입구</span></td><td class="n">459</td><td>Exit 4, 184 spaces</td><td>outside the exit</td></tr></tbody></table></div>
+<p>A large lot is not always a rack you can simply use. The place notes in the file say this about three of them:</p>
+<ul>
+<li>Sindorim, Exit 2, 470 spaces: a staffed parking lot (유인주차장), according to the file. The second floor of the building became a culture space in 2021, and we could not confirm that there are still 470 spaces.</li>
+<li>Sindaebang, Exit 4, 112 spaces: 80 of them in an unstaffed lot that works by card (카드식)</li>
+<li>Hangnyeoul, Exit 1, 30 spaces: members only (회원제)</li>
+</ul>
+<p>The bicycle tower at Jamsil, Exit 1, also needs a first step. Songpa District's page (last changed 19 February 2026) says it is free, but you have to register a transit or NFC card. The page gives 448 spaces, not the 300 in the ministry's file.</p>
+<p>For the three lots in the list, the ministry's file gives no prices, hours or sign-up steps. Read the notice at the entrance before you count on a space.</p>
+<h2>Stations with very few</h2>
+<p>20 stations have fewer than 20 spaces. If you are riding to one of these, have a neighbouring station in mind as well.</p>
+<p>Singeumho <span lang="ko">신금호</span> 4, Airport Market <span lang="ko">공항시장</span> 5, Sinjeong <span lang="ko">신정</span> 5, Muakjae <span lang="ko">무악재</span> 7, Hangangjin <span lang="ko">한강진</span> 7, Hansung Univ. <span lang="ko">한성대입구</span> 7, Hanseong Baekje <span lang="ko">한성백제</span> 7, Jongno 5(o)ga <span lang="ko">종로5가</span> 8, Samseong Jungang <span lang="ko">삼성중앙</span> 10, Soongsil Univ. <span lang="ko">숭실대입구</span> 10, Sinnonhyeon <span lang="ko">신논현</span> 10, Eonju <span lang="ko">언주</span> 10, Itaewon <span lang="ko">이태원</span> 10, Anguk <span lang="ko">안국</span> 12, Namyeong <span lang="ko">남영</span> 13, Hyehwa <span lang="ko">혜화</span> 13, Dorimcheon <span lang="ko">도림천</span> 14, Namtaeryeong <span lang="ko">남태령</span> 15, Beotigogae <span lang="ko">버티고개</span> 16, Seonjeongneung <span lang="ko">선정릉</span> 17.</p>
+<p>Hanseong Baekje has only 7 spaces in the ministry's file, but Songpa District's page (last changed 19 February 2026) also lists a parking machine at Exit 2, for registered cards. It says unit 1 is out of order and unit 2 is running.</p>
+<h2>No racks, or no record?</h2>
+<p>These are different things, so we keep them apart.</p>
+<ul>
+<li>Recorded as 0 spaces: Gwanghwamun, for Exits 1 to 8 together.</li>
+<li>Only public bike docks on record: Sookmyung Women's Univ. <span lang="ko">숙대입구</span> and Euljiro 3(sam)ga <span lang="ko">을지로3가</span>. The file shows nowhere to leave your own bicycle.</li>
+<li>No record at all: Gubanpo <span lang="ko">구반포</span>, Myeongdong <span lang="ko">명동</span>, Samseong <span lang="ko">삼성</span>, Hankuk Univ. of Foreign Studies <span lang="ko">외대앞</span>, VHS Medical Center <span lang="ko">중앙보훈병원</span> and Hoehyeon <span lang="ko">회현</span>. This file cannot tell you whether they have racks.</li>
+</ul>
+<h2>Some "racks" are public bike docks</h2>
+<p>The place notes show that part of the ministry's list is really Ttareungyi docks. You cannot leave your own bicycle there, so we took 36 entries with 398 spaces out of the totals. At Sinyongsan that was 55 of 95 spaces, and at Dongguk University 33 of 59.</p>
+<p>Where the note does not mention Ttareungyi we cannot tell. Many notes only say "outside Exit 1", so the real number of spaces for your own bicycle may be lower.</p>
+<h2>Picking up a public bike at the station</h2>
+<p>269 of the 273 stations have a Ttareungyi station within 250 metres in a straight line. These have the most docks:</p>
+<div class="tw"><table><thead><tr><th>Station</th><th>Docks</th><th>Ttareungyi stations</th></tr></thead><tbody><tr><td>Magok <span lang="ko">마곡</span></td><td class="n">170</td><td class="n">9</td></tr><tr><td>Magongnaru <span lang="ko">마곡나루</span></td><td class="n">126</td><td class="n">4</td></tr><tr><td>Balsan <span lang="ko">발산</span></td><td class="n">110</td><td class="n">5</td></tr><tr><td>Gwanghwamun <span lang="ko">광화문</span></td><td class="n">97</td><td class="n">7</td></tr><tr><td>Euljiro 1(il)ga <span lang="ko">을지로입구</span></td><td class="n">88</td><td class="n">7</td></tr></tbody></table></div>
+<p>Gwanghwamun has 0 rack spaces on record but 7 Ttareungyi stations with 97 docks, so a public bike may be the easier choice there.</p>
+<p>Four stations have none within 250 metres of the station point: Gimpo Int'l Airport <span lang="ko">김포공항</span>, Dongjak <span lang="ko">동작</span>, Sinjeong <span lang="ko">신정</span> and Hongje <span lang="ko">홍제</span>. There may be one a little further away. The one called "Dongjak Station Exit 5" is 270 metres from our point for Dongjak.</p>
+<p>A dock is a place to park a public bike. The number does not tell you how many bikes are there now; the Ttareungyi app does.</p>
+<h2>Racks that may be gone</h2>
+<ul>
+<li>Dongjak, Exit 5, 25 spaces: noted as temporarily closed since November 2025. The same note also calls it a Ttareungyi station.</li>
+<li>Madeul, Exit 7, 10 spaces: 5 of them noted as due for removal.</li>
+<li>Hwagok, Exit 3: noted as due for removal after November 2025, with 0 spaces.</li>
+</ul>
+<p>We have not confirmed whether any of this has happened.</p>
+<h2>What the data cannot tell you</h2>
+<ul>
+<li>Whether there is a free space now.</li>
+<li>Whether a rack has a roof (only a few notes mention one) or a camera, or how likely theft is.</li>
+<li>Prices, opening hours, or how long a bicycle may stay.</li>
+<li>Whether you can take a bicycle on the train. This article does not cover it.</li>
+<li>Racks added or removed after 13 November 2026.</li>
+</ul>
+<h2>Useful Korean words</h2>
+<dl class="gl"><dt>자전거 보관소</dt><dd>jajeongeo bogwanso: bicycle parking</dd><dt>자전거 주차장</dt><dd>jajeongeo juchajang: bicycle parking lot</dd><dt>번 출구 / 번 출입구</dt><dd>beon chulgu / beon churipgu: exit number</dd><dt>따릉이</dt><dd>Ttareungyi: Seoul's public bikes</dd><dt>철거 예정</dt><dd>cheolgeo yejeong: due for removal</dd></dl>
+<h2>How this was made</h2>
+<ul>
+<li>We took the 1,191 entries for the 273 stations from the ministry's file and grouped them by exit. Four entries were exact copies of another one and were removed.</li>
+<li>At transfer stations two lines sometimes list the same rack. We counted it once at Gimpo International Airport (Exit 4), Dongjak (Exit 5), Ichon (Exit 4) and Dogok (Exit 1). Where we could not tell, we counted both and marked them in the search. Sinseol-dong could drop from 108 to 98 spaces for this reason.</li>
+<li>In 5 entries the exit number and the place note disagree. We show the note as it is.</li>
+<li>Distances to Ttareungyi stations are straight lines from one point of the station, not walking distances from an exit.</li>
+</ul>
+<p>Download (CSV, place names in Korean): <a href="seoul_station_bike_racks.csv" download>1,191 rack entries by station and exit</a>, <a href="seoul_station_ttareungyi_250m.csv" download>820 rows of Ttareungyi stations within 250 m</a></p>
+</div>
+
+
+</article>
+<footer>
+<p data-l="en" class="on" lang="en">Sources: Ministry of Land, Infrastructure and Transport, bicycle parking at railway stations (<a href="https://www.data.go.kr/data/15130669/fileData.do">data.go.kr 15130669</a>, dated 2026-11-13, downloaded 2026-12-15); Seoul Metropolitan Government, public bike stations (<a href="https://data.seoul.go.kr/dataList/OA-13252/F/1/datasetView.do">OA-13252</a>, downloaded 2026-12-18). Both are published without restrictions on use. Jamsil and Hanseong Baekje: <a href="https://www.songpa.go.kr/www/contents.do?key=5337&amp;">Songpa District, bicycle parking towers</a> (changed 2026-02-19). Sindorim: <a href="https://mediahub.seoul.go.kr/archives/2002434">Seoul city news</a> (2021).</p>
+
+</footer>
+</main>
+<script>
+{
+const X={ko:{q:'역 이름',ex:['잠실','신도림','건대입구','광화문'],none:'이 목록에 없는 역입니다. 보관대가 없다는 뜻은 아닙니다. 우이신설선·신림선의 역 대부분과 다른 노선의 일부 역이 빠져 있습니다. 역 이름을 다시 확인해 보세요.',like:'이름이 비슷한 역:',n:n=>`${n}개 역`,own:n=>`내 자전거 ${n.toLocaleString()}대`,zero:'0대로 기록됨',only:'따릉이 거치대만 기록됨',norow:'보관대 기록 없음. 있는지 없는지 이 자료로는 알 수 없습니다',x:x=>x?`${x}번 출구`:'출구 번호 없음',u:n=>`${n}대`,tt:'따릉이 거치대',pt:n=>`따릉이 ${n}대는 뺌`,same:'다른 노선 자료에 있는 보관대와 같은 곳으로 보고 합계에서 뺌',un:'다른 노선 자료에도 있어 같은 보관대일 수 있음',tu:'따릉이가 섞였을 수 있음',ck:'출구 번호와 위치 설명이 다름',near:'250m 안 따릉이 대여소',nonear:'역 위치에서 250m 안에 따릉이 대여소 없음',nn:(a,m)=>`가장 가까운 곳: ${a}, ${m}m`,dk:n=>n===null?'거치대 수 없음':`거치대 ${n}개`,more:'더 보기',fail:'목록을 불러오지 못했습니다. 새로고침해 주세요.'},
+en:{q:'Station name',ex:['Jamsil','Sindorim','Konkuk Univ.','Gwanghwamun'],none:'This station is not in our list. That does not mean it has no racks: most of the Ui-Sinseol and Sillim lines and some other stations are missing. Check the spelling, or try the Korean name.',like:'Stations with a similar name:',n:n=>n===1?'1 station':`${n} stations`,own:n=>`${n.toLocaleString()} spaces for your own bicycle`,zero:'Recorded as 0 spaces',only:'Only public bike docks on record',norow:'No record of racks. This data cannot say whether there are any',x:x=>x?`Exit ${x}`:'No exit number',u:n=>n===1?'1 space':`${n} spaces`,tt:'public bike docks',pt:n=>`${n} public bike docks taken out`,same:'same rack as listed by another line, not counted again',un:'also listed by another line, may be the same rack',tu:'may include public bike docks',ck:'exit number and note disagree',near:'Ttareungyi stations within 250 m',nonear:'No Ttareungyi station within 250 m of the station point',nn:(a,m)=>`nearest: ${a}, ${m} m`,dk:n=>n===null?'docks not given':`${n} docks`,more:'Show more',fail:'Could not load the list. Please reload.'}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),$=id=>document.getElementById(id);
+let L=window.__LANG==='ko'?'ko':'en',D=null,lim=5;
+const MISS=['서강대','soganguniv','soganguniversity'];  // a station outside the list whose name is also the by-name of 대흥역
+const norm=s=>s.toLowerCase().replace(/[\s.·'’()-]+/g,''),bare=s=>s.replace(/(.)역$/,'$1').replace(/(.)station$/,'$1');
+function ui(){const t=X[L];$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);$('more').textContent=t.more;$('ex').innerHTML=t.ex.map(x=>`<button class="chip" type="button" data-x="${esc(x)}">${esc(x)}</button>`).join('')}
+// station: {n:[ko,en], k:[own names], b:[by-names], o:own spaces, s:status, r:[[line ko, line en, exit, own spaces, note, flags, docks in it]], t:[[name ko, name en, docks, metres]], m:[nearest name, metres]}
+function row(r,t){const only=r[5].includes('o'),f=[];if(only)f.push(t.tt);else if(r[6])f.push(t.pt(r[6]));if(r[5].includes('s'))f.push(t.same);if(r[5].includes('u'))f.push(t.un);if(r[5].includes('t'))f.push(t.tu);if(r[5].includes('c'))f.push(t.ck);
+ return `<li><b>${t.x(r[2])}</b> · ${only?t.tt:r[3]?`<b>${t.u(r[3])}</b>`:t.zero} <span class="sub">${esc(L==='ko'?r[0]:r[1])}${r[4]?` · <span lang="ko">${esc(r[4])}</span>`:''}${f.filter(x=>!(only&&x===t.tt)).map(x=>' · '+x).join('')}</span></li>`}
+function card(s){const t=X[L],i=L==='ko'?0:1;
+ return `<section class="st"><h3>${esc(s.n[i])}${L==='ko'?'':` <span class="sub" lang="ko">${esc(s.n[0])}</span>`}</h3><p><b>${s.s==='none'?t.norow:s.s==='only'?t.only:s.o?t.own(s.o):t.zero}</b></p>${s.r.length?`<ul>${s.r.map(r=>row(r,t)).join('')}</ul>`:''}<p><b>${s.t.length?t.near:t.nonear}</b>${s.t.length||!s.m[0]?'':` (${t.nn(esc(s.m[0]),s.m[1])})`}</p>${s.t.length?`<ul>${s.t.map(b=>`<li>${L==='en'&&b[1]?esc(b[1]):`<span lang="ko">${esc(b[0])}</span>`} · ${t.dk(b[2])} · ${b[3]}m</li>`).join('')}</ul>`:''}</section>`}
+function draw(){if(!D)return;const t=X[L],q=bare(norm($('q').value));let v=[],miss=false;
+ if(q){const add=f=>{v=v.concat(D.filter(s=>!v.includes(s)&&f(s)))};add(s=>s.k.includes(q));if(!MISS.includes(q))add(s=>s.b.includes(q));add(s=>s.k.some(k=>k.startsWith(q)));miss=!v.length;if(miss&&q.length>1)add(s=>[...s.k,...s.b].some(k=>k.includes(q)||MISS.includes(q)&&q.startsWith(k)))}
+ $('n').textContent=q?(miss?t.none+(v.length?' '+t.like:''):t.n(v.length)):'';$('list').innerHTML=v.slice(0,lim).map(card).join('');$('more').hidden=v.length<=lim}
+const reset=()=>{lim=5;draw()};
+function hash(){const m=/^#q=(.+)$/.exec(location.hash);if(m){try{$('q').value=decodeURIComponent(m[1])}catch(e){}}reset()}
+const go=()=>{const v=$('q').value.trim();history.replaceState(null,'',v?'#q='+encodeURIComponent(v):location.pathname+location.search);reset()};
+$('q').oninput=go;$('more').onclick=()=>{lim+=10;draw()};
+$('ex').onclick=e=>{const b=e.target.closest('[data-x]');if(b){$('q').value=b.dataset.x;go()}};addEventListener('hashchange',hash);
+function lang(l){L=l;document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));ui();draw()}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+lang(L);fetch('stations.json').then(r=>r.json()).then(j=>{D=j;hash()}).catch(()=>{$('n').textContent=X[L].fail});
+}
+</script>
+</body>
+</html>

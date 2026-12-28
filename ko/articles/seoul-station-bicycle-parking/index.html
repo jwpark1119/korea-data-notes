@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><script>if(!/\/$|\.\w+$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>지하철역 자전거 보관소, 몇 번 출구에 있을까? 서울 273개 역 출구별로 찾기</title><meta name="description" content="서울 지하철역 273곳 중 264곳에 내 자전거를 세울 보관대가 있다고 나오고, 108곳은 100대 이상입니다. 역 이름으로 출구별 대수와 250m 안의 따릉이 대여소를 찾아보세요. 2026년 11~12월 자료이며 현장에서 확인한 내용은 아닙니다.">
+<style>
+/* same system as the new-clinics article */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1626);--ink:light-dark(#121417,#eef2f7);--mute:light-dark(#59616c,#9ba6b6);--line:light-dark(#e2e6eb,#26344c);--card:light-dark(#f5f7f9,#16223a);--acc:#0a7d78}
+:lang(ko){word-break:keep-all}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans KR",system-ui,"Hiragino Sans","Noto Sans CJK JP","PingFang SC",sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px}
+button,input{font:inherit;color:inherit}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;background:var(--card);margin-bottom:18px}
+.lang button{min-height:40px;padding:0 16px;border:0;border-radius:18px;background:transparent;cursor:pointer;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #0052a4;outline-offset:2px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 22px}
+.big{font-size:20px;border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:20px 0}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.kpi div{background:var(--card);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:14px;color:var(--mute)}
+.rule{background:var(--card);border-radius:12px;padding:14px 18px}
+.sos{border:2px solid #d23;border-radius:12px;padding:12px 18px;margin:18px 0}
+.gl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:8px 0}
+.gl dt{font-weight:600}.gl dd{margin:0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}td.n{text-align:right;font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+#q{min-height:44px;flex:1 1 220px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px}
+.chip{min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+#n{color:var(--mute);font-size:14px}
+.st{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.st h3{margin:0 0 6px;font-size:19px}
+.sub{color:var(--mute);font-size:13px}
+details{border-top:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style-position:outside;padding:4px 0}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:0 6px;font-size:13px;margin-left:4px;white-space:nowrap}
+.ok{border-color:var(--acc);color:light-dark(#07625e,#6fd8d2);font-weight:600}
+.er{border-color:#d23;color:light-dark(#b01020,#ff8a95);font-weight:600}
+.hr{font-size:15px;margin:4px 0}
+#more{min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);cursor:pointer;margin:8px 0}
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--mute);font-size:14px}
+[data-l]{display:none}[data-l].on{display:revert}
+.ctl select{min-height:44px;max-width:100%;padding:0 12px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:16px;color:inherit}
+.ctl label{display:inline-flex;gap:6px;align-items:center;min-height:44px}.st p{margin:3px 0;font-size:15px}.st h3 .sub{font-weight:400}.warn{border-color:#c98a00;color:light-dark(#8a5a00,#ffc46b)}td.n{white-space:nowrap}
+.st ul{margin:6px 0;padding-left:18px}.st li{margin:4px 0;font-size:15px}
+</style>
+<link rel="canonical" href="https://datapottery.com/ko/articles/seoul-station-bicycle-parking/"><link rel="alternate" hreflang="en" href="https://datapottery.com/en/articles/seoul-station-bicycle-parking/"><link rel="alternate" hreflang="ko" href="https://datapottery.com/ko/articles/seoul-station-bicycle-parking/"><link rel="alternate" hreflang="ja" href="https://datapottery.com/en/articles/seoul-station-bicycle-parking/"><link rel="alternate" hreflang="zh-Hans" href="https://datapottery.com/en/articles/seoul-station-bicycle-parking/"><link rel="alternate" hreflang="x-default" href="https://datapottery.com/en/articles/seoul-station-bicycle-parking/"><meta property="og:type" content="article"><meta property="og:url" content="https://datapottery.com/ko/articles/seoul-station-bicycle-parking/"><meta property="og:title" content="지하철역 자전거 보관소, 몇 번 출구에 있을까? 서울 273개 역 출구별로 찾기"><meta property="og:description" content="서울 지하철역 273곳 중 264곳에 내 자전거를 세울 보관대가 있다고 나오고, 108곳은 100대 이상입니다. 역 이름으로 출구별 대수와 250m 안의 따릉이 대여소를 찾아보세요. 2026년 11~12월 자료이며 현장에서 확인한 내용은 아닙니다."><meta property="og:site_name" content="Data Pottery Studio"><meta property="article:published_time" content="2026-12-28"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "지하철역 자전거 보관소, 몇 번 출구에 있을까? 서울 273개 역 출구별로 찾기", "datePublished": "2026-12-28", "url": "https://datapottery.com/ko/articles/seoul-station-bicycle-parking/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "Data Pottery Studio"}}</script><script>window.__LANG="ko"</script><style>html:lang(ja) body{font-family:system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif!important}html:lang(zh-Hans) body{font-family:system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif!important}</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><script defer src="/assets/pottery/analytics.js"></script><script>(function(h){if(["korea-data-notes.vercel.app"].indexOf(h)>-1)location.replace("https://datapottery.com"+location.pathname+location.search+location.hash)})(location.hostname)</script><meta name="msvalidate.01" content="63B74B69646B4E48A79FB3618599CFBC"><meta name="naver-site-verification" content="c951f2e925cd46d54ad5a9ce816e5bbd1647cea3"><meta property="og:image" content="https://datapottery.com/assets/slides/seoul-station-bicycle-parking/cover.jpg"><meta property="og:image:width" content="1344"><meta property="og:image:height" content="756"><meta property="og:image:alt" content="지하철역 자전거 보관소, 몇 번 출구에 있을까? 서울 273개 역 출구별로 찾기"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://datapottery.com/assets/slides/seoul-station-bicycle-parking/cover.jpg"><!-- data-pottery-brand-v0.2 --><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/pottery/logo.png" type="image/png"><link rel="stylesheet" href="/assets/pottery/brand.css"></head>
+<body class="dp-reader"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="/ko/" aria-label="Data Pottery Studio"><img src="/assets/pottery/logo.png" alt="" width="48" height="48"><span><b>DATA POTTERY</b><small>STUDIO</small></span></a><nav class="dp-nav" aria-label="저널"><a href="/ko/#journal">저널</a><a href="/ko/#data">공개 데이터</a><a href="/ko/about.html">소개</a></nav></div></header>
+<main class="wrap">
+<nav class="lang" aria-label="Language" style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-bottom:18px"><a href="../../../en/articles/seoul-station-bicycle-parking/" hreflang="en" lang="en" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">English</a><a href="../../../ko/articles/seoul-station-bicycle-parking/" hreflang="ko" lang="ko" style="padding:8px 14px;border-radius:18px;text-decoration:none;background:#121417;color:#fff;font-weight:600" aria-current="page">한국어</a><a href="../../../en/articles/seoul-station-bicycle-parking/" hreflang="ja" lang="ja" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">日本語</a><a href="../../../en/articles/seoul-station-bicycle-parking/" hreflang="zh-Hans" lang="zh-Hans" style="padding:8px 14px;border-radius:18px;text-decoration:none;border:1.5px solid rgba(128,128,128,.35);color:inherit">中文</a></nav>
+<article>
+
+<div data-l="ko" class="on" lang="ko">
+<h1>지하철역 자전거 보관소, 몇 번 출구에 있을까? 서울 273개 역 출구별로 찾기</h1>
+<p class="meta">국토교통부 철도역 자전거 보관장소 자료(2026년 11월 13일 기준)와 서울시 따릉이 대여소 자료(2026년 12월 18일 받음)로 만들었습니다. 현장에서 확인한 내용은 아닙니다</p>
+<p>서울 지하철역 273곳을 살펴보니 264곳에 내 자전거를 세울 수 있는 보관대가 있다고 나옵니다. 규모는 역마다 크게 다릅니다. 잠실역에는 1,020대를 세울 수 있지만, 20대가 안 된다고 나오는 역도 20곳입니다.</p>
+<p>이 273곳이 서울의 모든 역은 아닙니다. 1~9호선 역이 중심이라 우이신설선과 신림선은 환승역만 들어 있고, 압구정로데오·서울숲·한티·서강대·한남역도 빠져 있습니다. 검색에 나오지 않는다고 보관대가 없는 것은 아닙니다.</p>
+<h2>역 이름으로 찾기</h2>
+<p>역 이름을 넣으면 몇 번 출구에 몇 대를 세울 수 있는지, 250m 안에 따릉이 대여소가 있는지 나옵니다.</p>
+</div>
+
+<div class="ctl"><input id="q" type="search" autocomplete="off"></div>
+<div class="ctl" id="ex"></div>
+<p id="n" aria-live="polite"></p>
+<div id="list"></div><button id="more" class="chip" type="button" hidden></button>
+
+<div data-l="ko" class="on" lang="ko">
+<h2>자전거를 많이 세울 수 있는 역</h2>
+<p>108개 역에는 100대 이상 세울 수 있습니다. 가장 많은 곳은 잠실역입니다. 다만 한곳에 몰려 있는 역도 있고 출구마다 나뉜 역도 있으니, 가장 큰 보관대가 어느 출구인지 함께 보세요.</p>
+<div class="tw"><table><thead><tr><th>역</th><th>내 자전거를 세울 수 있는 대수</th><th>가장 큰 보관대</th><th>자료에 적힌 위치</th></tr></thead><tbody><tr><td>잠실</td><td class="n">1,020</td><td>1번 출구, 300대</td><td>1번출구 5m 자전거 주차타워</td></tr><tr><td>신도림</td><td class="n">846</td><td>2번 출구, 470대</td><td>신도림역 2번 출구에서 30M 유인주차장</td></tr><tr><td>구파발</td><td class="n">700</td><td>1번 출구, 470대</td><td>1번출구 전방 80m 구파발역 광역환승센터 내</td></tr><tr><td>대림</td><td class="n">658</td><td>10번 출구, 255대</td><td>10번 출입구 외부</td></tr><tr><td>수유</td><td class="n">578</td><td>6번 출구, 578대</td><td>수유역 6번 출구 60M 자전거주차장</td></tr><tr><td>신대방</td><td class="n">532</td><td>2번 출구, 240대</td><td>도림천뚝방길</td></tr><tr><td>잠실나루</td><td class="n">525</td><td>1번 출구, 170대</td><td>1번출구 ~ 4번출구 사이에 위치한 지정주차장 부근</td></tr><tr><td>노원</td><td class="n">523</td><td>9번 출구, 170대</td><td>1 2번 출구사이와 9 10번 출구 사이 2개소</td></tr><tr><td>마곡</td><td class="n">494</td><td>2번 출구, 180대</td><td>2번 출구 연결통로 실외기실 뒷편 2단 자전거보관대 포함</td></tr><tr><td>건대입구</td><td class="n">459</td><td>4번 출구, 184대</td><td>4번 출입구 외부</td></tr></tbody></table></div>
+<p>큰 보관소라고 모두 아무나 바로 세울 수 있는 곳은 아닙니다. 자료의 위치 설명에 이렇게 적힌 곳이 있습니다.</p>
+<ul>
+<li>신도림역 2번 출구 470대: 유인주차장(관리하는 사람이 있는 주차장). 2021년에 이 건물 2층이 문화공간으로 바뀌었는데, 지금도 470대인지는 확인하지 못했습니다.</li>
+<li>신대방역 4번 출구 112대: 그중 80대는 카드식 무인주차장</li>
+<li>학여울역 1번 출구 30대: 회원제</li>
+</ul>
+<p>잠실역 1번 출구의 자전거 주차타워도 바로 쓸 수는 없습니다. 송파구 안내(2026년 2월 19일 수정)에 따르면 요금은 없지만 교통카드나 NFC 카드를 먼저 등록해야 합니다. 이 안내에는 448대로 나와 국토교통부 자료의 300대와 다릅니다.</p>
+<p>위 목록 세 곳의 요금과 여는 시간, 카드나 회원 가입 방법은 국토교통부 자료에 없습니다. 처음 간다면 현장 안내문부터 확인하세요.</p>
+<h2>보관대가 적은 역</h2>
+<p>세울 수 있는 자전거가 20대가 안 되는 역은 20곳입니다. 이런 역에 갈 때는 자리가 없을 때를 생각해 옆 역도 함께 찾아 두면 좋습니다.</p>
+<p>신금호 4대, 공항시장 5대, 신정 5대, 무악재 7대, 한강진 7대, 한성대입구 7대, 한성백제 7대, 종로5가 8대, 삼성중앙 10대, 숭실대입구 10대, 신논현 10대, 언주 10대, 이태원 10대, 안국 12대, 남영 13대, 혜화 13대, 도림천 14대, 남태령 15대, 버티고개 16대, 선정릉 17대.</p>
+<p>한성백제역은 국토교통부 자료에 7대만 있지만, 송파구 안내(2026년 2월 19일 수정)에는 2번 출구에 카드를 등록해서 쓰는 기계식 자전거 주차장도 있습니다. 1호기는 고장이고 2호기는 운영 중이라고 나옵니다.</p>
+<h2>보관대가 없다고 봐야 할까, 기록이 없는 걸까</h2>
+<p>둘은 다릅니다. 이 글에서는 나눠서 적었습니다.</p>
+<ul>
+<li>0대로 적힌 역: 광화문역. 1번부터 8번 출구까지 묶어서 0대로 나옵니다.</li>
+<li>따릉이 거치대만 적힌 역: 숙대입구, 을지로3가. 내 자전거를 세울 곳은 자료에 없습니다.</li>
+<li>기록이 아예 없는 역: 구반포, 명동, 삼성, 외대앞, 중앙보훈병원, 회현. 보관대가 있는지 없는지 이 자료로는 알 수 없습니다.</li>
+</ul>
+<p>출구별로 0대라고 적힌 곳도 있습니다. 검색 결과에는 '0대로 기록됨'이라고 적었습니다.</p>
+<h2>따릉이 거치대가 섞여 있습니다</h2>
+<p>국토교통부 자료의 보관대 가운데 일부는 위치 설명에 따릉이라고 적혀 있습니다. 내 자전거를 세우는 곳이 아니어서 36줄, 398대를 합계에서 뺐습니다. 신용산역은 95대 중 55대, 동대입구역은 59대 중 33대가 따릉이입니다.</p>
+<p>설명에 따릉이라고 적히지 않으면 가려낼 방법이 없습니다. '1번 출입구 외부'처럼 위치만 적힌 곳이 많으니, 실제로 세울 수 있는 자리는 이보다 적을 수 있습니다.</p>
+<h2>역 앞에서 따릉이를 탄다면</h2>
+<p>273곳 중 269곳은 역 위치에서 직선거리 250m 안에 따릉이 대여소가 있습니다. 거치대가 많은 역은 이렇습니다.</p>
+<div class="tw"><table><thead><tr><th>역</th><th>거치대</th><th>대여소</th></tr></thead><tbody><tr><td>마곡</td><td class="n">170</td><td class="n">9</td></tr><tr><td>마곡나루</td><td class="n">126</td><td class="n">4</td></tr><tr><td>발산</td><td class="n">110</td><td class="n">5</td></tr><tr><td>광화문</td><td class="n">97</td><td class="n">7</td></tr><tr><td>을지로입구</td><td class="n">88</td><td class="n">7</td></tr></tbody></table></div>
+<p>광화문역은 내 자전거를 세울 자리는 0대로 나오지만 따릉이 대여소는 7곳, 거치대는 97개입니다. 광화문에 간다면 따릉이가 나을 수 있습니다.</p>
+<p>역 위치에서 250m 안에 대여소가 없는 역은 김포공항, 동작, 신정, 홍제입니다. 조금 더 걸으면 있기도 합니다. 동작역은 '동작역 5번출구' 대여소가 270m 떨어져 있습니다.</p>
+<p>거치대 수는 자전거를 꽂는 자리의 수입니다. 지금 빌릴 수 있는 자전거가 몇 대인지는 따릉이 앱에서 확인하세요.</p>
+<h2>없어졌을지도 모르는 보관대</h2>
+<ul>
+<li>동작역 5번 출구 25대: 2025년 11월부터 임시 폐쇄라고 적혀 있습니다. 따릉이 대여소라는 설명도 함께 있습니다.</li>
+<li>마들역 7번 출구 10대: 그중 5대는 철거 예정이라고 적혀 있습니다.</li>
+<li>화곡역 3번 출구: 2025년 11월 이후 철거 예정이라고 적혀 있고, 대수는 0대입니다.</li>
+</ul>
+<p>다시 열었는지, 정말 철거했는지는 확인하지 못했습니다.</p>
+<h2>이 자료로 알 수 없는 것</h2>
+<ul>
+<li>지금 빈자리가 있는지.</li>
+<li>비를 막는 지붕이 있는지. 위치 설명에 지붕이 적힌 곳은 몇 곳뿐입니다. CCTV와 도난 위험도 알 수 없습니다.</li>
+<li>요금과 이용 시간, 며칠까지 세워 둘 수 있는지.</li>
+<li>자전거를 가지고 지하철을 탈 수 있는지. 이 글에서는 다루지 않았습니다.</li>
+<li>2026년 11월 13일 뒤에 생기거나 없어진 보관대.</li>
+</ul>
+<h2>만든 방법</h2>
+<ul>
+<li>국토교통부 자료에서 273개 역에 해당하는 1,191줄을 역과 출구별로 모았습니다. 모든 칸이 똑같은 4줄은 두 번 적힌 것으로 보고 하나만 남겼습니다.</li>
+<li>환승역에서는 두 노선이 같은 보관대를 각각 적기도 합니다. 김포공항 4번, 동작 5번, 이촌 4번, 도곡 1번 출구는 같은 곳으로 보고 한 번만 셌습니다. 같은 곳인지 확실하지 않으면 둘 다 세고 검색 결과에 표시했습니다. 신설동역은 이 때문에 108대에서 98대로 줄어들 수 있습니다.</li>
+<li>출구 번호와 위치 설명이 서로 다른 곳이 5줄 있습니다. 어느 쪽이 맞는지 몰라 위치 설명을 그대로 보여 줍니다.</li>
+<li>따릉이 대여소까지는 역의 한 지점에서 잰 직선거리입니다. 출구에서 걷는 거리와 다릅니다.</li>
+</ul>
+<p>내려받기(CSV): <a href="seoul_station_bike_racks.csv" download>역·출구별 자전거 보관대 1,191줄</a>, <a href="seoul_station_ttareungyi_250m.csv" download>역에서 250m 안 따릉이 대여소 820줄</a></p>
+</div>
+
+</article>
+<footer>
+
+<p data-l="ko" class="on" lang="ko">출처: 국토교통부 철도역 자전거 보관장소(<a href="https://www.data.go.kr/data/15130669/fileData.do">공공데이터포털 15130669</a>, 2026-11-13 기준, 2026-12-15 받음), 서울시 공공자전거 대여소 정보(<a href="https://data.seoul.go.kr/dataList/OA-13252/F/1/datasetView.do">서울 열린데이터광장 OA-13252</a>, 2026-12-18 받음). 두 자료 모두 이용허락범위 제한 없음. 잠실역·한성백제역: <a href="https://www.songpa.go.kr/www/contents.do?key=5337&amp;">송파구 자전거 주차타워 안내</a>(2026-02-19 수정). 신도림역: <a href="https://mediahub.seoul.go.kr/archives/2002434">서울시 내 손안에 서울</a>(2021년).</p>
+</footer>
+</main>
+<script>
+{
+const X={ko:{q:'역 이름',ex:['잠실','신도림','건대입구','광화문'],none:'이 목록에 없는 역입니다. 보관대가 없다는 뜻은 아닙니다. 우이신설선·신림선의 역 대부분과 다른 노선의 일부 역이 빠져 있습니다. 역 이름을 다시 확인해 보세요.',like:'이름이 비슷한 역:',n:n=>`${n}개 역`,own:n=>`내 자전거 ${n.toLocaleString()}대`,zero:'0대로 기록됨',only:'따릉이 거치대만 기록됨',norow:'보관대 기록 없음. 있는지 없는지 이 자료로는 알 수 없습니다',x:x=>x?`${x}번 출구`:'출구 번호 없음',u:n=>`${n}대`,tt:'따릉이 거치대',pt:n=>`따릉이 ${n}대는 뺌`,same:'다른 노선 자료에 있는 보관대와 같은 곳으로 보고 합계에서 뺌',un:'다른 노선 자료에도 있어 같은 보관대일 수 있음',tu:'따릉이가 섞였을 수 있음',ck:'출구 번호와 위치 설명이 다름',near:'250m 안 따릉이 대여소',nonear:'역 위치에서 250m 안에 따릉이 대여소 없음',nn:(a,m)=>`가장 가까운 곳: ${a}, ${m}m`,dk:n=>n===null?'거치대 수 없음':`거치대 ${n}개`,more:'더 보기',fail:'목록을 불러오지 못했습니다. 새로고침해 주세요.'},
+en:{q:'Station name',ex:['Jamsil','Sindorim','Konkuk Univ.','Gwanghwamun'],none:'This station is not in our list. That does not mean it has no racks: most of the Ui-Sinseol and Sillim lines and some other stations are missing. Check the spelling, or try the Korean name.',like:'Stations with a similar name:',n:n=>n===1?'1 station':`${n} stations`,own:n=>`${n.toLocaleString()} spaces for your own bicycle`,zero:'Recorded as 0 spaces',only:'Only public bike docks on record',norow:'No record of racks. This data cannot say whether there are any',x:x=>x?`Exit ${x}`:'No exit number',u:n=>n===1?'1 space':`${n} spaces`,tt:'public bike docks',pt:n=>`${n} public bike docks taken out`,same:'same rack as listed by another line, not counted again',un:'also listed by another line, may be the same rack',tu:'may include public bike docks',ck:'exit number and note disagree',near:'Ttareungyi stations within 250 m',nonear:'No Ttareungyi station within 250 m of the station point',nn:(a,m)=>`nearest: ${a}, ${m} m`,dk:n=>n===null?'docks not given':`${n} docks`,more:'Show more',fail:'목록을 불러오지 못했습니다. 새로고침해 주세요.'}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),$=id=>document.getElementById(id);
+let L=window.__LANG==='ko'?'ko':'en',D=null,lim=5;
+const MISS=['서강대','soganguniv','soganguniversity'];  // a station outside the list whose name is also the by-name of 대흥역
+const norm=s=>s.toLowerCase().replace(/[\s.·'’()-]+/g,''),bare=s=>s.replace(/(.)역$/,'$1').replace(/(.)station$/,'$1');
+function ui(){const t=X[L];$('q').placeholder=t.q;$('q').setAttribute('aria-label',t.q);$('more').textContent=t.more;$('ex').innerHTML=t.ex.map(x=>`<button class="chip" type="button" data-x="${esc(x)}">${esc(x)}</button>`).join('')}
+// station: {n:[ko,en], k:[own names], b:[by-names], o:own spaces, s:status, r:[[line ko, line en, exit, own spaces, note, flags, docks in it]], t:[[name ko, name en, docks, metres]], m:[nearest name, metres]}
+function row(r,t){const only=r[5].includes('o'),f=[];if(only)f.push(t.tt);else if(r[6])f.push(t.pt(r[6]));if(r[5].includes('s'))f.push(t.same);if(r[5].includes('u'))f.push(t.un);if(r[5].includes('t'))f.push(t.tu);if(r[5].includes('c'))f.push(t.ck);
+ return `<li><b>${t.x(r[2])}</b> · ${only?t.tt:r[3]?`<b>${t.u(r[3])}</b>`:t.zero} <span class="sub">${esc(L==='ko'?r[0]:r[1])}${r[4]?` · <span lang="ko">${esc(r[4])}</span>`:''}${f.filter(x=>!(only&&x===t.tt)).map(x=>' · '+x).join('')}</span></li>`}
+function card(s){const t=X[L],i=L==='ko'?0:1;
+ return `<section class="st"><h3>${esc(s.n[i])}${L==='ko'?'':` <span class="sub" lang="ko">${esc(s.n[0])}</span>`}</h3><p><b>${s.s==='none'?t.norow:s.s==='only'?t.only:s.o?t.own(s.o):t.zero}</b></p>${s.r.length?`<ul>${s.r.map(r=>row(r,t)).join('')}</ul>`:''}<p><b>${s.t.length?t.near:t.nonear}</b>${s.t.length||!s.m[0]?'':` (${t.nn(esc(s.m[0]),s.m[1])})`}</p>${s.t.length?`<ul>${s.t.map(b=>`<li>${L==='en'&&b[1]?esc(b[1]):`<span lang="ko">${esc(b[0])}</span>`} · ${t.dk(b[2])} · ${b[3]}m</li>`).join('')}</ul>`:''}</section>`}
+function draw(){if(!D)return;const t=X[L],q=bare(norm($('q').value));let v=[],miss=false;
+ if(q){const add=f=>{v=v.concat(D.filter(s=>!v.includes(s)&&f(s)))};add(s=>s.k.includes(q));if(!MISS.includes(q))add(s=>s.b.includes(q));add(s=>s.k.some(k=>k.startsWith(q)));miss=!v.length;if(miss&&q.length>1)add(s=>[...s.k,...s.b].some(k=>k.includes(q)||MISS.includes(q)&&q.startsWith(k)))}
+ $('n').textContent=q?(miss?t.none+(v.length?' '+t.like:''):t.n(v.length)):'';$('list').innerHTML=v.slice(0,lim).map(card).join('');$('more').hidden=v.length<=lim}
+const reset=()=>{lim=5;draw()};
+function hash(){const m=/^#q=(.+)$/.exec(location.hash);if(m){try{$('q').value=decodeURIComponent(m[1])}catch(e){}}reset()}
+const go=()=>{const v=$('q').value.trim();history.replaceState(null,'',v?'#q='+encodeURIComponent(v):location.pathname+location.search);reset()};
+$('q').oninput=go;$('more').onclick=()=>{lim+=10;draw()};
+$('ex').onclick=e=>{const b=e.target.closest('[data-x]');if(b){$('q').value=b.dataset.x;go()}};addEventListener('hashchange',hash);
+function lang(l){L=l;document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));ui();draw()}
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
+lang(L);fetch('stations.json').then(r=>r.json()).then(j=>{D=j;hash()}).catch(()=>{$('n').textContent=X[L].fail});
+}
+</script>
+</body>
+</html>
