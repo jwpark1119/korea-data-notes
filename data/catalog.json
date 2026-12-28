@@ -16,8 +16,8 @@
     {
      "download": "https://datapottery.com/data/station_aliases.csv",
      "format": "text/csv",
-     "bytes": 234504,
-     "sha256": "528152bd9702b87db59d0b12a63b34f21364f550518ee89eeb85b5d7fb21d0c9",
+     "bytes": 232665,
+     "sha256": "0d1d42ad920f455d40f606672f64a8ebe0fbf4019445db9f7e896718057f75c6",
      "rows": 1838,
      "about_en": "",
      "about_ko": "",
@@ -176,8 +176,8 @@
     {
      "download": "https://datapottery.com/data/station_names.csv",
      "format": "text/csv",
-     "bytes": 66745,
-     "sha256": "eb855b891dd152cda2269a27b7ca6b0e1a6235649acf213f5e4749061cc46b85",
+     "bytes": 66338,
+     "sha256": "91fcccbdcd8e6a6793c3b54ffa7fc593957165bd44632e4804c9ed74ed334724",
      "rows": 406,
      "about_en": "",
      "about_ko": "",
@@ -235,13 +235,15 @@
     "Names come from published files; we have not compared them with the signs.",
     "Hanja is empty where no official source gives it.",
     "Some names were read in December 2026, others come from files of 2021 and 2024. The basis column says which.",
-    "11 stations have no hanja name. Japanese names are in katakana, a few with kanji in brackets; Seongnam (석남) is in kanji only."
+    "11 stations have no hanja name. Japanese names are in katakana, a few with kanji in brackets; Seongnam (석남) is in kanji only.",
+    "This file has no station_key. Look up its station name in name_ko of station_aliases.csv to get the key; a direct match on the name loses stations."
    ],
    "limits_ko": [
     "공개된 자료의 이름이며 역 간판과 비교하지는 않았습니다.",
     "공식 자료에 한자가 없는 역은 빈칸입니다.",
     "2026년 12월에 확인한 이름도 있고 2021년, 2024년 파일에서 온 이름도 있습니다. basis 열에서 구분할 수 있습니다.",
-    "한자 이름이 없는 역은 11곳입니다. 일본어 이름은 가타카나이고, 몇 곳은 괄호 안에 한자가 함께 있습니다. 석남은 한자만 있습니다."
+    "한자 이름이 없는 역은 11곳입니다. 일본어 이름은 가타카나이고, 몇 곳은 괄호 안에 한자가 함께 있습니다. 석남은 한자만 있습니다.",
+    "이 파일에는 station_key가 없습니다. station_aliases.csv의 name_ko에서 역 이름을 찾아 키를 얻으세요. 이름끼리 바로 연결하면 빠지는 역이 생깁니다."
    ],
    "sources": [
     {
@@ -326,8 +328,8 @@
     {
      "download": "https://datapottery.com/data/last_trains.csv",
      "format": "text/csv",
-     "bytes": 902760,
-     "sha256": "a8b03adc642dcddd5f17f75dfaf45153c724ac0b7eeb02a74d264b2a85535066",
+     "bytes": 894740,
+     "sha256": "eef244b6c65ba97f5e7054dfa9a42e667e5e13bbf41e9318c794dcbdfd4ccfc4",
      "rows": 8019,
      "about_en": "",
      "about_ko": "",
@@ -354,8 +356,8 @@
       },
       {
        "name": "direction_code",
-       "en": "Direction code (UP, DOWN; line 2 loop: IN inner, OUT outer)",
-       "ko": "방향 코드 (UP 상행, DOWN 하행, 2호선 순환은 IN 내선·OUT 외선)"
+       "en": "Direction code from the source (UP, DOWN; on the line 2 loop IN or OUT). On line 2, OUT runs from City Hall towards Euljiro 1(il)ga. Use next_station_ko to choose the direction.",
+       "ko": "원자료의 방향 코드 (UP, DOWN, 2호선 순환은 IN·OUT). 2호선의 OUT은 시청에서 을지로입구 쪽입니다. 방향은 next_station_ko로 고르세요."
       },
       {
        "name": "next_station_ko",
@@ -400,13 +402,15 @@
     "This is the regular timetable. It does not show extra trains or changes around the end of the year or on special days.",
     "Times after midnight are written 24:xx or 25:xx and belong to the day before.",
     "Lines other than 1 to 9 are not in the file.",
-    "At stations shared with KORAIL we could not confirm that KORAIL's trains are in the source file, so a later train may exist."
+    "At stations shared with KORAIL we could not confirm that KORAIL's trains are in the source file, so a later train may exist.",
+    "This file has no station_key. Look up its station name in name_ko of station_aliases.csv to get the key; a direct match on the name loses stations."
    ],
    "limits_ko": [
     "정규 시간표입니다. 연말이나 특별한 날의 연장·변경 운행은 나오지 않습니다.",
     "자정이 지난 시각은 24:xx, 25:xx로 적었습니다. 전날 운행에 속합니다.",
     "1~9호선이 아닌 노선은 없습니다.",
-    "코레일과 함께 쓰는 역은 코레일이 운행하는 열차까지 원자료에 들어 있는지 확인하지 못했습니다. 더 늦은 열차가 있을 수 있습니다."
+    "코레일과 함께 쓰는 역은 코레일이 운행하는 열차까지 원자료에 들어 있는지 확인하지 못했습니다. 더 늦은 열차가 있을 수 있습니다.",
+    "이 파일에는 station_key가 없습니다. station_aliases.csv의 name_ko에서 역 이름을 찾아 키를 얻으세요. 이름끼리 바로 연결하면 빠지는 역이 생깁니다."
    ],
    "sources": [
     {
@@ -488,8 +492,8 @@
     {
      "download": "https://datapottery.com/data/station_toilets.csv",
      "format": "text/csv",
-     "bytes": 68306,
-     "sha256": "3042ade6fac4fad69b8694dcd75f315522632d51fe5b66ab04fd494bc7c4cef1",
+     "bytes": 67988,
+     "sha256": "3cff729a2a033a1b647e4a5348cfb503b4a3e0d826f95b1e845780e6e299a37e",
      "rows": 317,
      "about_en": "location, hours, accessible stall",
      "about_ko": "위치·시간·장애인 칸",
@@ -672,12 +676,16 @@
    "limits_en": [
     "Line 9 is covered only in the part run by Seoul Metro (15 toilets). Airport Railroad, Shinbundang and Korail stations are not in the file.",
     "In the first file diaper_table is True on every row; use the second file to see which room.",
-    "Closures for repair are not shown."
+    "Closures for repair are not shown.",
+    "This file has no station_key. Look up its station name in name_ko of station_aliases.csv to get the key; a direct match on the name loses stations.",
+    "A station that is not in the file is not covered. It does not mean the station has no toilet."
    ],
    "limits_ko": [
     "9호선은 서울교통공사가 운영하는 구간만 있습니다(15곳). 공항철도, 신분당선, 코레일 역은 없습니다.",
     "첫 번째 파일의 diaper_table은 모든 행이 True입니다. 어느 화장실인지는 두 번째 파일에서 보세요.",
-    "공사로 닫은 화장실은 표시되지 않습니다."
+    "공사로 닫은 화장실은 표시되지 않습니다.",
+    "이 파일에는 station_key가 없습니다. station_aliases.csv의 name_ko에서 역 이름을 찾아 키를 얻으세요. 이름끼리 바로 연결하면 빠지는 역이 생깁니다.",
+    "파일에 없는 역은 자료가 다루지 않는 역입니다. 화장실이 없다는 뜻이 아닙니다."
    ],
    "sources": [
     {
@@ -1191,8 +1199,8 @@
     {
      "download": "https://datapottery.com/data/seoul_station_bike_racks.csv",
      "format": "text/csv",
-     "bytes": 196788,
-     "sha256": "c5efbea36b2e71648bb938655da277d49cdde0f64ba53ad76204936df2b370be",
+     "bytes": 195596,
+     "sha256": "4ca81941599b2d3d9fdd7b58779f9278a7d217130fe10590645e5db6313771af",
      "rows": 1191,
      "about_en": "",
      "about_ko": "",
@@ -1393,8 +1401,8 @@
     {
      "download": "https://datapottery.com/data/medical_hours_public.csv",
      "format": "text/csv",
-     "bytes": 3873344,
-     "sha256": "8112ea5dee58b7698cd8cdbee985663dd7468cfd31c7617640e012311419ba00",
+     "bytes": 3867638,
+     "sha256": "43ecc975eeebf9571ca9fa739f1d9d16ae18c900a9e92f06681a3d055cfb0185",
      "rows": 5705,
      "about_en": "",
      "about_ko": "",
@@ -1637,13 +1645,15 @@
     "4,103 of the 5,705 rows list no holiday hours. Not listed does not mean closed.",
     "Pharmacies enter their own hours and can change them. Call before you go. In an emergency call 119.",
     "180 rows for Sunday and 102 for holidays are marked conflict because the sources disagree.",
-    "188 pharmacies have weekday and Saturday hours only."
+    "188 pharmacies have weekday and Saturday hours only.",
+    "Closing times after midnight continue past 2400: 2500 is 01:00 the next day."
    ],
    "limits_ko": [
     "5,705행 중 4,103행은 공휴일 시간이 적혀 있지 않습니다. 쉰다는 뜻은 아닙니다.",
     "약국이 직접 등록한 시간이라 바뀔 수 있습니다. 가기 전에 전화로 확인하세요. 응급 상황은 119입니다.",
     "일요일 180행, 공휴일 102행은 자료끼리 달라서 conflict로 표시했습니다.",
-    "약국 188곳은 평일과 토요일 시간만 있습니다."
+    "약국 188곳은 평일과 토요일 시간만 있습니다.",
+    "자정을 넘겨 닫는 시각은 2400을 넘겨 적습니다. 2500은 다음 날 01:00입니다."
    ],
    "sources": [
     {
@@ -1908,8 +1918,8 @@
     {
      "download": "https://datapottery.com/data/korea_drug_recalls_2026.csv",
      "format": "text/csv",
-     "bytes": 76251,
-     "sha256": "c263ce37a2f40f08351a26cec5989c73928c4ed16bea97f970358afe343e1bef",
+     "bytes": 75929,
+     "sha256": "3fa52bdd3001434dc23e6e7f45e3df6c4c8ceff8e81f2d24eb2ef465b15d3259",
      "rows": 321,
      "about_en": "",
      "about_ko": "",
@@ -2235,13 +2245,13 @@
    "limits_en": [
     "Collected on 24 December 2026, while November contracts could still be reported. Later reports and cancellations are missing.",
     "The reason for a cancellation is not in the source.",
-    "For prices, use only rows with cancelled = no. Prices are in units of 10,000 won.",
+    "1,452 of the 2,022 cancelled sales have an uncancelled sale in the full file with the same date, lot, building, area, floor and price, so a cancellation does not always mean the sale fell through. For market prices, use the full file and only rows with cancelled = no. Prices are in units of 10,000 won.",
     "Some rows are equal in every field: 3 pairs in the cancelled file, 372 groups in the full file. They can be repeats or separate contracts on equal terms."
    ],
    "limits_ko": [
     "2026년 12월 24일에 받았습니다. 11월 계약은 신고 기한이 남아 있던 때라, 그 뒤의 신고와 취소는 없습니다.",
     "취소 이유는 원자료에 없습니다.",
-    "가격을 볼 때는 cancelled가 no인 행만 쓰세요. 가격 단위는 만 원입니다.",
+    "취소된 2,022건 중 1,452건은 전체 파일에 계약일·지번·단지·면적·층·가격이 같고 취소되지 않은 거래가 있습니다. 취소로 나와도 거래가 깨졌다고 단정할 수 없습니다. 시세를 볼 때는 전체 파일에서 cancelled가 no인 행만 쓰세요. 가격 단위는 만 원입니다.",
     "모든 항목이 똑같은 행이 있습니다. 취소 파일에 3쌍, 전체 파일에 372묶음입니다. 중복 신고일 수도 있고, 같은 조건의 다른 계약일 수도 있습니다."
    ],
    "sources": [
@@ -2288,8 +2298,8 @@
     {
      "download": "https://datapottery.com/data/kr_product_recalls.csv",
      "format": "text/csv",
-     "bytes": 3012321,
-     "sha256": "b22997072921fbce0a0084d898e62cdfea69a8ddafd9af83c6a0a0a34526012b",
+     "bytes": 2984716,
+     "sha256": "cacbef5f14bcbe26b8f373b70a786feddf6c20d1ef244e81890fa1c7767a789c",
      "rows": 4330,
      "about_en": "",
      "about_ko": "",
