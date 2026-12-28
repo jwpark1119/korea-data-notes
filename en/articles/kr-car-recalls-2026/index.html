@@ -60,7 +60,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <h1>Car recalls in Korea in 2026: 308 recalls by maker, and a model search</h1>
 <p class="asof"><b>Every number and the search list below come from the car recall list on Consumer24 (consumer.go.kr), the Korean government's consumer portal, downloaded through its open API on 23 December 2026 at 12:00 Korea time. Recalls that started after that are not included.</b></p>
 <p class="meta">Scope: the 308 car recalls whose recall start date falls between 2 January and 23 December 2026 · 54 companies · Source: Consumer24</p>
-<p class="big">Hyundai Motor filed the most recalls in Korea this year, 37 of 308 (12%). The ten busiest companies account for 211, or 69%. These are counts of recall notices, not of cars: Consumer24 does not publish how many vehicles each recall covers, so the list cannot tell you whose cars break down more often. If you drive in Korea, type your model into the search below. Model names are often in English letters (Explorer, BMW, EV6), so the search works without Korean.</p>
+<p class="big">Hyundai Motor filed the most recalls in Korea this year, 37 of 308 (12%). The ten busiest companies account for 211, or 69%. These are counts of recall notices, not of cars: Consumer24 does not publish how many vehicles each recall covers, so the list cannot tell you whose cars break down more often. If you drive in Korea, type your model into the search below. English names work, also for models the list writes in Korean (Sonata, Santa Fe, Sorento).</p>
 <div class="kpi">
 <div><b>308</b><span>car recalls that started in 2026</span></div>
 <div><b>54</b><span>companies that filed them (names as published)</span></div>
@@ -69,12 +69,12 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 </div>
 </div>
 
-<p class="dnear"><b>Get the data:</b> <a href="/en/data/korea-car-recalls-2012-2025/">Car recalls in Korea by model, 2012 to 2025</a> <span class="sub">13,560 rows, CSV 5.1 MB</span></p>
+<p class="dnear"><b>Get the recalls before 2026:</b> <a href="/en/data/korea-car-recalls-2012-2025/">Car recalls in Korea by model, 2012 to 2025</a> <span class="sub">13,560 rows, CSV 5.1 MB. The 2026 recalls in this article are not in this file.</span></p>
 <section id="search">
 
 <h2 data-l="en" class="on" lang="en">Search by model or maker</h2>
 
-<p data-l="en" class="on" lang="en">Type a model (Explorer, 아반떼), a brand (BMW, Hyundai, Mercedes) or a part named in the title. Spaces and hyphens are ignored, and the English brand names we added next to each Korean label are searchable. When your model turns up, check the production period on the card: the same model built outside those dates may not be covered.</p>
+<p data-l="en" class="on" lang="en">Type a model (Explorer, Sonata, Avante or Elantra), a brand (BMW, Hyundai, Mercedes) or a part as the Korean title names it (에어백, airbag). Spaces and hyphens are ignored. The list writes many models in Korean only, so we added English names to the search. When your model turns up, check the production period on the card: the same model built outside those dates may not be covered.</p>
 <div class="ctl"><input id="q" type="search" autocomplete="off"><span id="n" aria-live="polite"></span></div>
 <div id="list"></div>
 <button id="more" type="button" hidden></button>
@@ -197,7 +197,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 </div>
 
 <h2>Data and method</h2>
-<p>On 23 December 2026 at 12:00 Korea time we downloaded the full car recall list (category 자동차) from the Consumer24 open API and kept the 308 recalls with a 2026 start date. Company names, titles, models and production periods are kept exactly as published. We used the defect and remedy texts only for counting and, since 28 December 2026, do not reprint them; you can read them on Consumer24. Company names were not merged beyond whitespace. The English brand names on the search cards are ours. Consumer24 removes a recall when its notice period ends, but the earliest notice end among 2026 recalls is in July 2027, so no 2026 recall has dropped off yet.</p>
+<p>On 23 December 2026 at 12:00 Korea time we downloaded the full car recall list (category 자동차) from the Consumer24 open API and kept the 308 recalls with a 2026 start date. Company names, titles, models and production periods are kept exactly as published. We used the defect and remedy texts only for counting and, since 28 December 2026, do not reprint them; you can read them on Consumer24. Company names were not merged beyond whitespace. The English brand and model names on the search cards are ours, added for the search. Consumer24 removes a recall when its notice period ends, but the earliest notice end among 2026 recalls is in July 2027, so no 2026 recall has dropped off yet.</p>
 </div>
 
 <section id="slides">
@@ -240,9 +240,9 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 <script>
 {
 const MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const T={ko:{q:'모델·브랜드·회사·부품 이름으로 찾기',n:(a,b,all)=>b===all?`전체 ${b}건 중 최근 시작순 ${a}건`:`${b}건 찾음`+(a<b?` · ${a}건 표시`:''),none:'찾는 결과가 없습니다. 모델 이름을 줄이거나 브랜드로 찾아보세요.',more:'더 보기',start:'리콜 시작',vol:'자발적 리콜',co:'회사',md:'차종',pp:'생산 기간',veh:'대상 대수',nv:'공개되지 않음',src:'결함 내용과 고치는 방법은 소비자24에서 보기',ag:{'국토교통부':'국토교통부','환경부':'환경부','기타':'기타'},
+const T={ko:{q:'모델·브랜드·회사·부품 이름으로 찾기',n:(a,b,all)=>b===all?`전체 ${b}건 중 최근 시작순 ${a}건`:`${b}건 찾음`+(a<b?` · ${a}건 표시`:''),none:'찾는 결과가 없습니다. 모델 이름을 줄이거나 브랜드로 찾아보세요. 결과가 없다고 해서 내 차에 리콜이 없다는 뜻은 아닙니다.',more:'더 보기',start:'리콜 시작',vol:'자발적 리콜',co:'회사',md:'차종',pp:'생산 기간',veh:'대상 대수',nv:'공개되지 않음',src:'결함 내용과 고치는 방법은 소비자24에서 보기',ag:{'국토교통부':'국토교통부','환경부':'환경부','기타':'기타'},
  d:s=>{const [y,m,dd]=s.split('-').map(Number);return `${y}.${m}.${dd}`}},
-en:{q:'Search by model, brand, company or part',n:(a,b,all)=>b===all?`Newest ${a} of all ${b} recalls`:`${b} found`+(a<b?` · showing ${a}`:''),none:'Nothing found. Try a shorter model name or the brand.',more:'Show more',start:'Recall start',vol:'voluntary',co:'Company',md:'Models',pp:'Production period',veh:'Vehicles covered',nv:'not published',src:'Defect and remedy: see Consumer24 (in Korean)',ag:{'국토교통부':'Ministry of Land, Infrastructure and Transport','환경부':'Ministry of Environment','기타':'other'},
+en:{q:'Search by model, brand, company or part',n:(a,b,all)=>b===all?`Newest ${a} of all ${b} recalls`:`${b} found`+(a<b?` · showing ${a}`:''),none:'Nothing found. Try a shorter model name, the Korean name (쏘나타 for Sonata) or the brand (Hyundai, Kia). No result does not mean that your car has no recall.',more:'Show more',start:'Recall start',vol:'voluntary',co:'Company',md:'Models',me:'In English',pp:'Production period',veh:'Vehicles covered',nv:'not published',src:'Defect and remedy: see Consumer24 (in Korean)',ag:{'국토교통부':'Ministry of Land, Infrastructure and Transport','환경부':'Ministry of Environment','기타':'other'},
  d:s=>{const [y,m,dd]=s.split('-').map(Number);return `${dd} ${MO[m-1]} ${y}`}}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const flat=s=>String(s||'').toLowerCase().replace(/[\s\-_.\/()·,\[\]]/g,'');
@@ -255,18 +255,22 @@ function card(r,t){
  +`<div class="sub">${esc(t.start)} ${esc(t.d(r.start))} · ${esc(t.ag[r.agency]||r.agency)} · ${esc(t.vol)}</div>`
  +`<div class="hr">${esc(t.co)}: ${co}</div>`
  +`<div class="hr">${esc(t.md)}: <span lang="ko">${esc(r.models)}</span></div>`
+ +(t.me&&r.names_en.length?`<div class="hr">${esc(t.me)}: ${esc(r.names_en.join(', '))}</div>`:'')
  +`<div class="hr">${esc(t.pp)}: ${pd(r.prod,t)}</div>`
  +`<div class="hr">${esc(t.veh)}: ${r.vehicles?esc(r.vehicles):`<span class="nv">${esc(t.nv)}</span>`}</div>`
  +`<div class="hr"><a href="https://www.consumer.go.kr/" rel="noopener">${esc(t.src)}</a></div></section>`}
-function draw(){const q=$('q').value.trim().toLowerCase(),fq=flat(q),t=T[L];
- const M=q?D.filter(r=>r._s.includes(q)||(fq&&r._f.includes(fq))):D;
+// "Ray" / "레이" is also a piece of other words (brake, Trailblazer): only the car itself. Several words ("Hyundai Sonata"): each has to be there.
+const hit=(r,w)=>/^(ray|레이)$/.test(w)?r.names_en.includes('Ray'):r._s.includes(w)||(flat(w)&&r._f.includes(flat(w)));
+const found=(r,q)=>hit(r,q)||(/\s/.test(q)&&q.split(/\s+/).every(w=>hit(r,w)));
+function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];
+ const M=q?D.filter(r=>found(r,q)):D;
  $('list').innerHTML=M.length?M.slice(0,lim).map(r=>card(r,t)).join(''):`<p class="sub">${esc(t.none)}</p>`;
  $('more').hidden=M.length<=lim;$('n').textContent=M.length?t.n(Math.min(lim,M.length),M.length,D.length):''}
 function lang(l){L=l;try{localStorage.setItem('kr26_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
  $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('more').textContent=T[l].more;draw()}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',()=>{lim=20;draw()});$('more').onclick=()=>{lim+=40;draw()};
-fetch('recalls.json').then(r=>r.json()).then(j=>{D=j.rows.map(r=>{const s=[r.title,r.models,r.maker,r.brand,r.brand_en,r.maker_en].join(' ');return Object.assign(r,{_s:s.toLowerCase(),_f:flat(s)})});draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
+fetch('recalls.json').then(r=>r.json()).then(j=>{D=j.rows.map(r=>{const s=[r.title,r.models,r.maker,r.brand,r.brand_en,r.maker_en,r.search_en].join(' ');return Object.assign(r,{_s:s.toLowerCase(),_f:flat(s)})});draw()}).catch(()=>{$('n').textContent='Could not load the list. Please reload.'});
 lang(L);
 }
 </script>

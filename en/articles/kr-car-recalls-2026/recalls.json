@@ -35,7 +35,7 @@
 "2026-12-23T03:00:52+00:00"
 ],
 "file": "research/claude/r142/car_recalls_2026.csv",
-"note": "defect and remedy texts are not included, see consumer.go.kr; vehicles empty = not published (never 0); brand_en / maker_en are our English names for the title labels",
+"note": "defect and remedy texts are not included, see consumer.go.kr; vehicles empty = not published (never 0); brand_en / maker_en / names_en / search_en are English names we added, not part of the published record",
 "rows": [
 {
 "id": "RCLL_000000000616989",
@@ -46,6 +46,8 @@
 "maker_en": "기흥모터스",
 "title": "[기흥모터스] HARLEY-DAVIDSON 투어링 및 CVO 투어링 9개 모델 - 기어 위치 센서 관련 리콜",
 "models": "HARLEY-DAVIDSON 투어링 및 CVO 투어링 9개 모델",
+"names_en": [],
+"search_en": "",
 "prod": "20251016~20260426",
 "agency": "국토교통부",
 "vehicles": ""
@@ -59,6 +61,8 @@
 "maker_en": "우진산전",
 "title": "[우진산전] 아폴로1100 - 고전원분배장치 관련 리콜",
 "models": "아폴로1100",
+"names_en": [],
+"search_en": "",
 "prod": "20200729~20240814",
 "agency": "국토교통부",
 "vehicles": ""
@@ -72,6 +76,8 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] 508 등 2차종 - 인포테인먼트 시스템 관련 리콜",
 "models": "508, 2008",
+"names_en": [],
+"search_en": "",
 "prod": "20230114~20230728",
 "agency": "국토교통부",
 "vehicles": ""
@@ -85,6 +91,8 @@
 "maker_en": "티에스모터스",
 "title": "[티에스모터스] 일레누스 - 모터제어기(MCU) 관련 리콜",
 "models": "일레누스",
+"names_en": [],
+"search_en": "",
 "prod": "20200116~20250410",
 "agency": "국토교통부",
 "vehicles": ""
@@ -98,6 +106,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Expedition 등 4차종 - 저압 연료펌프 관련 리콜",
 "models": "Expedition, Bronco, Navigator, Explorer",
+"names_en": [],
+"search_en": "",
 "prod": "20210701~20220731",
 "agency": "국토교통부",
 "vehicles": ""
@@ -111,6 +121,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Mustang - 안전벨트 앵커 프리텐셔너 관련 리콜",
 "models": "Mustang",
+"names_en": [],
+"search_en": "",
 "prod": "20140916~20170920",
 "agency": "국토교통부",
 "vehicles": ""
@@ -124,6 +136,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 420i 등 2차종 - 실내 후방 거울 관련 리콜",
 "models": "BMW 420i, BMW M440i xDrive",
+"names_en": [],
+"search_en": "",
 "prod": "20260930~20261012",
 "agency": "국토교통부",
 "vehicles": ""
@@ -137,6 +151,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW M3 Competition M xDrive - 터보차저 오일공급라인 고정볼트 관련 리콜",
 "models": "BMW M3 Competition M xDrive",
+"names_en": [],
+"search_en": "",
 "prod": "20260623~20260623",
 "agency": "국토교통부",
 "vehicles": ""
@@ -150,6 +166,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] S 500 4MATIC 등 15차종 - 전륜 브레이크 호스 관련 리콜",
 "models": "S 500 4MATIC 등 15차종",
+"names_en": [],
+"search_en": "",
 "prod": "20200728~20241119",
 "agency": "국토교통부",
 "vehicles": ""
@@ -163,6 +181,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] A 220 등 2차종 - 도어 마이크로 스위치 관련 리콜",
 "models": "A 220, GLA 250 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20200610~20200624",
 "agency": "국토교통부",
 "vehicles": ""
@@ -176,6 +196,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] CLS 400 d 4MATIC 등 9차종 - 드라이브 샤프트 유니버셜 조인트 관련 리콜",
 "models": "CLS 400 d 4MATIC, S 350 d 4MATIC, GLC 220 d 4MATIC, GLC 250 d 4MATIC, E 400 4MATIC, S 400 d 4MATIC, E 450 4MATIC, S 450 4MATIC, S 560 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20171001~20191212",
 "agency": "기타",
 "vehicles": ""
@@ -189,6 +211,8 @@
 "maker_en": "이엠코리아",
 "title": "[이엠코리아] 에픽시티 등 2차종 - ABS고장자동표시기 관련 리콜",
 "models": "에픽시티, 에픽타운",
+"names_en": [],
+"search_en": "",
 "prod": "20210827~20250424",
 "agency": "기타",
 "vehicles": ""
@@ -202,6 +226,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Explorer - 캠축 롤러 핑거 팔로워 관련 리콜",
 "models": "Explorer",
+"names_en": [],
+"search_en": "",
 "prod": "20240725~20250616",
 "agency": "국토교통부",
 "vehicles": ""
@@ -215,6 +241,8 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[제네시스] GV80 - 전방 어퍼암 - 전방 너클 관련 리콜",
 "models": "GV80(JX1 PE)",
+"names_en": [],
+"search_en": "",
 "prod": "20260227~20260314",
 "agency": "국토교통부",
 "vehicles": ""
@@ -228,6 +256,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Navigator - 2열 터치스크린으로 조작하는 1열 조수석 '쇼퍼 모드' 기능 관련 리콜",
 "models": "Navigator",
+"names_en": [],
+"search_en": "",
 "prod": "20250611~20260512",
 "agency": "국토교통부",
 "vehicles": ""
@@ -241,6 +271,10 @@
 "maker_en": "Jaguar Land Rover",
 "title": "[재규어랜드로버] 더 뉴 레인지로버 스포츠 P635 SV - 리어 서브프레임 관련 리콜",
 "models": "더 뉴 레인지로버 스포츠 P635 SV",
+"names_en": [
+"Range Rover Sport"
+],
+"search_en": "Range Rover Sport P635 SV, Range Rover Sport P635 SV",
 "prod": "20231009~20260427",
 "agency": "국토교통부",
 "vehicles": ""
@@ -254,6 +288,8 @@
 "maker_en": "GS Global",
 "title": "[GS글로벌] BYD eBUS7 - 가이드암 관련 리콜",
 "models": "BYD eBUS7",
+"names_en": [],
+"search_en": "",
 "prod": "20240814~20250730",
 "agency": "국토교통부",
 "vehicles": ""
@@ -267,6 +303,8 @@
 "maker_en": "GS Global",
 "title": "[GS글로벌] BYD eBUS-12 등 2차종 - 고전압 배터리 관리 시스템 (BMS 유니트) 관련 리콜",
 "models": "BYD eBUS-12, NEW BYD eBUS-12",
+"names_en": [],
+"search_en": "",
 "prod": "20210208~20240418",
 "agency": "국토교통부",
 "vehicles": ""
@@ -280,6 +318,10 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[벤틀리] 컨티넨탈 GT 등 2차종 - 앞 좌석 버클 관련 리콜",
 "models": "컨티넨탈 GT. 컨티넨탈 C",
+"names_en": [
+"Continental"
+],
+"search_en": "Continental GT , Continental GT. Continental C",
 "prod": "20260506~20260506",
 "agency": "국토교통부",
 "vehicles": ""
@@ -293,6 +335,11 @@
 "maker_en": "KG Mobility",
 "title": "[케이지모빌리티] 무쏘EV 등 3차종 - 휠 너트 관련 리콜",
 "models": "무쏘EV, 무쏘, 렉스턴",
+"names_en": [
+"Musso",
+"Rexton"
+],
+"search_en": "Musso Electric EV , Musso Electric EV, Musso , Rexton",
 "prod": "20260407~20261106",
 "agency": "국토교통부",
 "vehicles": ""
@@ -306,6 +353,10 @@
 "maker_en": "Kia",
 "title": "[기아] 봉고3 EV -  전동식 조향장치(MDPS) 관련 리콜",
 "models": "봉고3 EV(PU EV)",
+"names_en": [
+"Bongo 3 / Bongo III"
+],
+"search_en": "Bongo 3 Electric EV, Bongo 3 Electric EV(PU Electric EV) | Bongo III Electric EV, Bongo III Electric EV(PU Electric EV)",
 "prod": "20200115~20220429",
 "agency": "국토교통부",
 "vehicles": ""
@@ -319,6 +370,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 포터2 일렉트릭 - 전동식조향장치(MDPS) 관련 리콜",
 "models": "포터2 일렉트릭(HR EV)",
+"names_en": [
+"Porter 2 / Porter II"
+],
+"search_en": "Porter 2 Electric EV, Porter 2 Electric EV(HR Electric EV) | Porter II Electric EV, Porter II Electric EV(HR Electric EV)",
 "prod": "20191212~20220426",
 "agency": "국토교통부",
 "vehicles": ""
@@ -332,6 +387,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] R 18 등 5차종 - 후진 보조장치 제어 유닛 관련 리콜",
 "models": "R 18, R 18 CLASSIC, R 18 ROCTANE, R 18 B, R 18 TRANSCONTINENTAL",
+"names_en": [],
+"search_en": "",
 "prod": "20200624~20240301",
 "agency": "국토교통부",
 "vehicles": ""
@@ -345,6 +402,10 @@
 "maker_en": "Kia",
 "title": "[기아] 스포티지 - 저압연료라인 어셈블리 관련 리콜",
 "models": "스포티지 (NQ5)",
+"names_en": [
+"Sportage"
+],
+"search_en": "Sportage , Sportage (NQ5)",
 "prod": "20210705~20241121",
 "agency": "국토교통부",
 "vehicles": ""
@@ -358,6 +419,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 투싼 - 저압연료라인 어셈블리 관련 리콜",
 "models": "투싼 (NX4)",
+"names_en": [
+"Tucson"
+],
+"search_en": "Tucson , Tucson (NX4)",
 "prod": "20200923~20250820",
 "agency": "국토교통부",
 "vehicles": ""
@@ -371,6 +436,8 @@
 "maker_en": "Tesla",
 "title": "[테슬라] Model 3 등 2차종 - 하향등 관련 리콜",
 "models": "Model 3, Model Y",
+"names_en": [],
+"search_en": "",
 "prod": "20191010~20221006",
 "agency": "국토교통부",
 "vehicles": ""
@@ -384,6 +451,11 @@
 "maker_en": "GM Asia / GM Korea",
 "title": "[지엠아시아] 리릭 등 2차종 - 전자식 브레이크 컨트롤 모듈 소프트웨어 관련 리콜",
 "models": "리릭(LYRIQ), 비스틱(VISTIQ)",
+"names_en": [
+"Lyriq",
+"Vistiq"
+],
+"search_en": "Lyriq , Lyriq (LYRIQ), Vistiq (VISTIQ)",
 "prod": "20230118~20260929",
 "agency": "국토교통부",
 "vehicles": ""
@@ -397,6 +469,11 @@
 "maker_en": "GM Korea",
 "title": "[한국지엠] 트랙스 크로스오버 등 2차종 - 후방 카메라 관련 리콜",
 "models": "트랙스 크로스오버, 트레일블레이저",
+"names_en": [
+"Trax Crossover",
+"Trailblazer"
+],
+"search_en": "Trax Crossover , Trax Crossover , Trailblazer",
 "prod": "20240401~20241231",
 "agency": "국토교통부",
 "vehicles": ""
@@ -410,6 +487,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] S 450 4MATIC 등 4차종- 드라이브 샤프트 유니버설 조인트 관련 리콜",
 "models": "S 450 4MATIC, CLS 400 d 4MATIC, E 400 4MATIC, S 560 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20180215~20191119",
 "agency": "국토교통부",
 "vehicles": ""
@@ -423,6 +502,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] GLE 300 d 4MATIC 등 25차종 - 후방 안개등 표시기호 관련 리콜",
 "models": "GLE 300 d 4MATIC 등 25차종",
+"names_en": [],
+"search_en": "",
 "prod": "20180717~20210527",
 "agency": "기타",
 "vehicles": ""
@@ -436,6 +517,8 @@
 "maker_en": "바이크코리아",
 "title": "[바이크코리아] GT Touring 110 등 2차종 - 후륜 서스펜션 고정너트 관련 리콜",
 "models": "GT Touring 110, GT Touring 140",
+"names_en": [],
+"search_en": "",
 "prod": "20240201~20260630",
 "agency": "국토교통부",
 "vehicles": ""
@@ -449,6 +532,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Mustang - 전면유리 와이퍼 모터 관련 리콜",
 "models": "Mustang",
+"names_en": [],
+"search_en": "",
 "prod": "20240918~20250514",
 "agency": "국토교통부",
 "vehicles": ""
@@ -462,6 +547,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[폭스바겐] Tiguan 2 PA 2.0 TDI 등 9차종 - 조향기어 볼트 관련 리콜",
 "models": "Tiguan 2 PA 2.0 TDI, Tiguan 2 PA 2.0 TDI 4M, Tiguan 2.0 TDI, Tiguan 2.0 TDI 4M, Tiguan Allspace 2.0 TDI, Tiguan 2.0 LWB, Tiguan 1.4 LWB, Atlas 3.6, Golf Sportvan",
+"names_en": [],
+"search_en": "",
 "prod": "20151028~20240424",
 "agency": "국토교통부",
 "vehicles": ""
@@ -475,6 +562,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] E 350 4MATIC - 엔진 컨트롤 유닛 및 파워트레인 소프트웨어 관련 리콜",
 "models": "E 350 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20180503~20211001",
 "agency": "환경부",
 "vehicles": ""
@@ -488,6 +577,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] C 200 등 3차종 - 엔진 컨트롤 유닛 소프트웨어 관련 리콜",
 "models": "C 200, E 350 4MATIC, GLC 300 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20180503~20211209",
 "agency": "환경부",
 "vehicles": ""
@@ -501,6 +592,8 @@
 "maker_en": "바이크원",
 "title": "[바이크원] SPYDER 등 2차종 - 계기판 관련 리콜",
 "models": "SPYDER, CANYON",
+"names_en": [],
+"search_en": "",
 "prod": "20240122~20260409",
 "agency": "국토교통부",
 "vehicles": ""
@@ -514,6 +607,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] MKX - 뒷바퀴 브레이크 호스 관련 리콜",
 "models": "MKX",
+"names_en": [],
+"search_en": "",
 "prod": "20150520~20171218",
 "agency": "국토교통부",
 "vehicles": ""
@@ -527,6 +622,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Explorer 등 2차종 - 2열 양쪽 좌석 자동 폴딩 버튼 커버 관련 리콜",
 "models": "Explorer,  Aviator",
+"names_en": [],
+"search_en": "",
 "prod": "20240512~20260607",
 "agency": "국토교통부",
 "vehicles": ""
@@ -540,6 +637,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Nautilus 등 3차종 - 배기가스 재순환 밸브(EGR) 관련 리콜",
 "models": "Nautilus, Mustang, Explorer",
+"names_en": [],
+"search_en": "",
 "prod": "20241102~20250317",
 "agency": "국토교통부",
 "vehicles": ""
@@ -553,6 +652,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Nautilus FHEV - 디지털 신호 처리 모듈 관련 리콜",
 "models": "Nautilus FHEV",
+"names_en": [],
+"search_en": "",
 "prod": "20250724~20260202",
 "agency": "국토교통부",
 "vehicles": ""
@@ -566,6 +667,8 @@
 "maker_en": "에스에이피",
 "title": "[에스에이피] 리오네 - 뒷면안개등 관련 리콜",
 "models": "리오네(LIONNE)",
+"names_en": [],
+"search_en": "",
 "prod": "20230101~20241231",
 "agency": "국토교통부",
 "vehicles": ""
@@ -579,6 +682,8 @@
 "maker_en": "에스에이피",
 "title": "[에스에이피] 리오네 - 후부반사기 및 옆면반사기 관련 리콜",
 "models": "리오네(LIONNE)",
+"names_en": [],
+"search_en": "",
 "prod": "20230101~20241231",
 "agency": "국토교통부",
 "vehicles": ""
@@ -592,6 +697,8 @@
 "maker_en": "에스에이피",
 "title": "[에스에이피] 리오네 - 뒷면방향지시등 관련 리콜",
 "models": "리오네(LIONNE)",
+"names_en": [],
+"search_en": "",
 "prod": "20230101~20241231",
 "agency": "국토교통부",
 "vehicles": ""
@@ -605,6 +712,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] GLS 580 4MATIC 등 3차종 - 엔진 컨트롤 유닛 소프트웨어 관련 리콜",
 "models": "GLS 580 4MATIC, Maybach GLS 600, Maybach GLS 600 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20230201~20250709",
 "agency": "환경부",
 "vehicles": ""
@@ -618,6 +727,11 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 아반떼(CN8) 등 5차종 - 휠 너트 관련 리콜",
 "models": "아반떼(CN8), 아반떼(CN7), 아반떼 하이브리드 (CN7 HEV), 아반떼 N (CN7 N), 베뉴(QX)",
+"names_en": [
+"Avante / Elantra",
+"Venue"
+],
+"search_en": "Avante (CN8) , Avante (CN8), Avante (CN7), Avante Hybrid (CN7 HEV), Avante N (CN7 N), Venue (QX) | Elantra (CN8) , Elantra (CN8), Elantra (CN7), Elantra Hybrid (CN7 HEV), Elantra N (CN7 N), Venue (QX)",
 "prod": "20260810~20260915",
 "agency": "기타",
 "vehicles": ""
@@ -631,6 +745,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[아우디] Q3 35 TDI 등 3차종 - 조향기어 볼트 관련 리콜",
 "models": "Q3 35 TDI, Q3 40 TFSI qu., Q3",
+"names_en": [],
+"search_en": "",
 "prod": "20190530~20240229",
 "agency": "국토교통부",
 "vehicles": ""
@@ -644,6 +760,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 아반떼 - 전방 스트럿-전방너클 관련 리콜",
 "models": "아반떼(CN7)",
+"names_en": [
+"Avante / Elantra"
+],
+"search_en": "Avante , Avante (CN7) | Elantra , Elantra (CN7)",
 "prod": "20260212~20260410",
 "agency": "국토교통부",
 "vehicles": ""
@@ -657,6 +777,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 540i xDrive 등 3차종 - 추진축 관련 리콜",
 "models": "BMW 540i xDrive, BMW 840i xDrive, BMW M550i xDrive",
+"names_en": [],
+"search_en": "",
 "prod": "20190627~20210312",
 "agency": "국토교통부",
 "vehicles": ""
@@ -670,6 +792,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 330e iPerformance 등 6차종 - 스타터 모터 관련 리콜",
 "models": "BMW 330e iPerformance, BMW 530e iPerformance, BMW 530e xDrive iPerformance, BMW 740e iPerformance, BMW 740Le iPerformance, BMW 740Le xDrive iPerformance",
+"names_en": [],
+"search_en": "",
 "prod": "20160311~20200630",
 "agency": "국토교통부",
 "vehicles": ""
@@ -683,6 +807,8 @@
 "maker_en": "스포츠모터사이클 / 스포츠모터싸이클",
 "title": "[스포츠모터사이클] BRABUS 1300 R - 스티어링 댐퍼 관련 리콜",
 "models": "BRABUS 1300 R",
+"names_en": [],
+"search_en": "",
 "prod": "20230113~20230322",
 "agency": "국토교통부",
 "vehicles": ""
@@ -696,6 +822,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 320i 등 7차종 - 정화조정밸브의 댐핑 놉(Damping Knob) 관련 리콜",
 "models": "BMW 320i, BMW 320i Touring, BMW 520i, BMW 530i, BMW 530i xDrive, BMW X3 xDrive20i, BMW X4 xDrive20i",
+"names_en": [],
+"search_en": "",
 "prod": "20210113~20231025",
 "agency": "환경부",
 "vehicles": ""
@@ -709,6 +837,8 @@
 "maker_en": "Toyota",
 "title": "[토요타] RAV4 PHEV XSE 등 2차종 - 모터 제어용 ECU 소프트웨어 관련 리콜",
 "models": "RAV4 PHEV XSE, RAV4 PHEV GRS",
+"names_en": [],
+"search_en": "",
 "prod": "20260226~20260909",
 "agency": "국토교통부",
 "vehicles": ""
@@ -722,6 +852,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Bronco - 엔진룸 배선 뭉치(하니스) 관련 리콜",
 "models": "Bronco",
+"names_en": [],
+"search_en": "",
 "prod": "20220112~20250617",
 "agency": "국토교통부",
 "vehicles": ""
@@ -735,6 +867,10 @@
 "maker_en": "차봇모터스",
 "title": "[차봇모터스] 닷지램1500 - 트레일러 연결 모듈 관련 리콜",
 "models": "닷지램(RAM)1500",
+"names_en": [
+"Dodge Ram"
+],
+"search_en": "Dodge Ram 1500, Dodge Ram (RAM)1500",
 "prod": "20251028~20251103",
 "agency": "국토교통부",
 "vehicles": ""
@@ -748,6 +884,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] Mercedes-AMG C 63 - 차량 제원의 너비 관련 리콜",
 "models": "Mercedes-AMG C 63",
+"names_en": [],
+"search_en": "",
 "prod": "20160510~20180516",
 "agency": "국토교통부",
 "vehicles": ""
@@ -761,6 +899,10 @@
 "maker_en": "Kia",
 "title": "[기아] 쏘렌토 - 저압연료라인 어셈블리 관련 리콜",
 "models": "쏘렌토 (MQ4)",
+"names_en": [
+"Sorento"
+],
+"search_en": "Sorento , Sorento (MQ4)",
 "prod": "20200226~20251208",
 "agency": "국토교통부",
 "vehicles": ""
@@ -774,6 +916,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 싼타페 - 저압연료라인 어셈블리",
 "models": "싼타페 (TM PE)",
+"names_en": [
+"Santa Fe"
+],
+"search_en": "Santa Fe , Santa Fe (TM PE)",
 "prod": "20200608~20230715",
 "agency": "국토교통부",
 "vehicles": ""
@@ -787,6 +933,8 @@
 "maker_en": "BYD",
 "title": "[비와이디] SEALION 7 등 2차종 - 멀티미디어 유닛 관련 리콜",
 "models": "SEALION 7, BYD SEALION 7 Dynamic AWD",
+"names_en": [],
+"search_en": "",
 "prod": "20250225~20260831",
 "agency": "국토교통부",
 "vehicles": ""
@@ -800,6 +948,8 @@
 "maker_en": "Kia",
 "title": "[기아] K5 등 2차종 - C필러 가니쉬 관련 리콜",
 "models": "K5(DL3), K5 HEV(DL3 HEV)",
+"names_en": [],
+"search_en": "",
 "prod": "20220808~20240722",
 "agency": "국토교통부",
 "vehicles": ""
@@ -813,6 +963,10 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] 짚그랜드체로키 - 에어백 관리 모듈 관련 리콜",
 "models": "짚그랜드체로키",
+"names_en": [
+"Jeep Grand Cherokee"
+],
+"search_en": "Jeep Grand Cherokee , Jeep Grand Cherokee",
 "prod": "20230121~20250114",
 "agency": "국토교통부",
 "vehicles": ""
@@ -826,6 +980,8 @@
 "maker_en": "Lotus Cars",
 "title": "[로터스카스] Elise S - 저압 연료펌프 관련 리콜",
 "models": "Elise S",
+"names_en": [],
+"search_en": "",
 "prod": "20140901~20170120",
 "agency": "국토교통부",
 "vehicles": ""
@@ -839,6 +995,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] MINI Aceman E 등 3차종 - 리어뷰 미러 관련 리콜",
 "models": "MINI Aceman E, MINI Aceman SE, MINI Cooper SE, MINI John Cooper Works Aceman E",
+"names_en": [],
+"search_en": "",
 "prod": "20260407~20260411",
 "agency": "국토교통부",
 "vehicles": ""
@@ -852,6 +1010,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] A 220 - 도어 마이크로 스위치 관련 리콜",
 "models": "A 220",
+"names_en": [],
+"search_en": "",
 "prod": "20200203~20200203",
 "agency": "국토교통부",
 "vehicles": ""
@@ -865,6 +1025,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[폭스바겐] Atlas 2.0 TSI 4M - 후방카메라 관련 리콜",
 "models": "Atlas 2.0 TSI 4M",
+"names_en": [],
+"search_en": "",
 "prod": "20250211~20260508",
 "agency": "국토교통부",
 "vehicles": ""
@@ -878,6 +1040,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Explorer - 운전석 등받이 각도 메모리 기능 관련 리콜",
 "models": "Explorer",
+"names_en": [],
+"search_en": "",
 "prod": "20250715~20260611",
 "agency": "국토교통부",
 "vehicles": ""
@@ -891,6 +1055,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 아반떼 등 2차종 - 운전석 에어백 인플레이터 관련 리콜",
 "models": "아반떼 (HD), i30 (FD)",
+"names_en": [
+"Avante / Elantra"
+],
+"search_en": "Avante , Avante (HD), i30 (FD) | Elantra , Elantra (HD), i30 (FD)",
 "prod": "20100623~20100814",
 "agency": "국토교통부",
 "vehicles": ""
@@ -904,6 +1072,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 아이오닉9 - 2열 및 3열 전동시트 제어기 관련 리콜",
 "models": "아이오닉9(ME1k)",
+"names_en": [
+"Ioniq"
+],
+"search_en": "Ioniq 9, Ioniq 9(ME1k)",
 "prod": "20250108~20260901",
 "agency": "국토교통부",
 "vehicles": ""
@@ -917,6 +1089,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[아우디] Q3 Sportback TFSI qu. 190kW 등 2차종 - 내부격실문 관련 리콜",
 "models": "Q3 Sportback TFSI qu. 190kW, Q3 TFSI qu. 190kW",
+"names_en": [],
+"search_en": "",
 "prod": "20260223~20260724",
 "agency": "국토교통부",
 "vehicles": ""
@@ -930,6 +1104,12 @@
 "maker_en": "Daimler Truck",
 "title": "[다임러트럭] 악트로스 등 4차종 - 옆면반사기 관련 리콜",
 "models": "악트로스(Actros), 아록스(Arocs), e악트로스(eActros), 유니목(Unimog)",
+"names_en": [
+"Actros",
+"Arocs",
+"Unimog"
+],
+"search_en": "Actros , Actros (Actros), Arocs (Arocs), eActros (eActros), Unimog (Unimog)",
 "prod": "20240101~20260701",
 "agency": "국토교통부",
 "vehicles": ""
@@ -943,6 +1123,12 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] 짚글래디에이터 등 3차종 - 라디오 모듈 관련 리콜",
 "models": "짚글래디에이터, 짚랭글러, 짚그랜드체로키",
+"names_en": [
+"Jeep Gladiator",
+"Jeep Wrangler",
+"Jeep Grand Cherokee"
+],
+"search_en": "Jeep Gladiator , Jeep Gladiator , Jeep Wrangler , Jeep Grand Cherokee",
 "prod": "20250916~20260728",
 "agency": "국토교통부",
 "vehicles": ""
@@ -956,6 +1142,10 @@
 "maker_en": "Toyota",
 "title": "[토요타] 하이랜더 하이브리드 - 2열 좌석 등받이 각도조절 장치 관련 리콜",
 "models": "하이랜더 하이브리드",
+"names_en": [
+"Highlander"
+],
+"search_en": "Highlander Hybrid, Highlander Hybrid",
 "prod": "20231013~20250602",
 "agency": "국토교통부",
 "vehicles": ""
@@ -969,6 +1159,8 @@
 "maker_en": "BYD",
 "title": "[비와이디] T4K 전기트럭 - 후미등(후면방향지시등), 보조방향지시등 관련 리콜",
 "models": "T4K 전기트럭",
+"names_en": [],
+"search_en": "",
 "prod": "20230327~20240624",
 "agency": "국토교통부",
 "vehicles": ""
@@ -982,6 +1174,8 @@
 "maker_en": "피라인모터스",
 "title": "[피라인모터스] HYPERS1609P - 차량 외측 돌출 부품(비상밸브, 휠너트, 잠금장치) 관련 리콜",
 "models": "HYPERS1609P",
+"names_en": [],
+"search_en": "",
 "prod": "20240102~20250825",
 "agency": "국토교통부",
 "vehicles": ""
@@ -995,6 +1189,8 @@
 "maker_en": "Volvo",
 "title": "[볼보] S90 등 7차종 - 48V 발전기 벨트 텐셔너 관련 리콜",
 "models": "S90, V90CC, S60, V60CC, XC60, XC90, XC40",
+"names_en": [],
+"search_en": "",
 "prod": "20200610~20250307",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1008,6 +1204,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 740 xDrive 등 2차종 - IPA 컨트롤 유닛 관련 리콜",
 "models": "BMW 740 xDrive, BMW iX3 50 xDrive",
+"names_en": [],
+"search_en": "",
 "prod": "20260713~20260806",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1021,6 +1219,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 코나 등 2차종 - 전방 너클 관련 리콜",
 "models": "코나(SX2), 코나 하이브리드(SX2 HEV)",
+"names_en": [
+"Kona"
+],
+"search_en": "Kona , Kona (SX2), Kona Hybrid(SX2 HEV)",
 "prod": "20260713~20260715",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1034,6 +1236,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 740d xDrive - 고압연료펌프 관련 리콜",
 "models": "BMW 740d xDrive",
+"names_en": [],
+"search_en": "",
 "prod": "20260615~20260616",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1047,6 +1251,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Navigator 등 2차종 - 전면 와이퍼 암 관련 리콜",
 "models": "Navigator, Expedition",
+"names_en": [],
+"search_en": "",
 "prod": "20211115~20221102",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1060,6 +1266,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Nautilus FHEV - 디지털 신호 처리 모듈 관련 리콜",
 "models": "Nautilus FHEV",
+"names_en": [],
+"search_en": "",
 "prod": "20260331~20260527",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1073,6 +1281,8 @@
 "maker_en": "Volvo",
 "title": "[볼보] S90 등 7차종 - 48V 발전기 벨트 텐셔너 관련 리콜",
 "models": "S90, V90CC, S60, V60CC, XC60, XC90, XC40",
+"names_en": [],
+"search_en": "",
 "prod": "20200610~20250307",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1086,6 +1296,8 @@
 "maker_en": "Honda",
 "title": "[혼다] ACCORD HYBRID 등 2차종 - 타이어 수리 키트 관련 리콜",
 "models": "ACCORD HYBRID, CR-V HYBRID",
+"names_en": [],
+"search_en": "",
 "prod": "20220915~20260321",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1099,6 +1311,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] S 450 4MATIC 등 6차종 - 드라이브 샤프트 유니버셜 조인트 관련 리콜",
 "models": "S 450 4MATIC, S 560 4MATIC, CLS 400 d 4MATIC, S 350 d 4MATIC, E 450 4MATIC, S 400 d 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20171211~20191114",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1112,6 +1326,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 코나 등 3차종 - 2열 중앙 안전띠 버클 관련 리콜",
 "models": "코나(SX2), 코나(SX2) 하이브리드, 코나(SX2) EV",
+"names_en": [
+"Kona"
+],
+"search_en": "Kona , Kona (SX2), Kona (SX2) Hybrid, Kona (SX2) Electric EV",
 "prod": "20230405~20260226",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1125,6 +1343,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 일렉시티 이층전기버스 - 중문 상단부 및 다른 차체(프레임) 관련 리콜",
 "models": "일렉시티 이층전기버스(LN)",
+"names_en": [
+"Elec City"
+],
+"search_en": "Elec City , Elec City (LN)",
 "prod": "20210302~20260728",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1138,6 +1360,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 포터II 2WD 등 2차종 - 연료펌프 관련 리콜",
 "models": "포터II (HR) 2WD, 포터II (HR) 4WD",
+"names_en": [
+"Porter 2 / Porter II"
+],
+"search_en": "Porter 2 2WD , Porter 2 (HR) 2WD, Porter 2 (HR) 4WD | Porter II 2WD , Porter II (HR) 2WD, Porter II (HR) 4WD",
 "prod": "20231129~20250428",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1151,6 +1377,10 @@
 "maker_en": "Kia",
 "title": "[기아] 봉고 III 2WD 등 2차종 - 연료펌프 관련 리콜",
 "models": "봉고 III (PU) 2WD, 봉고 III (PU) 4WD",
+"names_en": [
+"Bongo 3 / Bongo III"
+],
+"search_en": "Bongo 3 2WD , Bongo 3 (PU) 2WD, Bongo 3 (PU) 4WD | Bongo III 2WD , Bongo III (PU) 2WD, Bongo III (PU) 4WD",
 "prod": "20231205~20250205",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1164,6 +1394,8 @@
 "maker_en": "킹롱이브이",
 "title": "[킹롱이브이] 마젤란 KN9 - 승하차 승강구 도어 유리 및 측면좌우측 4번째 창유리 관련 리콜",
 "models": "마젤란 KN9",
+"names_en": [],
+"search_en": "",
 "prod": "20250101~20251030",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1177,6 +1409,11 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[마세라티] 그란투리스모 - 차량 너비 제원 관련 리콜",
 "models": "그란투리스모 & 그란카브리오",
+"names_en": [
+"GranTurismo",
+"GranCabrio"
+],
+"search_en": "GranTurismo , GranTurismo & GranCabrio",
 "prod": "20080909~20110411",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1190,6 +1427,8 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] G80 등 2차종 - 저압연료라인 어셈블리 관련 리콜",
 "models": "G80 (RG3), GV70 (JK)",
+"names_en": [],
+"search_en": "",
 "prod": "20200310~20240502",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1203,6 +1442,8 @@
 "maker_en": "한국모터스",
 "title": "[한국모터스] LJ125T-G - 후미등 장치 관련 리콜",
 "models": "LJ125T-G",
+"names_en": [],
+"search_en": "",
 "prod": "20220114~20240831",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1216,6 +1457,11 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] 짚글래디에이터 등 2차종 - 전동 유압식 파워 스티어링 펌프(EHPSP) 관련 리콜",
 "models": "짚글래디에이터, 짚랭글러",
+"names_en": [
+"Jeep Gladiator",
+"Jeep Wrangler"
+],
+"search_en": "Jeep Gladiator , Jeep Gladiator , Jeep Wrangler",
 "prod": "20200901~20241202",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1229,6 +1475,8 @@
 "maker_en": "Tesla",
 "title": "[테슬라] Model 3 - Far-side-airbag 관련 리콜",
 "models": "Model 3",
+"names_en": [],
+"search_en": "",
 "prod": "20240710~20260731",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1242,6 +1490,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] GLB 250 4MATIC 등 32차종 - 도어 마이크로 스위치 관련 리콜",
 "models": "GLB 250 4MATIC 등 32차종",
+"names_en": [],
+"search_en": "",
 "prod": "20190222~20260225",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1255,6 +1505,8 @@
 "maker_en": "한솜바이크",
 "title": "[한솜바이크] BENNET125 - 방향지시등 관련 리콜",
 "models": "BENNET125",
+"names_en": [],
+"search_en": "",
 "prod": "20220205~20240910",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1268,6 +1520,8 @@
 "maker_en": "킹롱이브이",
 "title": "[킹롱이브이] 시티라이트１등 2차종 - 승강구 조작장치(외부/내부) 관련 리콜",
 "models": "시티라이트１, 시티라이트９",
+"names_en": [],
+"search_en": "",
 "prod": "20200205~20240415",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1281,6 +1535,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Mustang 5.0 - 저압 연료펌프 관련 리콜",
 "models": "Mustang 5.0",
+"names_en": [],
+"search_en": "",
 "prod": "20210726~20220729",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1294,6 +1550,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Mustang - 후방카메라 관련 리콜",
 "models": "Mustang",
+"names_en": [],
+"search_en": "",
 "prod": "20190806~20200728",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1307,6 +1565,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 730d xDrive 등 7차종 - 추진축 관련 리콜",
 "models": "BMW 730d xDrive, BMW 730Ld xDrive, BMW 740d xDrive, BMW 750e xDrive, BMW 840d xDrive, BMW 840i xDrive, BMW M550i xDrive",
+"names_en": [],
+"search_en": "",
 "prod": "20200622~20260526",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1320,6 +1580,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] S1000RR - 점화 로트 관련 리콜",
 "models": "S1000RR",
+"names_en": [],
+"search_en": "",
 "prod": "20190219~20260626",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1333,6 +1595,8 @@
 "maker_en": "이오모터스",
 "title": "[이오모터스] BONO 전동이륜차 - 고전압배터리 관리 시스템 관련 리콜",
 "models": "BONO 전동이륜차",
+"names_en": [],
+"search_en": "",
 "prod": "20200601~20251031",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1346,6 +1610,13 @@
 "maker_en": "Jaguar Land Rover",
 "title": "[재규어랜드로버] 더 뉴 레인지로버 D350 LWB 등 9차종 - Front-End Auxiliary Drive (FEAD) 벨트 아이들러 풀리 관련 리콜",
 "models": "더 뉴 레인지로버 D350 LWB, 더 뉴 레인지로버 스포츠 D300, 디스커버리 D250, 디스커버리 D300, 디스커버리 D350, 디펜더 90 D250, 디펜더 110 D250, 디펜더 110 D300, 디펜더 130 D300",
+"names_en": [
+"Range Rover",
+"Range Rover Sport",
+"Discovery",
+"Defender"
+],
+"search_en": "Range Rover D350 LWB , Range Rover D350 LWB, Range Rover Sport D300, Discovery D250, Discovery D300, Discovery D350, Defender 90 D250, Defender 110 D250, Defender 110 D300, Defender 130 D300",
 "prod": "20240307~20260420",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1359,6 +1630,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 아이오닉5 N 등 6차종 - 배터리관리시스템(BMS) 관련 리콜",
 "models": "아이오닉5 N (NE PE N), 아이오닉 6(CE PE), 아이오닉6 N (CE PE N), GV60 (JW PE), Electrified GV70 (JK PE EV), Electrified G80 (RG3 PE EV)",
+"names_en": [
+"Ioniq"
+],
+"search_en": "Ioniq 5 N , Ioniq 5 N (NE PE N), Ioniq 6(CE PE), Ioniq 6 N (CE PE N), GV60 (JW PE), Electrified GV70 (JK PE Electric EV), Electrified G80 (RG3 PE Electric EV)",
 "prod": "20230818~20260506",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1372,6 +1647,8 @@
 "maker_en": "Kia",
 "title": "[기아] EV6 PE GT - 배터리관시스템(BMS) 관련 리콜",
 "models": "EV6 PE GT (CV PE GT)",
+"names_en": [],
+"search_en": "",
 "prod": "20241118~20260317",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1385,6 +1662,10 @@
 "maker_en": "Jaguar Land Rover",
 "title": "[재규어랜드로버] 디스커버리 D250 등 5차종 - 후방 카메라 관련 리콜",
 "models": "디스커버리 D250, 디스커버리 D300, 디스커버리 D350, 디스커버리 P300, 디스커버리 P360",
+"names_en": [
+"Discovery"
+],
+"search_en": "Discovery D250 , Discovery D250, Discovery D300, Discovery D350, Discovery P300, Discovery P360",
 "prod": "20210412~20250710",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1398,6 +1679,8 @@
 "maker_en": "BYD",
 "title": "[비와이디] DOLPHIN 등 2차종 - 사고기록장치_EDR(에어백 ECU) 관련 리콜",
 "models": "DOLPHIN (EM2), BYD DOLPHIN Active",
+"names_en": [],
+"search_en": "",
 "prod": "20250804~20260731",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1411,6 +1694,8 @@
 "maker_en": "모토로싸 / Ducati",
 "title": "[모토로싸] METEOR 등 3차종 - 후부반사기 및 옆면반사기 관련 리콜",
 "models": "METEOR, CLASSIC 350, SUPER METEOR",
+"names_en": [],
+"search_en": "",
 "prod": "20221223~20230307",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1424,6 +1709,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Bronco - 변속기와 트랜스퍼 케이스 연결부 관련 리콜",
 "models": "Bronco",
+"names_en": [],
+"search_en": "",
 "prod": "20220223~20221110",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1437,6 +1724,8 @@
 "maker_en": "Honda",
 "title": "[혼다] CL500 등 2차종 - 핸들 잠금 고정 나사 관련 리콜",
 "models": "CL500, CMX500",
+"names_en": [],
+"search_en": "",
 "prod": "20200203~20250701",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1450,6 +1739,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[아우디] A5 40 TDI qu. 등 9차종 - 내부격실문 관련 리콜",
 "models": "A5 40 TDI qu.. A5 40 TFSI. A5 40 TFSI qu.. A5 45 TFSI qu.. A6 40 TDI qu.. A6 40 TFSI. A6 45 TFSI qu.. A6 55 TFSI qu.. S5",
+"names_en": [],
+"search_en": "",
 "prod": "20250317~20260729",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1463,6 +1754,8 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[제네시스] G80 - 점화 코일 접지용(GND) 볼트 관련 리콜",
 "models": "G80(RG3 PE)",
+"names_en": [],
+"search_en": "",
 "prod": "20260525~20260622",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1476,6 +1769,10 @@
 "maker_en": "Daimler Truck",
 "title": "[다임러트럭] 유니목 - 타이로드 볼 조인트 관련 리콜",
 "models": "유니목(Unimog)",
+"names_en": [
+"Unimog"
+],
+"search_en": "Unimog , Unimog (Unimog)",
 "prod": "20251111~20251212",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1489,6 +1786,11 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 아반떼 개조 하이브리드 등 2차종 - 하이브리드 통합 제어기(HPCU) 관련 리콜",
 "models": "아반떼 개조 하이브리드(CN7 PE HEV), 그랜저 하이브리드(GN7 HEV)",
+"names_en": [
+"Avante / Elantra",
+"Grandeur"
+],
+"search_en": "Avante Hybrid , Avante Hybrid(CN7 PE HEV), Grandeur Hybrid(GN7 HEV) | Elantra Hybrid , Elantra Hybrid(CN7 PE HEV), Grandeur Hybrid(GN7 HEV)",
 "prod": "20221121~20260115",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1502,6 +1804,8 @@
 "maker_en": "에스에이피",
 "title": "[에스에이피] 리오네- 전동식 승강구 보호장치 및 승하차용 손잡이 관련 리콜",
 "models": "리오네(Lionne)",
+"names_en": [],
+"search_en": "",
 "prod": "20230101~20240710",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1515,6 +1819,10 @@
 "maker_en": "Kia",
 "title": "[기아] K8 등 2차종 - 크로스오버 파이프 관련 리콜",
 "models": "K8 (GL3), 카니발 (KA4)",
+"names_en": [
+"Carnival"
+],
+"search_en": "K8 , K8 (GL3), Carnival (KA4)",
 "prod": "20200723~20260110",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1528,6 +1836,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 그랜저 등 5차종 - 크로스오버파이프 관련 리콜",
 "models": "그랜저 (GN7), G80 (RG3), G90 (RS4), GV70 (JK), GV80 (JX)",
+"names_en": [
+"Grandeur"
+],
+"search_en": "Grandeur , Grandeur (GN7), G80 (RG3), G90 (RS4), GV70 (JK), GV80 (JX)",
 "prod": "20200306~20250808",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1541,6 +1853,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 230i xDrive 등 25차종 - 스타터 모터 관련 리콜",
 "models": "BMW 230i xDrive 등 25차종",
+"names_en": [],
+"search_en": "",
 "prod": "20210125~20251027",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1554,6 +1868,8 @@
 "maker_en": "BYD",
 "title": "[비와이디] T4K 전기트럭 - 바디 컨트롤 모듈 관련 리콜",
 "models": "T4K 전기트럭",
+"names_en": [],
+"search_en": "",
 "prod": "20230327~20240624",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1567,6 +1883,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] EQS 450+ 등 3차종 - 파워트레인 컨트롤 유닛 및 다이나믹 타이어 직경 파라미터 관련 리콜",
 "models": "EQS 450+, EQS 450 4MATIC, EQS 350",
+"names_en": [],
+"search_en": "",
 "prod": "20220510~20220831",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1580,6 +1898,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[폭스바겐] Atlas 2.0 TSI 4M - 어라운드뷰 카메라 관련 리콜",
 "models": "Atlas 2.0 TSI 4M",
+"names_en": [],
+"search_en": "",
 "prod": "20250116~20251016",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1593,6 +1913,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] S 560 4MATIC 등 2차종 - 드라이브 샤프트 유니버셜 조인트 관련 리콜",
 "models": "S 560 4MATIC, CLS 400 d 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20190329~20190520",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1606,6 +1928,8 @@
 "maker_en": "Honda",
 "title": "[혼다] ODYSSEY - 후방 카메라 관련 리콜",
 "models": "ODYSSEY",
+"names_en": [],
+"search_en": "",
 "prod": "20170619~20191015",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1619,6 +1943,10 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] 짚체로키 - 파워 트랜스퍼 유닛 관련 리콜",
 "models": "짚체로키",
+"names_en": [
+"Jeep Cherokee"
+],
+"search_en": "Jeep Cherokee , Jeep Cherokee",
 "prod": "20170104~20180811",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1632,6 +1960,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[아우디] Q5 40 TDI qu. 등 6차종 - 전방좌석 안전벨트 관련 리콜",
 "models": "Q5 40 TDI qu., Q5 40 TFSI qu., Q5 45 TFSI qu., Q5 Sportback 40 TDI qu., Q5 Sportback 40 TFSI qu., Q5 Sportback 45 TFSI qu.",
+"names_en": [],
+"search_en": "",
 "prod": "20250715~20251217",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1645,6 +1975,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 투싼  등 2차종 - 전방 카메라 관련 리콜",
 "models": "투싼 (NX4 PE), 투싼 하이브리드 (NX4 PE HEV)",
+"names_en": [
+"Tucson"
+],
+"search_en": "Tucson , Tucson (NX4 PE), Tucson Hybrid (NX4 PE HEV)",
 "prod": "20230724~20260316",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1658,6 +1992,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] C EVOLUTION - 전기 배선케이블 단자 및 커넥터 관련 리콜",
 "models": "C EVOLUTION",
+"names_en": [],
+"search_en": "",
 "prod": "20161115~20170518",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1671,6 +2007,8 @@
 "maker_en": "에스엘모터스",
 "title": "[에스엘모터스] WIND-K2 등 3차종 - 배터리관리시스템(BMS) 관련 리콜",
 "models": "WIND-K2, WIND-K2B, WIND-K2B-1",
+"names_en": [],
+"search_en": "",
 "prod": "20191201~20250731",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1684,6 +2022,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 520i 등 8차종 - 통합제동장치 관련 리콜",
 "models": "BMW 520i, BMW 530i xDrive, BMW 740i, BMW X1 sDrive20i, BMW X5 M60i xDrive, BMW X7 xDrive40d, BMW X7 xDrive40i, BMW XM",
+"names_en": [],
+"search_en": "",
 "prod": "20220726~20231122",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1697,6 +2037,11 @@
 "maker_en": "Daimler Truck",
 "title": "[다임러트럭] 아록스 등 2차종 - 드래그 링크 볼 조인트 관련 리콜",
 "models": "아록스(Arocs), 악트로스(Actros)",
+"names_en": [
+"Arocs",
+"Actros"
+],
+"search_en": "Arocs , Arocs (Arocs), Actros (Actros)",
 "prod": "20251011~20251215",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1710,6 +2055,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Nautilu 등 2차종 - 영상 처리 모듈 A 소프트웨어 관련 리콜",
 "models": "Nautilu, Navigator",
+"names_en": [],
+"search_en": "",
 "prod": "20211215~20250611",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1723,6 +2070,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW iX3 50 xDrive - 커튼 에어백 관련 리콜",
 "models": "BMW iX3 50 xDrive",
+"names_en": [],
+"search_en": "",
 "prod": "20260223~20260317",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1736,6 +2085,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Aviator 등 2차종 - 중앙 인포테인먼트 디스플레이 관련 리콜",
 "models": "Aviator, Corsair",
+"names_en": [],
+"search_en": "",
 "prod": "20190712~20230809",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1749,6 +2100,8 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] 308 MHEV - 전장제어장치(VSM-Vehicle System Management) 관련 리콜",
 "models": "308 MHEV",
+"names_en": [],
+"search_en": "",
 "prod": "20240409~20240924",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1762,6 +2115,10 @@
 "maker_en": "GM Asia / GM Korea",
 "title": "[지엠아시아] 비스틱 (VISTIQ) - 3열 전동시트 관련 리콜",
 "models": "비스틱 (VISTIQ)",
+"names_en": [
+"Vistiq"
+],
+"search_en": "Vistiq (VISTIQ), Vistiq (VISTIQ)",
 "prod": "20241114~20260327",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1775,6 +2132,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[람보르기니] Urus 등 3차종 - 후방카메라 관련 리콜",
 "models": "Urus, Urus S, Urus Performante",
+"names_en": [],
+"search_en": "",
 "prod": "20190503~20241024",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1788,6 +2147,10 @@
 "maker_en": "Toyota",
 "title": "[토요타] 렉서스 UX300h 2WD - 계기판 소프트웨어 관련 리콜",
 "models": "렉서스 UX300h 2WD",
+"names_en": [
+"Lexus"
+],
+"search_en": "Lexus UX300h 2WD, Lexus UX300h 2WD",
 "prod": "20240604~20250729",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1801,6 +2164,8 @@
 "maker_en": "Polestar",
 "title": "[폴스타오토모티브] Polestar 2 LRSM 등 3차종 - 전조등(픽셀 모듈 장착된 전조등) 관련 리콜",
 "models": "Polestar 2 LRSM, LRDM, SRSM (‘22년식 ~ ‘25년식)",
+"names_en": [],
+"search_en": "",
 "prod": "20211201~20250114",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1814,6 +2179,8 @@
 "maker_en": "범한자동차",
 "title": "[범한자동차] E-SKY 11 - 등화 장치(광원) 관련 리콜",
 "models": "E-SKY 11",
+"names_en": [],
+"search_en": "",
 "prod": "20210324~20231212",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1827,6 +2194,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] E 350 d - 엔진 컨트롤 유닛 소프트웨어 관련 리콜",
 "models": "E 350 d",
+"names_en": [],
+"search_en": "",
 "prod": "20151222~20170428",
 "agency": "환경부",
 "vehicles": ""
@@ -1840,6 +2209,8 @@
 "maker_en": "Honda",
 "title": "[혼다] CB1000SP - 피스톤 관련 리콜",
 "models": "CB1000SP",
+"names_en": [],
+"search_en": "",
 "prod": "20241206~20250310",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1853,6 +2224,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] A 200 d 등 2차종 - 흡기 매니폴드 관련 리콜",
 "models": "A 200 d, GLB 200 d",
+"names_en": [],
+"search_en": "",
 "prod": "20200211~20220214",
 "agency": "환경부",
 "vehicles": ""
@@ -1866,6 +2239,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] E 350 4MATIC - 엔진 컨트롤 유닛 및 파워트레인 소프트웨어 관련  리콜",
 "models": "E 350 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20211004~20230908",
 "agency": "환경부",
 "vehicles": ""
@@ -1879,6 +2254,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 아이오닉5 등 4차종 - 고전압배터리시스템어셈블리(BSA) 관련 리콜",
 "models": "아이오닉5 (NE), 아이오닉6 (CE), Electrified GV70 (JK EV), Electrified G80 (RG3 EV)",
+"names_en": [
+"Ioniq"
+],
+"search_en": "Ioniq 5 , Ioniq 5 (NE), Ioniq 6 (CE), Electrified GV70 (JK Electric EV), Electrified G80 (RG3 Electric EV)",
 "prod": "20210609~20231021",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1892,6 +2271,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] MINI Aceman E 등 5차종 - 리어뷰 미러 관련 리콜",
 "models": "MINI Aceman E, MINI Aceman SE, MINI Cooper SE, MINI John Cooper Works Aceman E, MINI John Cooper Works E",
+"names_en": [],
+"search_en": "",
 "prod": "20260324~20260411",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1905,6 +2286,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW M2 등 2차종 - 우측 후미등 하우징 관련 리콜",
 "models": "BMW M2, BMW M240i xDrive",
+"names_en": [],
+"search_en": "",
 "prod": "20260518~20260519",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1918,6 +2301,8 @@
 "maker_en": "Kia",
 "title": "[기아] EV6 등 2차종 - 고전압배터리시스템어셈블리(BSA) 관련 리콜",
 "models": "EV6 (CV), EV9 (MV)",
+"names_en": [],
+"search_en": "",
 "prod": "20210914~20231009",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1931,6 +2316,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] S 560 4MATIC 등 3차종 - 드라이브 샤프트 유니버셜 조인트 관련 리콜",
 "models": "S 560 4MATIC, Maybach S 560 4MATIC, CLS 400 d 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20180220~20191002",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1944,6 +2331,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] GLE 450 4MATIC - 차량 제원의 중량 관련 리콜",
 "models": "GLE 450 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20200226~20220902",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1957,6 +2346,10 @@
 "maker_en": "Jaguar Land Rover",
 "title": "[재규어랜드로버] 디스커버리 D250 등 3차종 - 운전석 에어백 커넥터 관련 리콜",
 "models": "디스커버리 D250, 디스커버리 D300, 디스커버리 P300, 디스커버리 P360",
+"names_en": [
+"Discovery"
+],
+"search_en": "Discovery D250 , Discovery D250, Discovery D300, Discovery P300, Discovery P360",
 "prod": "20220120~20230125",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1970,6 +2363,10 @@
 "maker_en": "Toyota",
 "title": "[토요타] 하이랜더 하이브리드 - 2열 좌석 등받이 각도조절 장치 관련 리콜",
 "models": "하이랜더 하이브리드",
+"names_en": [
+"Highlander"
+],
+"search_en": "Highlander Hybrid, Highlander Hybrid",
 "prod": "20220610~20231120",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1983,6 +2380,10 @@
 "maker_en": "Toyota",
 "title": "[토요타] 토요타 시에나 하이브리드 2WD 등 2차종 - 2열 좌석 레일 관련 리콜",
 "models": "토요타 시에나 하이브리드 2WD, 토요타 시에나 하이브리드 AWD",
+"names_en": [
+"Sienna"
+],
+"search_en": "Sienna Hybrid 2WD , Sienna Hybrid 2WD, Sienna Hybrid AWD",
 "prod": "20250114~20250701",
 "agency": "국토교통부",
 "vehicles": ""
@@ -1996,6 +2397,10 @@
 "maker_en": "Kia",
 "title": "[기아] 셀토스 등 2차종 - A필러(좌측, 우측) 트림 관련 리콜",
 "models": "셀토스 (SP3), 셀토스 하이브리드(SP3 HEV)",
+"names_en": [
+"Seltos"
+],
+"search_en": "Seltos , Seltos (SP3), Seltos Hybrid(SP3 HEV)",
 "prod": "20251230~20260513",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2009,6 +2414,8 @@
 "maker_en": "Volvo",
 "title": "[볼보] S90 등 7차종 - 48V 발전기 벨트 텐셔너 관련 리콜",
 "models": "S90, V90CC, S60, V60CC, XC60, XC90, XC40",
+"names_en": [],
+"search_en": "",
 "prod": "20200610~20250307",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2022,6 +2429,8 @@
 "maker_en": "브리타니아오토",
 "title": "[브리타니아오토] McLaren 765LT Coupe - 뒷면 창유리 관련 리콜",
 "models": "McLaren 765LT Coupe",
+"names_en": [],
+"search_en": "",
 "prod": "20201109~20201211",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2035,6 +2444,8 @@
 "maker_en": "Toyota",
 "title": "[토요타] RC-F 등 2차종 - 연료펌프 관련 리콜",
 "models": "RC-F, GS-F",
+"names_en": [],
+"search_en": "",
 "prod": "20140530~20220113",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2048,6 +2459,8 @@
 "maker_en": "Honda",
 "title": "[혼다] CL500 등 2차종 - 핸들 잠금 고정 나사 관련 리콜",
 "models": "CL500, CMX500",
+"names_en": [],
+"search_en": "",
 "prod": "20221216~20250305",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2061,6 +2474,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 투싼 등 2차종 - 게기판 제어기 관련 리콜",
 "models": "투싼 (NX4 PE), 투싼 하이브리드 (NX4 PE HEV)",
+"names_en": [
+"Tucson"
+],
+"search_en": "Tucson , Tucson (NX4 PE), Tucson Hybrid (NX4 PE HEV)",
 "prod": "20230724~20260515",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2074,6 +2491,8 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] e-208 - 경음기 관련 리콜",
 "models": "e-208",
+"names_en": [],
+"search_en": "",
 "prod": "20200116~20220526",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2087,6 +2506,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] A 220 등 6차종 - 엔진 컨트롤 유닛 소프트웨어 관련 리콜",
 "models": "A 220, A 250 4MATIC, CLA 250 4MATIC, GLA 250 4MATIC, GLB 220, GLB 250 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20181101~20210519",
 "agency": "환경부",
 "vehicles": ""
@@ -2100,6 +2521,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] Maybach S 560 4MATIC 등 3차종 - 엔진 컨트롤 유닛 및 파워트레인 컨트롤 유닛 소프트웨어 관련 리콜",
 "models": "Maybach S 560 4MATIC, S 560, S 560 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20170213~20180504",
 "agency": "환경부",
 "vehicles": ""
@@ -2113,6 +2536,10 @@
 "maker_en": "Jaguar Land Rover",
 "title": "[재규어랜드로버] 더 뉴 레인지로버 D350 LWB 등 21차종 - 운전석 에어백 커넥터 관련 리콜",
 "models": "더 뉴 레인지로버 D350 LWB 등 21차종",
+"names_en": [
+"Range Rover"
+],
+"search_en": "Range Rover D350 LWB , Range Rover D350 LWB",
 "prod": "20200114~20260603",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2126,6 +2553,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Bronco - 운전석 및 조수석 시트높이 조절 장치 프레임(Pivot link) 관련 리콜",
 "models": "Bronco",
+"names_en": [],
+"search_en": "",
 "prod": "20241106~20250617",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2139,6 +2568,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] GLS 450 d 4MATIC - 뒷좌석 안전벨트 볼트 관련 리콜",
 "models": "GLS 450 d 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20260129~20260129",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2152,6 +2583,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] E 220 d 4MATIC 등 3차종 - 엔진 컨트롤 유닛 관련 리콜",
 "models": "E 220 d 4MATIC, GLC 220 d 4MATIC, S 350 d",
+"names_en": [],
+"search_en": "",
 "prod": "20211102~20220118",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2165,6 +2598,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] C 300 4MATIC - 스티어링 칼럼 제어 모듈 관련 리콜",
 "models": "C 300 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20230606~20240430",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2178,6 +2613,8 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] 300C - 고압 연료 펌프 관련 리콜",
 "models": "300C",
+"names_en": [],
+"search_en": "",
 "prod": "20110914~20140822",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2191,6 +2628,8 @@
 "maker_en": "더좋은사람",
 "title": "[더좋은사람] MOJITO - 스로틀 신호 전자파 간섭 방지 필터 관련 리콜",
 "models": "MOJITO",
+"names_en": [],
+"search_en": "",
 "prod": "20250704~20251117",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2204,6 +2643,8 @@
 "maker_en": "이비온",
 "title": "[이비온] E6 - 승강구높이 관련 리콜",
 "models": "E6",
+"names_en": [],
+"search_en": "",
 "prod": "20230801~20230930",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2217,6 +2658,8 @@
 "maker_en": "이비온",
 "title": "[이비온] E6 - 승객좌석 관련 리콜",
 "models": "E6",
+"names_en": [],
+"search_en": "",
 "prod": "20180601~20240325",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2230,6 +2673,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW iX3 50 xDrive - 브레이크 캘리퍼 관련 리콜",
 "models": "BMW iX3 50 xDrive",
+"names_en": [],
+"search_en": "",
 "prod": "20260304~20260304",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2243,6 +2688,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW iX3 50 xDrive - 커튼 에어백 관련 리콜",
 "models": "BMW iX3 50 xDrive",
+"names_en": [],
+"search_en": "",
 "prod": "20260223~20260507",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2256,6 +2703,8 @@
 "maker_en": "BYD",
 "title": "[비와이디] ATTO 3 등 4차종 - 좌석안전띠 알림장치(멀티미디어 유닛, 좌측차체도메인컨트롤 유닛) 관련 리콜",
 "models": "ATTO 3 (SC2), DOLPHIN (EM2),  SEAL (EK), SEALION 7 (UK)",
+"names_en": [],
+"search_en": "",
 "prod": "20240812~20260605",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2269,6 +2718,8 @@
 "maker_en": "브리타니아오토",
 "title": "[브리타니아오토] McLaren 765LT Coupe - 뒷면 창유리 관련 리콜",
 "models": "McLaren 765LT Coupe",
+"names_en": [],
+"search_en": "",
 "prod": "20201126~20201209",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2282,6 +2733,11 @@
 "maker_en": "Jaguar Land Rover",
 "title": "[재규어랜드로버] 더 뉴 레인지로버 D350 LWB 등 4차종 - 파노라마 루프 패널 몰딩 관련 리콜",
 "models": "더 뉴 레인지로버 D350 LWB, 더 뉴 레인지로버 P530 LWB, 더 뉴 레인지로버 스포츠 P360, 더 뉴 레인지로버 스포츠 P635 SV",
+"names_en": [
+"Range Rover",
+"Range Rover Sport"
+],
+"search_en": "Range Rover D350 LWB , Range Rover D350 LWB, Range Rover P530 LWB, Range Rover Sport P360, Range Rover Sport P635 SV",
 "prod": "20221117~20251210",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2295,6 +2751,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] K1600GT 등 4차종 - 후진보조장치 제어 유닛 관련 리콜",
 "models": "K1600GT, K1600GTL, K1600B, K1600B Grand America",
+"names_en": [],
+"search_en": "",
 "prod": "20161011~20250114",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2308,6 +2766,8 @@
 "maker_en": "범한자동차",
 "title": "[범한자동차] E-SKY 11 - 뒷바퀴조명등 관련 리콜",
 "models": "E-SKY 11",
+"names_en": [],
+"search_en": "",
 "prod": "20210324~20231212",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2321,6 +2781,8 @@
 "maker_en": "범한자동차",
 "title": "[범한자동차] E-SKY 11 - 끝단표시등 관련 리콜",
 "models": "E-SKY 11",
+"names_en": [],
+"search_en": "",
 "prod": "20210324~20231212",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2334,6 +2796,8 @@
 "maker_en": "Honda",
 "title": "[혼다] ACCORD 등 7차종 - 조수석 좌석 중량 센서 관련 리콜",
 "models": "ACCORD, ACCORD HYBRID, CR-V 2WD, CR-V 4WD, CR-V HYBRID, ODYSSEY, PILOT",
+"names_en": [],
+"search_en": "",
 "prod": "20170714~20220630",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2347,6 +2811,8 @@
 "maker_en": "기흥모터스",
 "title": "[기흥모터스]  HARLEY-DAVIDSON 투어링 및 소프테일 중 5 개 모델 - 에어박스 백플레이트 브리더 포트 관련 리콜",
 "models": "FXBR, FLTRX, FLHXU, FLHX, FLFB",
+"names_en": [],
+"search_en": "",
 "prod": "20231106~20250724",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2360,6 +2826,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] Maybach SL 680 Monogram Series - 라디에이터 그릴 조명 및 헤드램프 컨트롤 유닛 소프트웨어 관련 리콜",
 "models": "Maybach SL 680 Monogram Series",
+"names_en": [],
+"search_en": "",
 "prod": "20250305~20260128",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2373,6 +2841,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 일렉시티 등 2차종 - 배터리관리시스템(BMS) 관련 리콜",
 "models": "일렉시티 (CY EV), 일렉시티 이층버스 (CY EV)",
+"names_en": [
+"Elec City"
+],
+"search_en": "Elec City , Elec City (CY Electric EV), Elec City (CY Electric EV)",
 "prod": "20171116~20260403",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2386,6 +2858,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Bronco - 인포테인먼트 모듈 관련 리콜",
 "models": "Bronco",
+"names_en": [],
+"search_en": "",
 "prod": "20220112~20250617",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2399,6 +2873,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Explorer - 차체 제어 모듈 C(BCMC)의 내부 기판 관련 리콜",
 "models": "Explorer",
+"names_en": [],
+"search_en": "",
 "prod": "20240403~20250606",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2412,6 +2888,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Aviator 등 2차종 - 2열 좌우 안전벨트 바닥 고정 볼트 관련 리콜",
 "models": "Aviator, Explorer",
+"names_en": [],
+"search_en": "",
 "prod": "20200217~20250325",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2425,6 +2903,8 @@
 "maker_en": "Kia",
 "title": "[기아] EV6 PE - 배터리관리시스템(BMS) 관련 리콜",
 "models": "EV6 PE (CV PE)",
+"names_en": [],
+"search_en": "",
 "prod": "20240508~20260320",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2438,6 +2918,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 아이오닉5 등 2차종 - 배터리관리시스템(BMS) 관련 리콜",
 "models": "아이오닉5 (NE PE), 아이오닉6 (CE)",
+"names_en": [
+"Ioniq"
+],
+"search_en": "Ioniq 5 , Ioniq 5 (NE PE), Ioniq 6 (CE)",
 "prod": "20231109~20260410",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2451,6 +2935,11 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 싼타페 등 4차종 - 1열 안전띠 고정 장치 관련 리콜",
 "models": "싼타페(MX5), 싼타페 하이브리드(MX5 HEV), 아이오닉6(CE), G90 (RS4)",
+"names_en": [
+"Santa Fe",
+"Ioniq"
+],
+"search_en": "Santa Fe , Santa Fe (MX5), Santa Fe Hybrid(MX5 HEV), Ioniq 6(CE), G90 (RS4)",
 "prod": "20211208~20260331",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2464,6 +2953,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Bronco - 운전석 및 조수석 시트높이 조절 장치 프레임 (Pivot link) 관련 리콜",
 "models": "Bronco",
+"names_en": [],
+"search_en": "",
 "prod": "20220112~20221118",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2477,6 +2968,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] MKC 등 2차종 - 후방 카메라 관련 리콜",
 "models": "MKC, Mustang",
+"names_en": [],
+"search_en": "",
 "prod": "20150321~20181128",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2490,6 +2983,8 @@
 "maker_en": "모빌리티네트웍스",
 "title": "[모빌리티네트웍스] SE-A2밴 - 주간주행등 관련 리콜",
 "models": "SE-A2밴",
+"names_en": [],
+"search_en": "",
 "prod": "20230616~20251103",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2503,6 +2998,8 @@
 "maker_en": "킹롱이브이",
 "title": "[킹롱이브이] 시티라이트9 등 3차종 - 간접시계장치 관련 리콜",
 "models": "시티라이트9, 시티라이트2, 마젤란KN9",
+"names_en": [],
+"search_en": "",
 "prod": "20231212~20251107",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2516,6 +3013,8 @@
 "maker_en": "Nissan",
 "title": "[닛산] LEAF - 고전원배터리(배터리 팩(BATT-PACK) 40kWh) 관련 리콜",
 "models": "LEAF",
+"names_en": [],
+"search_en": "",
 "prod": "20180813~20190723",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2529,6 +3028,8 @@
 "maker_en": "Tesla",
 "title": "[테슬라] Model 3 등 2차종 - 후방카메라 관련 리콜",
 "models": "Model 3, Model Y",
+"names_en": [],
+"search_en": "",
 "prod": "20200107~20240206",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2542,6 +3043,8 @@
 "maker_en": "MAN Truck",
 "title": "[만트럭] TGX - 조수석 안전벨트 감지 경고 관련 리콜",
 "models": "TGX",
+"names_en": [],
+"search_en": "",
 "prod": "20220525~20260129",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2555,6 +3058,8 @@
 "maker_en": "기흥모터스",
 "title": "[기흥모터스] HARLEY-DAVIDSON 소프테일 중 4개 모델 - BCM 브라켓 및 리어 브레이크 라인 관련 리콜",
 "models": "HARLEY-DAVIDSON 소프테일 중 4개 모델 (FLHC, FXBB, FXLRS, FXLRST)",
+"names_en": [],
+"search_en": "",
 "prod": "20241219~20251024",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2568,6 +3073,10 @@
 "maker_en": "KG Mobility",
 "title": "[케이지모빌리티] 무쏘 - 계기판(일반사양: Standard 사양) 관련 리콜",
 "models": "무쏘",
+"names_en": [
+"Musso"
+],
+"search_en": "Musso , Musso",
 "prod": "20260123~20260325",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2581,6 +3090,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] GLE 450 4MATIC 등 3차종 - 조수석 에어백 관련 리콜",
 "models": "GLE 450 4MATIC, GLE 350 4MATIC, GLS 450 4MATIC",
+"names_en": [],
+"search_en": "",
 "prod": "20260209~20260218",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2594,6 +3105,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] G 580 - 휠 볼트 관련 리콜",
 "models": "G 580",
+"names_en": [],
+"search_en": "",
 "prod": "20240620~20250822",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2607,6 +3120,8 @@
 "maker_en": "브리타니아오토",
 "title": "[브리타니아오토] DBX 등 3차종 - 후방 하부 서스펜션 암 및 후방 토크 리액션 링크 볼트 관련 리콜",
 "models": "DBX, DBX707, DBX S",
+"names_en": [],
+"search_en": "",
 "prod": "20200716~20250730",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2620,6 +3135,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Explorer - 후륜 토(Toe) 링크 관련 리콜",
 "models": "2017~2019년식 Explorer",
+"names_en": [],
+"search_en": "",
 "prod": "20170928~20181221",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2633,6 +3150,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 523d xDrive - 에어컨 배선 관련 리콜",
 "models": "BMW 523d xDrive",
+"names_en": [],
+"search_en": "",
 "prod": "20240620~20240620",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2646,6 +3165,10 @@
 "maker_en": "Jaguar Land Rover",
 "title": "[재규어랜드로버] 레인지로버 3.0D 등 7차종 - 좌, 우 전방 서스펜션 너클 관련 리콜",
 "models": "레인지로버 3.0D, 레인지로버 3.0D 하이브리드, 레인지로버 4.4D, 레인지로버 5.0SC, 레인지로버 5.0SC SVA, 레인지로버 5.0SC SVA Dynamic, 레인지로버 하이브리드",
+"names_en": [
+"Range Rover"
+],
+"search_en": "Range Rover 3.0D , Range Rover 3.0D, Range Rover 3.0D Hybrid, Range Rover 4.4D, Range Rover 5.0SC, Range Rover 5.0SC SVA, Range Rover 5.0SC SVA Dynamic, Range Rover Hybrid",
 "prod": "20141001~20171106",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2659,6 +3182,11 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 아반떼 등 3차종 - 측면 충돌센서 관련 리콜",
 "models": "아반떼(CN7), 투싼(NX4), 투싼 하이브리드(NX4 HEV/PHEV)",
+"names_en": [
+"Avante / Elantra",
+"Tucson"
+],
+"search_en": "Avante , Avante (CN7), Tucson (NX4), Tucson Hybrid(NX4 HEV/PHEV) | Elantra , Elantra (CN7), Tucson (NX4), Tucson Hybrid(NX4 HEV/PHEV)",
 "prod": "20250827~20251030",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2672,6 +3200,8 @@
 "maker_en": "Kia",
 "title": "[기아] EV5 - 2열 시트 고정볼트 관련 리콜",
 "models": "EV5 (OV)",
+"names_en": [],
+"search_en": "",
 "prod": "20250806~20260318",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2685,6 +3215,8 @@
 "maker_en": "Lotus Cars",
 "title": "[로터스카스] Emira - 사고기록장치(EDR) 관련 리콜",
 "models": "Emira",
+"names_en": [],
+"search_en": "",
 "prod": "20231101~20241231",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2698,6 +3230,8 @@
 "maker_en": "Kia",
 "title": "[기아] PV5 - 쇽업쇼버 로워 브라켓 관련 리콜",
 "models": "PV5(SW1)",
+"names_en": [],
+"search_en": "",
 "prod": "20251113~20260417",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2711,6 +3245,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 캐스퍼 일렉트릭 - 3웨이 밸브 관련 리콜",
 "models": "캐스퍼 일렉트릭(AX1 EV)",
+"names_en": [
+"Casper Electric / Inster"
+],
+"search_en": "Casper Electric , Casper Electric (AX1 Electric EV) | Inster , Inster (AX1 Electric EV)",
 "prod": "20240621~20260424",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2724,6 +3262,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[에프엘오토] Aviator 등 3차종 - 영상 처리 모듈 A 소프트웨어 관련 리콜",
 "models": "Aviator, Explorer, Nautilus",
+"names_en": [],
+"search_en": "",
 "prod": "20240403~20250716",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2737,6 +3277,8 @@
 "maker_en": "Volvo",
 "title": "[볼보] EX30 - 고전압 배터리 관련 리콜",
 "models": "EX30",
+"names_en": [],
+"search_en": "",
 "prod": "20240906~20251025",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2750,6 +3292,8 @@
 "maker_en": "Honda",
 "title": "[혼다] ODYSSEY - SRS 유닛 소프트웨어 관련 리콜",
 "models": "ODYSSEY",
+"names_en": [],
+"search_en": "",
 "prod": "20170619~20220603",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2763,6 +3307,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[아우디] e.tron 50 qu. 등 11차종 - 브레이크 서보 관련 리콜",
 "models": "e.tron 50 qu., e.tron 55 quattro, e.tron S qu., e.tron Sportback 50 qu., e.tron Sportback 55 qu., e.tron Sportback S qu., Q8 55 e.tron qu., Q8 55 e.tron qu. Premium, Q8 Sportback 55 e.tron qu., Q8 Sportback 55 e.tron qu. Premium, SQ8 Sportback e.tron",
+"names_en": [],
+"search_en": "",
 "prod": "20200208~20231207",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2776,6 +3322,10 @@
 "maker_en": "Jaguar Land Rover",
 "title": "[재규어랜드로버] 디스커버리3 - 분리식 토우볼 및 토우볼 리테이닝 브래킷 키트 관련 리콜",
 "models": "디스커버리3",
+"names_en": [
+"Discovery"
+],
+"search_en": "Discovery 3, Discovery 3",
 "prod": "20050221~20050528",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2789,6 +3339,8 @@
 "maker_en": "이누리",
 "title": "[이누리] OK1 KOOROO 등 2차종 - 후륜 휠 관련 리콜",
 "models": "OK1 KOOROO, OK1 KS",
+"names_en": [],
+"search_en": "",
 "prod": "20241001~20251128",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2802,6 +3354,8 @@
 "maker_en": "Honda",
 "title": "[혼다] CB1000SP - 메인 하네스 관련 리콜",
 "models": "혼다 CB1000SP",
+"names_en": [],
+"search_en": "",
 "prod": "20241206~20250310",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2815,6 +3369,8 @@
 "maker_en": "한차",
 "title": "[한차] GREENWAY 720 - LDWS 카메라 관련 리콜",
 "models": "GREENWAY 720",
+"names_en": [],
+"search_en": "",
 "prod": "20250204~20250204",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2828,6 +3384,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[람보르기니] Revuelto - 공기역학 부속장치 놀더 관련 리콜",
 "models": "Revuelto",
+"names_en": [],
+"search_en": "",
 "prod": "20250303~20250730",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2841,6 +3399,10 @@
 "maker_en": "GM Asia / GM Korea",
 "title": "[지엠아시아] 에스컬레이드 - 자동변속기 유압 컨트롤 밸브 장치 관련 리콜",
 "models": "에스컬레이드",
+"names_en": [
+"Escalade"
+],
+"search_en": "Escalade , Escalade",
 "prod": "20220518~20220627",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2854,6 +3416,10 @@
 "maker_en": "GM Korea",
 "title": "[한국지엠] 타호 - 자동변속기 유압 컨트롤 밸브 장치 관련 리콜",
 "models": "타호",
+"names_en": [
+"Tahoe"
+],
+"search_en": "Tahoe , Tahoe",
 "prod": "20220527~20220622",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2867,6 +3433,8 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] 408 1.2 PureTech - 도어 컨트롤 모듈 관련 리콜",
 "models": "2024~2025년식 408 1.2 PureTech",
+"names_en": [],
+"search_en": "",
 "prod": "20240213~20240925",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2880,6 +3448,10 @@
 "maker_en": "Kia",
 "title": "[기아] 레이 - 엔진제어장치(ECU) 관련 리콜",
 "models": "레이(TAM)",
+"names_en": [
+"Ray"
+],
+"search_en": "Ray , Ray (TAM)",
 "prod": "20191205~20250808",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2893,6 +3465,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] A 220 - 도어 핸들 케이블 관련 리콜",
 "models": "A 220",
+"names_en": [],
+"search_en": "",
 "prod": "20250630~20250701",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2906,6 +3480,8 @@
 "maker_en": "MAN Truck",
 "title": "[만트럭] TGL 등 3차종 -  드래그링크 또는 타이로드의 볼스터드 관련 리콜",
 "models": "TGL, TGM, TGX",
+"names_en": [],
+"search_en": "",
 "prod": "20250920~20260116",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2919,6 +3495,8 @@
 "maker_en": "Kia",
 "title": "[기아] PV5 - 시트벨트 고정 볼트 관련 리콜",
 "models": "PV5 (SW)",
+"names_en": [],
+"search_en": "",
 "prod": "20250801~20251203",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2932,6 +3510,8 @@
 "maker_en": "Toyota",
 "title": "[토요타] Prius 2WD 등 3차종 - 리어 도어 외부핸들 관련 리콜",
 "models": "Prius 2WD, Prius AWD, Prius PHEV",
+"names_en": [],
+"search_en": "",
 "prod": "20230915~20251103",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2945,6 +3525,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 일렉시티 이층전기버스 - 중문 상단부 차체 관련 리콜",
 "models": "일렉시티 이층전기버스(LN)",
+"names_en": [
+"Elec City"
+],
+"search_en": "Elec City , Elec City (LN)",
 "prod": "20210302~20260415",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2958,6 +3542,8 @@
 "maker_en": "Kia",
 "title": "[기아] PV5 - 후드 판넬 어셈블리 관련 리콜",
 "models": "PV5 (SW)",
+"names_en": [],
+"search_en": "",
 "prod": "20250909~20260106",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2971,6 +3557,12 @@
 "maker_en": "KG Mobility",
 "title": "[케이지모빌리티] 토레스 등 6차종 -  계기판 관련 리콜",
 "models": "토레스(VAN), 토레스HEV, 토레스 EVX(VAN), 액티언, 액티언HEV, 무쏘EV",
+"names_en": [
+"Torres",
+"Actyon",
+"Musso"
+],
+"search_en": "Torres , Torres (VAN), Torres HEV, Torres EVX(VAN), Actyon , Actyon HEV, Musso Electric EV",
 "prod": "20231011~20260403",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2984,6 +3576,11 @@
 "maker_en": "KG Mobility",
 "title": "[케이지모빌리티] 토레스EVX 등 2차종 - 후방추돌경보장치(RCW) 관련 리콜",
 "models": "토레스EVX, 무쏘 EV",
+"names_en": [
+"Torres",
+"Musso"
+],
+"search_en": "Torres EVX , Torres EVX, Musso Electric EV",
 "prod": "20231011~20260331",
 "agency": "국토교통부",
 "vehicles": ""
@@ -2997,6 +3594,11 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 캐스퍼 등 2차종 - 차일드 로워 앵커 볼트 관련 리콜",
 "models": "캐스퍼 (AX1 PE), 캐스퍼 EV (AX1 KV)",
+"names_en": [
+"Casper",
+"Casper Electric / Inster"
+],
+"search_en": "Casper , Casper (AX1 PE), Casper Electric (AX1 KV) | Casper , Casper (AX1 PE), Inster (AX1 KV)",
 "prod": "20251029~20260219",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3010,6 +3612,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 투싼 - 드라이브 샤프트 관련 리콜",
 "models": "투싼 (NX4)",
+"names_en": [
+"Tucson"
+],
+"search_en": "Tucson , Tucson (NX4)",
 "prod": "20201026~20260213",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3023,6 +3629,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[포드] Explorer - 전조등 제어 모듈 소프트웨어 관련 리콜",
 "models": "2025년식 Explorer(Platinum 옵션)",
+"names_en": [],
+"search_en": "",
 "prod": "20240512~20250618",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3036,6 +3644,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[포드] Navigator 등 2차종 - 트레일러 모듈 소프트웨어 관련 리콜",
 "models": "2022-2026년식 Navigator, Expedition",
+"names_en": [],
+"search_en": "",
 "prod": "20211208~20251106",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3049,6 +3659,12 @@
 "maker_en": "Porsche",
 "title": "[포르쉐] 911 카레라 등 17차종 - 주행보조시스템 소프트웨어 관련 리콜",
 "models": "911 카레라, 911 카레라 4, 911 카레라 4 카브리올레, 911 카레라 4 GTS, 911 카레라 4 GTS 카브리올레, 911 카레라 4S, 911 카레라 4S 카브리올레,  911 카레라 카브리올레, 911 카레라 GTS, 911 카레라 GTS 카브리올레, 911 카레라 S, 911 카레라 S 카브리올레, 911 타르가 4, 911 타르가 4 GTS,  911 타르가 4S, 911 터보 S, 911 터보 S 카브리올레",
+"names_en": [
+"Carrera",
+"Cabriolet",
+"Targa"
+],
+"search_en": "911 Carrera , 911 Carrera , 911 Carrera 4, 911 Carrera 4 Cabriolet , 911 Carrera 4 GTS, 911 Carrera 4 GTS Cabriolet , 911 Carrera 4S, 911 Carrera 4S Cabriolet , 911 Carrera Cabriolet , 911 Carrera GTS, 911 Carrera GTS Cabriolet , 911 Carrera S, 911 Carrera S Cabriolet , 911 Targa 4, 911 Targa 4 GTS, 911 Targa 4S, 911 Turbo S, 911 Turbo S Cabriolet",
 "prod": "20190725~20250617",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3062,6 +3678,10 @@
 "maker_en": "Porsche",
 "title": "[포르쉐] 카이엔 등 7차종 - 주행보조시스템 소프트웨어 관련 리콜",
 "models": "카이엔, 카이엔 쿠페, 카이엔 E-하이브리드, 카이엔 E-하이브리드 쿠페, 카이엔 터보, 카이엔 터보 쿠페,  카이엔 터보 GT",
+"names_en": [
+"Cayenne"
+],
+"search_en": "Cayenne , Cayenne , Cayenne Coupe, Cayenne E-Hybrid, Cayenne E-Hybrid Coupe, Cayenne Turbo, Cayenne Turbo Coupe, Cayenne Turbo GT",
 "prod": "20180906~20230619",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3075,6 +3695,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[롤스로이스] Rolls-Royce Cullinan 등 2차종 - 뒷좌석 안전띠 및 뒷좌석 관련 리콜",
 "models": "Rolls-Royce Cullinan, Rolls-Royce Cullinan Black Badge",
+"names_en": [],
+"search_en": "",
 "prod": "20191202~20240715",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3088,6 +3710,8 @@
 "maker_en": "바이크코리아",
 "title": "[바이크코리아] Bonneville T100 등 9차종 - 발전기 배선 관련 리콜",
 "models": "Bonneville T100, Bonneville T120, Bonneville T120 Black, Street Twin, Street Twin Goldline, Speed Twin 900, Street Scrambler, Street Scrambler Sandstorm, Scrambler 900",
+"names_en": [],
+"search_en": "",
 "prod": "20210211~20230830",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3101,6 +3725,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 팰리세이드 등 2차종 - 3열 좌측 안전띠 버클 배선 관련 리콜",
 "models": "팰리세이드(LX3), 팰리세이드 하이브리드(LX3 HEV)",
+"names_en": [
+"Palisade"
+],
+"search_en": "Palisade , Palisade (LX3), Palisade Hybrid(LX3 HEV)",
 "prod": "20241224~20251201",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3114,6 +3742,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[포드] Aviat - 양쪽 뒷문 쿼터 글래스(쪽유리) 앞, 뒤 외장재 몰딩 관련 리콜",
 "models": "2020-2025년식 Aviat",
+"names_en": [],
+"search_en": "",
 "prod": "20190829~20250519",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3127,6 +3757,8 @@
 "maker_en": "기흥모터스",
 "title": "[기흥모터스] HARLEY-DAVIDSON 스포스터S - 어퍼 트리플 클램프 관련 리콜",
 "models": "HARLEY-DAVIDSON 스포스터S",
+"names_en": [],
+"search_en": "",
 "prod": "20210806~20250701",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3140,6 +3772,8 @@
 "maker_en": "Honda",
 "title": "[혼다] CBR600RR - 크랭크케이스 관련 리콜",
 "models": "혼다 CBR600RR",
+"names_en": [],
+"search_en": "",
 "prod": "20240923~20250718",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3153,6 +3787,10 @@
 "maker_en": "Jaguar Land Rover",
 "title": "[재규어랜드로버] I-PACE EV400 - 배터리 에너지 컨트롤 모듈(BECM) 관련 리콜",
 "models": "재규어 I-PACE EV400",
+"names_en": [
+"Jaguar"
+],
+"search_en": "I-PACE EV400, Jaguar I-PACE EV400",
 "prod": "20180110~20190822",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3166,6 +3804,10 @@
 "maker_en": "GM Korea",
 "title": "[한국지엠] 캡티바 - 엔진 타이밍 벨트 텐셔너 관련 리콜",
 "models": "2016~2018년형 캡티바 유로 6 디젤엔진",
+"names_en": [
+"Captiva"
+],
+"search_en": "Captiva , 2016~2018 Captiva 6",
 "prod": "20160406~20171220",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3179,6 +3821,8 @@
 "maker_en": "제이스모빌리티",
 "title": "[제이스모빌리티] 이티밴 - 최대적재량 표시 관련 리콜",
 "models": "이티밴 (22년형 2인승 및 23년형 2/4인승)",
+"names_en": [],
+"search_en": "",
 "prod": "20220601~20230701",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3192,6 +3836,10 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] 짚그랜드체로키 - 뒷바퀴측 코일 스프링 관련 리콜",
 "models": "2023년식 짚그랜드체로키",
+"names_en": [
+"Jeep Grand Cherokee"
+],
+"search_en": "Jeep Grand Cherokee , 2023 Jeep Grand Cherokee",
 "prod": "20221007~20230131",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3205,6 +3853,8 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] 3008 MHEV 등 2차종 - 볼조인트 브라켓 관련 리콜",
 "models": "2024~2025년식 3008 MHEV / 5008 MHEV",
+"names_en": [],
+"search_en": "",
 "prod": "20240408~20250219",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3218,6 +3868,8 @@
 "maker_en": "한솜바이크",
 "title": "[한솜바이크] BENNET125 - 반사지 관련 리콜",
 "models": "BENNET125",
+"names_en": [],
+"search_en": "",
 "prod": "20220205~20240910",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3231,6 +3883,8 @@
 "maker_en": "Scania",
 "title": "[스카니아] 스카니아 카고 등 2차종 - 스파이럴 핀 관련 리콜",
 "models": "스카니아 카고, 스카니아 트랙터",
+"names_en": [],
+"search_en": "",
 "prod": "20240828~20260130",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3244,6 +3898,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 스타리아 하이브리드 캠핑카 - 하이브리드 시스템 제어장치(VDCU) 관련 리콜",
 "models": "스타리아 하이브리드 캠핑카 (US4 HEV 캠퍼)",
+"names_en": [
+"Staria"
+],
+"search_en": "Staria Hybrid , Staria Hybrid (US4 HEV )",
 "prod": "20250703~20250826",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3257,6 +3915,10 @@
 "maker_en": "Kia",
 "title": "[기아] 카니발 - 저압연료라인 어셈블리 관련 리콜",
 "models": "카니발 (KA4)",
+"names_en": [
+"Carnival"
+],
+"search_en": "Carnival , Carnival (KA4)",
 "prod": "20200722~20250822",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3270,6 +3932,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 520i 등 18차종 - 에어컨 배선 관련 리콜",
 "models": "BMW 520i, BMW 523d, BMW 523d xDrive, BMW 530e, BMW 530e xDrive, BMW 530i xDrive, BMW 550e xDrive, BMW 740d xDrive, BMW 740i,  BMW 740i xDrive, BMW 750e xDrive, BMW i5 eDrive40, BMW i5 M60 xDrive, BMW i5 xDrive40, BMW i7 eDrive50, BMW i7 M70 xDrive, BMW i7 xDrive60, BMW M5",
+"names_en": [],
+"search_en": "",
 "prod": "20220620~20250409",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3283,6 +3947,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 팰리세이드 등 2차종 - 2열, 3열 전동시트 소프트웨어 관련 리콜",
 "models": "팰리세이드(LX3), 팰리세이드 하이브리드(LX3 HEV)",
+"names_en": [
+"Palisade"
+],
+"search_en": "Palisade , Palisade (LX3), Palisade Hybrid(LX3 HEV)",
 "prod": "20241224~20260317",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3296,6 +3964,8 @@
 "maker_en": "MAN Truck",
 "title": "[만트럭] TGS 등 4차종 - 24V 소켓 관련 리콜",
 "models": "TGS, TGX, TGM, TGL",
+"names_en": [],
+"search_en": "",
 "prod": "20201107~20230830",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3309,6 +3979,11 @@
 "maker_en": "KG Mobility",
 "title": "[케이지모빌리티] 토레스 등 3차종 - 냉각팬 레지스터 관련 리콜",
 "models": "토레스, 토레스 밴, 액티언",
+"names_en": [
+"Torres",
+"Actyon"
+],
+"search_en": "Torres , Torres , Torres , Actyon",
 "prod": "20220621~20250218",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3322,6 +3997,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[포드] Aviator - 차체 제어 모듈 C(BCMC)의 내부 기판 관련 리콜",
 "models": "2025년식 Aviator",
+"names_en": [],
+"search_en": "",
 "prod": "20240610~20250606",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3335,6 +4012,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[포드] MKC - 후방 카메라 관련 리콜",
 "models": "2015년식 MKC",
+"names_en": [],
+"search_en": "",
 "prod": "20140414~20150330",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3348,6 +4027,10 @@
 "maker_en": "GM Korea",
 "title": "[한국지엠] 콜로라도 - 바디 컨트롤 모듈 소프트웨어 관련 리콜",
 "models": "콜로라도",
+"names_en": [
+"Colorado"
+],
+"search_en": "Colorado , Colorado",
 "prod": "20220928~20240815",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3361,6 +4044,8 @@
 "maker_en": "Volvo Trucks / Volvo",
 "title": "[볼보트럭] FH 전기카고 - 절연저항 모니터링 장치 관련 리콜",
 "models": "FH 전기카고",
+"names_en": [],
+"search_en": "",
 "prod": "20240520~20240520",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3374,6 +4059,8 @@
 "maker_en": "Scania",
 "title": "[스카니아] 스카니아 카고 -접이식 발판 관련 리콜",
 "models": "스카니아 카고",
+"names_en": [],
+"search_en": "",
 "prod": "20201124~20201124",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3387,6 +4074,11 @@
 "maker_en": "KG Mobility",
 "title": "[케이지모빌리티] 코란도 등 2차종 - 스타터모터 관련 리콜",
 "models": "코란도, 토레스",
+"names_en": [
+"Korando",
+"Torres"
+],
+"search_en": "Korando , Korando , Torres",
 "prod": "20190812~20230421",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3400,6 +4092,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] Mercedes-AMG GT 등 2차종 - 엔진 컨트롤 유닛 소프트웨어 관련 리콜",
 "models": "Mercedes-AMG GT, Mercedes-AMG GT S",
+"names_en": [],
+"search_en": "",
 "prod": "20170530~20180712",
 "agency": "환경부",
 "vehicles": ""
@@ -3413,6 +4107,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 엑시언트 - 전조등 관련 리콜",
 "models": "엑시언트 (QZ PE)",
+"names_en": [
+"Xcient"
+],
+"search_en": "Xcient , Xcient (QZ PE)",
 "prod": "20250610~20251002",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3426,6 +4124,8 @@
 "maker_en": "파츠몰에이투지",
 "title": "[파츠몰에이투지] SW40 - 로어암 관련 리콜",
 "models": "SW40",
+"names_en": [],
+"search_en": "",
 "prod": "20241107~20241107",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3439,6 +4139,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 320d 등 32차종 - 스타터 모터 관련 리콜",
 "models": "BMW 320d 등 32차종",
+"names_en": [],
+"search_en": "",
 "prod": "20200731~20240515",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3452,6 +4154,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 120 등 4차종 - 후미등 관련 리콜",
 "models": "BMW 120, BMW 220, BMW M135 xDrive, BMW M235 xDrive Gran Coupe",
+"names_en": [],
+"search_en": "",
 "prod": "20250702~20251027",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3465,6 +4169,10 @@
 "maker_en": "Kia",
 "title": "[기아] 니로 전기차 - 배터리관리시스템(BMS) 관련 리콜",
 "models": "니로 전기차 (DE EV)",
+"names_en": [
+"Niro"
+],
+"search_en": "Niro Electric EV, Niro Electric EV (DE Electric EV)",
 "prod": "20200520~20211116",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3478,6 +4186,12 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 코나 전기차 등 4차종 - 배터리관리시스템(BMS) 관련 리콜",
 "models": "코나 전기차 (OS EV), 아이오닉 개조 전기차 (AE EV PE), 일렉시티 (CY EV), 일렉시티 이층버스 (CY EV)",
+"names_en": [
+"Kona",
+"Ioniq",
+"Elec City"
+],
+"search_en": "Kona Electric EV , Kona Electric EV (OS Electric EV), Ioniq Electric EV (AE Electric EV PE), Elec City (CY Electric EV), Elec City (CY Electric EV)",
 "prod": "20171116~20260126",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3491,6 +4205,10 @@
 "maker_en": "Kia",
 "title": "[기아] 봉고III EV - 전동식 진공펌프(EVP) 관련 리콜",
 "models": "봉고III EV(PU EV)",
+"names_en": [
+"Bongo 3 / Bongo III"
+],
+"search_en": "Bongo 3 Electric EV, Bongo 3 Electric EV(PU Electric EV) | Bongo III Electric EV, Bongo III Electric EV(PU Electric EV)",
 "prod": "20220502~20230830",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3504,6 +4222,8 @@
 "maker_en": "닷스테이션",
 "title": "[닷스테이션] EV-C1 - 후부반사기 장치 관련 리콜",
 "models": "EV-C1",
+"names_en": [],
+"search_en": "",
 "prod": "20241007~20241031",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3517,6 +4237,10 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 포터II 일렉트릭 - 전동식 진공펌프(EVP) 관련 리콜",
 "models": "포터II 일렉트릭(HR EV)",
+"names_en": [
+"Porter 2 / Porter II"
+],
+"search_en": "Porter 2 Electric EV, Porter 2 Electric EV(HR Electric EV) | Porter II Electric EV, Porter II Electric EV(HR Electric EV)",
 "prod": "20220428~20230901",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3530,6 +4254,18 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 아이오닉5 등 20차종 - 계기판 관련 리콜",
 "models": "아이오닉5, 아이오닉5 N Line, 아이오닉6, 아이오닉9, 쏘나타, 쏘나타 하이브리드, 코나, 코나 EV, 코나 하이브리드, 넥쏘, 투싼, 투싼 하이브리드, 그랜저, 그랜저 하이브리드, 싼타페, 싼타페 하이브리드, 팰리세이드, 팰리세이드, ST1, 엑시언트",
+"names_en": [
+"Ioniq",
+"Sonata",
+"Kona",
+"Nexo",
+"Tucson",
+"Grandeur",
+"Santa Fe",
+"Palisade",
+"Xcient"
+],
+"search_en": "Ioniq 5 , Ioniq 5, Ioniq 5 N Line, Ioniq 6, Ioniq 9, Sonata , Sonata Hybrid, Kona , Kona Electric EV, Kona Hybrid, Nexo , Tucson , Tucson Hybrid, Grandeur , Grandeur Hybrid, Santa Fe , Santa Fe Hybrid, Palisade , Palisade , ST1, Xcient",
 "prod": "20250627~20251125",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3543,6 +4279,13 @@
 "maker_en": "Kia",
 "title": "[기아] EV3 등 16차종 - 계기판 관련 리콜",
 "models": "EV3, EV4, EV6, EV9, K5, K5 HEV, K8, K8 HEV, 스포티지, 스포티지 하이브리드, 쏘렌토, 쏘렌토 하이브리드, 카니발, 카니발 하이브리드, 타스만, PV5",
+"names_en": [
+"Sportage",
+"Sorento",
+"Carnival",
+"Tasman"
+],
+"search_en": "EV3 , EV3, EV4, EV6, EV9, K5, K5 HEV, K8, K8 HEV, Sportage , Sportage Hybrid, Sorento , Sorento Hybrid, Carnival , Carnival Hybrid, Tasman , PV5",
 "prod": "20250624~20251217",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3556,6 +4299,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[아우디] A8 50 TDI LWB qu. 등 4차종 - 계기판 관련 리콜",
 "models": "A8 50 TDI LWB qu., A8 50 TDI qu., A8 60 TFSI LWB qu., S8 LWB qu.",
+"names_en": [],
+"search_en": "",
 "prod": "20200731~20201202",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3569,6 +4314,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[아우디] A6 40 TDI 등 16차종 - 후방카메라 관련 리콜",
 "models": "A6 40 TDI 등 16차종",
+"names_en": [],
+"search_en": "",
 "prod": "20190802~20250911",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3582,6 +4329,8 @@
 "maker_en": "Honda",
 "title": "[혼다] CBR650RAC - 방향지시등 스위치 하네스 관련 리콜",
 "models": "혼다 CBR650RAC",
+"names_en": [],
+"search_en": "",
 "prod": "20240904~20250428",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3595,6 +4344,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW i5 eDrive40 등 13차종 - BCP 컨트롤 유닛(전동식 에어컨 컴프레셔 제어장치) 관련 리콜",
 "models": "BMW i5 eDrive40, BMW i5 M60 xDrive, BMW i5 xDrive40, BMW i7 eDrive50, BMW i7 M70 xDrive, BMW i7 xDrive60, BMW iX M60, BMW iX xDrive40, BMW iX xDrive50, BMW iX1 xDrive30, BMW iX2 eDrive20, MINI Countryman E, MINI Countryman SE ALL4",
+"names_en": [],
+"search_en": "",
 "prod": "20201019~20250227",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3608,6 +4359,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 220i Active Tourer 등 7차종 - 통합제동장치 관련 리콜",
 "models": "BMW 220i Active Tourer, BMW 530i xDrive, BMW i7 xDrive60, BMW iX1 xDrive30, BMW X1 sDrive20i, BMW X5 xDrive40i, BMW X7 xDrive40i",
+"names_en": [],
+"search_en": "",
 "prod": "20230126~20240816",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3621,6 +4374,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] Mercedes-AMG E 53 Hybrid 4MATIC+ - 변속기 배선 관련 리콜",
 "models": "Mercedes-AMG E 53 Hybrid 4MATIC+",
+"names_en": [],
+"search_en": "",
 "prod": "20241029~20250127",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3634,6 +4389,8 @@
 "maker_en": "모토로싸 / Ducati",
 "title": "[두카티] Panigale V2 S 등 2차종 - ABS 퓨즈 및 퓨즈 홀더 관련 리콜",
 "models": "2025년식 Panigale V2 S 모델, 2025년식 StreetFighter V2 S 모델",
+"names_en": [],
+"search_en": "",
 "prod": "20241218~20250506",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3647,6 +4404,8 @@
 "maker_en": "피라인모터스",
 "title": "[피라인모터스] HYPERS 등 3차종 - 끝단표시등 관련 리콜",
 "models": "HYPERS, HYPERS H, HYPERS 신형",
+"names_en": [],
+"search_en": "",
 "prod": "20170726~20220103",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3660,6 +4419,8 @@
 "maker_en": "GS Global",
 "title": "[GS글로벌] T4K - 주차제동장치 관련 리콜",
 "models": "T4K",
+"names_en": [],
+"search_en": "",
 "prod": "20230327~20240624",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3673,6 +4434,10 @@
 "maker_en": "GM Asia / GM Korea",
 "title": "[지엠코리아] 캐니언 - 바디 컨트롤 모듈 소프트웨어 관련 리콜",
 "models": "캐니언",
+"names_en": [
+"Canyon"
+],
+"search_en": "Canyon , Canyon",
 "prod": "20250605~20251204",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3686,6 +4451,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[포드] Mustang - 전면 창유리 하단부 접합부 씰링 관련 리콜",
 "models": "2024-2025년식 Mustang",
+"names_en": [],
+"search_en": "",
 "prod": "20231010~20250514",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3699,6 +4466,8 @@
 "maker_en": "Volvo",
 "title": "[볼보] S90 등 7차종 - 긴급제동장치(AEB) 관련 리콜",
 "models": "2016~2022년식 S90, V90CC, S60, V60CC, XC60, XC90, XC40",
+"names_en": [],
+"search_en": "",
 "prod": "20151204~20220520",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3712,6 +4481,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[포드] Expedition - 후방카메라 관련 리콜",
 "models": "2021년식 Expedition",
+"names_en": [],
+"search_en": "",
 "prod": "20210119~20210311",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3725,6 +4496,10 @@
 "maker_en": "Nissan",
 "title": "[닛산] Altima 2.0 등 2차종 - 원동기 및 베어링 관련 리콜",
 "models": "닛산 Altima 2.0, 인피니티 QX50",
+"names_en": [
+"Infiniti"
+],
+"search_en": "Altima 2.0 , Altima 2.0, Infiniti QX50",
 "prod": "20180803~20190827",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3738,6 +4513,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[포드] Bronco 2.3L - 조수석 에어백 액티브 벤트 플랩 관련 리콜",
 "models": "2025년식 Bronco 2.3L",
+"names_en": [],
+"search_en": "",
 "prod": "20250428~20250428",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3751,6 +4528,10 @@
 "maker_en": "Porsche",
 "title": "[포르쉐] 911 카레라 4 GTS 등 31차종 - 주행보조시스템 소프트웨어 관련 리콜",
 "models": "911 카레라 4 GTS 등 31차종",
+"names_en": [
+"Carrera"
+],
+"search_en": "911 Carrera 4 GTS , 911 Carrera 4 GTS",
 "prod": "20200923~20250908",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3764,6 +4545,10 @@
 "maker_en": "Porsche",
 "title": "[포르쉐] 타이칸 터보 GT 등 2차종 - 앞좌석 하부 배선 관련 리콜",
 "models": "타이칸 터보 GT, 타이칸 터보 GT 바이작패키지",
+"names_en": [
+"Taycan"
+],
+"search_en": "Taycan Turbo GT , Taycan Turbo GT, Taycan Turbo GT",
 "prod": "20240819~20250411",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3777,6 +4562,10 @@
 "maker_en": "Jaguar Land Rover",
 "title": "[재규어랜드로버] 레인지로버 이보크 P250 - 1열 조수석 에어백 관련 리콜",
 "models": "레인지로버 이보크 P250",
+"names_en": [
+"Range Rover Evoque"
+],
+"search_en": "Range Rover Evoque P250, Range Rover Evoque P250",
 "prod": "20210127~20241007",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3790,6 +4579,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] AMG G 63 - 엔진 컨트롤 유닛 관련 리콜",
 "models": "AMG G 63",
+"names_en": [],
+"search_en": "",
 "prod": "20220923~20240402",
 "agency": "환경부",
 "vehicles": ""
@@ -3803,6 +4594,8 @@
 "maker_en": "Honda",
 "title": "[혼다] CRF1100A 등 2차종 - 좌측 핸들 스위치 하네스 관련 리콜",
 "models": "혼다 CRF1100A, CRF1100D",
+"names_en": [],
+"search_en": "",
 "prod": "20200410~20241205",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3816,6 +4609,11 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] 아반떼 등 2차종 - 무단변속기 관련 리콜",
 "models": "아반떼 (AD), 베뉴 (QX)",
+"names_en": [
+"Avante / Elantra",
+"Venue"
+],
+"search_en": "Avante , Avante (AD), Venue (QX) | Elantra , Elantra (AD), Venue (QX)",
 "prod": "20180823~20211020",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3829,6 +4627,8 @@
 "maker_en": "FL Auto / Ford",
 "title": "[포드] Expedition 등 2차종 - 선루프 전면 에어 디플렉터 관련 리콜",
 "models": "2021-2022년식 Expedition, Navigator",
+"names_en": [],
+"search_en": "",
 "prod": "20250810~20251215",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3842,6 +4642,8 @@
 "maker_en": "Volvo Trucks / Volvo",
 "title": "[볼보] FH 카고 - 앞차축 고정볼트 관련 리콜",
 "models": "FH 카고",
+"names_en": [],
+"search_en": "",
 "prod": "20250827~20251028",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3855,6 +4657,8 @@
 "maker_en": "Kia",
 "title": "[기아] K3 - 무단 변속기 관련 리콜",
 "models": "K3 (BD)",
+"names_en": [],
+"search_en": "",
 "prod": "20180131~20210603",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3868,6 +4672,8 @@
 "maker_en": "Hyundai / Genesis",
 "title": "[현대] GV60 - 바디제어장치(BDC) 관련 리콜",
 "models": "GV60 (JW PE)",
+"names_en": [],
+"search_en": "",
 "prod": "20250408~20250822",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3881,6 +4687,10 @@
 "maker_en": "Kia",
 "title": "[기아] 스포티지 등 2차종 - 바디제어장치(BDC) 관련 리콜",
 "models": "스포티지 (NQ5 PE), 스포티지 하이브리드 (NQ5 PE HEV)",
+"names_en": [
+"Sportage"
+],
+"search_en": "Sportage , Sportage (NQ5 PE), Sportage Hybrid (NQ5 PE HEV)",
 "prod": "20250623~20250901",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3894,6 +4704,8 @@
 "maker_en": "BMW / Rolls-Royce",
 "title": "[비엠더블유] BMW 520i 등 3차종 - 통합제동장치 관련 리콜",
 "models": "BMW 520i, BMW X6 xDrive30d M Sport, BMW X7 M60i xDrive",
+"names_en": [],
+"search_en": "",
 "prod": "20231130~20231219",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3907,6 +4719,8 @@
 "maker_en": "Mercedes-Benz",
 "title": "[벤츠] E 200 등 24차종 - 인포테인먼트 컨트롤 유닛 관련 리콜",
 "models": "E 200 등 24차종",
+"names_en": [],
+"search_en": "",
 "prod": "20230330~20251202",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3920,6 +4734,10 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] 짚그랜드체로키 - HCU/ABS 통합모듈 관련 리콜",
 "models": "2019년식 짚그랜드체로키",
+"names_en": [
+"Jeep Grand Cherokee"
+],
+"search_en": "Jeep Grand Cherokee , 2019 Jeep Grand Cherokee",
 "prod": "20180917~20190209",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3933,6 +4751,11 @@
 "maker_en": "Stellantis / Maserati",
 "title": "[스텔란티스] 짚랭글러 PHEV 등 2차종 - 고전압배터리 관련 리콜",
 "models": "2021~2025년식 짚랭글러 PHEV / 2023년식 짚그랜드체로키 PHEV",
+"names_en": [
+"Jeep Wrangler",
+"Jeep Grand Cherokee"
+],
+"search_en": "Jeep Wrangler PHEV , 2021~2025 Jeep Wrangler PHEV / 2023 Jeep Grand Cherokee PHEV",
 "prod": "20200922~20250825",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3946,6 +4769,8 @@
 "maker_en": "MAN Truck",
 "title": "[만트럭] TGX 트랙터 - 에어스프링 관련 리콜",
 "models": "TGX 트랙터",
+"names_en": [],
+"search_en": "",
 "prod": "20240626~20240903",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3959,6 +4784,8 @@
 "maker_en": "대전기계공업",
 "title": "[대전기계공업] Ninja ZX-6R - 크랭크케이스 고정볼트 관련 리콜",
 "models": "Ninja ZX-6R",
+"names_en": [],
+"search_en": "",
 "prod": "20231206~20250516",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3972,6 +4799,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[아우디] A6 40 TDI 등 64차종  - 후방카메라 관련 리콜",
 "models": "A6 40 TDI 등 64차종",
+"names_en": [],
+"search_en": "",
 "prod": "20170914~20250911",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3985,6 +4814,10 @@
 "maker_en": "Jaguar Land Rover",
 "title": "[재규어랜드로버] 재규어 XE D180 등 2차종 - 후방카메라 관련 리콜",
 "models": "재규어 XE D180, 재규어 XE P250",
+"names_en": [
+"Jaguar"
+],
+"search_en": "Jaguar XE D180 , Jaguar XE D180, Jaguar XE P250",
 "prod": "20200212~20200622",
 "agency": "국토교통부",
 "vehicles": ""
@@ -3998,6 +4831,8 @@
 "maker_en": "스포츠모터사이클 / 스포츠모터싸이클",
 "title": "[스포츠모터싸이클] 390 DUKE 등 4차종 - 엔진 컨트롤 유닛(ECU) 관련 리콜",
 "models": "390 DUKE, 390 ADVENTURE R, 390 ENDURO R, 390 SMC R",
+"names_en": [],
+"search_en": "",
 "prod": "20231129~20251027",
 "agency": "국토교통부",
 "vehicles": ""
@@ -4011,6 +4846,8 @@
 "maker_en": "Audi / Volkswagen / Lamborghini / Bentley / Volkswagen Group",
 "title": "[폭스바겐그룹] Jetta 7 PA 1.5 TSI - 타이어공기압경고장치 리콜",
 "models": "Jetta 7 PA 1.5 TSI",
+"names_en": [],
+"search_en": "",
 "prod": "20240502~20240513",
 "agency": "국토교통부",
 "vehicles": ""
@@ -4024,6 +4861,8 @@
 "maker_en": "Husqvarna Motorcycles",
 "title": "[허스크바나모터싸이클] HUSQVARNA SVARTPILEN 401 등 2차종 - ECU 관련 리콜",
 "models": "HUSQVARNA SVARTPILEN 401, HUSQVARNA VITPILEN 401",
+"names_en": [],
+"search_en": "",
 "prod": "20230915~20240906",
 "agency": "국토교통부",
 "vehicles": ""
@@ -4037,6 +4876,8 @@
 "maker_en": "Volvo",
 "title": "[볼보] S60 등 4차종 - 도어 잠금 장치 관련 리콜",
 "models": "S60, V60, S60CC, V60CC",
+"names_en": [],
+"search_en": "",
 "prod": "20101116~20161207",
 "agency": "국토교통부",
 "vehicles": ""
