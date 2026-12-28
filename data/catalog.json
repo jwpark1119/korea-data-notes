@@ -8,17 +8,17 @@
    "id": "seoul-station-keys",
    "title_en": "Seoul station name key: match every spelling to one station",
    "title_ko": "서울 지하철역 이름 연결표: 표기가 달라도 같은 역 찾기",
-   "description_en": "One row is one Korean spelling of a station name in one source: 1,838 rows with 626 different spellings of 404 stations in Seoul and the surrounding area. Every spelling points to one station_key, and the station numbers from the national standard data are included. Use it to join station files that write names differently.",
-   "description_ko": "한 행은 자료 하나에 적힌 역 이름 표기 하나입니다. 서울과 수도권 404개 역의 서로 다른 표기 626가지가 1,838행에 들어 있습니다. 표기마다 역 하나를 가리키는 station_key가 있고, 전국 표준데이터의 역번호도 함께 있습니다. 역 이름을 다르게 적은 자료들을 연결할 때 씁니다.",
+   "description_en": "One row is one Korean spelling of a station name in one source: 1,854 rows with 642 different spellings of 404 stations in Seoul and the surrounding area. Every spelling points to one station_key, and the station numbers from the national standard data are included. Use it to join station files that write names differently.",
+   "description_ko": "한 행은 자료 하나에 적힌 역 이름 표기 하나입니다. 서울과 수도권 404개 역의 서로 다른 표기 642가지가 1,854행에 들어 있습니다. 표기마다 역 하나를 가리키는 station_key가 있고, 전국 표준데이터의 역번호도 함께 있습니다. 역 이름을 다르게 적은 자료들을 연결할 때 씁니다.",
    "page_en": "https://datapottery.com/en/data/seoul-station-keys/",
    "page_ko": "https://datapottery.com/ko/data/seoul-station-keys/",
    "files": [
     {
      "download": "https://datapottery.com/data/station_aliases.csv",
      "format": "text/csv",
-     "bytes": 232665,
-     "sha256": "0d1d42ad920f455d40f606672f64a8ebe0fbf4019445db9f7e896718057f75c6",
-     "rows": 1838,
+     "bytes": 331428,
+     "sha256": "9cbf493c0887b1fb89e6101118f227f0cd9610f8e2a31458d856ec798e210815",
+     "rows": 1854,
      "about_en": "",
      "about_ko": "",
      "columns": [
@@ -74,16 +74,54 @@
       },
       {
        "name": "name_en",
-       "en": "Former English name (only on those rows)",
-       "ko": "예전 영어 이름 (해당 행만)"
+       "en": "English name: the station's official one on the main row (role = primary); on other rows only where that very name has one",
+       "ko": "영어 이름. 대표 이름(role = primary) 행에 역의 공식 영어 이름, 다른 행은 그 이름의 영어 표기가 있을 때만"
+      },
+      {
+       "name": "name_ja",
+       "en": "Japanese name, on the main row and a few search rows only",
+       "ko": "일본어 이름. 대표 이름 행과 일부 검색용 행에만"
+      },
+      {
+       "name": "name_zh",
+       "en": "Chinese name (simplified), on the main row and a few search rows only",
+       "ko": "중국어 간체 이름. 대표 이름 행과 일부 검색용 행에만"
+      },
+      {
+       "name": "lat",
+       "en": "Latitude of the station (WGS84), the same on all rows of a station",
+       "ko": "역의 위도 (WGS84). 같은 역의 모든 행에 같은 값"
+      },
+      {
+       "name": "lon",
+       "en": "Longitude of the station (WGS84), the same on all rows of a station",
+       "ko": "역의 경도 (WGS84). 같은 역의 모든 행에 같은 값"
+      },
+      {
+       "name": "point_source",
+       "en": "Source of latitude and longitude",
+       "ko": "위도와 경도의 출처"
       }
      ]
     }
    ],
    "data_date_en": "2026-06-30 (standard data), 2026-09-01 (timetable)",
    "data_date_ko": "2026-06-30 (표준데이터), 2026-09-01 (시각표)",
-   "fetched_at": "2026-12-14 ~ 2026-12-25",
+   "fetched_at": "2026-12-14 ~ 2026-12-28",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-28",
+   "source_cycle_en": "national station standard data: once a year; Seoul Metro station names in several languages: no fixed rhythm; Seoul Metro stations by line: daily; metro timetable: no fixed rhythm (the portal says: irregular, one-off data)",
+   "source_cycle_ko": "전국도시철도역사정보표준데이터: 1년마다; 서울교통공사 역명 다국어표기: 정해진 주기 없음; 서울교통공사 노선별 지하철역 정보: 매일; 도시철도 열차운행시각표: 정해진 주기 없음(포털 표기: 수시, 1회성 데이터)",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "station_aliases.csv",
+     "ko": "처음 공개했습니다. 1,854행입니다.",
+     "en": "First published, 1,854 rows."
+    }
+   ],
    "region_en": "Seoul and the capital region, South Korea",
    "region_ko": "서울과 수도권",
    "limits_en": [
@@ -156,6 +194,18 @@
      "licence_ko": "이용허락범위 제한 없음",
      "name_en": "Seoul Metro: urban rail timetable, file of 2026-09-01",
      "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울 열린데이터광장 서울교통공사_역명변경현황",
+     "id": "OA-22477",
+     "url": "https://data.seoul.go.kr/dataList/OA-22477/S/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-22477/S/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울교통공사_역명변경현황",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul Metro: renamed stations with dates (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
     }
    ],
    "licence": {
@@ -176,8 +226,8 @@
     {
      "download": "https://datapottery.com/data/station_names.csv",
      "format": "text/csv",
-     "bytes": 66338,
-     "sha256": "91fcccbdcd8e6a6793c3b54ffa7fc593957165bd44632e4804c9ed74ed334724",
+     "bytes": 71042,
+     "sha256": "90b9ad1cf677f37dee5127855b536c9a6f54306c3e133436e1abb7a5a0055fb3",
      "rows": 406,
      "about_en": "",
      "about_ko": "",
@@ -221,6 +271,11 @@
        "name": "basis",
        "en": "Source of the names in this row",
        "ko": "이 행의 이름이 나온 자료"
+      },
+      {
+       "name": "station_key",
+       "en": "Station card name; key for joining files",
+       "ko": "역 카드 이름 (다른 파일과 잇는 키)"
       }
      ]
     }
@@ -229,6 +284,49 @@
    "data_date_ko": "2026-06-30 (표준데이터), 나머지 이름은 basis 열 참고",
    "fetched_at": "2026-12-14 ~ 2026-12-26",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-26",
+   "source_cycle_en": "Seoul Metro station names in several languages: no fixed rhythm; Seoul Metro stations by line: daily; national station standard data: once a year",
+   "source_cycle_ko": "서울교통공사 역명 다국어표기: 정해진 주기 없음; 서울교통공사 노선별 지하철역 정보: 매일; 전국도시철도역사정보표준데이터: 1년마다",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "station_names.csv",
+     "ko": "역 자료끼리 연결할 수 있도록 station_key 열을 넣었습니다. 다른 내용은 그대로입니다.",
+     "en": "Column station_key added, so that the station files can be joined. Nothing else changed."
+    },
+    {
+     "date": "2026-12-26",
+     "file": "station_names.csv",
+     "ko": "157행에 비어 있던 중국어 이름을 넣었고, 그중 154행에는 일본어 이름도 넣었습니다.",
+     "en": "Missing Chinese names filled in 157 rows, and Japanese names in 154 of them."
+    },
+    {
+     "date": "2026-12-25",
+     "file": "station_names.csv",
+     "ko": "불암산역(옛 당고개역)의 외국어 이름과 자양역의 중국어 이름 등 3행을 고쳤습니다.",
+     "en": "Three rows corrected, among them the names of Buramsan (formerly Danggogae) and the Chinese name of Jayang."
+    },
+    {
+     "date": "2026-12-24",
+     "file": "station_names.csv",
+     "ko": "4개 역의 한자 이름을 고쳤습니다.",
+     "en": "Names in Chinese characters (hanja) corrected for four stations."
+    },
+    {
+     "date": "2026-12-16",
+     "file": "station_names.csv",
+     "ko": "서울역의 일본어 이름을 고쳤습니다(2행).",
+     "en": "Japanese name of Seoul Station corrected (two rows)."
+    },
+    {
+     "date": "2026-12-14",
+     "file": "station_names.csv",
+     "ko": "처음 공개했습니다. 406행입니다.",
+     "en": "First published, 406 rows."
+    }
+   ],
    "region_en": "Seoul and the capital region, South Korea",
    "region_ko": "서울과 수도권",
    "limits_en": [
@@ -328,8 +426,8 @@
     {
      "download": "https://datapottery.com/data/last_trains.csv",
      "format": "text/csv",
-     "bytes": 894740,
-     "sha256": "eef244b6c65ba97f5e7054dfa9a42e667e5e13bbf41e9318c794dcbdfd4ccfc4",
+     "bytes": 989891,
+     "sha256": "638b73c0849ef3ca62c491649205be64a3ad5cea4e10ca18c248e90749a4a52c",
      "rows": 8019,
      "about_en": "",
      "about_ko": "",
@@ -388,6 +486,11 @@
        "name": "destination_en",
        "en": "Destination (English)",
        "ko": "종착역 (영어)"
+      },
+      {
+       "name": "station_key",
+       "en": "Station card name; key for joining files",
+       "ko": "역 카드 이름 (다른 파일과 잇는 키)"
       }
      ]
     }
@@ -396,6 +499,37 @@
    "data_date_ko": "2026-09-01",
    "fetched_at": "2026-12-10",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-10",
+   "source_cycle_en": "no fixed rhythm (the portal says: irregular, one-off data)",
+   "source_cycle_ko": "정해진 주기 없음(포털 표기: 수시, 1회성 데이터)",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "last_trains.csv",
+     "ko": "역 자료끼리 연결할 수 있도록 station_key 열을 넣었습니다. 다른 내용은 그대로입니다.",
+     "en": "Column station_key added, so that the station files can be joined. Nothing else changed."
+    },
+    {
+     "date": "2026-12-25",
+     "file": "last_trains.csv",
+     "ko": "4호선 당고개역이 불암산역으로 바뀐 것을 영어 이름에 반영하는 등 215행의 이름 칸을 고쳤습니다. 시각은 그대로입니다.",
+     "en": "Name columns corrected in 215 rows, mainly the English name Buramsan for the former Danggogae on line 4. No times changed."
+    },
+    {
+     "date": "2026-12-16",
+     "file": "last_trains.csv",
+     "ko": "서울역 36행의 역 이름 출처 설명만 고쳤습니다. 시각은 그대로입니다.",
+     "en": "Only the note on the source of the name changed, in 36 rows of Seoul Station. No times changed."
+    },
+    {
+     "date": "2026-12-14",
+     "file": "last_trains.csv",
+     "ko": "처음 공개했습니다. 8,019행입니다.",
+     "en": "First published, 8,019 rows."
+    }
+   ],
    "region_en": "Seoul and the capital region, South Korea",
    "region_ko": "서울과 수도권",
    "limits_en": [
@@ -492,8 +626,8 @@
     {
      "download": "https://datapottery.com/data/station_toilets.csv",
      "format": "text/csv",
-     "bytes": 67988,
-     "sha256": "3cff729a2a033a1b647e4a5348cfb503b4a3e0d826f95b1e845780e6e299a37e",
+     "bytes": 72255,
+     "sha256": "2059e7080d1e6f474c07f233a6a33b740d16239d9b72928fc1a2eb988de9aa11",
      "rows": 317,
      "about_en": "location, hours, accessible stall",
      "about_ko": "위치·시간·장애인 칸",
@@ -577,6 +711,11 @@
        "name": "emergency_bell",
        "en": "Emergency bell",
        "ko": "비상벨 여부"
+      },
+      {
+       "name": "station_key",
+       "en": "Station card name; key for joining files",
+       "ko": "역 카드 이름 (다른 파일과 잇는 키)"
       }
      ]
     },
@@ -671,6 +810,43 @@
    "data_date_ko": "2026-02-12 (1~8호선), 2026-01-31 (9호선)",
    "fetched_at": "2026-12-11 ~ 2026-12-14",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-14",
+   "source_cycle_en": "toilets, lines 1 to 8: no fixed rhythm (the portal says: irregular, one-off data); toilets, line 9 phases 2 and 3: once a year",
+   "source_cycle_ko": "1~8호선 화장실: 정해진 주기 없음(포털 표기: 수시, 1회성 데이터); 9호선 2·3단계 화장실: 1년마다",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "station_toilets.csv",
+     "ko": "station_toilets.csv: 역 자료끼리 연결할 수 있도록 station_key 열을 넣었습니다. 다른 내용은 그대로입니다.",
+     "en": "station_toilets.csv: Column station_key added, so that the station files can be joined. Nothing else changed."
+    },
+    {
+     "date": "2026-12-28",
+     "file": "seoul_station_diaper_tables.csv",
+     "ko": "seoul_station_diaper_tables.csv: 처음 공개했습니다. 317행입니다.",
+     "en": "seoul_station_diaper_tables.csv: First published, 317 rows."
+    },
+    {
+     "date": "2026-12-26",
+     "file": "station_toilets.csv",
+     "ko": "station_toilets.csv: 빠져 있던 화장실 6곳을 넣어 311행에서 317행이 됐습니다(불암산 2곳, 자양, 하남풍산, 하남시청, 하남검단산). 3행에는 중국어 역 이름을 넣었습니다.",
+     "en": "station_toilets.csv: Six missing toilets added, 311 to 317 rows (two at Buramsan, one each at Jayang, Hanam Pungsan, Hanam City Hall and Hanam Geomdansan). Chinese station names added in three rows."
+    },
+    {
+     "date": "2026-12-16",
+     "file": "station_toilets.csv",
+     "ko": "station_toilets.csv: 서울역 2행의 일본어 이름을 고쳤습니다.",
+     "en": "station_toilets.csv: Japanese name corrected in two rows of Seoul Station."
+    },
+    {
+     "date": "2026-12-14",
+     "file": "station_toilets.csv",
+     "ko": "station_toilets.csv: 처음 공개했습니다. 311행입니다.",
+     "en": "station_toilets.csv: First published, 311 rows."
+    }
+   ],
    "region_en": "Seoul subway lines 1 to 9, South Korea",
    "region_ko": "서울 지하철 1~9호선",
    "limits_en": [
@@ -887,6 +1063,43 @@
    "data_date_ko": "2025-09-23 (보관함), 2026-12-16 (서울교통공사 요금)",
    "fetched_at": "2026-12-15 ~ 2026-12-16",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-16",
+   "source_cycle_en": "unattended station facilities: once a year; Seoul Metro amenities: no fixed rhythm (the portal says: irregular, one-off data)",
+   "source_cycle_ko": "철도역 무인 편의시설: 1년마다; 서울교통공사 편의시설: 정해진 주기 없음(포털 표기: 수시, 1회성 데이터)",
+   "cycle_note_en": "The portal announced the next locker file for 2026-11-13, but on 2026-12-28 the file of 2025-09-23 was still the newest one.",
+   "cycle_note_ko": "포털에 적힌 다음 등록 예정일은 2026-11-13이었지만, 2026-12-28에도 2025-09-23 파일이 가장 새 파일이었습니다.",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "station_lockers.csv",
+     "ko": "주말 요금, 시간당 추가 요금, 유인 보관소 안내 열 3개를 뺐습니다. 다시 배포해도 되는지 확인되지 않은 자료였습니다.",
+     "en": "Three columns removed (weekend fee, extra fee per hour, staffed luggage desk): we could not confirm that their source may be passed on."
+    },
+    {
+     "date": "2026-12-26",
+     "file": "station_lockers.csv",
+     "ko": "95행에 비어 있던 중국어 이름을 넣었고, 그중 89행에는 일본어 이름도 넣었습니다.",
+     "en": "Missing Chinese names filled in 95 rows, and Japanese names in 89 of them."
+    },
+    {
+     "date": "2026-12-25",
+     "file": "station_lockers.csv",
+     "ko": "불암산역(옛 당고개역) 3행의 외국어 이름을 고쳤습니다.",
+     "en": "Foreign names of Buramsan (formerly Danggogae) corrected in three rows."
+    },
+    {
+     "date": "2026-12-17",
+     "file": "station_lockers.csv",
+     "ko": "서울역 9행의 일본어 이름을 고쳤습니다.",
+     "en": "Japanese name corrected in nine rows of Seoul Station."
+    },
+    {
+     "date": "2026-12-16",
+     "file": "station_lockers.csv",
+     "ko": "처음 공개했습니다. 886행입니다.",
+     "en": "First published, 886 rows."
+    }
+   ],
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
@@ -1105,6 +1318,31 @@
    "data_date_ko": "2026-08-11",
    "fetched_at": "2026-12-15",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-15",
+   "source_cycle_en": "once a year",
+   "source_cycle_ko": "1년마다",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "step_free_transfers.csv",
+     "ko": "엘리베이터 출구 열을 뺐습니다. 다시 배포할 수 없는 자료가 섞여 있었습니다.",
+     "en": "The column with elevator exits removed: part of it came from a source that may not be passed on."
+    },
+    {
+     "date": "2026-12-26",
+     "file": "step_free_transfers.csv",
+     "ko": "88행에 비어 있던 중국어 이름을 넣었고, 그중 64행에는 일본어 이름도 넣었습니다.",
+     "en": "Missing Chinese names filled in 88 rows, and Japanese names in 64 of them."
+    },
+    {
+     "date": "2026-12-17",
+     "file": "step_free_transfers.csv",
+     "ko": "처음 공개했습니다. 846행입니다.",
+     "en": "First published, 846 rows."
+    }
+   ],
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
@@ -1297,6 +1535,19 @@
    "data_date_ko": "2026-11-13",
    "fetched_at": "2026-12-15",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-15",
+   "source_cycle_en": "once a year",
+   "source_cycle_ko": "1년마다",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_station_bike_racks.csv",
+     "ko": "처음 공개했습니다. 1,191행입니다.",
+     "en": "First published, 1,191 rows."
+    }
+   ],
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
@@ -1401,8 +1652,8 @@
     {
      "download": "https://datapottery.com/data/station_cards.json",
      "format": "application/json",
-     "bytes": 6562755,
-     "sha256": "1b7bd8bdd5596307a6f1007fef6cbbb115980166ee104c6bf85f2e5d6d0bd44c",
+     "bytes": 6572523,
+     "sha256": "65864572558c0082c45cebc5196097fff37c63af2415a81dbc97b1aa136ad41f",
      "rows": 404,
      "about_en": "",
      "about_ko": "",
@@ -1534,6 +1785,61 @@
    "data_date_ko": "항목마다 다름(레코드의 sources에 표시)",
    "fetched_at": "2026-12-10 ~ 2026-12-26",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-26",
+   "source_cycle_en": "national station standard data, station toilets, transfer routes: once a year; metro timetable: no fixed rhythm (the portal says: irregular, one-off data)",
+   "source_cycle_ko": "전국도시철도역사정보표준데이터, 철도역 화장실, 환승 이동경로: 1년마다; 도시철도 열차운행시각표: 정해진 주기 없음(포털 표기: 수시, 1회성 데이터)",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "station_cards.json",
+     "ko": "25개 역의 엘리베이터·에스컬레이터 정보를 뺐습니다. 다시 배포할 수 없는 자료였습니다. 대신 서울시와 서초구의 공개 자료에서 엘리베이터 위치 수(2020년 기준)와, 있는 경우 가까운 출구를 넣었습니다.",
+     "en": "Elevators and escalators taken out for 25 stations, because their source may not be passed on. In their place: the number of elevator points (state of 2020) and, where given, nearby exits, from open data of Seoul and Seocho-gu."
+    },
+    {
+     "date": "2026-12-26",
+     "file": "station_cards.json",
+     "ko": "157개 역의 빈 중국어 이름과 154개 역의 빈 일본어 이름을 채웠습니다. 5개 역의 화장실을 고쳤고, 방향이 적혀 있지 않은 코레일 에스컬레이터를 따로 표시했습니다.",
+     "en": "Missing Chinese names filled for 157 stations and Japanese names for 154. Toilets of five stations corrected, and Korail escalators whose direction is not stated are now marked."
+    },
+    {
+     "date": "2026-12-25",
+     "file": "station_cards.json",
+     "ko": "22개 역을 고쳤습니다. 불암산역(옛 당고개역)의 이름과 그 이름이 나오는 막차 행선지가 대부분입니다.",
+     "en": "22 stations corrected, mostly the name Buramsan (formerly Danggogae) and last trains that go there."
+    },
+    {
+     "date": "2026-12-24",
+     "file": "station_cards.json",
+     "ko": "189개 역의 화장실 항목을 정리하고(층 표기 통일 등), 마곡역과 이촌역의 위치를 고쳤습니다. 일본식 한자 이름 항목도 넣었습니다.",
+     "en": "Toilet entries of 189 stations tidied (for example, floors written one way), positions of Magok and Ichon corrected, a field for the Japanese form of the hanja name added."
+    },
+    {
+     "date": "2026-12-17",
+     "file": "station_cards.json",
+     "ko": "서울역에 공항철도 노선과 자전거 보관소를 넣었습니다.",
+     "en": "The airport railroad and its bicycle parking added to Seoul Station."
+    },
+    {
+     "date": "2026-12-16",
+     "file": "station_cards.json",
+     "ko": "46개 역의 내용을 고쳤습니다. 주로 엘리베이터와 에스컬레이터 정보를 더한 것입니다.",
+     "en": "46 stations changed, mostly elevators and escalators added."
+    },
+    {
+     "date": "2026-12-15",
+     "file": "station_cards.json",
+     "ko": "편의시설, 계단 없는 환승, 전국 철도역 화장실 정보를 넣었습니다. 총신대입구와 이수를 한 역으로 합쳐 405개에서 404개가 됐습니다.",
+     "en": "Facilities, step-free transfers and toilets from the national rail file added. Chongshin Univ. and Isu merged into one station: 405 to 404."
+    },
+    {
+     "date": "2026-12-14",
+     "file": "station_cards.json",
+     "ko": "처음 공개했습니다. 405행입니다.",
+     "en": "First published, 405 rows."
+    }
+   ],
    "region_en": "Seoul and the capital region, South Korea",
    "region_ko": "서울과 수도권",
    "limits_en": [
@@ -1935,6 +2241,30 @@
      "licence_en": "no restriction on use"
     },
     {
+     "name": "서울 열린데이터광장 서울시 지하철역 엘리베이터 위치정보",
+     "id": "OA-21212",
+     "url": "https://data.seoul.go.kr/dataList/OA-21212/S/1/datasetView.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://data.seoul.go.kr/dataList/OA-21212/S/1/datasetView.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울 열린데이터광장 서울시 지하철역 엘리베이터 위치정보",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seoul: elevator points around subway stations, state of 2020 (Seoul Open Data Plaza)",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "서울특별시 서초구_지하철역출구 상세위치",
+     "id": "data.go.kr 15144513",
+     "url": "https://www.data.go.kr/data/15144513/fileData.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15144513/fileData.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "서울특별시 서초구_지하철역출구 상세위치",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "Seocho-gu: positions of subway exits, file of 2025-07-15",
+     "licence_en": "no restriction on use"
+    },
+    {
      "name": "한국철도공사_차세대예약발매_역별승강기현황_20260929",
      "id": "data.go.kr 15171070",
      "url": "https://www.data.go.kr/data/15171070/fileData.do",
@@ -2254,6 +2584,25 @@
    "data_date_ko": "2026-12-17 등록 내용",
    "fetched_at": "2026-12-17",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-17",
+   "source_cycle_en": "continuous (the portal says: real time)",
+   "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-25",
+     "file": "medical_hours_public.csv",
+     "ko": "약국 5곳의 위치를 고치고, 위치 메모 열을 넣었습니다. 운영시간은 그대로입니다.",
+     "en": "Positions of five pharmacies corrected and a column with a note on the position added. No opening hours changed."
+    },
+    {
+     "date": "2026-12-17",
+     "file": "medical_hours_public.csv",
+     "ko": "처음 공개했습니다. 5,705행입니다.",
+     "en": "First published, 5,705 rows."
+    }
+   ],
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
@@ -2403,6 +2752,19 @@
    "data_date_ko": "2026-09-30",
    "fetched_at": "2026-12-11",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-11",
+   "source_cycle_en": "every three months",
+   "source_cycle_ko": "3개월마다",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_hospitals_clinics_pharmacies.csv",
+     "ko": "처음 공개했습니다. 25,834행입니다.",
+     "en": "First published, 25,834 rows."
+    }
+   ],
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
@@ -2581,6 +2943,19 @@
    "data_date_ko": "2026-12-17",
    "fetched_at": "2026-12-17",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-17",
+   "source_cycle_en": "continuous (the portal says: real time)",
+   "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_emergency_rooms.csv",
+     "ko": "처음 공개했습니다. 75행입니다.",
+     "en": "First published, 75 rows."
+    }
+   ],
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
@@ -2755,6 +3130,19 @@
    "data_date_ko": "2026-09-30",
    "fetched_at": "2026-12-24",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-24",
+   "source_cycle_en": "every three months",
+   "source_cycle_ko": "3개월마다",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_new_clinics_2026.csv",
+     "ko": "처음 공개했습니다. 1,189행입니다.",
+     "en": "First published, 1,189 rows."
+    }
+   ],
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
@@ -2826,18 +3214,18 @@
   {
    "id": "korea-drug-recalls-2026",
    "title_en": "Medicines and related products recalled in Korea in 2026",
-   "title_ko": "2026년 의약품 회수 목록 (321건)",
-   "description_en": "One row is one recall published by the Ministry of Food and Drug Safety (MFDS): 321 recalls with orders dated from 5 January to 23 December 2026. It has the product, company, reason, whether the recall was forced, and barcodes where given. Besides medicines it includes herbal materials, masks, toothpaste and lens solutions. The active ingredient comes from files of the Health Insurance Review and Assessment Service (HIRA).",
-   "description_ko": "한 행이 식품의약품안전처가 공개한 회수 한 건입니다. 회수명령일이 2026년 1월 5일부터 12월 23일까지인 321건이 있습니다. 제품명, 업체, 사유, 강제 회수인지와 일부 바코드가 나옵니다. 약뿐 아니라 한약재, 마스크, 치약, 렌즈 관리용품도 들어 있습니다. 주성분은 건강보험심사평가원 파일에서 가져왔습니다.",
+   "title_ko": "2026년 의약품 회수 목록 (325건)",
+   "description_en": "One row is one recall published by the Ministry of Food and Drug Safety (MFDS): 325 recalls with orders dated from 5 January to 24 December 2026. It has the product, company, reason, whether the recall was forced, and barcodes where given. Besides medicines it includes herbal materials, masks, toothpaste and lens solutions. The active ingredient comes from files of the Health Insurance Review and Assessment Service (HIRA).",
+   "description_ko": "한 행이 식품의약품안전처가 공개한 회수 한 건입니다. 회수명령일이 2026년 1월 5일부터 12월 24일까지인 325건이 있습니다. 제품명, 업체, 사유, 강제 회수인지와 일부 바코드가 나옵니다. 약뿐 아니라 한약재, 마스크, 치약, 렌즈 관리용품도 들어 있습니다. 주성분은 건강보험심사평가원 파일에서 가져왔습니다.",
    "page_en": "https://datapottery.com/en/data/korea-drug-recalls-2026/",
    "page_ko": "https://datapottery.com/ko/data/korea-drug-recalls-2026/",
    "files": [
     {
      "download": "https://datapottery.com/data/korea_drug_recalls_2026.csv",
      "format": "text/csv",
-     "bytes": 88862,
-     "sha256": "fb955e77397d75eee2dbc84675e11381b8a68af939745163a120d6276cff772a",
-     "rows": 321,
+     "bytes": 89507,
+     "sha256": "48c5d054f2e145043d6a743e80ce0d7540c17e231dad00215e9b9b95a8e9a777",
+     "rows": 325,
      "about_en": "",
      "about_ko": "",
      "columns": [
@@ -2909,26 +3297,39 @@
      ]
     }
    ],
-   "data_date_en": "2026-12-23",
-   "data_date_ko": "2026-12-23",
-   "fetched_at": "2026-12-24",
+   "data_date_en": "2026-12-24",
+   "data_date_ko": "2026-12-24",
+   "fetched_at": "2026-12-28",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-28",
+   "source_cycle_en": "continuous (the portal says: real time)",
+   "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
+   "cycle_note_en": "Recall orders were issued on 125 days of 2026.",
+   "cycle_note_ko": "2026년에는 125일에 회수 명령이 있었습니다.",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "korea_drug_recalls_2026.csv",
+     "ko": "처음 공개했습니다. 325행입니다.",
+     "en": "First published, 325 rows."
+    }
+   ],
    "region_en": "South Korea",
    "region_ko": "대한민국",
    "limits_en": [
     "The source has no batch numbers or expiry dates. Check the ministry's notice before judging a pack you own.",
-    "The active ingredient is what the product contains, not the reason for the recall. 243 of the 321 rows have one, including 143 of the 151 medicines. Names are spelled as in the HIRA files: mostly English for medicines, Korean for herbs.",
+    "The active ingredient is what the product contains, not the reason for the recall. 246 of the 325 rows have one, including 143 of the 151 medicines. Names are spelled as in the HIRA files: mostly English for medicines, Korean for herbs.",
     "Search for an ingredient in both English and Korean: 33 recalls list tramadol in English and one, 트라톨주, only in Korean (트라마돌염산염). An empty cell means we did not find the ingredient.",
     "Do not stop a prescribed medicine because of this list; ask a pharmacist or doctor.",
     "Texts are in Korean.",
-    "The columns kind_ours and reason_group_ours are our own grouping, not an official one. By it, 151 of the 321 are medicines."
+    "The columns kind_ours and reason_group_ours are our own grouping, not an official one. By it, 151 of the 325 are medicines."
    ],
    "limits_ko": [
     "제조번호와 유통기한은 원자료에 없습니다. 가진 약이 해당하는지는 식약처 공지에서 확인해야 합니다.",
-    "주성분은 제품에 든 성분이며 회수된 이유가 아닙니다. 321건 중 243건에 있고, 의약품은 151건 중 143건에 있습니다. 의약품은 대부분 영어, 한약재는 한국어로 적혀 있습니다.",
+    "주성분은 제품에 든 성분이며 회수된 이유가 아닙니다. 325건 중 246건에 있고, 의약품은 151건 중 143건에 있습니다. 의약품은 대부분 영어, 한약재는 한국어로 적혀 있습니다.",
     "성분은 영어와 한국어로 모두 찾으세요. 트라마돌은 33건이 영어(tramadol)로, 트라톨주 1건은 한국어(트라마돌염산염)로만 적혀 있습니다. 빈칸은 주성분을 찾지 못했다는 뜻입니다.",
     "이 목록만 보고 처방약을 끊지 마세요. 약사나 의사에게 물어보세요.",
-    "kind_ours와 reason_group_ours 열은 저희가 나눈 것이며 공식 분류가 아닙니다. 이 기준으로 의약품은 321건 중 151건입니다."
+    "kind_ours와 reason_group_ours 열은 저희가 나눈 것이며 공식 분류가 아닙니다. 이 기준으로 의약품은 325건 중 151건입니다."
    ],
    "sources": [
     {
@@ -3094,6 +3495,19 @@
    "data_date_ko": "2026-01-01~2026-11-30 계약",
    "fetched_at": "2026-12-24",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-24",
+   "source_cycle_en": "continuous (the portal says: real time)",
+   "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
+   "cycle_note_en": "Contracts are reported within 30 days and cancellations can come later, so past months keep changing.",
+   "cycle_note_ko": "계약은 30일 안에 신고하고, 취소는 그 뒤에도 들어옵니다. 그래서 지난달 계약도 계속 바뀝니다.",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_sokcho_apartment_sales_2026.zip",
+     "ko": "처음 공개했습니다. 63,723행입니다.",
+     "en": "First published, 63,723 rows."
+    }
+   ],
    "region_en": "Seoul and Sokcho, South Korea",
    "region_ko": "서울 25개 구, 속초시",
    "limits_en": [
@@ -3255,6 +3669,19 @@
    "data_date_ko": "2026-01-01~2026-11-30 계약",
    "fetched_at": "2026-12-24",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-24",
+   "source_cycle_en": "continuous (the portal says: real time)",
+   "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
+   "cycle_note_en": "Contracts are reported within 30 days, so the latest month still grows.",
+   "cycle_note_ko": "계약은 30일 안에 신고하므로, 가장 최근 달은 나중에 늘어납니다.",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_sokcho_apartment_rents_2026.zip",
+     "ko": "처음 공개했습니다. 221,423행입니다.",
+     "en": "First published, 221,423 rows."
+    }
+   ],
    "region_en": "Seoul and Sokcho, South Korea",
    "region_ko": "서울 25개 구, 속초시",
    "limits_en": [
@@ -3521,6 +3948,25 @@
    "data_date_ko": "2026-01-01~2026-11-30 계약",
    "fetched_at": "2026-12-24",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-24",
+   "source_cycle_en": "continuous (the portal says: real time)",
+   "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
+   "cycle_note_en": "Cancellations can come months after the contract, so past months keep changing.",
+   "cycle_note_ko": "취소는 계약하고 몇 달 뒤에 들어오기도 합니다. 그래서 지난달 계약도 계속 바뀝니다.",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_sokcho_cancelled_apartment_sales_2026.csv",
+     "ko": "seoul_sokcho_cancelled_apartment_sales_2026.csv: 처음 공개했습니다. 2,022행입니다.",
+     "en": "seoul_sokcho_cancelled_apartment_sales_2026.csv: First published, 2,022 rows."
+    },
+    {
+     "date": "2026-12-28",
+     "file": "seoul_sokcho_apartment_sales_2026.zip",
+     "ko": "seoul_sokcho_apartment_sales_2026.zip: 처음 공개했습니다. 63,723행입니다.",
+     "en": "seoul_sokcho_apartment_sales_2026.zip: First published, 63,723 rows."
+    }
+   ],
    "region_en": "Seoul and Sokcho, South Korea",
    "region_ko": "서울 25개 구, 속초시",
    "limits_en": [
@@ -3637,6 +4083,19 @@
    "data_date_ko": "2025-12-22",
    "fetched_at": "2026-12-18",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-18",
+   "source_cycle_en": "no fixed rhythm (the portal says: irregular, one-off data)",
+   "source_cycle_ko": "정해진 주기 없음(포털 표기: 수시, 1회성 데이터)",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "korea_car_recalls_2012_2025.csv",
+     "ko": "처음 공개했습니다. 13,560행입니다.",
+     "en": "First published, 13,560 rows."
+    }
+   ],
    "region_en": "South Korea",
    "region_ko": "대한민국",
    "limits_en": [
@@ -3679,17 +4138,17 @@
    "id": "korea-product-recalls",
    "title_en": "Product recalls in Korea, 2012 to 2026",
    "title_ko": "한국 제품 리콜 목록 (2012~2026년)",
-   "description_en": "One row is one recall published by the Korean Agency for Technology and Standards (KATS) on SafetyKorea: 4,330 recalls from March 2012 to December 2026. It has the product, brand, model, company, the defect and what to do, and says whether the recall was ordered, recommended or voluntary. Texts are in Korean.",
-   "description_ko": "한 행이 국가기술표준원이 제품안전정보센터에 공표한 리콜 한 건입니다. 2012년 3월부터 2026년 12월까지 4,330건이 있습니다. 제품명, 브랜드, 모델, 업체, 결함 내용, 소비자가 할 일과 함께 명령, 권고, 자발적 리콜 중 무엇인지 나옵니다.",
+   "description_en": "One row is one recall published by the Korean Agency for Technology and Standards (KATS) on SafetyKorea: 4,331 recalls from March 2012 to December 2026. It has the product, brand, model, company, the defect and what to do, and says whether the recall was ordered, recommended or voluntary. Texts are in Korean.",
+   "description_ko": "한 행이 국가기술표준원이 제품안전정보센터에 공표한 리콜 한 건입니다. 2012년 3월부터 2026년 12월까지 4,331건이 있습니다. 제품명, 브랜드, 모델, 업체, 결함 내용, 소비자가 할 일과 함께 명령, 권고, 자발적 리콜 중 무엇인지 나옵니다.",
    "page_en": "https://datapottery.com/en/data/korea-product-recalls/",
    "page_ko": "https://datapottery.com/ko/data/korea-product-recalls/",
    "files": [
     {
      "download": "https://datapottery.com/data/kr_product_recalls.csv",
      "format": "text/csv",
-     "bytes": 2984716,
-     "sha256": "cacbef5f14bcbe26b8f373b70a786feddf6c20d1ef244e81890fa1c7767a789c",
-     "rows": 4330,
+     "bytes": 2985736,
+     "sha256": "6f31609782c5ce105d0daa8dc7ed3348135fcc02393e11e4f1636e95475d18d1",
+     "rows": 4331,
      "about_en": "",
      "about_ko": "",
      "columns": [
@@ -3791,20 +4250,33 @@
      ]
     }
    ],
-   "data_date_en": "2026-12-08",
-   "data_date_ko": "2026-12-08",
-   "fetched_at": "2026-12-18",
+   "data_date_en": "2026-12-14",
+   "data_date_ko": "2026-12-14",
+   "fetched_at": "2026-12-28",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-28",
+   "source_cycle_en": "continuous (the portal says: real time)",
+   "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
+   "cycle_note_en": "There were 28 publication days in 2026. We have also seen a row appear later than its publication date.",
+   "cycle_note_ko": "2026년에 공표일이 28일 있었고, 공표일보다 늦게 목록에 올라온 행도 있었습니다.",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "kr_product_recalls.csv",
+     "ko": "처음 공개했습니다. 4,331행입니다.",
+     "en": "First published, 4,331 rows."
+    }
+   ],
    "region_en": "South Korea",
    "region_ko": "대한민국",
    "limits_en": [
     "No cars, food, medicines or cosmetics.",
-    "2,069 rows have no end date. That does not mean the recall is still open.",
+    "2,070 rows have no end date. That does not mean the recall is still open.",
     "Company phone numbers are left out."
    ],
    "limits_ko": [
     "자동차, 식품, 의약품, 화장품 리콜은 없습니다.",
-    "종료일이 빈 행이 2,069개입니다. 리콜이 진행 중이라는 뜻은 아닙니다.",
+    "종료일이 빈 행이 2,070개입니다. 리콜이 진행 중이라는 뜻은 아닙니다.",
     "업체 전화번호는 뺐습니다."
    ],
    "sources": [
@@ -3831,17 +4303,17 @@
    "id": "korea-listed-overseas-recalls",
    "title_en": "Foreign product recalls listed by Korea",
    "title_ko": "한국이 모은 해외 제품 리콜 목록",
-   "description_en": "One row is one foreign recall that KATS put on Korea's own list: 34,503 rows listed from June 2012 to December 2026. It has the country, the product, the defect in Korean, the date of the foreign notice, the date it was listed in Korea and, for about half the rows, the address of the original.",
-   "description_ko": "한 행이 국가기술표준원이 국외 리콜 목록에 올린 해외 리콜 한 건입니다. 2012년 6월부터 2026년 12월까지 등록된 34,503건이 있습니다. 나라, 제품, 결함 내용, 해외 공표일, 한국 등록일이 나오고, 절반 정도는 원문 주소도 있습니다.",
+   "description_en": "One row is one foreign recall that KATS put on Korea's own list: 34,529 rows listed from June 2012 to December 2026. It has the country, the product, the defect in Korean, the date of the foreign notice, the date it was listed in Korea and, for about half the rows, the address of the original.",
+   "description_ko": "한 행이 국가기술표준원이 국외 리콜 목록에 올린 해외 리콜 한 건입니다. 2012년 6월부터 2026년 12월까지 등록된 34,529건이 있습니다. 나라, 제품, 결함 내용, 해외 공표일, 한국 등록일이 나오고, 절반 정도는 원문 주소도 있습니다.",
    "page_en": "https://datapottery.com/en/data/korea-listed-overseas-recalls/",
    "page_ko": "https://datapottery.com/ko/data/korea-listed-overseas-recalls/",
    "files": [
     {
      "download": "https://datapottery.com/data/kr_listed_overseas_recalls.zip",
      "format": "application/zip",
-     "bytes": 4782576,
-     "sha256": "bf549a7d7ec90812017e865cb984cc17005b026a93021b0c1277c4b8a620024d",
-     "rows": 34503,
+     "bytes": 4794742,
+     "sha256": "618021153cd5c956fad309c8f5013de0855aeeac8499e62d9b0b4e6ebab29271",
+     "rows": 34529,
      "about_en": "",
      "about_ko": "",
      "columns": [
@@ -3928,10 +4400,23 @@
      ]
     }
    ],
-   "data_date_en": "2026-12-17",
-   "data_date_ko": "2026-12-17",
-   "fetched_at": "2026-12-18",
+   "data_date_en": "2026-12-22",
+   "data_date_ko": "2026-12-22",
+   "fetched_at": "2026-12-28",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-28",
+   "source_cycle_en": "continuous (the portal says: real time)",
+   "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
+   "cycle_note_en": "New recalls were listed on 138 days of 2026.",
+   "cycle_note_ko": "2026년에는 138일에 새 리콜이 등록됐습니다.",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "kr_listed_overseas_recalls.zip",
+     "ko": "처음 공개했습니다. 34,529행입니다.",
+     "en": "First published, 34,529 rows."
+    }
+   ],
    "region_en": "Recalls from other countries, listed in South Korea",
    "region_ko": "해외 리콜, 한국 등록",
    "limits_en": [
@@ -4093,6 +4578,19 @@
    "data_date_ko": "2026-12-18 (외국어 이름은 2026-05-31 파일)",
    "fetched_at": "2026-12-18",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-18",
+   "source_cycle_en": "bike share stations: continuous (the portal says: real time); station names in other languages: once a year",
+   "source_cycle_ko": "공공자전거 대여소: 수시 갱신(포털 표기: 실시간); 다국어 대여소 정보: 1년마다",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_bike_stations.csv",
+     "ko": "처음 공개했습니다. 3,253행입니다.",
+     "en": "First published, 3,253 rows."
+    }
+   ],
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
@@ -4153,8 +4651,8 @@
     {
      "download": "https://datapottery.com/data/seoul_visitseoul_places.csv",
      "format": "text/csv",
-     "bytes": 5439561,
-     "sha256": "8aa5402006e2aba82f61be15797472cea1adf5b24ef100bc1466bb1d3bfb27d6",
+     "bytes": 5457223,
+     "sha256": "8f4cebc0d2343486c66c2dfc6dccd2ffa80aad4722698cd50c3c4f307c76b241",
      "rows": 11077,
      "about_en": "",
      "about_ko": "",
@@ -4291,13 +4789,26 @@
    "data_date_ko": "2026-12-17",
    "fetched_at": "2026-12-17",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-17",
+   "source_cycle_en": "on the 7th of each month",
+   "source_cycle_ko": "매월 7일",
+   "cycle_note_en": "The portal says the 7th of each month, but on 2026-12-28 it gave that same day as the last update, so the data probably changes more often.",
+   "cycle_note_ko": "포털에 적힌 주기는 매월 7일이지만, 2026-12-28에 본 데이터 갱신일은 같은 날이었습니다. 실제로는 더 자주 바뀌는 것으로 보입니다.",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_visitseoul_places.csv",
+     "ko": "처음 공개했습니다. 11,077행입니다.",
+     "en": "First published, 11,077 rows."
+    }
+   ],
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
     "1,692 of the 2,725 places have all five languages.",
     "No positions (latitude and longitude).",
     "Only sights have opening and closing days, and not all of them. For restaurants and shops both columns are always empty: that does not mean they open every day. Some give days in the hours column. Hours are VisitSeoul's own text as of 17 December 2026; check with the place before you go.",
-    "station_m is taken from VisitSeoul's directions. Where the directions include a bus ride, it can be the walk from the bus stop, not from the station: read subway_info too.",
+    "station_m is the distance given in VisitSeoul's subway directions. Where the way goes by bus it is empty; station_m_basis says why.",
     "VisitSeoul masks the phone number as *** in 2,232 rows. We removed 216 mobile numbers; the cell says [연락처 삭제].",
     "Some cells have line breaks, so open the file with a program that reads CSV properly.",
     "15 rows are outside Seoul and 8 are not settled; see the column in_seoul.",
@@ -4307,7 +4818,7 @@
     "2,725곳 중 다섯 언어가 모두 있는 곳은 1,692곳입니다.",
     "위도와 경도는 없습니다.",
     "운영일과 쉬는 날은 관광지에만 있고, 관광지도 일부는 비어 있습니다. 음식점과 쇼핑은 두 열이 모두 빈칸인데, 매일 연다는 뜻이 아닙니다. 요일이 이용 시간 열에 적힌 곳도 있습니다. 이용 시간은 2026년 12월 17일에 비짓서울에 적혀 있던 글 그대로이니 가기 전에 확인하세요.",
-    "station_m은 비짓서울의 지하철 안내에서 가져온 거리입니다. 버스를 갈아타는 곳은 역이 아니라 버스 정류장에서 걷는 거리일 수 있으니 subway_info도 함께 보세요.",
+    "station_m은 비짓서울의 지하철 안내에 적힌 거리입니다. 역에서 버스를 타고 가는 곳은 비워 두었고, 이유는 station_m_basis에 있습니다.",
     "2,232행은 비짓서울이 전화번호를 ***로 가렸습니다. 휴대전화 번호 216개는 저희가 지우고 [연락처 삭제]로 적었습니다.",
     "줄바꿈이 들어 있는 칸이 있습니다. CSV를 제대로 읽는 프로그램으로 여세요.",
     "15행은 서울 밖이고 8행은 확인하지 못했습니다. in_seoul 열에 표시했습니다.",
@@ -4422,6 +4933,19 @@
    "data_date_ko": "노선 2026-11-01, 위치 2026-11-09",
    "fetched_at": "2026-12-11",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-11",
+   "source_cycle_en": "stops by bus route, bus stops: continuous (the portal says: real time); bus stop positions: once a year",
+   "source_cycle_ko": "버스노선별 경유정류장, 버스정류장: 수시 갱신(포털 표기: 실시간); 전국 버스정류장 위치정보: 1년마다",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_bus_stops.csv",
+     "ko": "처음 공개했습니다. 15,784행입니다.",
+     "en": "First published, 15,784 rows."
+    }
+   ],
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
@@ -4591,6 +5115,19 @@
    "data_date_ko": "2026-12-17",
    "fetched_at": "2026-12-17",
    "updated": "2026-12-28",
+   "fetched_last": "2026-12-17",
+   "source_cycle_en": "once a week",
+   "source_cycle_ko": "매주 1회",
+   "cycle_note_en": "",
+   "cycle_note_ko": "",
+   "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_public_wifi.zip",
+     "ko": "처음 공개했습니다. 26,295행입니다.",
+     "en": "First published, 26,295 rows."
+    }
+   ],
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
