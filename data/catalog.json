@@ -2356,8 +2356,8 @@
     {
      "download": "https://datapottery.com/data/medical_hours_public.csv",
      "format": "text/csv",
-     "bytes": 3856981,
-     "sha256": "fa49b574325c6be5302b1e3fb03b7fb3570817e8b55300cab2f2b418351d7498",
+     "bytes": 4391214,
+     "sha256": "645773a1873f1bf1a9bcc36703cccc47f95b36cbe7261057c989d56c43db5abb",
      "rows": 5711,
      "about_en": "",
      "about_ko": "",
@@ -2586,6 +2586,16 @@
        "name": "coord_note",
        "en": "Note on the point",
        "ko": "좌표 메모"
+      },
+      {
+       "name": "hira_id",
+       "en": "Institution number of HIRA, encrypted. The four health files join on it; empty = no sure match",
+       "ko": "건강보험심사평가원 기관 번호(암호화요양기호). 건강 데이터 네 개를 이 열로 잇는다. 빈칸은 확실한 짝이 없다는 뜻"
+      },
+      {
+       "name": "hira_id_basis",
+       "en": "Why the number was given: name_and_place, name_and_phone, address_and_phone (name written another way), address_and_name (same address, name written another way), same_hpid (same hospital in the hours file); empty = no sure match",
+       "ko": "기관 번호를 붙인 근거. name_and_place 이름과 장소, name_and_phone 이름과 전화번호, address_and_phone 주소와 전화번호(이름 표기가 다름), address_and_name 주소가 같고 이름 표기가 다름, same_hpid 운영시간 파일의 같은 병원, 빈칸 확실한 짝이 없음"
       }
      ]
     }
@@ -2626,14 +2636,16 @@
     "Pharmacies enter their own hours and can change them. Call before you go. In an emergency call 119.",
     "181 rows for Sunday and 103 for holidays are marked conflict because the sources disagree.",
     "195 pharmacies have weekday and Saturday hours only.",
-    "Closing times after midnight continue past 2400: 2500 is 01:00 the next day."
+    "Closing times after midnight continue past 2400: 2500 is 01:00 the next day.",
+    "hira_id joins this file to our list of hospitals, clinics and pharmacies in Seoul: 5,560 of 5,711 rows. It is empty in 151 rows without a sure match, which does not mean the place has closed. The number can change in a later release."
    ],
    "limits_ko": [
     "5,711행 중 4,101행은 공휴일 시간이 적혀 있지 않습니다. 쉰다는 뜻은 아닙니다.",
     "약국이 직접 등록한 시간이라 바뀔 수 있습니다. 가기 전에 전화로 확인하세요. 응급 상황은 119입니다.",
     "일요일 181행, 공휴일 103행은 자료끼리 달라서 conflict로 표시했습니다.",
     "약국 195곳은 평일과 토요일 시간만 있습니다.",
-    "자정을 넘겨 닫는 시각은 2400을 넘겨 적습니다. 2500은 다음 날 01:00입니다."
+    "자정을 넘겨 닫는 시각은 2400을 넘겨 적습니다. 2500은 다음 날 01:00입니다.",
+    "hira_id로 서울 병원·의원·약국 명단과 연결됩니다. 5,711행 중 5,560행이 연결되고, 151행은 확실한 짝을 찾지 못해 비워 두었습니다. 문을 닫았다는 뜻은 아닙니다. 번호는 다음 자료에서 바뀔 수 있습니다."
    ],
    "sources": [
     {
@@ -2715,8 +2727,8 @@
     {
      "download": "https://datapottery.com/data/seoul_hospitals_clinics_pharmacies.csv",
      "format": "text/csv",
-     "bytes": 4073011,
-     "sha256": "a6eb3f54eca7fd0539c19d16be403a48b88eb17991eceee99f20d5c4d1e4e924",
+     "bytes": 6723598,
+     "sha256": "918810a847fd897671393692a5fe05d1c598a83ffcc9ad17edc173fb22f62076",
      "rows": 25834,
      "about_en": "",
      "about_ko": "",
@@ -2760,6 +2772,26 @@
        "name": "opened",
        "en": "Opening date",
        "ko": "개설일"
+      },
+      {
+       "name": "gu",
+       "en": "District (gu)",
+       "ko": "구"
+      },
+      {
+       "name": "dong",
+       "en": "Neighbourhood (dong)",
+       "ko": "동"
+      },
+      {
+       "name": "hira_id",
+       "en": "Institution number of HIRA, encrypted. The four health files join on it; empty = no sure match",
+       "ko": "건강보험심사평가원 기관 번호(암호화요양기호). 건강 데이터 네 개를 이 열로 잇는다. 빈칸은 확실한 짝이 없다는 뜻"
+      },
+      {
+       "name": "hira_id_other",
+       "en": "The other number of the 11 places that stand in the source with two numbers",
+       "ko": "같은 기관에 기관 번호가 두 개인 11곳의 다른 번호"
       }
      ]
     }
@@ -2788,14 +2820,16 @@
     "545 places have no phone number, and 1,747 numbers have no area code, as in the source. 166 of these are nationwide numbers such as 1588, which need none.",
     "At 173 places we could not settle whether the position fits the address. 4 positions were wrong in the source and are now approximate: 팜프라자약국 (Eunpyeong-gu), 다온약국 (Gangdong-gu), 하워드마취통증의학과의원 (Seocho-gu), 온누리논현의원 (Gangnam-gu).",
     "6 places have the opening date 1900-01-01. That is probably an empty value, not a real date.",
-    "The type is the legal type, not the medical specialty. Names and addresses are in Korean."
+    "The type is the legal type, not the medical specialty. Names and addresses are in Korean.",
+    "hira_id is the institution number. It joins this file to our opening hours, emergency rooms and new clinics of 2026. The number can change in a later release. 11 places stand in the source under two numbers; they are one row here, with the other number in hira_id_other."
    ],
    "limits_ko": [
     "운영시간은 없습니다. 약국과 종합병원 운영시간은 따로 올린 데이터에 있습니다.",
     "545곳은 전화번호가 없고, 1,747곳은 원자료에 지역번호가 없습니다. 이 중 166곳은 1588처럼 지역번호 없이 거는 전국 번호입니다.",
     "173곳은 위치와 주소가 맞는지 확인하지 못했습니다. 팜프라자약국(은평구), 다온약국(강동구), 하워드마취통증의학과의원(서초구), 온누리논현의원(강남구)은 원자료의 위치가 틀려 대략의 위치로 바꿨습니다.",
     "6곳은 개설일이 1900-01-01입니다. 실제 날짜가 아니라 빈 값으로 보입니다.",
-    "종류는 법에서 나눈 기관 종류이며 진료과목이 아닙니다."
+    "종류는 법에서 나눈 기관 종류이며 진료과목이 아닙니다.",
+    "hira_id는 기관 번호이며, 운영시간·응급실·2026년 새 병원 데이터와 이 열로 연결됩니다. 번호는 다음 자료에서 바뀔 수 있습니다. 원자료에 번호 두 개로 실린 11곳은 한 행으로 합치고, 다른 번호는 hira_id_other에 적었습니다."
    ],
    "sources": [
     {
@@ -2841,8 +2875,8 @@
     {
      "download": "https://datapottery.com/data/seoul_emergency_rooms.csv",
      "format": "text/csv",
-     "bytes": 29544,
-     "sha256": "d865f924ca5ddcf0d79d7fc375c7f0da525581e0a4624c06dda59617d7c86f57",
+     "bytes": 36377,
+     "sha256": "bec30ca78c661d7c61086467826a56d10e3baa627f95e8973aca50499f1cbb38",
      "rows": 75,
      "about_en": "",
      "about_ko": "",
@@ -2956,6 +2990,16 @@
        "name": "fetched",
        "en": "Date fetched",
        "ko": "수집일"
+      },
+      {
+       "name": "hira_id",
+       "en": "Institution number of HIRA, encrypted. The four health files join on it; empty = no sure match",
+       "ko": "건강보험심사평가원 기관 번호(암호화요양기호). 건강 데이터 네 개를 이 열로 잇는다. 빈칸은 확실한 짝이 없다는 뜻"
+      },
+      {
+       "name": "hira_id_basis",
+       "en": "Why the number was given: name_and_place, name_and_phone, address_and_phone (name written another way), address_and_name (same address, name written another way), same_hpid (same hospital in the hours file); empty = no sure match",
+       "ko": "기관 번호를 붙인 근거. name_and_place 이름과 장소, name_and_phone 이름과 전화번호, address_and_phone 주소와 전화번호(이름 표기가 다름), address_and_name 주소가 같고 이름 표기가 다름, same_hpid 운영시간 파일의 같은 병원, 빈칸 확실한 짝이 없음"
       }
      ]
     }
@@ -2990,13 +3034,15 @@
     "No live information: the file does not show free beds, waiting times or whether a hospital is taking patients now.",
     "The phone number for the emergency room is the same as the main number at all 75, so it may not reach the emergency room directly.",
     "Hospital names, classes and addresses are in Korean.",
-    "Distances to stations are straight lines, not walking routes. Two hospitals have no station within 1 km."
+    "Distances to stations are straight lines, not walking routes. Two hospitals have no station within 1 km.",
+    "hira_id joins this file to our list of hospitals, clinics and pharmacies in Seoul: 74 of 75 rows. It is empty in 1 row without a sure match, which does not mean the place has closed. The number can change in a later release."
    ],
    "limits_ko": [
     "응급 상황에서는 119에 전화하세요. 이 파일은 급할 때 갈 병원을 고르는 용도가 아닙니다.",
     "실시간 정보가 없습니다. 빈 병상, 대기 시간, 지금 환자를 받는지는 나오지 않습니다.",
     "응급실 전화번호가 75곳 모두 대표 번호와 같습니다. 응급실로 바로 연결되지 않을 수 있습니다.",
-    "역까지의 거리는 직선거리이며 걷는 거리가 아닙니다. 2곳은 1km 안에 역이 없습니다."
+    "역까지의 거리는 직선거리이며 걷는 거리가 아닙니다. 2곳은 1km 안에 역이 없습니다.",
+    "hira_id로 서울 병원·의원·약국 명단과 연결됩니다. 75행 중 74행이 연결되고, 1행은 확실한 짝을 찾지 못해 비워 두었습니다. 문을 닫았다는 뜻은 아닙니다. 번호는 다음 자료에서 바뀔 수 있습니다."
    ],
    "sources": [
     {
@@ -3054,8 +3100,8 @@
     {
      "download": "https://datapottery.com/data/seoul_new_clinics_2026.csv",
      "format": "text/csv",
-     "bytes": 525126,
-     "sha256": "d406eda5a3fc22b9a647d850d459a93323eaef89a5fc1b23cc5fd2d2d22b764e",
+     "bytes": 621443,
+     "sha256": "8e4fdbc93e1ad41d3e4293887a6e7a7aa3b9f1fa34605b6408352349812e6a38",
      "rows": 1189,
      "about_en": "",
      "about_ko": "",
@@ -3154,6 +3200,11 @@
        "name": "licence",
        "en": "Licence",
        "ko": "이용 조건"
+      },
+      {
+       "name": "hira_id",
+       "en": "Institution number of HIRA, encrypted; the same column joins the register, the opening hours and the emergency rooms",
+       "ko": "건강보험심사평가원 기관 번호(암호화). 병원·의원·약국 명단, 운영시간, 응급실 파일과 이 열로 잇는다"
       }
      ]
     }
@@ -3186,12 +3237,14 @@
    "limits_en": [
     "1,189 is not the number of new places. 815 were not on the list at the end of 2025; the other rows moved or changed registration. See status_end_2025.",
     "Places that opened or closed after September 2026 are not in the file.",
-    "Pharmacies have no departments."
+    "Pharmacies have no departments.",
+    "hira_id joins this file to our list of hospitals, clinics and pharmacies in Seoul. All 1,189 rows are in it. The number can change in a later release."
    ],
    "limits_ko": [
     "1,189곳이 모두 새로 생긴 곳은 아닙니다. 2025년 말 명단에 없던 곳은 815곳이고, 나머지는 옮기거나 등록이 바뀐 곳입니다. status_end_2025 열을 보세요.",
     "2026년 9월 뒤에 열거나 닫은 곳은 나오지 않습니다.",
-    "약국은 진료과목이 없습니다."
+    "약국은 진료과목이 없습니다.",
+    "hira_id로 서울 병원·의원·약국 명단과 연결됩니다. 1,189행 모두 명단에 있습니다. 번호는 다음 자료에서 바뀔 수 있습니다."
    ],
    "sources": [
     {
@@ -3778,8 +3831,8 @@
     {
      "download": "https://datapottery.com/data/seoul_sokcho_cancelled_apartment_sales_2026.csv",
      "format": "text/csv",
-     "bytes": 311442,
-     "sha256": "97f88bc6025d466056b5298ba730b6601d435c9ef18e6be5b3e6a75477209d09",
+     "bytes": 362677,
+     "sha256": "ff97ccf667edfa4c9622f42b85142f51515c458a42017034a0e49f69905a2213",
      "rows": 2022,
      "about_en": "cancelled sales only",
      "about_ko": "취소된 거래만",
@@ -3810,14 +3863,19 @@
        "ko": "지번"
       },
       {
+       "name": "road_name",
+       "en": "Road address",
+       "ko": "도로명 주소"
+      },
+      {
        "name": "apt_name",
        "en": "Apartment complex",
        "ko": "아파트 이름"
       },
       {
-       "name": "apt_dong",
-       "en": "Building number; empty for every cancelled sale",
-       "ko": "동. 해제된 거래에는 모두 비어 있음"
+       "name": "apt_seq",
+       "en": "Complex number; links the sale and rent files",
+       "ko": "단지 번호. 매매 파일과 전월세 파일을 잇는 데 씀"
       },
       {
        "name": "build_year",
@@ -3863,11 +3921,6 @@
        "name": "cancel_date",
        "en": "Cancellation date",
        "ko": "해제 사유 발생일"
-      },
-      {
-       "name": "registration_date",
-       "en": "Date of registration; empty in every row",
-       "ko": "등기일. 모두 비어 있음"
       },
       {
        "name": "fetched_kst",
@@ -4190,8 +4243,8 @@
     {
      "download": "https://datapottery.com/data/kr_product_recalls.csv",
      "format": "text/csv",
-     "bytes": 2985736,
-     "sha256": "6f31609782c5ce105d0daa8dc7ed3348135fcc02393e11e4f1636e95475d18d1",
+     "bytes": 3197132,
+     "sha256": "66b8aff7c523251dab32181153b64d52fb4681353d99c2d570613ff0ca0f3c4b",
      "rows": 4331,
      "about_en": "",
      "about_ko": "",
@@ -4212,9 +4265,19 @@
        "ko": "리콜 종류(명령에따른리콜, 권고에따른리콜, 자발적리콜)"
       },
       {
+       "name": "recall_type_en",
+       "en": "The type in English, added by us",
+       "ko": "리콜 종류의 영어 표기. 우리가 붙임"
+      },
+      {
        "name": "item_group",
        "en": "Official item group",
        "ko": "품목 분류"
+      },
+      {
+       "name": "item_group_en",
+       "en": "The item group in English, added by us",
+       "ko": "품목 분류의 영어 표기. 우리가 붙임"
       },
       {
        "name": "product_name",
@@ -4361,8 +4424,8 @@
     {
      "download": "https://datapottery.com/data/kr_listed_overseas_recalls.zip",
      "format": "application/zip",
-     "bytes": 4794742,
-     "sha256": "618021153cd5c956fad309c8f5013de0855aeeac8499e62d9b0b4e6ebab29271",
+     "bytes": 4927944,
+     "sha256": "41d14e3efbffc9100962ff534043a612670b04b4a017462802023b8a963d5d59",
      "rows": 34529,
      "about_en": "",
      "about_ko": "",
@@ -4384,18 +4447,38 @@
       },
       {
        "name": "country",
-       "en": "Country that published the recall",
-       "ko": "공표 국가"
+       "en": "Country that published the recall, as in the source; two countries appear under two spellings",
+       "ko": "공표 국가. 원자료 그대로라 같은 나라가 두 가지로 적힌 경우가 있음"
+      },
+      {
+       "name": "country_code",
+       "en": "Two-letter country code (ISO 3166-1); use it to count by country",
+       "ko": "공표 국가의 두 글자 코드(ISO 3166-1). 나라별로 셀 때 씀"
+      },
+      {
+       "name": "country_en",
+       "en": "Name of the country in English",
+       "ko": "공표 국가의 영어 이름"
       },
       {
        "name": "authority",
-       "en": "Authority that published it",
-       "ko": "공표 기관"
+       "en": "Authority that published it, as in the source; some appear under several spellings",
+       "ko": "공표 기관. 원자료 그대로라 같은 기관이 여러 가지로 적힌 경우가 있음"
+      },
+      {
+       "name": "authority_en",
+       "en": "Authority in English, one name for each body",
+       "ko": "공표 기관의 영어 이름. 같은 기관은 하나로 맞춤"
       },
       {
        "name": "recall_type",
        "en": "Type of recall",
        "ko": "리콜 종류"
+      },
+      {
+       "name": "recall_type_en",
+       "en": "The type in English, added by us",
+       "ko": "리콜 종류의 영어 표기. 우리가 붙임"
       },
       {
        "name": "product_name",
@@ -4479,13 +4562,15 @@
     "Only recalls that Korea listed, not every foreign recall.",
     "A product recalled in several countries has several rows.",
     "The Korean texts are the agency's own summaries and can differ from the original.",
-    "17,532 rows have no address of the original. Rows listed up to 2019 never have one; since 2024 almost all do."
+    "17,532 rows have no address of the original. Rows listed up to 2019 never have one; since 2024 almost all do.",
+    "Count by country with country_code. In country, the Netherlands and Cyprus each appear under two spellings."
    ],
    "limits_ko": [
     "한국이 목록에 올린 것만 있습니다. 해외 리콜 전체가 아닙니다.",
     "같은 제품이 여러 나라에서 리콜되면 여러 행입니다.",
     "한국어 설명은 기관이 정리한 글이라 원문과 다를 수 있습니다.",
-    "17,532행에는 원문 주소가 없습니다. 2019년까지 등록된 행에는 모두 없고, 2024년부터는 거의 다 있습니다."
+    "17,532행에는 원문 주소가 없습니다. 2019년까지 등록된 행에는 모두 없고, 2024년부터는 거의 다 있습니다.",
+    "나라별로 셀 때는 country_code를 쓰세요. country에는 네덜란드와 키프로스가 두 가지 표기로 적혀 있습니다."
    ],
    "sources": [
     {
