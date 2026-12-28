@@ -8,17 +8,17 @@
    "id": "seoul-station-keys",
    "title_en": "Seoul station name key: match every spelling to one station",
    "title_ko": "서울 지하철역 이름 연결표: 표기가 달라도 같은 역 찾기",
-   "description_en": "One row is one Korean spelling of a station name in one source: 1,854 rows with 642 different spellings of 404 stations in Seoul and the surrounding area. Every spelling points to one station_key, and the station numbers from the national standard data are included. Use it to join station files that write names differently.",
-   "description_ko": "한 행은 자료 하나에 적힌 역 이름 표기 하나입니다. 서울과 수도권 404개 역의 서로 다른 표기 642가지가 1,854행에 들어 있습니다. 표기마다 역 하나를 가리키는 station_key가 있고, 전국 표준데이터의 역번호도 함께 있습니다. 역 이름을 다르게 적은 자료들을 연결할 때 씁니다.",
+   "description_en": "One row is one Korean spelling of a station name in one source: 1,908 rows with 696 different spellings of 440 stations in Seoul and the surrounding area. Every spelling points to one station_key, and the station numbers from the national standard data are included. Use it to join station files that write names differently.",
+   "description_ko": "한 행은 자료 하나에 적힌 역 이름 표기 하나입니다. 서울과 수도권 440개 역의 서로 다른 표기 696가지가 1,908행에 들어 있습니다. 표기마다 역 하나를 가리키는 station_key가 있고, 전국 표준데이터의 역번호도 함께 있습니다. 역 이름을 다르게 적은 자료들을 연결할 때 씁니다.",
    "page_en": "https://datapottery.com/en/data/seoul-station-keys/",
    "page_ko": "https://datapottery.com/ko/data/seoul-station-keys/",
    "files": [
     {
      "download": "https://datapottery.com/data/station_aliases.csv",
      "format": "text/csv",
-     "bytes": 331428,
-     "sha256": "9cbf493c0887b1fb89e6101118f227f0cd9610f8e2a31458d856ec798e210815",
-     "rows": 1854,
+     "bytes": 349605,
+     "sha256": "4f87d726813317fce2dc1038024c75ac3d7be5dfce0552b99eeb88243b03a425",
+     "rows": 1908,
      "about_en": "",
      "about_ko": "",
      "columns": [
@@ -49,8 +49,8 @@
       },
       {
        "name": "source",
-       "en": "standard, official, timetable: spelling in that official file. renamed: former or new name. card: our key. search: search form made by us",
-       "ko": "standard·official·timetable은 해당 공식 자료의 표기, renamed는 바뀐 이름, card는 저희 키, search는 저희가 만든 검색용 표기"
+       "en": "standard, official, timetable: spelling in that official file. renamed: former or new name. card: our key. search: search form made by us. The main row of a station (role = primary) is card, or standard for the 36 stations without a station card",
+       "ko": "standard·official·timetable은 해당 공식 자료의 표기, renamed는 바뀐 이름, card는 저희 키, search는 저희가 만든 검색용 표기. 역마다 대표 행(role = primary)은 card이고, 역 카드가 없는 36개 역만 standard"
       },
       {
        "name": "role",
@@ -118,8 +118,8 @@
     {
      "date": "2026-12-28",
      "file": "station_aliases.csv",
-     "ko": "옛 이름 등 16행을 더해 1,838행에서 1,854행이 됐습니다. 역마다 위치(위도, 경도, 출처)와 일본어·중국어 이름 열을 넣고, 비어 있던 영어 이름 404행을 채웠습니다.",
-     "en": "16 rows added, mostly former names: 1,838 to 1,854. New columns with the position of each station (latitude, longitude, source) and its Japanese and Chinese names; 404 empty English names filled."
+     "ko": "옛 이름 등 16행을 더해 1,838행에서 1,854행이 됐습니다. 역마다 위치(위도, 경도, 출처)와 일본어·중국어 이름 열을 넣고, 비어 있던 영어 이름 404행을 채웠습니다. 그 뒤 빠져 있던 36개 역의 54행을 더해 1,908행, 440개 역이 됐습니다.",
+     "en": "16 rows added, mostly former names: 1,838 to 1,854. New columns with the position of each station (latitude, longitude, source) and its Japanese and Chinese names; 404 empty English names filled. Later that day 54 rows added for 36 stations that were missing: 1,908 rows, 440 stations."
     },
     {
      "date": "2026-12-28",
@@ -133,11 +133,15 @@
    "limits_en": [
     "Station numbers repeat between cities. Use station_line_ids (number@line) and capital-region stations only.",
     "We compared files, not the signs at the stations.",
+    "36 stations, for example on the Ui-Sinseol and Sillim lines, are only in this file and in the nearest-station columns of other files. Our files of last trains, toilets, lockers and transfers do not cover them.",
+    "There are two stations called 신촌 (Sinchon). The line 2 station has the key 신촌(지하), and the plain name 신촌 leads to it. The Gyeongui-Jungang Line station has the key 신촌(경의중앙선).",
     "Stations that opened after the source dates are missing."
    ],
    "limits_ko": [
     "역번호는 다른 도시의 역과 겹칩니다. 수도권 역에만, 노선까지 적힌 station_line_ids로 연결하세요.",
     "자료끼리 비교한 결과이며 역 간판을 확인하지는 않았습니다.",
+    "우이신설선, 신림선 등의 36개 역은 이 표와 다른 파일의 가까운 역 칸에만 있습니다. 막차, 화장실, 보관함, 환승 파일에는 없습니다.",
+    "신촌역은 두 곳입니다. 2호선 역의 키는 '신촌(지하)'이고 '신촌'으로 찾으면 이 역이 나옵니다. 경의중앙선 역의 키는 '신촌(경의중앙선)'입니다.",
     "자료 날짜 뒤에 문을 연 역은 없습니다."
    ],
    "sources": [
@@ -2837,8 +2841,8 @@
     {
      "download": "https://datapottery.com/data/seoul_emergency_rooms.csv",
      "format": "text/csv",
-     "bytes": 28239,
-     "sha256": "b99adcbe9a5258b05d3247d873c27801ebe636dfcec8508e560c6128c5950db6",
+     "bytes": 29544,
+     "sha256": "d865f924ca5ddcf0d79d7fc375c7f0da525581e0a4624c06dda59617d7c86f57",
      "rows": 75,
      "about_en": "",
      "about_ko": "",
@@ -2892,6 +2896,11 @@
        "name": "lon",
        "en": "Longitude",
        "ko": "경도"
+      },
+      {
+       "name": "station_key",
+       "en": "Station card name; key for joining files",
+       "ko": "역 카드 이름 (다른 파일과 잇는 키)"
       },
       {
        "name": "nearest_station_ko",
@@ -2964,8 +2973,8 @@
     {
      "date": "2026-12-28",
      "file": "seoul_emergency_rooms.csv",
-     "ko": "병원 2곳(서울아산병원, 여의도성모병원)의 medical_hours_name에서 띄어쓰기가 원자료를 따라 달라졌습니다. 다른 내용은 그대로입니다.",
-     "en": "Two hospitals (Asan Medical Center, Yeouido St. Mary's Hospital): the spacing in medical_hours_name follows the new source file. Nothing else changed."
+     "ko": "병원 2곳(서울아산병원, 여의도성모병원)의 medical_hours_name에서 띄어쓰기가 원자료를 따라 달라졌습니다. 빠져 있던 역을 넣고 다시 계산해 병원 5곳의 가장 가까운 역을 고쳤고, 1km 안의 역 목록은 12곳에서 달라졌습니다. station_key 열도 넣었습니다.",
+     "en": "Two hospitals (Asan Medical Center, Yeouido St. Mary's Hospital): the spacing in medical_hours_name follows the new source file. Stations that were missing are now included: the nearest station is corrected at five hospitals, and the list of stations within 1 km changed at 12. Column station_key added."
     },
     {
      "date": "2026-12-28",
@@ -2981,13 +2990,13 @@
     "No live information: the file does not show free beds, waiting times or whether a hospital is taking patients now.",
     "The phone number for the emergency room is the same as the main number at all 75, so it may not reach the emergency room directly.",
     "Hospital names, classes and addresses are in Korean.",
-    "Distances to stations are straight lines, not walking routes. Three hospitals have no station within 1 km."
+    "Distances to stations are straight lines, not walking routes. Two hospitals have no station within 1 km."
    ],
    "limits_ko": [
     "응급 상황에서는 119에 전화하세요. 이 파일은 급할 때 갈 병원을 고르는 용도가 아닙니다.",
     "실시간 정보가 없습니다. 빈 병상, 대기 시간, 지금 환자를 받는지는 나오지 않습니다.",
     "응급실 전화번호가 75곳 모두 대표 번호와 같습니다. 응급실로 바로 연결되지 않을 수 있습니다.",
-    "역까지의 거리는 직선거리이며 걷는 거리가 아닙니다. 3곳은 1km 안에 역이 없습니다."
+    "역까지의 거리는 직선거리이며 걷는 거리가 아닙니다. 2곳은 1km 안에 역이 없습니다."
    ],
    "sources": [
     {
@@ -3045,8 +3054,8 @@
     {
      "download": "https://datapottery.com/data/seoul_new_clinics_2026.csv",
      "format": "text/csv",
-     "bytes": 510326,
-     "sha256": "68d228b75db8ab6e74731ab8d364df28cbcb047e232a3ab54cc7a73dd769fcfa",
+     "bytes": 525126,
+     "sha256": "d406eda5a3fc22b9a647d850d459a93323eaef89a5fc1b23cc5fd2d2d22b764e",
      "rows": 1189,
      "about_en": "",
      "about_ko": "",
@@ -3112,6 +3121,11 @@
        "ko": "가까운 지하철역"
       },
       {
+       "name": "station_key",
+       "en": "Key of the nearest station, the same in every station file (station_aliases.csv)",
+       "ko": "가까운 역의 키. 모든 역 파일에서 같음 (station_aliases.csv)"
+      },
+      {
        "name": "metres_straight_line",
        "en": "Straight-line distance to the station, m",
        "ko": "역까지 직선거리(m)"
@@ -3154,6 +3168,12 @@
    "cycle_note_en": "",
    "cycle_note_ko": "",
    "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_new_clinics_2026.csv",
+     "ko": "양원한의원의 가까운 역을 신내역에서 양원역으로 고치고, station_key 열을 넣었습니다.",
+     "en": "Nearest station of one clinic (양원한의원) corrected from Sinnae to Yangwon. Column station_key added."
+    },
     {
      "date": "2026-12-28",
      "file": "seoul_new_clinics_2026.csv",
@@ -4511,8 +4531,8 @@
     {
      "download": "https://datapottery.com/data/seoul_bike_stations.csv",
      "format": "text/csv",
-     "bytes": 975719,
-     "sha256": "b286e3b7c5645e53485734efc452b3bdfb6b4cd70b5b4233a4910f808c2bad28",
+     "bytes": 978647,
+     "sha256": "41194cf5904df7baf841fe53e4d23dec096f45823944b3262f366fc4a65b0880",
      "rows": 3253,
      "about_en": "",
      "about_ko": "",
@@ -4623,6 +4643,12 @@
     {
      "date": "2026-12-28",
      "file": "seoul_bike_stations.csv",
+     "ko": "빠져 있던 역을 넣고 다시 계산해 대여소 137곳의 가까운 역을 고치고, 비어 있던 115곳을 채웠습니다.",
+     "en": "Stations that were missing are now included: the nearest subway station is corrected at 137 bike stations and filled at 115 where it was empty."
+    },
+    {
+     "date": "2026-12-28",
+     "file": "seoul_bike_stations.csv",
      "ko": "처음 공개했습니다. 3,253행입니다.",
      "en": "First published, 3,253 rows."
     }
@@ -4634,14 +4660,16 @@
     "485 stations have no foreign-language name, and 29 have an English name but no Japanese or no Chinese one.",
     "15 stations have no dock count and 32 show 0, as published. 3 have no position.",
     "At 28 stations the position does not fit the address. We kept both as published.",
-    "427 stations have no nearest subway station: none lies within 1 km, or the position is missing."
+    "312 stations have no nearest subway station: none lies within 1 km, or the position is missing.",
+    "We use one point per subway station, also where several lines meet. Measured from the platforms of another line, the nearest station would be different for 46 bike stations."
    ],
    "limits_ko": [
     "실시간 정보가 없습니다. 지금 빌릴 수 있는 자전거 수는 나오지 않습니다.",
     "485곳은 외국어 이름이 없고, 29곳은 영어 이름은 있지만 일본어나 중국어 이름이 없습니다.",
     "거치대 수는 15곳이 비어 있고 32곳은 0으로 적혀 있습니다. 원자료 그대로입니다. 3곳은 좌표가 없습니다.",
     "28곳은 좌표와 주소가 서로 맞지 않습니다. 둘 다 원자료 그대로 두었습니다.",
-    "427곳은 가까운 역 칸이 비어 있습니다. 1km 안에 역이 없거나 좌표가 없는 곳입니다."
+    "312곳은 가까운 역 칸이 비어 있습니다. 1km 안에 역이 없거나 좌표가 없는 곳입니다.",
+    "환승역도 위치를 한 점으로만 잡았습니다. 다른 노선 쪽 위치에서 재면 대여소 46곳은 가까운 역이 달라집니다."
    ],
    "sources": [
     {
@@ -5059,8 +5087,8 @@
     {
      "download": "https://datapottery.com/data/seoul_public_wifi.zip",
      "format": "application/zip",
-     "bytes": 451091,
-     "sha256": "b7c273a7970723475f4adae8707d998a50e65720245fefa048fa83dba5a06987",
+     "bytes": 457455,
+     "sha256": "589f6b312a02b0948ab3e2dff90ff527f5f2c2b437b73b9cf932667db9373329",
      "rows": 26599,
      "about_en": "",
      "about_ko": "",
@@ -5166,8 +5194,8 @@
     {
      "date": "2026-12-28",
      "file": "seoul_public_wifi.zip",
-     "ko": "2026년 12월 28일 자료로 바꿨습니다. 536대가 늘고 232대가 빠져 26,295행에서 26,599행이 됐습니다. 269대는 좌표가 달라졌습니다. 원자료의 표기가 바뀌어 10,471행의 installer_ko가 '자치구'에서 '자치구(AP)'로 바뀌었습니다.",
-     "en": "Replaced with the data of 28 December 2026. 536 access points added and 232 gone, 26,295 to 26,599 rows. 269 have another position. The source now writes one label another way: installer_ko went from 자치구 to 자치구(AP) in 10,471 rows."
+     "ko": "2026년 12월 28일 자료로 바꿨습니다. 536대가 늘고 232대가 빠져 26,295행에서 26,599행이 됐습니다. 269대는 좌표가 달라졌습니다. 원자료의 표기가 바뀌어 10,471행의 installer_ko가 '자치구'에서 '자치구(AP)'로 바뀌었습니다. 빠져 있던 역을 넣고 다시 계산해 1,002행의 가까운 역을 고치고, 비어 있던 1,100행을 채웠습니다.",
+     "en": "Replaced with the data of 28 December 2026. 536 access points added and 232 gone, 26,295 to 26,599 rows. 269 have another position. The source now writes one label another way: installer_ko went from 자치구 to 자치구(AP) in 10,471 rows. Stations that were missing are now included: the nearest station is corrected in 1,002 rows and filled in 1,100 rows where it was empty."
     },
     {
      "date": "2026-12-28",
@@ -5183,15 +5211,17 @@
     "The file does not show whether an access point works now, or how fast it is.",
     "39 rows have no position. At 162 the position does not fit the place or the district; see the column point_check.",
     "250 access points are outside Seoul; see the column in_seoul.",
-    "4,260 rows have no nearest station: none lies within 1 km, or the position is missing.",
-    "Place names are in Korean."
+    "3,160 rows have no nearest station: none lies within 1 km, or the position is missing.",
+    "Place names are in Korean.",
+    "We use one point per subway station, also where several lines meet. Measured from the platforms of another line, the nearest station would be different for 385 rows."
    ],
    "limits_ko": [
     "한 행은 장소가 아니라 공유기 한 대입니다. 큰 건물 하나에 여러 대가 있습니다.",
     "지금 작동하는지, 속도가 얼마인지는 나오지 않습니다.",
     "39행은 위치가 없고, 162행은 위치가 설치 장소나 구와 맞지 않습니다. point_check 열에 표시했습니다.",
     "250대는 서울 밖에 있습니다. in_seoul 열에 표시했습니다.",
-    "4,260행은 가까운 역 칸이 비어 있습니다. 1km 안에 역이 없거나 위치가 없는 경우입니다."
+    "3,160행은 가까운 역 칸이 비어 있습니다. 1km 안에 역이 없거나 위치가 없는 경우입니다.",
+    "환승역도 위치를 한 점으로만 잡았습니다. 다른 노선 쪽 위치에서 재면 385행은 가까운 역이 달라집니다."
    ],
    "sources": [
     {

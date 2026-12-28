@@ -165,7 +165,7 @@ const $=id=>document.getElementById(id);
 function lang(l){L=l;try{localStorage.setItem('sft_lang',l)}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
  $('q').placeholder=T[l].q;$('q').setAttribute('aria-label',T[l].q);$('fi').textContent=T[l].fi;$('more').textContent=T[l].more;draw()}
 function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,nr=0,o='';
- for(const s of D){if(q&&!s.slice(0,4).some(x=>String(x).toLowerCase().includes(q)))continue;const R=only?s[4].filter(r=>!r[3]):s[4];if(!R.length)continue;n++;nr+=R.length;if(n>lim)continue;
+ for(const s of D){if(q&&![...s.slice(0,4),(window.__SK||{})[s[0]]||''].some(x=>String(x).toLowerCase().includes(q)))continue;const R=only?s[4].filter(r=>!r[3]):s[4];if(!R.length)continue;n++;nr+=R.length;if(n>lim)continue;
   const nm=L==='ko'?`<span lang="ko">${esc(s[0])}</span>`:L==='ja'?`<span lang="ja">${esc(s[2]||s[1])}</span>`:L==='zh'?`<span lang="zh-Hans">${esc(s[3]||s[1])}</span>`:esc(s[1]);
   const sub=L==='ko'?esc(s[1]):`<span lang="ko">${esc(s[0])}</span>${L==='en'?'':' · '+esc(s[1])}`;
   o+=`<section class="st"><h3>${nm}</h3><div class="sub">${sub} · ${esc(t.rt(R.length))}</div>`+R.map(r=>`<details><summary>${badge(r[0])}<span lang="ko">${esc(r[0])}</span> → ${badge(r[1])}<span lang="ko">${esc(r[1])}</span> <span class="tag">${esc(t.st(r[2]))}</span>${r[3]?` <span class="tag lift">${esc(t.lift)}</span>`:''}</summary><div class="sub">${esc(t.ko)}${r[4]?' · '+esc(t.wc):''}</div><ol lang="ko">${r[5].split(' | ').map(x=>`<li>${esc(x)}</li>`).join('')}</ol></details>`).join('')+`</section>`}
