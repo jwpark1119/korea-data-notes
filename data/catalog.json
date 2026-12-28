@@ -2597,6 +2597,12 @@
    "cycle_note_ko": "",
    "changes": [
     {
+     "date": "2026-12-28",
+     "file": "medical_hours_public.csv",
+     "ko": "2026년 12월 28일 자료로 바꿨습니다. 약국 6곳이 늘어 5,705행에서 5,711행이 됐고, 19곳의 운영시간이 달라졌습니다. 국립중앙의료원 목록에서 빠진 7곳은 이제 서울시 목록의 시간을 씁니다.",
+     "en": "Replaced with the data of 28 December 2026. Six pharmacies added, 5,705 to 5,711 rows, and hours changed at 19. Seven pharmacies are no longer in the National Medical Center's list; their hours now come from Seoul's list."
+    },
+    {
      "date": "2026-12-25",
      "file": "medical_hours_public.csv",
      "ko": "약국 5곳의 위치를 고치고, 위치 메모 열을 넣었습니다. 운영시간은 그대로입니다.",
@@ -2955,6 +2961,12 @@
    "cycle_note_en": "",
    "cycle_note_ko": "",
    "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_emergency_rooms.csv",
+     "ko": "병원 2곳(서울아산병원, 여의도성모병원)의 medical_hours_name에서 띄어쓰기가 원자료를 따라 달라졌습니다. 다른 내용은 그대로입니다.",
+     "en": "Two hospitals (Asan Medical Center, Yeouido St. Mary's Hospital): the spacing in medical_hours_name follows the new source file. Nothing else changed."
+    },
     {
      "date": "2026-12-28",
      "file": "seoul_emergency_rooms.csv",
@@ -4822,8 +4834,8 @@
     {
      "date": "2026-12-28",
      "file": "seoul_visitseoul_places.csv",
-     "ko": "버스를 타고 가는 38곳(173행)의 station_m을 비웠습니다. 역이 아니라 버스 정류장에서 잰 거리였습니다.",
-     "en": "station_m emptied for 38 places reached by bus (173 rows): the distance was measured from the bus stop, not from the station."
+     "ko": "새 장소 40곳(165행)을 더해 11,077행에서 11,242행이 됐고, 빠진 곳은 없습니다. 장소 34곳은 페이지 주소, 운영시간, 메뉴, 이름 등이 달라졌습니다. 버스를 타고 가는 38곳(173행)은 station_m을 비웠습니다. 역이 아니라 버스 정류장에서 잰 거리였습니다. 1,497행은 태그 순서도 바뀌었습니다.",
+     "en": "40 new places (165 rows), 11,077 to 11,242 rows; none gone. Details such as page address, opening hours, menu or name changed for 34 places. station_m emptied for 38 places reached by bus (173 rows): the distance was measured from the bus stop, not from the station. In 1,497 rows the tags come in another order."
     },
     {
      "date": "2026-12-28",
@@ -5151,6 +5163,12 @@
    "cycle_note_en": "",
    "cycle_note_ko": "",
    "changes": [
+    {
+     "date": "2026-12-28",
+     "file": "seoul_public_wifi.zip",
+     "ko": "2026년 12월 28일 자료로 바꿨습니다. 536대가 늘고 232대가 빠져 26,295행에서 26,599행이 됐습니다. 269대는 좌표가 달라졌습니다. 원자료의 표기가 바뀌어 10,471행의 installer_ko가 '자치구'에서 '자치구(AP)'로 바뀌었습니다.",
+     "en": "Replaced with the data of 28 December 2026. 536 access points added and 232 gone, 26,295 to 26,599 rows. 269 have another position. The source now writes one label another way: installer_ko went from 자치구 to 자치구(AP) in 10,471 rows."
+    },
     {
      "date": "2026-12-28",
      "file": "seoul_public_wifi.zip",
