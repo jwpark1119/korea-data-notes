@@ -2,7 +2,7 @@
  "name": "Seoul and Korea open data, cleaned and ready to use",
  "publisher": "Data Pottery Studio",
  "url": "https://datapottery.com/en/data/",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "datasets": [
   {
    "id": "seoul-station-keys",
@@ -24,81 +24,108 @@
      "columns": [
       {
        "name": "station_key",
+       "type": "string",
        "en": "Our key for one station, the same in every station file",
        "ko": "역 하나를 가리키는 키. 모든 역 파일에서 같음"
       },
       {
        "name": "station_ids",
+       "type": "string",
+       "separator": " ",
        "en": "Station numbers (not unique nationwide; do not join on them alone)",
        "ko": "역번호 (전국에서 겹치므로 단독 사용 금지)"
       },
       {
        "name": "station_line_ids",
+       "type": "string",
+       "separator": ";",
        "en": "Station number@line name",
        "ko": "역번호@노선명"
       },
       {
        "name": "name_ko",
+       "type": "string",
        "en": "Name (Korean)",
        "ko": "이름"
       },
       {
        "name": "name_key",
+       "type": "string",
        "en": "Name normalised for matching",
        "ko": "비교용으로 정리한 이름"
       },
       {
        "name": "source",
+       "type": "string",
        "en": "standard, official, timetable: spelling in that official file. renamed: former or new name. card: our key. search: search form made by us. The main row of a station (role = primary) is card, or standard for the 36 stations without a station card",
        "ko": "standard·official·timetable은 해당 공식 자료의 표기, renamed는 바뀐 이름, card는 저희 키, search는 저희가 만든 검색용 표기. 역마다 대표 행(role = primary)은 card이고, 역 카드가 없는 36개 역만 standard"
       },
       {
        "name": "role",
+       "type": "string",
+       "values": [
+        "alias",
+        "primary"
+       ],
        "en": "primary name or alias",
        "ko": "대표 이름(primary)·별칭(alias)"
       },
       {
        "name": "field_checked",
+       "type": "boolean",
+       "values": [
+        "no"
+       ],
        "en": "Checked on site",
        "ko": "현장 확인 여부"
       },
       {
        "name": "note",
+       "type": "string",
        "en": "Note",
        "ko": "메모"
       },
       {
        "name": "checked",
+       "type": "date",
        "en": "Date checked",
        "ko": "확인일"
       },
       {
        "name": "name_en",
+       "type": "string",
        "en": "English name: the station's official one on the main row (role = primary); on other rows only where that very name has one",
        "ko": "영어 이름. 대표 이름(role = primary) 행에 역의 공식 영어 이름, 다른 행은 그 이름의 영어 표기가 있을 때만"
       },
       {
        "name": "name_ja",
+       "type": "string",
        "en": "Japanese name, on the main row and a few search rows only",
        "ko": "일본어 이름. 대표 이름 행과 일부 검색용 행에만"
       },
       {
        "name": "name_zh",
+       "type": "string",
        "en": "Chinese name (simplified), on the main row and a few search rows only",
        "ko": "중국어 간체 이름. 대표 이름 행과 일부 검색용 행에만"
       },
       {
        "name": "lat",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Latitude of the station (WGS84), the same on all rows of a station",
        "ko": "역의 위도 (WGS84). 같은 역의 모든 행에 같은 값"
       },
       {
        "name": "lon",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Longitude of the station (WGS84), the same on all rows of a station",
        "ko": "역의 경도 (WGS84). 같은 역의 모든 행에 같은 값"
       },
       {
        "name": "point_source",
+       "type": "string",
        "en": "Source of latitude and longitude",
        "ko": "위도와 경도의 출처"
       }
@@ -108,12 +135,13 @@
    "data_date_en": "2026-06-30 (standard data), 2026-09-01 (timetable)",
    "data_date_ko": "2026-06-30 (표준데이터), 2026-09-01 (시각표)",
    "fetched_at": "2026-12-14 ~ 2026-12-28",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-28",
    "source_cycle_en": "national station standard data: once a year; Seoul Metro station names in several languages: no fixed rhythm; Seoul Metro stations by line: daily; metro timetable: no fixed rhythm (the portal says: irregular, one-off data)",
    "source_cycle_ko": "전국도시철도역사정보표준데이터: 1년마다; 서울교통공사 역명 다국어표기: 정해진 주기 없음; 서울교통공사 노선별 지하철역 정보: 매일; 도시철도 열차운행시각표: 정해진 주기 없음(포털 표기: 수시, 1회성 데이터)",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [],
    "changes": [
     {
      "date": "2026-12-28",
@@ -244,46 +272,55 @@
      "columns": [
       {
        "name": "station_ko_graph",
+       "type": "string",
        "en": "Short station name; every value is in the station name key",
        "ko": "짧은 역 이름. 모두 역 이름 연결표에 있음"
       },
       {
        "name": "station_ko_official",
+       "type": "string",
        "en": "Station name as in the source; every value is in the station name key",
        "ko": "원자료의 역 이름. 모두 역 이름 연결표에 있음"
       },
       {
        "name": "en",
+       "type": "string",
        "en": "Station name (English)",
        "ko": "역 이름 (영어)"
       },
       {
        "name": "ja",
+       "type": "string",
        "en": "Station name (Japanese, katakana)",
        "ko": "역 이름 (일본어 가타카나)"
       },
       {
        "name": "zh",
+       "type": "string",
        "en": "Station name (Chinese)",
        "ko": "역 이름 (중국어)"
       },
       {
        "name": "hanja",
+       "type": "string",
        "en": "Station name (Hanja)",
        "ko": "역 이름 (한자)"
       },
       {
        "name": "lines_seoul_metro",
+       "type": "string",
        "en": "Lines",
        "ko": "노선"
       },
       {
        "name": "basis",
+       "type": "string",
        "en": "Source of the names in this row",
        "ko": "이 행의 이름이 나온 자료"
       },
       {
        "name": "station_key",
+       "type": "string",
        "en": "Station card name; key for joining files",
        "ko": "역 카드 이름 (다른 파일과 잇는 키)"
       }
@@ -293,12 +330,26 @@
    "data_date_en": "2026-06-30 (standard data); other names differ, see the basis column",
    "data_date_ko": "2026-06-30 (표준데이터), 나머지 이름은 basis 열 참고",
    "fetched_at": "2026-12-14 ~ 2026-12-26",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-26",
    "source_cycle_en": "Seoul Metro station names in several languages: no fixed rhythm; Seoul Metro stations by line: daily; national station standard data: once a year",
    "source_cycle_ko": "서울교통공사 역명 다국어표기: 정해진 주기 없음; 서울교통공사 노선별 지하철역 정보: 매일; 전국도시철도역사정보표준데이터: 1년마다",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [
+    {
+     "file": "station_names.csv",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 406,
+     "rows_with_value": 406,
+     "rows_matched": 406
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -444,61 +495,96 @@
      "columns": [
       {
        "name": "station_ko",
+       "type": "string",
        "en": "Station name",
        "ko": "역 이름"
       },
       {
        "name": "station_en",
+       "type": "string",
        "en": "Station name (English)",
        "ko": "역 이름 (영어)"
       },
       {
        "name": "station_en_basis",
+       "type": "string",
        "en": "Basis of the English station name",
        "ko": "영어 역 이름의 근거"
       },
       {
        "name": "line",
+       "type": "string",
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+       ],
        "en": "Line number",
        "ko": "호선 번호"
       },
       {
        "name": "direction_code",
+       "type": "string",
+       "values": [
+        "DOWN",
+        "IN",
+        "OUT",
+        "UP"
+       ],
        "en": "Direction code from the source (UP, DOWN; on the line 2 loop IN or OUT). On line 2, OUT runs from City Hall towards Euljiro 1(il)ga. Use next_station_ko to choose the direction.",
        "ko": "원자료의 방향 코드 (UP, DOWN, 2호선 순환은 IN·OUT). 2호선의 OUT은 시청에서 을지로입구 쪽입니다. 방향은 next_station_ko로 고르세요."
       },
       {
        "name": "next_station_ko",
+       "type": "string",
        "en": "Next station",
        "ko": "다음 역"
       },
       {
        "name": "day_type",
+       "type": "string",
+       "values": [
+        "DAY",
+        "END",
+        "SAT"
+       ],
        "en": "Day type (DAY weekday, SAT Saturday, END Sunday and holidays)",
        "ko": "요일 구분 (DAY 평일, SAT 토요일, END 일요일·공휴일)"
       },
       {
        "name": "rank_from_last",
+       "type": "integer",
        "en": "Rank from the end (1 = last train)",
        "ko": "뒤에서 몇 번째 열차인지 (1 = 막차)"
       },
       {
        "name": "departure_hhmm_24plus",
+       "type": "string",
+       "format": "HH:MM, 24:00 and later is after midnight",
        "en": "Departure time (after midnight as 24:xx or 25:xx)",
        "ko": "출발 시각 (자정 뒤는 24:xx, 25:xx)"
       },
       {
        "name": "destination_ko",
+       "type": "string",
        "en": "Destination",
        "ko": "종착역"
       },
       {
        "name": "destination_en",
+       "type": "string",
        "en": "Destination (English)",
        "ko": "종착역 (영어)"
       },
       {
        "name": "station_key",
+       "type": "string",
        "en": "Station card name; key for joining files",
        "ko": "역 카드 이름 (다른 파일과 잇는 키)"
       }
@@ -508,12 +594,26 @@
    "data_date_en": "2026-09-01",
    "data_date_ko": "2026-09-01",
    "fetched_at": "2026-12-10",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-10",
    "source_cycle_en": "no fixed rhythm (the portal says: irregular, one-off data)",
    "source_cycle_ko": "정해진 주기 없음(포털 표기: 수시, 1회성 데이터)",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [
+    {
+     "file": "last_trains.csv",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 8019,
+     "rows_with_value": 8019,
+     "rows_matched": 8019
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -644,86 +744,146 @@
      "columns": [
       {
        "name": "station_ko",
+       "type": "string",
        "en": "Station name",
        "ko": "역 이름"
       },
       {
        "name": "station_en",
+       "type": "string",
        "en": "Station name (English)",
        "ko": "역 이름 (영어)"
       },
       {
        "name": "station_name_basis",
+       "type": "string",
        "en": "Basis of the station name",
        "ko": "역 이름의 근거"
       },
       {
        "name": "station_ja",
+       "type": "string",
        "en": "Station name (Japanese)",
        "ko": "역 이름 (일본어)"
       },
       {
        "name": "station_zh",
+       "type": "string",
        "en": "Station name (Chinese)",
        "ko": "역 이름 (중국어)"
       },
       {
        "name": "line",
+       "type": "string",
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+       ],
        "en": "Line number",
        "ko": "호선 번호"
       },
       {
        "name": "gate_en",
+       "type": "string",
+       "values": [
+        "Inside fare gates",
+        "Outside fare gates"
+       ],
        "en": "Inside or outside the fare gates (English)",
        "ko": "개찰구 안·밖 (영어)"
       },
       {
        "name": "gate_ja",
+       "type": "string",
+       "values": [
+        "改札内",
+        "改札外"
+       ],
        "en": "Inside or outside the fare gates (Japanese)",
        "ko": "개찰구 안·밖 (일본어)"
       },
       {
        "name": "gate_zh",
+       "type": "string",
+       "values": [
+        "检票口内",
+        "检票口外"
+       ],
        "en": "Inside or outside the fare gates (Chinese)",
        "ko": "개찰구 안·밖 (중국어)"
       },
       {
        "name": "floor",
+       "type": "string",
+       "values": [
+        "1F",
+        "2F",
+        "3F",
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+       ],
        "en": "Floor",
        "ko": "층"
       },
       {
        "name": "near_exit",
+       "type": "string",
        "en": "Nearest exit number",
        "ko": "가까운 출구 번호"
       },
       {
        "name": "position_ko",
+       "type": "string",
        "en": "Position text as published (Korean)",
        "ko": "위치 설명 (원문)"
       },
       {
        "name": "hours",
+       "type": "string",
+       "format": "HH:MM~HH:MM",
        "en": "Hours as published",
        "ko": "이용 시간"
       },
       {
        "name": "accessible_stall",
+       "type": "boolean",
+       "values": [
+        "False",
+        "True"
+       ],
        "en": "Accessible stall",
        "ko": "장애인 화장실 여부"
       },
       {
        "name": "diaper_table",
+       "type": "boolean",
+       "values": [
+        "True"
+       ],
        "en": "Baby-changing table",
        "ko": "기저귀 교환대 여부"
       },
       {
        "name": "emergency_bell",
+       "type": "boolean",
+       "values": [
+        "True"
+       ],
        "en": "Emergency bell",
        "ko": "비상벨 여부"
       },
       {
        "name": "station_key",
+       "type": "string",
        "en": "Station card name; key for joining files",
        "ko": "역 카드 이름 (다른 파일과 잇는 키)"
       }
@@ -740,76 +900,132 @@
      "columns": [
       {
        "name": "station_ko",
+       "type": "string",
        "en": "Station name in Korean",
        "ko": "역 이름"
       },
       {
        "name": "station_en",
+       "type": "string",
        "en": "Station name in English",
        "ko": "영어 역 이름"
       },
       {
        "name": "station_key",
+       "type": "string",
        "en": "Our key for one station, the same in every station file",
        "ko": "역 하나를 가리키는 키. 모든 역 파일에서 같음"
       },
       {
        "name": "line",
+       "type": "string",
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+       ],
        "en": "Line number",
        "ko": "호선"
       },
       {
        "name": "gate",
+       "type": "string",
+       "values": [
+        "inside",
+        "outside"
+       ],
        "en": "Inside or outside the fare gates",
        "ko": "개찰구 안(inside) 또는 밖(outside)"
       },
       {
        "name": "floor",
+       "type": "string",
+       "values": [
+        "1",
+        "2",
+        "3",
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+       ],
        "en": "Floor: B1 is the first basement level, 1F is ground level",
        "ko": "층. B1은 지하 1층, 1F는 지상 1층"
       },
       {
        "name": "near_exit",
+       "type": "string",
        "en": "Nearest exit number",
        "ko": "가까운 출구 번호"
       },
       {
        "name": "position_ko",
+       "type": "string",
        "en": "Position note as published, in Korean",
        "ko": "위치 설명(원자료 그대로)"
       },
       {
        "name": "hours",
+       "type": "string",
+       "format": "HH:MM-HH:MM",
        "en": "Opening hours",
        "ko": "여는 시간"
       },
       {
        "name": "men",
+       "type": "boolean",
+       "values": [
+        "N",
+        "Y"
+       ],
        "en": "Y if there is a changing table in the men's room, N if not",
        "ko": "남자화장실 안에 기저귀 교환대가 있으면 Y, 없으면 N"
       },
       {
        "name": "men_accessible",
+       "type": "boolean",
+       "values": [
+        "N",
+        "Y"
+       ],
        "en": "Y if there is one in the men's accessible toilet, N if not",
        "ko": "남자 장애인화장실에 있으면 Y, 없으면 N"
       },
       {
        "name": "women",
+       "type": "boolean",
+       "values": [
+        "N",
+        "Y"
+       ],
        "en": "Y if there is one in the women's room, N if not",
        "ko": "여자화장실 안에 있으면 Y, 없으면 N"
       },
       {
        "name": "women_accessible",
+       "type": "boolean",
+       "values": [
+        "N",
+        "Y"
+       ],
        "en": "Y if there is one in the women's accessible toilet, N if not",
        "ko": "여자 장애인화장실에 있으면 Y, 없으면 N"
       },
       {
        "name": "data_date",
+       "type": "date",
        "en": "Date of the source data",
        "ko": "원자료의 기준 날짜"
       },
       {
        "name": "source",
+       "type": "string",
        "en": "Source dataset number",
        "ko": "원자료 번호"
       }
@@ -819,12 +1035,38 @@
    "data_date_en": "2026-02-12 (lines 1 to 8), 2026-01-31 (line 9)",
    "data_date_ko": "2026-02-12 (1~8호선), 2026-01-31 (9호선)",
    "fetched_at": "2026-12-11 ~ 2026-12-14",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-14",
    "source_cycle_en": "toilets, lines 1 to 8: no fixed rhythm (the portal says: irregular, one-off data); toilets, line 9 phases 2 and 3: once a year",
    "source_cycle_ko": "1~8호선 화장실: 정해진 주기 없음(포털 표기: 수시, 1회성 데이터); 9호선 2·3단계 화장실: 1년마다",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [
+    {
+     "file": "station_toilets.csv",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 317,
+     "rows_with_value": 317,
+     "rows_matched": 317
+    },
+    {
+     "file": "seoul_station_diaper_tables.csv",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 317,
+     "rows_with_value": 317,
+     "rows_matched": 317
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -973,96 +1215,159 @@
      "columns": [
       {
        "name": "station_key",
+       "type": "string",
        "en": "Our key for one station, the same in every station file",
        "ko": "역 하나를 가리키는 키. 모든 역 파일에서 같음"
       },
       {
        "name": "station_line_ids",
+       "type": "string",
+       "separator": ";",
        "en": "Station number@line name",
        "ko": "역번호@노선명"
       },
       {
        "name": "name_ko",
+       "type": "string",
        "en": "Name (Korean)",
        "ko": "이름"
       },
       {
        "name": "name_en",
+       "type": "string",
        "en": "Name (English)",
        "ko": "이름 (영어)"
       },
       {
        "name": "name_ja",
+       "type": "string",
        "en": "Name (Japanese)",
        "ko": "이름 (일본어)"
       },
       {
        "name": "name_zh",
+       "type": "string",
        "en": "Name (Chinese, simplified)",
        "ko": "이름 (중국어 간체)"
       },
       {
        "name": "operator_ko",
+       "type": "string",
+       "values": [
+        "공항철도주식회사",
+        "네오트랜스주식회사",
+        "서울교통공사",
+        "서울시메트로9호선주식회사",
+        "코레일"
+       ],
        "en": "Operator",
        "ko": "운영 기관"
       },
       {
        "name": "line_ko",
+       "type": "string",
+       "values": [
+        "1호선",
+        "2호선",
+        "3호선",
+        "4호선",
+        "5호선",
+        "6호선",
+        "7호선",
+        "8호선",
+        "9호선",
+        "경의중앙",
+        "공항철도",
+        "신분당선"
+       ],
        "en": "Line name as published",
        "ko": "노선 이름"
       },
       {
        "name": "size_ko",
+       "type": "string",
+       "values": [
+        "기타",
+        "대",
+        "소",
+        "중"
+       ],
        "en": "Size as published (소 small, 중 medium, 대 large, 기타 other)",
        "ko": "크기 (소·중·대·기타)"
       },
       {
        "name": "size_code",
+       "type": "string",
+       "values": [
+        "L",
+        "M",
+        "OTHER",
+        "S"
+       ],
        "en": "Size code (S, M, L)",
        "ko": "크기 코드 (S·M·L)"
       },
       {
        "name": "fee_krw",
+       "type": "integer",
+       "unit": "KRW",
        "en": "Fee (KRW)",
        "ko": "요금 (원)"
       },
       {
        "name": "fee_basis",
+       "type": "string",
        "en": "What the fee covers and how it was checked",
        "ko": "몇 시간 요금인지, 어떻게 확인했는지"
       },
       {
        "name": "fee_source",
+       "type": "string",
        "en": "Source of the fee",
        "ko": "요금의 출처"
       },
       {
        "name": "lockers",
+       "type": "integer",
        "en": "Number of lockers",
        "ko": "보관함 칸 수"
       },
       {
        "name": "banks",
+       "type": "integer",
        "en": "Number of locker banks",
        "ko": "보관함 묶음 수"
       },
       {
        "name": "positions_ko",
+       "type": "string",
+       "separator": " | ",
        "en": "Positions as published",
        "ko": "위치 설명 (원문)"
       },
       {
        "name": "staffed_luggage_15044443",
+       "type": "boolean",
+       "values": [
+        "False",
+        "True"
+       ],
        "en": "Staffed luggage service (amenity file)",
        "ko": "유인 짐 보관 여부 (편의시설 파일)"
       },
       {
        "name": "currency_exchange_kiosk_15044443",
+       "type": "boolean",
+       "values": [
+        "False",
+        "True"
+       ],
        "en": "Currency exchange machine (amenity file)",
        "ko": "무인 환전기 여부 (편의시설 파일)"
       },
       {
        "name": "source",
+       "type": "string",
        "en": "Source",
        "ko": "출처"
       }
@@ -1072,12 +1377,26 @@
    "data_date_en": "2025-09-23 (lockers), 2026-12-16 (Seoul Metro fees)",
    "data_date_ko": "2025-09-23 (보관함), 2026-12-16 (서울교통공사 요금)",
    "fetched_at": "2026-12-15 ~ 2026-12-16",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-16",
    "source_cycle_en": "unattended station facilities: once a year; Seoul Metro amenities: no fixed rhythm (the portal says: irregular, one-off data)",
    "source_cycle_ko": "철도역 무인 편의시설: 1년마다; 서울교통공사 편의시설: 정해진 주기 없음(포털 표기: 수시, 1회성 데이터)",
    "cycle_note_en": "The portal announced the next locker file for 2026-11-13, but on 2026-12-28 the file of 2025-09-23 was still the newest one.",
    "cycle_note_ko": "포털에 적힌 다음 등록 예정일은 2026-11-13이었지만, 2026-12-28에도 2025-09-23 파일이 가장 새 파일이었습니다.",
+   "joins": [
+    {
+     "file": "station_lockers.csv",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 886,
+     "rows_with_value": 886,
+     "rows_matched": 886
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -1228,96 +1547,143 @@
      "columns": [
       {
        "name": "route_no",
+       "type": "string",
        "en": "Route number",
        "ko": "경로 번호"
       },
       {
        "name": "station_key",
+       "type": "string",
        "en": "Our key for one station, the same in every station file",
        "ko": "역 하나를 가리키는 키. 모든 역 파일에서 같음"
       },
       {
        "name": "station_line_ids",
+       "type": "string",
+       "separator": ";",
        "en": "Station number@line name",
        "ko": "역번호@노선명"
       },
       {
        "name": "name_ko",
+       "type": "string",
        "en": "Name (Korean)",
        "ko": "이름"
       },
       {
        "name": "name_en",
+       "type": "string",
        "en": "Name (English)",
        "ko": "이름 (영어)"
       },
       {
        "name": "name_ja",
+       "type": "string",
        "en": "Name (Japanese)",
        "ko": "이름 (일본어)"
       },
       {
        "name": "name_zh",
+       "type": "string",
        "en": "Name (Chinese, simplified)",
        "ko": "이름 (중국어 간체)"
       },
       {
        "name": "operator_ko",
+       "type": "string",
+       "values": [
+        "공항철도주식회사",
+        "김포골드라인에스알에스(주)",
+        "남서울경전철주식회사",
+        "네오트랜스주식회사",
+        "서울교통공사",
+        "서울시메트로9호선주식회사",
+        "우이신설경전철주식회사",
+        "한국철도공사"
+       ],
        "en": "Operator",
        "ko": "운영 기관"
       },
       {
        "name": "line_ko",
+       "type": "string",
        "en": "Line name as published",
        "ko": "노선 이름"
       },
       {
        "name": "from_ko",
+       "type": "string",
        "en": "Platform where you get off",
        "ko": "내리는 승강장 (방면)"
       },
       {
        "name": "to_ko",
+       "type": "string",
        "en": "Platform you change to",
        "ko": "갈아타는 승강장 (방면)"
       },
       {
        "name": "n_steps",
+       "type": "integer",
        "en": "Number of steps",
        "ko": "이동 단계 수"
       },
       {
        "name": "uses",
+       "type": "string",
+       "values": [
+        "elevator",
+        "elevator+wheelchair_lift",
+        "wheelchair_lift"
+       ],
        "en": "elevator, wheelchair_lift or both; empty if the steps name neither",
        "ko": "elevator 엘리베이터, wheelchair_lift 휠체어리프트. 이동 순서에 둘 다 없으면 빈칸"
       },
       {
        "name": "step_free",
+       "type": "boolean",
+       "values": [
+        "True"
+       ],
        "en": "Step-free",
        "ko": "계단 없이 갈 수 있는지"
       },
       {
        "name": "needs_wheelchair_lift",
+       "type": "boolean",
+       "values": [
+        "False",
+        "True"
+       ],
        "en": "Needs a wheelchair platform lift",
        "ko": "휠체어리프트가 필요한지"
       },
       {
        "name": "boards_wheelchair_car",
+       "type": "boolean",
+       "values": [
+        "False",
+        "True"
+       ],
        "en": "True if the last step is boarding at the wheelchair space",
        "ko": "마지막 단계가 휠체어칸 승차이면 True"
       },
       {
        "name": "steps_ko",
+       "type": "string",
+       "separator": " | ",
        "en": "Steps as published (Korean)",
        "ko": "이동 순서 (한국어 원문)"
       },
       {
        "name": "src_rows",
+       "type": "string",
        "en": "Rows in the source file",
        "ko": "원본 행 번호"
       },
       {
        "name": "source",
+       "type": "string",
        "en": "Source",
        "ko": "출처"
       }
@@ -1327,12 +1693,26 @@
    "data_date_en": "2026-08-11",
    "data_date_ko": "2026-08-11",
    "fetched_at": "2026-12-15",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-15",
    "source_cycle_en": "once a year",
    "source_cycle_ko": "1년마다",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [
+    {
+     "file": "step_free_transfers.csv",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 846,
+     "rows_with_value": 846,
+     "rows_matched": 846
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -1455,86 +1835,118 @@
      "columns": [
       {
        "name": "station_key",
+       "type": "string",
        "en": "Our key for one station, the same in every station file",
        "ko": "역 하나를 가리키는 키. 모든 역 파일에서 같음"
       },
       {
        "name": "name_en",
+       "type": "string",
        "en": "Station name in English",
        "ko": "영어 역 이름"
       },
       {
        "name": "line_ko",
+       "type": "string",
        "en": "Line name as published",
        "ko": "노선 이름"
       },
       {
        "name": "exit",
+       "type": "string",
        "en": "Exit number, tidied",
        "ko": "출구 번호(표기를 정리한 값)"
       },
       {
        "name": "exit_raw",
+       "type": "string",
        "en": "Exit number as published",
        "ko": "출구 번호(원자료 그대로)"
       },
       {
        "name": "spaces",
+       "type": "integer",
        "en": "Rack spaces",
        "ko": "거치 대수"
       },
       {
        "name": "own_bicycle_spaces",
+       "type": "integer",
        "en": "Spaces for your own bicycle, without those the note gives to the city's bike share",
        "ko": "내 자전거를 세울 수 있는 대수. 설명에 따릉이라고 적힌 자리는 뺐음"
       },
       {
        "name": "location_ko",
+       "type": "string",
        "en": "Place note as published",
        "ko": "위치 설명 (원문)"
       },
       {
        "name": "counted",
+       "type": "boolean",
+       "values": [
+        "no",
+        "yes"
+       ],
        "en": "Counted in totals",
        "ko": "합계에 넣는 행인지"
       },
       {
        "name": "overlap",
+       "type": "string",
+       "values": [
+        "same",
+        "separate",
+        "unclear"
+       ],
        "en": "Same place as a row of another line: same, separate or unclear",
        "ko": "다른 노선 행과 같은 곳인지: same 같음, separate 다름, unclear 불명확"
       },
       {
        "name": "overlap_with",
+       "type": "string",
        "en": "The row it may overlap with",
        "ko": "겹칠 수 있는 행"
       },
       {
        "name": "ttareungyi",
+       "type": "string",
+       "values": [
+        "not_counted",
+        "only",
+        "part",
+        "unclear"
+       ],
        "en": "Bike-share docks: only, part, not_counted or unclear; empty if the note does not mention them",
        "ko": "따릉이 거치대 여부: only 전부, part 일부, not_counted 대수에 안 넣음, unclear 불명확. 언급이 없으면 빈칸"
       },
       {
        "name": "ttareungyi_spaces",
+       "type": "integer",
        "en": "City bike spaces in the row",
        "ko": "그 행의 따릉이 대수"
       },
       {
        "name": "exit_check",
+       "type": "string",
        "en": "The place note names another exit",
        "ko": "위치 설명의 출구가 다를 때 표시"
       },
       {
        "name": "state_note",
+       "type": "string",
        "en": "Note on closing or removal",
        "ko": "폐쇄·철거 예정 메모"
       },
       {
        "name": "source",
+       "type": "string",
        "en": "Source",
        "ko": "출처"
       },
       {
        "name": "file_date",
+       "type": "date",
        "en": "Date of the source file",
        "ko": "원본 파일 기준일"
       }
@@ -1544,12 +1956,26 @@
    "data_date_en": "2026-11-13",
    "data_date_ko": "2026-11-13",
    "fetched_at": "2026-12-15",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-15",
    "source_cycle_en": "once a year",
    "source_cycle_ko": "1년마다",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [
+    {
+     "file": "seoul_station_bike_racks.csv",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 1191,
+     "rows_with_value": 1191,
+     "rows_matched": 1191
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -1670,121 +2096,147 @@
      "columns": [
       {
        "name": "station_ko",
+       "type": "string",
        "en": "Station name",
        "ko": "역 이름"
       },
       {
        "name": "keys_ko",
+       "type": "json",
        "en": "Names used for the station in other files (JSON)",
        "ko": "다른 파일에서 쓰는 역 이름들 (JSON)"
       },
       {
        "name": "alias_ko",
+       "type": "string",
        "en": "Alias",
        "ko": "다른 이름"
       },
       {
        "name": "name_note",
+       "type": "string",
        "en": "Note on the name",
        "ko": "이름 메모"
       },
       {
        "name": "en",
+       "type": "string",
        "en": "Station name (English)",
        "ko": "역 이름 (영어)"
       },
       {
        "name": "ja",
+       "type": "string",
        "en": "Station name (Japanese, katakana)",
        "ko": "역 이름 (일본어 가타카나)"
       },
       {
        "name": "zh",
+       "type": "string",
        "en": "Station name (Chinese)",
        "ko": "역 이름 (중국어)"
       },
       {
        "name": "hanja",
+       "type": "string",
        "en": "Station name (Hanja)",
        "ko": "역 이름 (한자)"
       },
       {
        "name": "hanja_ja",
+       "type": "string",
        "en": "Station name (kanji, Japanese forms)",
        "ko": "역 이름 (일본식 한자)"
       },
       {
        "name": "name_basis",
+       "type": "string",
        "en": "Basis of the name",
        "ko": "이름의 근거"
       },
       {
        "name": "lines",
+       "type": "json",
        "en": "Lines",
        "ko": "노선"
       },
       {
        "name": "operators",
+       "type": "json",
        "en": "Operators",
        "ko": "운영 기관"
       },
       {
        "name": "address_ko",
+       "type": "string",
        "en": "Address",
        "ko": "주소"
       },
       {
        "name": "phone",
+       "type": "string",
        "en": "Phone",
        "ko": "전화번호"
       },
       {
        "name": "lat",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Latitude",
        "ko": "위도"
       },
       {
        "name": "lon",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Longitude",
        "ko": "경도"
       },
       {
        "name": "toilets",
+       "type": "json",
        "en": "Station toilets (JSON)",
        "ko": "역 화장실 (JSON)"
       },
       {
        "name": "last_trains",
+       "type": "json",
        "en": "Last trains by direction (JSON)",
        "ko": "방향별 막차 (JSON)"
       },
       {
        "name": "arex",
+       "type": "json",
        "en": "Airport railroad first and last trains (JSON)",
        "ko": "공항철도 첫차·막차 (JSON)"
       },
       {
        "name": "facilities",
+       "type": "json",
        "en": "Lockers, lifts and other facilities (JSON)",
        "ko": "보관함·승강기 등 시설 (JSON)"
       },
       {
        "name": "step_free_transfers",
+       "type": "json",
        "en": "Step-free transfer routes (JSON)",
        "ko": "계단 없는 환승 경로 (JSON)"
       },
       {
        "name": "nearby",
+       "type": "json",
        "en": "Places within walking distance (JSON)",
        "ko": "걸어갈 만한 관광지 (JSON)"
       },
       {
        "name": "sources",
+       "type": "json",
        "en": "Sources by item (JSON)",
        "ko": "항목별 출처 (JSON)"
       },
       {
        "name": "gaps",
+       "type": "json",
        "en": "Reasons for missing or doubtful values",
        "ko": "빈 값이나 문제의 이유"
       }
@@ -1794,12 +2246,26 @@
    "data_date_en": "differs by item, see sources in each record",
    "data_date_ko": "항목마다 다름(레코드의 sources에 표시)",
    "fetched_at": "2026-12-10 ~ 2026-12-26",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-26",
    "source_cycle_en": "national station standard data, station toilets, transfer routes: once a year; metro timetable: no fixed rhythm (the portal says: irregular, one-off data)",
    "source_cycle_ko": "전국도시철도역사정보표준데이터, 철도역 화장실, 환승 이동경로: 1년마다; 도시철도 열차운행시각표: 정해진 주기 없음(포털 표기: 수시, 1회성 데이터)",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [
+    {
+     "file": "station_cards.json",
+     "column": "station_ko",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 404,
+     "rows_with_value": 404,
+     "rows_matched": 404
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -2356,244 +2822,368 @@
     {
      "download": "https://datapottery.com/data/medical_hours_public.csv",
      "format": "text/csv",
-     "bytes": 4391214,
-     "sha256": "645773a1873f1bf1a9bcc36703cccc47f95b36cbe7261057c989d56c43db5abb",
+     "bytes": 4391337,
+     "sha256": "256aafdbf1cff0c59cf583afd56a1416ff923fdf0944e3ff2ad0d37ca7730179",
      "rows": 5711,
      "about_en": "",
      "about_ko": "",
      "columns": [
       {
        "name": "hpid",
+       "type": "string",
        "en": "Institution ID (National Medical Center)",
        "ko": "의료기관 ID (국립중앙의료원)"
       },
       {
        "name": "kind",
+       "type": "string",
+       "values": [
+        "약국",
+        "종합병원"
+       ],
        "en": "Pharmacy (약국) or general hospital (종합병원)",
        "ko": "종류 (약국·종합병원)"
       },
       {
        "name": "category",
+       "type": "string",
+       "values": [
+        "약국",
+        "종합병원"
+       ],
        "en": "Category",
        "ko": "분류"
       },
       {
        "name": "name",
+       "type": "string",
        "en": "Name",
        "ko": "이름"
       },
       {
        "name": "address",
+       "type": "string",
        "en": "Address",
        "ko": "주소"
       },
       {
        "name": "lat",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Latitude",
        "ko": "위도"
       },
       {
        "name": "lon",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Longitude",
        "ko": "경도"
       },
       {
        "name": "tel",
+       "type": "string",
        "en": "Phone",
        "ko": "전화번호"
       },
       {
        "name": "er",
+       "type": "boolean",
+       "values": [
+        "yes"
+       ],
        "en": "Emergency room",
        "ko": "응급실 여부"
       },
       {
        "name": "er_class",
+       "type": "string",
+       "values": [
+        "권역응급의료센터",
+        "응급실운영신고기관",
+        "지역응급의료기관",
+        "지역응급의료센터"
+       ],
        "en": "Emergency class",
        "ko": "응급의료기관 종별"
       },
       {
        "name": "mon_open",
+       "type": "string",
+       "format": "HHMM",
        "en": "Monday opening time (HHMM)",
        "ko": "월요일 여는 시각 (HHMM)"
       },
       {
        "name": "mon_close",
+       "type": "string",
+       "format": "HHMM, 2400 and later is after midnight",
        "en": "Monday closing time (HHMM)",
        "ko": "월요일 닫는 시각 (HHMM)"
       },
       {
        "name": "tue_open",
+       "type": "string",
+       "format": "HHMM",
        "en": "Tuesday opening time (HHMM)",
        "ko": "화요일 여는 시각 (HHMM)"
       },
       {
        "name": "tue_close",
+       "type": "string",
+       "format": "HHMM, 2400 and later is after midnight",
        "en": "Tuesday closing time (HHMM)",
        "ko": "화요일 닫는 시각 (HHMM)"
       },
       {
        "name": "wed_open",
+       "type": "string",
+       "format": "HHMM",
        "en": "Wednesday opening time (HHMM)",
        "ko": "수요일 여는 시각 (HHMM)"
       },
       {
        "name": "wed_close",
+       "type": "string",
+       "format": "HHMM, 2400 and later is after midnight",
        "en": "Wednesday closing time (HHMM)",
        "ko": "수요일 닫는 시각 (HHMM)"
       },
       {
        "name": "thu_open",
+       "type": "string",
+       "format": "HHMM",
        "en": "Thursday opening time (HHMM)",
        "ko": "목요일 여는 시각 (HHMM)"
       },
       {
        "name": "thu_close",
+       "type": "string",
+       "format": "HHMM, 2400 and later is after midnight",
        "en": "Thursday closing time (HHMM)",
        "ko": "목요일 닫는 시각 (HHMM)"
       },
       {
        "name": "fri_open",
+       "type": "string",
+       "format": "HHMM",
        "en": "Friday opening time (HHMM)",
        "ko": "금요일 여는 시각 (HHMM)"
       },
       {
        "name": "fri_close",
+       "type": "string",
+       "format": "HHMM, 2400 and later is after midnight",
        "en": "Friday closing time (HHMM)",
        "ko": "금요일 닫는 시각 (HHMM)"
       },
       {
        "name": "sat_open",
+       "type": "string",
+       "format": "HHMM",
        "en": "Saturday opening time (HHMM)",
        "ko": "토요일 여는 시각 (HHMM)"
       },
       {
        "name": "sat_close",
+       "type": "string",
+       "format": "HHMM, 2400 and later is after midnight",
        "en": "Saturday closing time (HHMM)",
        "ko": "토요일 닫는 시각 (HHMM)"
       },
       {
        "name": "sun_open",
+       "type": "string",
+       "format": "HHMM",
        "en": "Sunday opening time (HHMM)",
        "ko": "일요일 여는 시각 (HHMM)"
       },
       {
        "name": "sun_close",
+       "type": "string",
+       "format": "HHMM, 2400 and later is after midnight",
        "en": "Sunday closing time (HHMM)",
        "ko": "일요일 닫는 시각 (HHMM)"
       },
       {
        "name": "hol_open",
+       "type": "string",
+       "format": "HHMM",
        "en": "Public holiday opening time (HHMM)",
        "ko": "공휴일 여는 시각 (HHMM)"
       },
       {
        "name": "hol_close",
+       "type": "string",
+       "format": "HHMM, 2400 and later is after midnight",
        "en": "Public holiday closing time (HHMM)",
        "ko": "공휴일 닫는 시각 (HHMM)"
       },
       {
        "name": "open_sun",
+       "type": "string",
+       "values": [
+        "conflict",
+        "not_listed",
+        "unknown",
+        "yes"
+       ],
        "en": "yes: hours listed. not_listed: no hours listed, may still open. unknown: the source has no such field. conflict: sources disagree",
        "ko": "yes 시간이 등록됨, not_listed 등록 없음(쉰다는 뜻 아님), unknown 자료에 항목이 없음, conflict 자료끼리 다름"
       },
       {
        "name": "open_hol",
+       "type": "string",
+       "values": [
+        "conflict",
+        "not_listed",
+        "unknown",
+        "yes"
+       ],
        "en": "yes: hours listed. not_listed: no hours listed, may still open. unknown: the source has no such field. conflict: sources disagree",
        "ko": "yes 시간이 등록됨, not_listed 등록 없음(쉰다는 뜻 아님), unknown 자료에 항목이 없음, conflict 자료끼리 다름"
       },
       {
        "name": "after_22_days",
+       "type": "string",
+       "separator": " ",
        "en": "Days open after 22:00",
        "ko": "밤 10시 뒤에도 여는 요일"
       },
       {
        "name": "after_22",
+       "type": "string",
+       "values": [
+        "no",
+        "unknown",
+        "yes"
+       ],
        "en": "Open after 22:00",
        "ko": "밤 10시 뒤에도 여는지"
       },
       {
        "name": "note_ko",
+       "type": "string",
        "en": "Note, partly as published",
        "ko": "메모 (원문 포함)"
       },
       {
        "name": "hours_source",
+       "type": "string",
        "en": "Source of the hours",
        "ko": "시간의 출처"
       },
       {
        "name": "source_url",
+       "type": "string",
        "en": "Address of the source page",
        "ko": "출처 페이지 주소"
       },
       {
        "name": "source_updated",
+       "type": "date",
        "en": "Date updated at the source",
        "ko": "원본 갱신일"
       },
       {
        "name": "fetched",
+       "type": "date",
        "en": "Date fetched",
        "ko": "수집일"
       },
       {
        "name": "raw_sha256",
+       "type": "string",
        "en": "Hash of the raw file fetched",
        "ko": "받은 원본 파일의 해시"
       },
       {
        "name": "alt_seoul_openapi",
+       "type": "string",
        "en": "Hours in the Seoul city feed (for comparison)",
        "ko": "서울시 자료의 시간 (비교용)"
       },
       {
        "name": "medical_name",
+       "type": "string",
        "en": "The same place in the HIRA list (15051059): name",
        "ko": "건강보험심사평가원 명단(15051059)에 있는 같은 곳의 이름"
       },
       {
        "name": "medical_kind",
+       "type": "string",
+       "values": [
+        "상급종합",
+        "약국",
+        "종합병원"
+       ],
        "en": "The same place in the HIRA list (15051059): type",
        "ko": "건강보험심사평가원 명단(15051059)에 있는 같은 곳의 종류"
       },
       {
        "name": "medical_lat",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "The same place in the HIRA list (15051059): latitude",
        "ko": "건강보험심사평가원 명단(15051059)에 있는 같은 곳의 위도"
       },
       {
        "name": "medical_lon",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "The same place in the HIRA list (15051059): longitude",
        "ko": "건강보험심사평가원 명단(15051059)에 있는 같은 곳의 경도"
       },
       {
        "name": "medical_match",
+       "type": "string",
+       "values": [
+        "name+addr",
+        "name+coord",
+        "name+coord_addr_diff",
+        "none"
+       ],
        "en": "How the two records were matched; none = no match",
        "ko": "두 기록을 이은 방법. none은 짝을 찾지 못함"
       },
       {
        "name": "match_dist_m",
+       "type": "integer",
+       "unit": "m",
        "en": "Distance between the linked records (m)",
        "ko": "이은 두 기록의 거리 (m)"
       },
       {
        "name": "match_addr_same",
+       "type": "boolean",
+       "values": [
+        "no",
+        "yes"
+       ],
        "en": "Same address",
        "ko": "주소가 같은지"
       },
       {
        "name": "coord_note",
+       "type": "string",
        "en": "Note on the point",
        "ko": "좌표 메모"
       },
       {
        "name": "hira_id",
+       "type": "string",
        "en": "Institution number of HIRA, encrypted. The four health files join on it; empty = no sure match",
        "ko": "건강보험심사평가원 기관 번호(암호화요양기호). 건강 데이터 네 개를 이 열로 잇는다. 빈칸은 확실한 짝이 없다는 뜻"
       },
       {
        "name": "hira_id_basis",
+       "type": "string",
+       "values": [
+        "address_and_name",
+        "address_and_phone",
+        "name_and_phone",
+        "name_and_place"
+       ],
        "en": "Why the number was given: name_and_place, name_and_phone, address_and_phone (name written another way), address_and_name (same address, name written another way), same_hpid (same hospital in the hours file); empty = no sure match",
        "ko": "기관 번호를 붙인 근거. name_and_place 이름과 장소, name_and_phone 이름과 전화번호, address_and_phone 주소와 전화번호(이름 표기가 다름), address_and_name 주소가 같고 이름 표기가 다름, same_hpid 운영시간 파일의 같은 병원, 빈칸 확실한 짝이 없음"
       }
@@ -2603,12 +3193,26 @@
    "data_date_en": "as listed on 2026-12-28",
    "data_date_ko": "2026-12-28 등록 내용",
    "fetched_at": "2026-12-28",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-28",
    "source_cycle_en": "continuous (the portal says: real time)",
    "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [
+    {
+     "file": "medical_hours_public.csv",
+     "column": "hira_id",
+     "to_dataset": "seoul-hospitals-clinics-pharmacies",
+     "to_file": "seoul_hospitals_clinics_pharmacies.csv",
+     "to_column": "hira_id",
+     "to_rows": "all",
+     "to_is_unique": true,
+     "rows": 5711,
+     "rows_with_value": 5560,
+     "rows_matched": 5560
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -2636,7 +3240,7 @@
     "Pharmacies enter their own hours and can change them. Call before you go. In an emergency call 119.",
     "181 rows for Sunday and 103 for holidays are marked conflict because the sources disagree.",
     "195 pharmacies have weekday and Saturday hours only.",
-    "Closing times after midnight continue past 2400: 2500 is 01:00 the next day.",
+    "Closing times after midnight continue past 2400: 2500 is 01:00 the next day. The Sunday closing time 0200 of one pharmacy (C1101626) is kept as published: we cannot tell whether it means 2 a.m. or 2 p.m.",
     "hira_id joins this file to our list of hospitals, clinics and pharmacies in Seoul: 5,560 of 5,711 rows. It is empty in 151 rows without a sure match, which does not mean the place has closed. The number can change in a later release."
    ],
    "limits_ko": [
@@ -2644,7 +3248,7 @@
     "약국이 직접 등록한 시간이라 바뀔 수 있습니다. 가기 전에 전화로 확인하세요. 응급 상황은 119입니다.",
     "일요일 181행, 공휴일 103행은 자료끼리 달라서 conflict로 표시했습니다.",
     "약국 195곳은 평일과 토요일 시간만 있습니다.",
-    "자정을 넘겨 닫는 시각은 2400을 넘겨 적습니다. 2500은 다음 날 01:00입니다.",
+    "자정을 넘겨 닫는 시각은 2400을 넘겨 적습니다. 2500은 다음 날 01:00입니다. 상산약국(C1101626)의 일요일 마감 0200은 새벽 2시인지 오후 2시인지 알 수 없어 원자료 그대로 두었습니다.",
     "hira_id로 서울 병원·의원·약국 명단과 연결됩니다. 5,711행 중 5,560행이 연결되고, 151행은 확실한 짝을 찾지 못해 비워 두었습니다. 문을 닫았다는 뜻은 아닙니다. 번호는 다음 자료에서 바뀔 수 있습니다."
    ],
    "sources": [
@@ -2735,61 +3339,80 @@
      "columns": [
       {
        "name": "category_ko",
+       "type": "string",
+       "values": [
+        "병원급",
+        "약국",
+        "의원급"
+       ],
        "en": "Category: hospital level (병원급), clinic level (의원급), pharmacy (약국)",
        "ko": "분류 (병원급·의원급·약국)"
       },
       {
        "name": "name_ko",
+       "type": "string",
        "en": "Name (Korean)",
        "ko": "이름"
       },
       {
        "name": "type_ko",
+       "type": "string",
        "en": "Type of institution (Korean)",
        "ko": "의료기관 종별"
       },
       {
        "name": "address_ko",
+       "type": "string",
        "en": "Address",
        "ko": "주소"
       },
       {
        "name": "lat",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Latitude",
        "ko": "위도"
       },
       {
        "name": "lon",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Longitude",
        "ko": "경도"
       },
       {
        "name": "phone",
+       "type": "string",
        "en": "Phone",
        "ko": "전화번호"
       },
       {
        "name": "opened",
+       "type": "date",
        "en": "Opening date",
        "ko": "개설일"
       },
       {
        "name": "gu",
+       "type": "string",
        "en": "District (gu)",
        "ko": "구"
       },
       {
        "name": "dong",
+       "type": "string",
        "en": "Neighbourhood (dong)",
        "ko": "동"
       },
       {
        "name": "hira_id",
+       "type": "string",
        "en": "Institution number of HIRA, encrypted. The four health files join on it; empty = no sure match",
        "ko": "건강보험심사평가원 기관 번호(암호화요양기호). 건강 데이터 네 개를 이 열로 잇는다. 빈칸은 확실한 짝이 없다는 뜻"
       },
       {
        "name": "hira_id_other",
+       "type": "string",
        "en": "The other number of the 11 places that stand in the source with two numbers",
        "ko": "같은 기관에 기관 번호가 두 개인 11곳의 다른 번호"
       }
@@ -2799,12 +3422,13 @@
    "data_date_en": "2026-09-30",
    "data_date_ko": "2026-09-30",
    "fetched_at": "2026-12-11",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-11",
    "source_cycle_en": "every three months",
    "source_cycle_ko": "3개월마다",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [],
    "changes": [
     {
      "date": "2026-12-28",
@@ -2889,121 +3513,175 @@
      "columns": [
       {
        "name": "hpid",
+       "type": "string",
        "en": "Institution ID (National Medical Center)",
        "ko": "의료기관 ID (국립중앙의료원)"
       },
       {
        "name": "name",
+       "type": "string",
        "en": "Name",
        "ko": "이름"
       },
       {
        "name": "er_class_code",
+       "type": "string",
+       "values": [
+        "G001",
+        "G006",
+        "G007",
+        "G009"
+       ],
        "en": "Emergency class code",
        "ko": "응급의료기관 종별 코드"
       },
       {
        "name": "er_class",
+       "type": "string",
+       "values": [
+        "권역응급의료센터",
+        "응급실운영신고기관",
+        "지역응급의료기관",
+        "지역응급의료센터"
+       ],
        "en": "Class, in Korean: 권역응급의료센터 regional emergency medical center, 지역응급의료센터 local emergency medical center, 지역응급의료기관 local emergency medical institution, 응급실운영신고기관 registered as running an emergency room",
        "ko": "응급의료기관 종류. 네 가지이며 권역응급의료센터가 가장 큰 단계"
       },
       {
        "name": "address",
+       "type": "string",
        "en": "Address",
        "ko": "주소"
       },
       {
        "name": "gu",
+       "type": "string",
        "en": "District (gu)",
        "ko": "구"
       },
       {
        "name": "tel_main",
+       "type": "string",
        "en": "Main phone",
        "ko": "대표 전화"
       },
       {
        "name": "tel_er",
+       "type": "string",
        "en": "Emergency room phone. In this data the same as the main phone at all 75",
        "ko": "응급실 전화. 이 자료에서는 75곳 모두 대표 전화와 같음"
       },
       {
        "name": "lat",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Latitude",
        "ko": "위도"
       },
       {
        "name": "lon",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Longitude",
        "ko": "경도"
       },
       {
        "name": "station_key",
+       "type": "string",
        "en": "Station card name; key for joining files",
        "ko": "역 카드 이름 (다른 파일과 잇는 키)"
       },
       {
        "name": "nearest_station_ko",
+       "type": "string",
        "en": "Nearest station (Korean)",
        "ko": "가장 가까운 역"
       },
       {
        "name": "nearest_station_en",
+       "type": "string",
        "en": "Nearest station (English)",
        "ko": "가장 가까운 역 (영어)"
       },
       {
        "name": "nearest_station_lines",
+       "type": "string",
        "en": "Lines at that station",
        "ko": "그 역의 노선"
       },
       {
        "name": "nearest_station_m",
+       "type": "integer",
+       "unit": "m",
        "en": "Straight line to that station (m)",
        "ko": "그 역까지 직선거리 (m)"
       },
       {
        "name": "stations_1km_n",
+       "type": "integer",
        "en": "Stations within 1 km, straight line",
        "ko": "직선 1km 안 역 수"
       },
       {
        "name": "stations_1km",
+       "type": "string",
+       "separator": "; ",
        "en": "Stations within 1 km with metres",
        "ko": "직선 1km 안 역과 거리"
       },
       {
        "name": "medical_hours_match",
+       "type": "boolean",
+       "values": [
+        "no",
+        "yes"
+       ],
        "en": "Whether the hospital is in our pharmacy and hospital hours dataset (yes, no)",
        "ko": "저희 약국·종합병원 운영시간 데이터에 있는 병원인지(yes, no)"
       },
       {
        "name": "medical_hours_name",
+       "type": "string",
        "en": "Name in the hours dataset",
        "ko": "운영시간 데이터에 적힌 이름"
       },
       {
        "name": "medical_hours_er_class",
+       "type": "string",
+       "values": [
+        "권역응급의료센터",
+        "응급실운영신고기관",
+        "지역응급의료기관",
+        "지역응급의료센터"
+       ],
        "en": "Emergency class in the hours dataset",
        "ko": "운영시간 데이터에 적힌 응급의료기관 종류"
       },
       {
        "name": "gaps",
+       "type": "string",
        "en": "Why a value is missing or not linked",
        "ko": "값이 비었거나 이어지지 않은 이유"
       },
       {
        "name": "fetched",
+       "type": "date",
        "en": "Date fetched",
        "ko": "수집일"
       },
       {
        "name": "hira_id",
+       "type": "string",
        "en": "Institution number of HIRA, encrypted. The four health files join on it; empty = no sure match",
        "ko": "건강보험심사평가원 기관 번호(암호화요양기호). 건강 데이터 네 개를 이 열로 잇는다. 빈칸은 확실한 짝이 없다는 뜻"
       },
       {
        "name": "hira_id_basis",
+       "type": "string",
+       "values": [
+        "name_and_place",
+        "same_hpid"
+       ],
        "en": "Why the number was given: name_and_place, name_and_phone, address_and_phone (name written another way), address_and_name (same address, name written another way), same_hpid (same hospital in the hours file); empty = no sure match",
        "ko": "기관 번호를 붙인 근거. name_and_place 이름과 장소, name_and_phone 이름과 전화번호, address_and_phone 주소와 전화번호(이름 표기가 다름), address_and_name 주소가 같고 이름 표기가 다름, same_hpid 운영시간 파일의 같은 병원, 빈칸 확실한 짝이 없음"
       }
@@ -3013,12 +3691,50 @@
    "data_date_en": "2026-12-17",
    "data_date_ko": "2026-12-17",
    "fetched_at": "2026-12-17",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-17",
    "source_cycle_en": "continuous (the portal says: real time)",
    "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [
+    {
+     "file": "seoul_emergency_rooms.csv",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 75,
+     "rows_with_value": 75,
+     "rows_matched": 75
+    },
+    {
+     "file": "seoul_emergency_rooms.csv",
+     "column": "hpid",
+     "to_dataset": "seoul-pharmacy-hours",
+     "to_file": "medical_hours_public.csv",
+     "to_column": "hpid",
+     "to_rows": "all",
+     "to_is_unique": true,
+     "rows": 75,
+     "rows_with_value": 75,
+     "rows_matched": 59
+    },
+    {
+     "file": "seoul_emergency_rooms.csv",
+     "column": "hira_id",
+     "to_dataset": "seoul-hospitals-clinics-pharmacies",
+     "to_file": "seoul_hospitals_clinics_pharmacies.csv",
+     "to_column": "hira_id",
+     "to_rows": "all",
+     "to_is_unique": true,
+     "rows": 75,
+     "rows_with_value": 74,
+     "rows_matched": 74
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -3114,101 +3830,142 @@
      "columns": [
       {
        "name": "name",
+       "type": "string",
        "en": "Name",
        "ko": "이름"
       },
       {
        "name": "type",
+       "type": "string",
+       "values": [
+        "병원",
+        "약국",
+        "의원",
+        "치과병원",
+        "치과의원",
+        "한방병원",
+        "한의원"
+       ],
        "en": "Type: clinic, pharmacy, dental clinic and so on",
        "ko": "종류(의원, 약국, 치과의원 등)"
       },
       {
        "name": "specialties",
+       "type": "string",
+       "separator": "|",
        "en": "Departments",
        "ko": "진료과목"
       },
       {
        "name": "specialties_with_specialist",
+       "type": "string",
+       "separator": "|",
        "en": "Departments with a specialist and the number of specialists",
        "ko": "전문의가 있는 과목과 전문의 수"
       },
       {
        "name": "opening_date",
+       "type": "date",
        "en": "Opening date",
        "ko": "개설일"
       },
       {
        "name": "status_end_2025",
+       "type": "string",
+       "values": [
+        "moved_older_opening_date",
+        "not_in_2025_list",
+        "same_id_other_address",
+        "same_id_same_address",
+        "same_name_same_building"
+       ],
        "en": "Compared with the list of the end of 2025. not_in_2025_list: not there. moved_older_opening_date: older place, new address. same_id_other_address, same_id_same_address: the same institution number was there. same_name_same_building: the same name was in the same building",
        "ko": "2025년 말 목록과 비교한 결과. not_in_2025_list: 없던 곳. moved_older_opening_date: 전부터 있었고 주소가 바뀐 곳. same_id_other_address, same_id_same_address: 같은 기관 번호가 있던 곳. same_name_same_building: 같은 건물에 같은 이름이 있던 곳"
       },
       {
        "name": "gu",
+       "type": "string",
        "en": "District",
        "ko": "구"
       },
       {
        "name": "dong",
+       "type": "string",
        "en": "Neighbourhood",
        "ko": "동"
       },
       {
        "name": "address",
+       "type": "string",
        "en": "Address",
        "ko": "주소"
       },
       {
        "name": "building",
+       "type": "string",
        "en": "Building name",
        "ko": "건물 이름"
       },
       {
        "name": "phone",
+       "type": "string",
        "en": "Phone of the institution",
        "ko": "기관 대표 전화"
       },
       {
        "name": "nearest_station",
+       "type": "string",
        "en": "Nearest subway station",
        "ko": "가까운 지하철역"
       },
       {
        "name": "station_key",
+       "type": "string",
        "en": "Key of the nearest station, the same in every station file (station_aliases.csv)",
        "ko": "가까운 역의 키. 모든 역 파일에서 같음 (station_aliases.csv)"
       },
       {
        "name": "metres_straight_line",
+       "type": "integer",
+       "unit": "m",
        "en": "Straight-line distance to the station, m",
        "ko": "역까지 직선거리(m)"
       },
       {
        "name": "lat",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Latitude",
        "ko": "위도"
       },
       {
        "name": "lon",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Longitude",
        "ko": "경도"
       },
       {
        "name": "source",
+       "type": "string",
        "en": "Source",
        "ko": "출처"
       },
       {
        "name": "data_date",
+       "type": "date",
        "en": "Date of the source file",
        "ko": "자료 기준일"
       },
       {
        "name": "licence",
+       "type": "string",
        "en": "Licence",
        "ko": "이용 조건"
       },
       {
        "name": "hira_id",
+       "type": "string",
        "en": "Institution number of HIRA, encrypted; the same column joins the register, the opening hours and the emergency rooms",
        "ko": "건강보험심사평가원 기관 번호(암호화). 병원·의원·약국 명단, 운영시간, 응급실 파일과 이 열로 잇는다"
       }
@@ -3218,12 +3975,38 @@
    "data_date_en": "2026-09-30",
    "data_date_ko": "2026-09-30",
    "fetched_at": "2026-12-24",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-24",
    "source_cycle_en": "every three months",
    "source_cycle_ko": "3개월마다",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [
+    {
+     "file": "seoul_new_clinics_2026.csv",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 1189,
+     "rows_with_value": 1189,
+     "rows_matched": 1189
+    },
+    {
+     "file": "seoul_new_clinics_2026.csv",
+     "column": "hira_id",
+     "to_dataset": "seoul-hospitals-clinics-pharmacies",
+     "to_file": "seoul_hospitals_clinics_pharmacies.csv",
+     "to_column": "hira_id",
+     "to_rows": "all",
+     "to_is_unique": true,
+     "rows": 1189,
+     "rows_with_value": 1189,
+     "rows_matched": 1189
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -3328,66 +4111,107 @@
      "columns": [
       {
        "name": "recall_command_date",
+       "type": "date",
        "en": "Date of the recall order",
        "ko": "회수명령일"
       },
       {
        "name": "approval_date",
+       "type": "date",
        "en": "승인일 (approval date) in the source",
        "ko": "승인일(원자료 항목명)"
       },
       {
        "name": "product_name",
+       "type": "string",
        "en": "Product name; one cell can hold several products",
        "ko": "제품명. 한 칸에 여러 제품이 있을 수 있음"
       },
       {
        "name": "company",
+       "type": "string",
        "en": "Company",
        "ko": "업체명"
       },
       {
        "name": "enforced_yn",
+       "type": "boolean",
+       "values": [
+        "N",
+        "Y"
+       ],
        "en": "Compulsory recall, Y or N",
        "ko": "강제 회수 여부. Y 또는 N"
       },
       {
        "name": "recall_reason",
+       "type": "string",
        "en": "Reason",
        "ko": "회수 사유"
       },
       {
        "name": "kind_ours",
+       "type": "string",
+       "values": [
+        "disinfectant",
+        "dressing",
+        "herbal",
+        "lens",
+        "mask",
+        "medicine",
+        "oral",
+        "oxygen"
+       ],
        "en": "Kind, grouped by us from the name and reason: medicine, herbal, oral (toothpaste and mouth care), mask, dressing, lens (lens care), oxygen (portable oxygen), disinfectant",
        "ko": "저희가 제품명과 사유로 나눈 종류. medicine 의약품, herbal 한약재, oral 치약 등 구강용품, mask 마스크, dressing 반창고·거즈, lens 렌즈 관리용품, oxygen 휴대용 산소, disinfectant 소독제"
       },
       {
        "name": "reason_group_ours",
+       "type": "string",
+       "values": [
+        "contaminant",
+        "foreign",
+        "label",
+        "mixup",
+        "nitrosamine",
+        "other",
+        "quality",
+        "reeval",
+        "stability"
+       ],
        "en": "Reason, grouped by us: quality (quality test), nitrosamine, contaminant (metals, pesticides, microbes), label (label or pack), stability, foreign (foreign matter), mixup (wrong product), reeval (re-evaluation), other",
        "ko": "저희가 사유 글로 나눈 묶음. quality 품질 시험, nitrosamine 니트로사민 불순물, contaminant 중금속·농약·미생물 등, label 표시·포장, stability 안정성, foreign 이물, mixup 다른 제품 섞임, reeval 재평가, other 그 밖"
       },
       {
        "name": "std_cd",
+       "type": "string",
+       "separator": " ",
        "en": "Standard codes, split by spaces",
        "ko": "표준코드. 여러 개면 빈칸으로 구분"
       },
       {
        "name": "item_seq",
+       "type": "string",
        "en": "MFDS product code",
        "ko": "품목기준코드"
       },
       {
        "name": "active_ingredient",
+       "type": "string",
+       "separator": "; ",
        "en": "Active ingredients, split by semicolons; mostly English for medicines, Korean for herbs, spelled as in the source",
        "ko": "주성분. 여러 개면 세미콜론으로 구분. 의약품은 대부분 영문, 한약재는 한글이며 원자료 표기 그대로"
       },
       {
        "name": "ingredient_basis",
+       "type": "string",
        "en": "Where the ingredient comes from. hira_code: product code matched to HIRA's ingredient code; herb_name: herb named in HIRA's standard code file; product_name: written in brackets in the product name; empty: not found",
        "ko": "주성분을 찾은 곳. hira_code: 품목기준코드로 심평원 주성분코드와 연결. herb_name: 심평원 표준코드 파일에 적힌 한약재 이름. product_name: 제품명의 괄호 안. 빈칸: 찾지 못함"
       },
       {
        "name": "ingredient_code",
+       "type": "string",
+       "separator": " ",
        "en": "HIRA ingredient code; several, split by spaces, when there are several pack sizes",
        "ko": "심평원 일반명코드(주성분코드). 포장이나 용량이 여럿이면 빈칸으로 구분"
       }
@@ -3397,12 +4221,13 @@
    "data_date_en": "2026-12-24",
    "data_date_ko": "2026-12-24",
    "fetched_at": "2026-12-28",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-28",
    "source_cycle_en": "continuous (the portal says: real time)",
    "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
    "cycle_note_en": "Recall orders were issued on 125 days of 2026.",
    "cycle_note_ko": "2026년에는 125일에 회수 명령이 있었습니다.",
+   "joins": [],
    "changes": [
     {
      "date": "2026-12-28",
@@ -3498,96 +4323,137 @@
      "columns": [
       {
        "name": "deal_date",
+       "type": "date",
        "en": "Contract date",
        "ko": "계약일"
       },
       {
        "name": "lawd_cd",
+       "type": "string",
        "en": "District code, 5 digits",
        "ko": "시군구 코드 5자리"
       },
       {
        "name": "sgg_ko",
+       "type": "string",
        "en": "District",
        "ko": "구·시"
       },
       {
        "name": "umd_ko",
+       "type": "string",
        "en": "Legal neighbourhood",
        "ko": "법정동"
       },
       {
        "name": "jibun",
+       "type": "string",
        "en": "Lot number",
        "ko": "지번"
       },
       {
        "name": "road_name",
+       "type": "string",
        "en": "Road address",
        "ko": "도로명 주소"
       },
       {
        "name": "apt_name",
+       "type": "string",
        "en": "Apartment complex",
        "ko": "아파트 이름"
       },
       {
        "name": "apt_seq",
+       "type": "string",
        "en": "Complex number; links the sale and rent files",
        "ko": "단지 번호. 매매 파일과 전월세 파일을 잇는 데 씀"
       },
       {
        "name": "build_year",
+       "type": "integer",
        "en": "Year built",
        "ko": "건축년도"
       },
       {
        "name": "area_m2",
+       "type": "number",
+       "unit": "m²",
        "en": "Net floor area, m²",
        "ko": "전용면적(㎡)"
       },
       {
        "name": "floor",
+       "type": "integer",
        "en": "Floor",
        "ko": "층"
       },
       {
        "name": "price_10k_krw",
+       "type": "integer",
+       "unit": "10,000 KRW",
        "en": "Price in units of 10,000 won",
        "ko": "거래금액(만원)"
       },
       {
        "name": "dealing_type",
+       "type": "string",
+       "values": [
+        "중개거래",
+        "직거래"
+       ],
        "en": "Through an agent (중개거래) or direct (직거래)",
        "ko": "거래 유형(중개거래, 직거래)"
       },
       {
        "name": "buyer_type",
+       "type": "string",
+       "values": [
+        "개인",
+        "공공기관",
+        "기타",
+        "법인"
+       ],
        "en": "Buyer: person, company, public body, other",
        "ko": "매수자 구분(개인, 법인, 공공기관, 기타)"
       },
       {
        "name": "seller_type",
+       "type": "string",
+       "values": [
+        "개인",
+        "공공기관",
+        "기타",
+        "법인"
+       ],
        "en": "Seller, same groups",
        "ko": "매도자 구분"
       },
       {
        "name": "cancelled",
+       "type": "boolean",
+       "values": [
+        "no",
+        "yes"
+       ],
        "en": "yes when the contract was reported as cancelled",
        "ko": "해제 신고된 거래면 yes"
       },
       {
        "name": "cancel_date",
+       "type": "date",
        "en": "Cancellation date",
        "ko": "해제 사유 발생일"
       },
       {
        "name": "registration_date",
+       "type": "date",
        "en": "Date of registration",
        "ko": "등기일"
       },
       {
        "name": "same_fields_rows",
+       "type": "integer",
        "en": "How many rows share all these values; 2 or more can be a repeat or separate contracts on equal terms",
        "ko": "모든 항목이 같은 행의 수. 2 이상이면 중복 신고일 수도, 같은 조건의 다른 계약일 수도 있음"
       }
@@ -3597,12 +4463,26 @@
    "data_date_en": "contracts from 2026-01-01 to 2026-11-30",
    "data_date_ko": "2026-01-01~2026-11-30 계약",
    "fetched_at": "2026-12-24",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-24",
    "source_cycle_en": "continuous (the portal says: real time)",
    "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
    "cycle_note_en": "Contracts are reported within 30 days and cancellations can come later, so past months keep changing.",
    "cycle_note_ko": "계약은 30일 안에 신고하고, 취소는 그 뒤에도 들어옵니다. 그래서 지난달 계약도 계속 바뀝니다.",
+   "joins": [
+    {
+     "file": "seoul_sokcho_apartment_sales_2026.zip",
+     "column": "apt_seq",
+     "to_dataset": "seoul-sokcho-apartment-rents-2026",
+     "to_file": "seoul_sokcho_apartment_rents_2026.zip",
+     "to_column": "apt_seq",
+     "to_rows": "all",
+     "to_is_unique": false,
+     "rows": 63723,
+     "rows_with_value": 63723,
+     "rows_matched": 61696
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -3667,101 +4547,137 @@
      "columns": [
       {
        "name": "deal_date",
+       "type": "date",
        "en": "Contract date",
        "ko": "계약일"
       },
       {
        "name": "lawd_cd",
+       "type": "string",
        "en": "District code, 5 digits",
        "ko": "시군구 코드 5자리"
       },
       {
        "name": "sgg_ko",
+       "type": "string",
        "en": "District",
        "ko": "구·시"
       },
       {
        "name": "umd_ko",
+       "type": "string",
        "en": "Legal neighbourhood",
        "ko": "법정동"
       },
       {
        "name": "jibun",
+       "type": "string",
        "en": "Lot number",
        "ko": "지번"
       },
       {
        "name": "road_name",
+       "type": "string",
        "en": "Road address",
        "ko": "도로명 주소"
       },
       {
        "name": "apt_name",
+       "type": "string",
        "en": "Apartment complex",
        "ko": "아파트 이름"
       },
       {
        "name": "apt_seq",
+       "type": "string",
        "en": "Complex number; links the sale and rent files",
        "ko": "단지 번호. 매매 파일과 전월세 파일을 잇는 데 씀"
       },
       {
        "name": "build_year",
+       "type": "integer",
        "en": "Year built",
        "ko": "건축년도"
       },
       {
        "name": "area_m2",
+       "type": "number",
+       "unit": "m²",
        "en": "Net floor area, m²",
        "ko": "전용면적(㎡)"
       },
       {
        "name": "floor",
+       "type": "integer",
        "en": "Floor",
        "ko": "층"
       },
       {
        "name": "rent_kind",
+       "type": "string",
+       "values": [
+        "jeonse",
+        "wolse"
+       ],
        "en": "jeonse = deposit only, wolse = deposit and monthly rent",
        "ko": "jeonse(전세) 또는 wolse(월세)"
       },
       {
        "name": "deposit_10k_krw",
+       "type": "integer",
+       "unit": "10,000 KRW",
        "en": "Deposit, 10,000 won",
        "ko": "보증금(만원)"
       },
       {
        "name": "monthly_rent_10k_krw",
+       "type": "integer",
+       "unit": "10,000 KRW",
        "en": "Monthly rent, 10,000 won",
        "ko": "월세(만원)"
       },
       {
        "name": "contract_type",
+       "type": "string",
+       "values": [
+        "갱신",
+        "신규"
+       ],
        "en": "New (신규) or renewed (갱신); empty = not stated",
        "ko": "신규 또는 갱신. 빈칸은 원자료에 없음"
       },
       {
        "name": "contract_term",
+       "type": "string",
        "en": "Contract term, YY.MM~YY.MM",
        "ko": "계약 기간(년.월~년.월)"
       },
       {
        "name": "renewal_right_used",
+       "type": "string",
+       "values": [
+        "사용"
+       ],
        "en": "사용 = the tenant used the right to renew; empty = not stated",
        "ko": "갱신요구권을 썼으면 '사용'. 빈칸은 표시가 없다는 뜻"
       },
       {
        "name": "pre_deposit_10k_krw",
+       "type": "integer",
+       "unit": "10,000 KRW",
        "en": "Deposit before renewal, 10,000 won",
        "ko": "갱신 전 보증금(만원)"
       },
       {
        "name": "pre_monthly_rent_10k_krw",
+       "type": "integer",
+       "unit": "10,000 KRW",
        "en": "Monthly rent before renewal, 10,000 won",
        "ko": "갱신 전 월세(만원)"
       },
       {
        "name": "same_fields_rows",
+       "type": "integer",
        "en": "How many rows share all these values; 2 or more can be a repeat or separate contracts on equal terms",
        "ko": "모든 항목이 같은 행의 수. 2 이상이면 중복 신고일 수도, 같은 조건의 다른 계약일 수도 있음"
       }
@@ -3771,12 +4687,13 @@
    "data_date_en": "contracts from 2026-01-01 to 2026-11-30",
    "data_date_ko": "2026-01-01~2026-11-30 계약",
    "fetched_at": "2026-12-24",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-24",
    "source_cycle_en": "continuous (the portal says: real time)",
    "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
    "cycle_note_en": "Contracts are reported within 30 days, so the latest month still grows.",
    "cycle_note_ko": "계약은 30일 안에 신고하므로, 가장 최근 달은 나중에 늘어납니다.",
+   "joins": [],
    "changes": [
     {
      "date": "2026-12-28",
@@ -3845,96 +4762,135 @@
      "columns": [
       {
        "name": "deal_date",
+       "type": "date",
        "en": "Contract date",
        "ko": "계약일"
       },
       {
        "name": "lawd_cd",
+       "type": "string",
        "en": "District code, 5 digits",
        "ko": "시군구 코드 5자리"
       },
       {
        "name": "sgg_ko",
+       "type": "string",
        "en": "District",
        "ko": "구·시"
       },
       {
        "name": "umd_ko",
+       "type": "string",
        "en": "Legal neighbourhood",
        "ko": "법정동"
       },
       {
        "name": "jibun",
+       "type": "string",
        "en": "Lot number",
        "ko": "지번"
       },
       {
        "name": "road_name",
+       "type": "string",
        "en": "Road address",
        "ko": "도로명 주소"
       },
       {
        "name": "apt_name",
+       "type": "string",
        "en": "Apartment complex",
        "ko": "아파트 이름"
       },
       {
        "name": "apt_seq",
+       "type": "string",
        "en": "Complex number; links the sale and rent files",
        "ko": "단지 번호. 매매 파일과 전월세 파일을 잇는 데 씀"
       },
       {
        "name": "build_year",
+       "type": "integer",
        "en": "Year built",
        "ko": "건축년도"
       },
       {
        "name": "area_m2",
+       "type": "number",
+       "unit": "m²",
        "en": "Net floor area, m²",
        "ko": "전용면적(㎡)"
       },
       {
        "name": "floor",
+       "type": "integer",
        "en": "Floor",
        "ko": "층"
       },
       {
        "name": "price_10k_krw",
+       "type": "integer",
+       "unit": "10,000 KRW",
        "en": "Price in units of 10,000 won",
        "ko": "거래금액(만원)"
       },
       {
        "name": "dealing_type",
+       "type": "string",
+       "values": [
+        "중개거래",
+        "직거래"
+       ],
        "en": "Through an agent (중개거래) or direct (직거래)",
        "ko": "거래 유형(중개거래, 직거래)"
       },
       {
        "name": "buyer_type",
+       "type": "string",
+       "values": [
+        "개인",
+        "기타",
+        "법인"
+       ],
        "en": "Buyer: person, company, other",
        "ko": "매수자 구분(개인, 법인, 기타)"
       },
       {
        "name": "seller_type",
+       "type": "string",
+       "values": [
+        "개인",
+        "기타",
+        "법인"
+       ],
        "en": "Seller, same groups",
        "ko": "매도자 구분"
       },
       {
        "name": "cancelled",
+       "type": "boolean",
+       "values": [
+        "yes"
+       ],
        "en": "yes in every row",
        "ko": "모두 yes"
       },
       {
        "name": "cancel_date",
+       "type": "date",
        "en": "Cancellation date",
        "ko": "해제 사유 발생일"
       },
       {
        "name": "fetched_kst",
+       "type": "datetime",
        "en": "Time fetched, Korean time",
        "ko": "받은 시각(한국 시간)"
       },
       {
        "name": "days_to_cancel",
+       "type": "integer",
+       "unit": "days",
        "en": "Days from contract to cancellation",
        "ko": "계약일부터 해제까지의 날수"
       }
@@ -3951,96 +4907,137 @@
      "columns": [
       {
        "name": "deal_date",
+       "type": "date",
        "en": "Contract date",
        "ko": "계약일"
       },
       {
        "name": "lawd_cd",
+       "type": "string",
        "en": "District code, 5 digits",
        "ko": "시군구 코드 5자리"
       },
       {
        "name": "sgg_ko",
+       "type": "string",
        "en": "District",
        "ko": "구·시"
       },
       {
        "name": "umd_ko",
+       "type": "string",
        "en": "Legal neighbourhood",
        "ko": "법정동"
       },
       {
        "name": "jibun",
+       "type": "string",
        "en": "Lot number",
        "ko": "지번"
       },
       {
        "name": "road_name",
+       "type": "string",
        "en": "Road address",
        "ko": "도로명 주소"
       },
       {
        "name": "apt_name",
+       "type": "string",
        "en": "Apartment complex",
        "ko": "아파트 이름"
       },
       {
        "name": "apt_seq",
+       "type": "string",
        "en": "Complex number; links the sale and rent files",
        "ko": "단지 번호. 매매 파일과 전월세 파일을 잇는 데 씀"
       },
       {
        "name": "build_year",
+       "type": "integer",
        "en": "Year built",
        "ko": "건축년도"
       },
       {
        "name": "area_m2",
+       "type": "number",
+       "unit": "m²",
        "en": "Net floor area, m²",
        "ko": "전용면적(㎡)"
       },
       {
        "name": "floor",
+       "type": "integer",
        "en": "Floor",
        "ko": "층"
       },
       {
        "name": "price_10k_krw",
+       "type": "integer",
+       "unit": "10,000 KRW",
        "en": "Price in units of 10,000 won",
        "ko": "거래금액(만원)"
       },
       {
        "name": "dealing_type",
+       "type": "string",
+       "values": [
+        "중개거래",
+        "직거래"
+       ],
        "en": "Through an agent (중개거래) or direct (직거래)",
        "ko": "거래 유형(중개거래, 직거래)"
       },
       {
        "name": "buyer_type",
+       "type": "string",
+       "values": [
+        "개인",
+        "공공기관",
+        "기타",
+        "법인"
+       ],
        "en": "Buyer: person, company, public body, other",
        "ko": "매수자 구분(개인, 법인, 공공기관, 기타)"
       },
       {
        "name": "seller_type",
+       "type": "string",
+       "values": [
+        "개인",
+        "공공기관",
+        "기타",
+        "법인"
+       ],
        "en": "Seller, same groups",
        "ko": "매도자 구분"
       },
       {
        "name": "cancelled",
+       "type": "boolean",
+       "values": [
+        "no",
+        "yes"
+       ],
        "en": "yes when the contract was reported as cancelled",
        "ko": "해제 신고된 거래면 yes"
       },
       {
        "name": "cancel_date",
+       "type": "date",
        "en": "Cancellation date",
        "ko": "해제 사유 발생일"
       },
       {
        "name": "registration_date",
+       "type": "date",
        "en": "Date of registration",
        "ko": "등기일"
       },
       {
        "name": "same_fields_rows",
+       "type": "integer",
        "en": "How many rows share all these values; 2 or more can be a repeat or separate contracts on equal terms",
        "ko": "모든 항목이 같은 행의 수. 2 이상이면 중복 신고일 수도, 같은 조건의 다른 계약일 수도 있음"
       }
@@ -4050,12 +5047,38 @@
    "data_date_en": "contracts from 2026-01-01 to 2026-11-30",
    "data_date_ko": "2026-01-01~2026-11-30 계약",
    "fetched_at": "2026-12-24",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-24",
    "source_cycle_en": "continuous (the portal says: real time)",
    "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
    "cycle_note_en": "Cancellations can come months after the contract, so past months keep changing.",
    "cycle_note_ko": "취소는 계약하고 몇 달 뒤에 들어오기도 합니다. 그래서 지난달 계약도 계속 바뀝니다.",
+   "joins": [
+    {
+     "file": "seoul_sokcho_cancelled_apartment_sales_2026.csv",
+     "column": "apt_seq",
+     "to_dataset": "seoul-sokcho-apartment-sales-2026",
+     "to_file": "seoul_sokcho_apartment_sales_2026.zip",
+     "to_column": "apt_seq",
+     "to_rows": "all",
+     "to_is_unique": false,
+     "rows": 2022,
+     "rows_with_value": 2022,
+     "rows_matched": 2022
+    },
+    {
+     "file": "seoul_sokcho_cancelled_apartment_sales_2026.csv",
+     "column": "apt_seq",
+     "to_dataset": "seoul-sokcho-apartment-rents-2026",
+     "to_file": "seoul_sokcho_apartment_rents_2026.zip",
+     "to_column": "apt_seq",
+     "to_rows": "all",
+     "to_is_unique": false,
+     "rows": 2022,
+     "rows_with_value": 2022,
+     "rows_matched": 1970
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -4142,46 +5165,59 @@
      "columns": [
       {
        "name": "recall_start",
+       "type": "date",
        "en": "Recall start",
        "ko": "리콜 개시일"
       },
       {
        "name": "maker",
+       "type": "string",
        "en": "Maker or importer; one company can be written in several ways",
        "ko": "제작자. 같은 회사의 이름이 해마다 다르게 적힌 경우가 있음"
       },
       {
        "name": "model",
+       "type": "string",
        "en": "Model",
        "ko": "차명"
       },
       {
        "name": "built_from",
+       "type": "date",
        "en": "Built from",
        "ko": "생산기간 시작"
       },
       {
        "name": "built_to",
+       "type": "date",
        "en": "Built to",
        "ko": "생산기간 끝"
       },
       {
        "name": "vehicles",
+       "type": "integer",
        "en": "Vehicles recalled",
        "ko": "리콜 대수"
       },
       {
        "name": "reason",
+       "type": "string",
        "en": "Reason",
        "ko": "리콜 사유"
       },
       {
        "name": "repeated_row",
+       "type": "boolean",
+       "values": [
+        "no",
+        "yes"
+       ],
        "en": "yes when every field equals an earlier row",
        "ko": "모든 칸이 앞의 행과 같으면 yes"
       },
       {
        "name": "check",
+       "type": "string",
        "en": "Marks rows with an odd production period in the source: start after end, or 1900-01-01 instead of a real date",
        "ko": "원자료의 생산기간이 이상한 행에 표시. built_from is after built_to: 시작이 끝보다 늦음. placeholder date 1900-01-01: 실제 날짜가 아닌 값"
       }
@@ -4191,12 +5227,13 @@
    "data_date_en": "2025-12-22",
    "data_date_ko": "2025-12-22",
    "fetched_at": "2026-12-18",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-18",
    "source_cycle_en": "no fixed rhythm (the portal says: irregular, one-off data)",
    "source_cycle_ko": "정해진 주기 없음(포털 표기: 수시, 1회성 데이터)",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [],
    "changes": [
     {
      "date": "2026-12-28",
@@ -4263,106 +5300,157 @@
      "columns": [
       {
        "name": "recall_id",
+       "type": "string",
        "en": "Recall number at SafetyKorea",
        "ko": "제품안전정보센터의 리콜 번호"
       },
       {
        "name": "publish_date",
+       "type": "date",
        "en": "Date published",
        "ko": "공표일"
       },
       {
        "name": "recall_type",
+       "type": "string",
+       "values": [
+        "권고에따른리콜",
+        "명령에따른리콜",
+        "자발적리콜"
+       ],
        "en": "Type: ordered (명령), recommended (권고) or voluntary (자발적)",
        "ko": "리콜 종류(명령에따른리콜, 권고에따른리콜, 자발적리콜)"
       },
       {
        "name": "recall_type_en",
+       "type": "string",
+       "values": [
+        "ordered",
+        "recommended",
+        "voluntary"
+       ],
        "en": "The type in English, added by us",
        "ko": "리콜 종류의 영어 표기. 우리가 붙임"
       },
       {
        "name": "item_group",
+       "type": "string",
+       "values": [
+        "생활용품>가구",
+        "생활용품>기타 생활용품",
+        "생활용품>레저용품",
+        "생활용품>의류잡화",
+        "어린이용품>기타 어린이제품",
+        "어린이용품>아동의류",
+        "어린이용품>완구",
+        "전기용품>가전제품",
+        "전기용품>기타 전기용품",
+        "전기용품>냉난방기구",
+        "전기용품>조명기구"
+       ],
        "en": "Official item group",
        "ko": "품목 분류"
       },
       {
        "name": "item_group_en",
+       "type": "string",
        "en": "The item group in English, added by us",
        "ko": "품목 분류의 영어 표기. 우리가 붙임"
       },
       {
        "name": "product_name",
+       "type": "string",
        "en": "Product name",
        "ko": "제품명"
       },
       {
        "name": "brand",
+       "type": "string",
        "en": "Brand",
        "ko": "상표명"
       },
       {
        "name": "model",
+       "type": "string",
        "en": "Model; one cell can hold several",
        "ko": "모델명. 여러 개가 한 칸에 있을 수 있음"
       },
       {
        "name": "barcode",
+       "type": "string",
        "en": "Value of the barcode field; not always a real barcode",
        "ko": "바코드 칸에 적힌 값. 바코드가 아닌 번호도 있음"
       },
       {
        "name": "certificate_no",
+       "type": "string",
        "en": "Safety certificate number",
        "ko": "인증번호"
       },
       {
        "name": "company",
+       "type": "string",
        "en": "Company that recalls",
        "ko": "리콜 사업자"
       },
       {
        "name": "company_role",
+       "type": "string",
+       "values": [
+        "리콜대행",
+        "수입",
+        "제조",
+        "판매"
+       ],
        "en": "Role of the company: maker, importer, seller",
        "ko": "사업자 구분(제조, 수입, 판매 등)"
       },
       {
        "name": "maker",
+       "type": "string",
        "en": "Maker",
        "ko": "제조사"
       },
       {
        "name": "made_in",
+       "type": "string",
        "en": "Country of manufacture",
        "ko": "제조국"
       },
       {
        "name": "remedy",
+       "type": "string",
+       "separator": ",",
        "en": "Remedy: collect, exchange, refund, repair",
        "ko": "조치 방법(수거, 교환, 환불, 수리)"
       },
       {
        "name": "recall_start",
+       "type": "date",
        "en": "Recall start",
        "ko": "리콜 시작일"
       },
       {
        "name": "recall_end",
+       "type": "date",
        "en": "Recall end",
        "ko": "리콜 종료일"
       },
       {
        "name": "defect",
+       "type": "string",
        "en": "Defect and test result",
        "ko": "결함 내용과 시험 결과"
       },
       {
        "name": "hazard",
+       "type": "string",
        "en": "Hazard: accidents or possible harm",
        "ko": "위해 정보(사고 사례나 생길 수 있는 피해)"
       },
       {
        "name": "consumer_action",
+       "type": "string",
        "en": "What owners should do",
        "ko": "소비자 행동 요령"
       }
@@ -4372,12 +5460,13 @@
    "data_date_en": "2026-12-14",
    "data_date_ko": "2026-12-14",
    "fetched_at": "2026-12-28",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-28",
    "source_cycle_en": "continuous (the portal says: real time)",
    "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
    "cycle_note_en": "There were 28 publication days in 2026. We have also seen a row appear later than its publication date.",
    "cycle_note_ko": "2026년에 공표일이 28일 있었고, 공표일보다 늦게 목록에 올라온 행도 있었습니다.",
+   "joins": [],
    "changes": [
     {
      "date": "2026-12-28",
@@ -4444,101 +5533,133 @@
      "columns": [
       {
        "name": "record_id",
+       "type": "string",
        "en": "Record number at SafetyKorea",
        "ko": "제품안전정보센터의 국외 리콜 번호"
       },
       {
        "name": "foreign_publish_date",
+       "type": "date",
        "en": "Date of the foreign notice as recorded in Korea",
        "ko": "해외 공표일(한국 기록 기준)"
       },
       {
        "name": "listed_in_korea",
+       "type": "date",
        "en": "Date listed in Korea",
        "ko": "한국 목록 등록일"
       },
       {
        "name": "country",
+       "type": "string",
        "en": "Country that published the recall, as in the source; two countries appear under two spellings",
        "ko": "공표 국가. 원자료 그대로라 같은 나라가 두 가지로 적힌 경우가 있음"
       },
       {
        "name": "country_code",
+       "type": "string",
        "en": "Two-letter country code (ISO 3166-1); use it to count by country",
        "ko": "공표 국가의 두 글자 코드(ISO 3166-1). 나라별로 셀 때 씀"
       },
       {
        "name": "country_en",
+       "type": "string",
        "en": "Name of the country in English",
        "ko": "공표 국가의 영어 이름"
       },
       {
        "name": "authority",
+       "type": "string",
        "en": "Authority that published it, as in the source; some appear under several spellings",
        "ko": "공표 기관. 원자료 그대로라 같은 기관이 여러 가지로 적힌 경우가 있음"
       },
       {
        "name": "authority_en",
+       "type": "string",
        "en": "Authority in English, one name for each body",
        "ko": "공표 기관의 영어 이름. 같은 기관은 하나로 맞춤"
       },
       {
        "name": "recall_type",
+       "type": "string",
+       "values": [
+        "권고에따른리콜",
+        "명령에따른리콜",
+        "소비자주의",
+        "자발적리콜"
+       ],
        "en": "Type of recall",
        "ko": "리콜 종류"
       },
       {
        "name": "recall_type_en",
+       "type": "string",
+       "values": [
+        "consumer warning",
+        "ordered",
+        "recommended",
+        "voluntary"
+       ],
        "en": "The type in English, added by us",
        "ko": "리콜 종류의 영어 표기. 우리가 붙임"
       },
       {
        "name": "product_name",
+       "type": "string",
        "en": "Product name in Korean",
        "ko": "제품명(한국어)"
       },
       {
        "name": "brand",
+       "type": "string",
        "en": "Brand",
        "ko": "상표명"
       },
       {
        "name": "model",
+       "type": "string",
        "en": "Model; sometimes holds a barcode",
        "ko": "모델명. 바코드가 적힌 경우도 있음"
       },
       {
        "name": "maker",
+       "type": "string",
        "en": "Maker",
        "ko": "제조사"
       },
       {
        "name": "made_in",
+       "type": "string",
        "en": "Country of manufacture",
        "ko": "제조국"
       },
       {
        "name": "defect",
+       "type": "string",
        "en": "Defect or violation",
        "ko": "위반·결함 내용"
       },
       {
        "name": "consumer_action",
+       "type": "string",
        "en": "What owners should do; older rows hold accident reports instead",
        "ko": "소비자 행동 요령. 오래된 행에는 사고 사례가 적혀 있음"
       },
       {
        "name": "action",
+       "type": "string",
        "en": "Action taken",
        "ko": "조치 내용"
       },
       {
        "name": "product_description",
+       "type": "string",
        "en": "Product description",
        "ko": "제품 설명"
       },
       {
        "name": "original_url",
+       "type": "string",
        "en": "Address of the foreign notice; several are split by |",
        "ko": "해외 원문 주소. 여러 개면 | 로 구분"
       }
@@ -4548,12 +5669,13 @@
    "data_date_en": "2026-12-22",
    "data_date_ko": "2026-12-22",
    "fetched_at": "2026-12-28",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-28",
    "source_cycle_en": "continuous (the portal says: real time)",
    "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
    "cycle_note_en": "New recalls were listed on 138 days of 2026.",
    "cycle_note_ko": "2026년에는 138일에 새 리콜이 등록됐습니다.",
+   "joins": [],
    "changes": [
     {
      "date": "2026-12-28",
@@ -4636,91 +5758,117 @@
      "columns": [
       {
        "name": "bike_station_id",
+       "type": "string",
        "en": "City bike station ID",
        "ko": "따릉이 대여소 ID"
       },
       {
        "name": "bike_station_no",
+       "type": "string",
        "en": "City bike station number",
        "ko": "따릉이 대여소 번호"
       },
       {
        "name": "name_ko",
+       "type": "string",
        "en": "Name (Korean)",
        "ko": "이름"
       },
       {
        "name": "name_en",
+       "type": "string",
        "en": "Name (English)",
        "ko": "이름 (영어)"
       },
       {
        "name": "name_ja",
+       "type": "string",
        "en": "Name (Japanese)",
        "ko": "이름 (일본어)"
       },
       {
        "name": "name_zh",
+       "type": "string",
        "en": "Name (Chinese, simplified)",
        "ko": "이름 (중국어 간체)"
       },
       {
        "name": "names_status",
+       "type": "string",
+       "values": [
+        "ko_name_differs_from_api",
+        "matched",
+        "not_in_names_file"
+       ],
        "en": "Foreign names: matched; not_in_names_file = not in that file; ko_name_differs_from_api = same number but another Korean name, so left empty",
        "ko": "외국어 이름을 찾은 상태: matched 찾음, not_in_names_file 외국어 파일에 없음, ko_name_differs_from_api 번호는 같지만 한국어 이름이 달라 비워 둠"
       },
       {
        "name": "names_file_name_ko",
+       "type": "string",
        "en": "Korean name in the foreign-name file",
        "ko": "외국어 이름 파일의 한국어 이름"
       },
       {
        "name": "district_ko",
+       "type": "string",
        "en": "District (gu)",
        "ko": "구"
       },
       {
        "name": "docks",
+       "type": "integer",
        "en": "Number of docks, not the bikes available now",
        "ko": "거치대 수. 지금 빌릴 수 있는 자전거 수가 아님"
       },
       {
        "name": "address_road",
+       "type": "string",
        "en": "Road address",
        "ko": "도로명 주소"
       },
       {
        "name": "address_detail",
+       "type": "string",
        "en": "Address detail",
        "ko": "상세 주소"
       },
       {
        "name": "lat",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Latitude",
        "ko": "위도"
       },
       {
        "name": "lon",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Longitude",
        "ko": "경도"
       },
       {
        "name": "station_key",
+       "type": "string",
        "en": "Nearest subway station within 1 km in a straight line; the same key in every station file",
        "ko": "직선거리 1km 안에서 가장 가까운 지하철역. 모든 역 파일에서 같은 키"
       },
       {
        "name": "station_en",
+       "type": "string",
        "en": "Station name (English)",
        "ko": "역 이름 (영어)"
       },
       {
        "name": "station_m",
+       "type": "integer",
+       "unit": "m",
        "en": "Distance to the station (m)",
        "ko": "역까지 거리 (m)"
       },
       {
        "name": "fetched",
+       "type": "date",
        "en": "Date fetched",
        "ko": "수집일"
       }
@@ -4730,12 +5878,26 @@
    "data_date_en": "2026-12-18 (foreign names: file of 2026-05-31)",
    "data_date_ko": "2026-12-18 (외국어 이름은 2026-05-31 파일)",
    "fetched_at": "2026-12-18",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-18",
    "source_cycle_en": "bike share stations: continuous (the portal says: real time); station names in other languages: once a year",
    "source_cycle_ko": "공공자전거 대여소: 수시 갱신(포털 표기: 실시간); 다국어 대여소 정보: 1년마다",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [
+    {
+     "file": "seoul_bike_stations.csv",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 3253,
+     "rows_with_value": 2941,
+     "rows_matched": 2941
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -4820,126 +5982,176 @@
      "columns": [
       {
        "name": "place_id",
+       "type": "string",
        "en": "Place ID",
        "ko": "장소 ID"
       },
       {
        "name": "category",
+       "type": "string",
+       "values": [
+        "attraction",
+        "restaurant",
+        "shopping"
+       ],
        "en": "Category",
        "ko": "분류"
       },
       {
        "name": "lang",
+       "type": "string",
+       "values": [
+        "en",
+        "ja",
+        "ko",
+        "zh-CN",
+        "zh-TW"
+       ],
        "en": "Language (ko, en, ja, zh-CN, zh-TW)",
        "ko": "언어 (ko, en, ja, zh-CN, zh-TW)"
       },
       {
        "name": "name",
+       "type": "string",
        "en": "Name in the language of the lang column",
        "ko": "이름 (lang 칸의 언어)"
       },
       {
        "name": "name_ko",
+       "type": "string",
        "en": "Name (Korean)",
        "ko": "이름"
       },
       {
        "name": "address_lot",
+       "type": "string",
        "en": "Lot-number address",
        "ko": "지번 주소"
       },
       {
        "name": "address_road",
+       "type": "string",
        "en": "Road address",
        "ko": "도로명 주소"
       },
       {
        "name": "tel",
+       "type": "string",
        "en": "Phone (***: masked by VisitSeoul; [연락처 삭제]: mobile number removed by us)",
        "ko": "전화번호 ('***'는 비짓서울이 가린 값, '[연락처 삭제]'는 저희가 지운 휴대전화 번호)"
       },
       {
        "name": "homepage",
+       "type": "string",
        "en": "Website",
        "ko": "홈페이지"
       },
       {
        "name": "homepage_lang",
+       "type": "string",
        "en": "Languages of the website",
        "ko": "홈페이지 언어"
       },
       {
        "name": "hours",
+       "type": "string",
        "en": "Hours as published",
        "ko": "이용 시간"
       },
       {
        "name": "open_days",
+       "type": "string",
        "en": "Opening days as published",
        "ko": "운영일 (원문)"
       },
       {
        "name": "closed_days",
+       "type": "string",
        "en": "Closing days as published",
        "ko": "쉬는 날 (원문)"
       },
       {
        "name": "subway_info",
+       "type": "string",
        "en": "Subway directions as published",
        "ko": "지하철 안내 (원문)"
       },
       {
        "name": "in_seoul",
+       "type": "string",
+       "values": [
+        "no",
+        "unknown",
+        "yes"
+       ],
        "en": "In Seoul",
        "ko": "서울 안인지"
       },
       {
        "name": "station_key",
+       "type": "string",
        "en": "Station card name; key for joining files",
        "ko": "역 카드 이름 (다른 파일과 잇는 키)"
       },
       {
        "name": "station_exit",
+       "type": "string",
        "en": "Station exit",
        "ko": "출구 번호"
       },
       {
        "name": "station_m",
+       "type": "integer",
+       "unit": "m",
        "en": "Distance to the station (m)",
        "ko": "역까지 거리 (m)"
       },
       {
        "name": "station_m_basis",
+       "type": "string",
        "en": "Basis of the distance",
        "ko": "거리의 기준"
       },
       {
        "name": "station_match_lang",
+       "type": "string",
+       "values": [
+        "en",
+        "ja",
+        "ko",
+        "zh-CN",
+        "zh-TW"
+       ],
        "en": "Language in which the station was matched",
        "ko": "역을 찾은 언어 자료"
       },
       {
        "name": "tags",
+       "type": "string",
        "en": "Tags",
        "ko": "태그"
       },
       {
        "name": "menu",
+       "type": "string",
        "en": "Main menu",
        "ko": "대표 메뉴"
       },
       {
        "name": "accessibility",
+       "type": "string",
        "en": "Accessibility facilities",
        "ko": "무장애 시설"
       },
       {
        "name": "page_url",
+       "type": "string",
        "en": "Address of the listing page",
        "ko": "안내 페이지 주소"
       },
       {
        "name": "post_sn",
+       "type": "string",
        "en": "VisitSeoul post number",
        "ko": "비짓서울 글 번호"
       }
@@ -4949,12 +6161,26 @@
    "data_date_en": "2026-12-28",
    "data_date_ko": "2026-12-28",
    "fetched_at": "2026-12-28",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-28",
    "source_cycle_en": "on the 7th of each month",
    "source_cycle_ko": "매월 7일",
    "cycle_note_en": "The portal says the 7th of each month, but on 2026-12-28 it gave that same day as the last update, so the data probably changes more often.",
    "cycle_note_ko": "포털에 적힌 주기는 매월 7일이지만, 2026-12-28에 본 데이터 갱신일은 같은 날이었습니다. 실제로는 더 자주 바뀌는 것으로 보입니다.",
+   "joins": [
+    {
+     "file": "seoul_visitseoul_places.csv",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 11242,
+     "rows_with_value": 10883,
+     "rows_matched": 10883
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -5055,41 +6281,52 @@
      "columns": [
       {
        "name": "stop_id",
+       "type": "string",
        "en": "Stop ID",
        "ko": "정류장 ID"
       },
       {
        "name": "name_ko",
+       "type": "string",
        "en": "Name (Korean)",
        "ko": "이름"
       },
       {
        "name": "ars_no",
+       "type": "string",
        "en": "Stop number on the sign (ARS); ~ or empty means none in the source",
        "ko": "정류장 번호 (ARS). '~'나 빈칸은 원자료에 번호가 없음"
       },
       {
        "name": "routes_n",
+       "type": "integer",
        "en": "Number of routes",
        "ko": "지나는 노선 수"
       },
       {
        "name": "routes",
+       "type": "string",
+       "separator": " ",
        "en": "Routes",
        "ko": "지나는 노선"
       },
       {
        "name": "lat",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Latitude",
        "ko": "위도"
       },
       {
        "name": "lon",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Longitude",
        "ko": "경도"
       },
       {
        "name": "point_check",
+       "type": "string",
        "en": "Flag: the point contradicts the address",
        "ko": "좌표가 주소와 맞지 않는 행 표시"
       }
@@ -5099,12 +6336,13 @@
    "data_date_en": "routes 2026-11-01, positions 2026-11-09",
    "data_date_ko": "노선 2026-11-01, 위치 2026-11-09",
    "fetched_at": "2026-12-11",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-11",
    "source_cycle_en": "stops by bus route, bus stops: continuous (the portal says: real time); bus stop positions: once a year",
    "source_cycle_ko": "버스노선별 경유정류장, 버스정류장: 수시 갱신(포털 표기: 실시간); 전국 버스정류장 위치정보: 1년마다",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [],
    "changes": [
     {
      "date": "2026-12-28",
@@ -5192,86 +6430,138 @@
      "columns": [
       {
        "name": "wifi_id",
+       "type": "string",
        "en": "Access point ID",
        "ko": "공유기 관리 번호"
       },
       {
        "name": "district_ko",
+       "type": "string",
        "en": "District (gu)",
        "ko": "구"
       },
       {
        "name": "place_ko",
+       "type": "string",
        "en": "Place of installation",
        "ko": "설치 장소"
       },
       {
        "name": "install_type_ko",
+       "type": "string",
        "en": "Type of site",
        "ko": "설치 유형"
       },
       {
        "name": "installer_ko",
+       "type": "string",
+       "values": [
+        "디지털뉴딜(KT)",
+        "디지털뉴딜(LG U+)",
+        "버스정류소(국비_KT_LTE)",
+        "버스정류소(시비_KT_LTE)",
+        "서울시(AP)",
+        "서울시(KT_LTE)",
+        "서울시(단독형)",
+        "서울시(미래한강본부)",
+        "자치구(AP)",
+        "자치구(단독형)"
+       ],
        "en": "Installed by",
        "ko": "설치 주체"
       },
       {
        "name": "service_ko",
+       "type": "string",
+       "values": [
+        "공공WiFi",
+        "공공Wifi",
+        "과기부WiFi",
+        "과기부WiFi(복지시설)",
+        "과기부WiFi(핫플레이스)",
+        "자가망_U무선망"
+       ],
        "en": "Service",
        "ko": "서비스 구분"
       },
       {
        "name": "network_ko",
+       "type": "string",
+       "values": [
+        "임대망",
+        "자가망"
+       ],
        "en": "Network (leased 임대망 or own 자가망)",
        "ko": "통신망 종류 (임대망·자가망)"
       },
       {
        "name": "install_year",
+       "type": "integer",
        "en": "Year installed",
        "ko": "설치 연도"
       },
       {
        "name": "indoor_outdoor_ko",
+       "type": "string",
+       "values": [
+        "실내",
+        "실외"
+       ],
        "en": "Indoor (실내) or outdoor (실외)",
        "ko": "실내·실외"
       },
       {
        "name": "lat",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Latitude",
        "ko": "위도"
       },
       {
        "name": "lon",
+       "type": "number",
+       "unit": "degrees, WGS84",
        "en": "Longitude",
        "ko": "경도"
       },
       {
        "name": "in_seoul",
+       "type": "boolean",
+       "values": [
+        "no",
+        "yes"
+       ],
        "en": "In Seoul",
        "ko": "서울 안인지"
       },
       {
        "name": "station_key",
+       "type": "string",
        "en": "Station card name; key for joining files",
        "ko": "역 카드 이름 (다른 파일과 잇는 키)"
       },
       {
        "name": "station_en",
+       "type": "string",
        "en": "Station name (English)",
        "ko": "역 이름 (영어)"
       },
       {
        "name": "station_m",
+       "type": "integer",
+       "unit": "m",
        "en": "Distance to the station (m)",
        "ko": "역까지 거리 (m)"
       },
       {
        "name": "raw_sha256",
+       "type": "string",
        "en": "Hash of the raw file fetched",
        "ko": "받은 원본 파일의 해시"
       },
       {
        "name": "point_check",
+       "type": "string",
        "en": "Flag: the point contradicts the address",
        "ko": "좌표가 주소와 맞지 않는 행 표시"
       }
@@ -5281,12 +6571,26 @@
    "data_date_en": "2026-12-28",
    "data_date_ko": "2026-12-28",
    "fetched_at": "2026-12-28",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "fetched_last": "2026-12-28",
    "source_cycle_en": "once a week",
    "source_cycle_ko": "매주 1회",
    "cycle_note_en": "",
    "cycle_note_ko": "",
+   "joins": [
+    {
+     "file": "seoul_public_wifi.zip",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 26599,
+     "rows_with_value": 23439,
+     "rows_matched": 23439
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",

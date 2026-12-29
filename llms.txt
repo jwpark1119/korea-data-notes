@@ -16,7 +16,7 @@
 - [Car recalls in Korea in 2026: 308 recalls by maker, and a model search](https://datapottery.com/en/articles/kr-car-recalls-2026/): 308 car recalls started in Korea in 2026 (to 23 December), from 54 companies. Counts by maker and month, and a model search. Vehicle numbers are not published. (2026-12-21)
 - [Where to stay in Seoul: 7 of 273 stations have five essentials within 500 m](https://datapottery.com/en/articles/seoul-station-stay-checklist/): Sights, station lockers, a pharmacy listing hours after 22:00, a 24-hour toilet and a tourist information centre: 7 of 273 Seoul stations have all five within 500 m, 45 have at least four. The seven, three near-misses, and what the data cannot say. (2026-12-21)
 - [Seoul, 24 December 2026 – 1 January 2027: free events near your subway station](https://datapottery.com/en/articles/seoul-yearend-events-2026/): 138 events on Seoul's official listing run on at least one day from 24 Dec 2026 to 1 Jan 2027; 95 are free. Exact dates for each, by station. Data as of 22 Dec 2026, 17:21 Korea time. (2026-12-18)
-- [Pharmacies open on Sunday, holidays and late at night near Seoul stations](https://datapottery.com/en/articles/seoul-pharmacies-open-sunday-night/): 1,305 Seoul pharmacies list Sunday hours and 222 stay open past 22:00. The nearest by station, plus general hospitals with an emergency room. Emergencies: 119. (2026-12-17)
+- [Pharmacies open on Sunday, holidays and late at night near Seoul stations](https://datapottery.com/en/articles/seoul-pharmacies-open-sunday-night/): 1,305 Seoul pharmacies list Sunday hours and 221 stay open past 22:00. The nearest by station, plus general hospitals with an emergency room. Emergencies: 119. (2026-12-17)
 - [Changing lines in Seoul without stairs: the lift-only route at 81 stations](https://datapottery.com/en/articles/seoul-step-free-transfers/): 846 step-free transfer routes at 81 Seoul stations, step by step. 109 include a wheelchair platform lift; at 5 stations every route does. Search a station. (2026-12-17)
 - [Seoul subway lockers: where to leave your bag for the day, and what it costs](https://datapottery.com/en/articles/seoul-subway-lockers/): At least 6,730 lockers in 249 Seoul stations. Seoul Metro sizes in cm, weekday and weekend fees, 05:00–24:00, six staffed counters, and 15 stations where the price depends on the operator. (2026-12-16)
 - [Seoul subway with a suitcase: hotel exits rarely have a lift](https://datapottery.com/en/articles/seoul-suitcase-hotel-exits/): Seoul Metro names 18 exits after hotels; only one has a street elevator. The lift exit at each station, lockers, luggage storage and airport-rail transfers. (2026-12-15)
@@ -64,3 +64,26 @@
 - [Seoul sights, restaurants and shops in five languages: 2,765 VisitSeoul places](https://datapottery.com/en/data/seoul-visitseoul-places/): Names, addresses, hours and subway directions in Korean, English, Japanese and Chinese, joined by one place ID. 11,242 rows · Data date 2026-12-28 · CSV 5.3 MB. https://datapottery.com/data/seoul_visitseoul_places.csv
 - [Seoul bus stops: 15,784 stops with stop number and routes](https://datapottery.com/en/data/seoul-bus-stops/): Stop name, the number on the sign, the routes that stop there and the position. 15,784 rows · Data date routes 2026-11-01, positions 2026-11-09 · CSV 1.1 MB. https://datapottery.com/data/seoul_bus_stops.csv
 - [Free public Wi-Fi in Seoul: 26,599 access points with place and nearest station](https://datapottery.com/en/data/seoul-public-wifi/): Place, type of site, indoor or outdoor, position and nearest subway station of each access point. 26,599 rows · Data date 2026-12-28 · ZIP 447 KB. https://datapottery.com/data/seoul_public_wifi.zip
+
+### How the files join
+Column types, units and allowed values are in catalog.json.
+- station_names.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 406 of 406 rows match
+- last_trains.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 8,019 of 8,019 rows match
+- station_toilets.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 317 of 317 rows match
+- seoul_station_diaper_tables.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 317 of 317 rows match
+- station_lockers.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 886 of 886 rows match
+- step_free_transfers.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 846 of 846 rows match
+- seoul_station_bike_racks.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 1,191 of 1,191 rows match
+- station_cards.json `station_ko` = station_aliases.csv `station_key` (rows with role = primary): 404 of 404 rows match
+- medical_hours_public.csv `hira_id` = seoul_hospitals_clinics_pharmacies.csv `hira_id`: 5,560 of 5,711 rows match
+- seoul_emergency_rooms.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 75 of 75 rows match
+- seoul_emergency_rooms.csv `hpid` = medical_hours_public.csv `hpid`: 59 of 75 rows match
+- seoul_emergency_rooms.csv `hira_id` = seoul_hospitals_clinics_pharmacies.csv `hira_id`: 74 of 75 rows match
+- seoul_new_clinics_2026.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 1,189 of 1,189 rows match
+- seoul_new_clinics_2026.csv `hira_id` = seoul_hospitals_clinics_pharmacies.csv `hira_id`: 1,189 of 1,189 rows match
+- seoul_sokcho_apartment_sales_2026.zip `apt_seq` = seoul_sokcho_apartment_rents_2026.zip `apt_seq`: 61,696 of 63,723 rows match; a value can have several rows in both files
+- seoul_sokcho_cancelled_apartment_sales_2026.csv `apt_seq` = seoul_sokcho_apartment_sales_2026.zip `apt_seq`: 2,022 of 2,022 rows match; a value can have several rows in both files
+- seoul_sokcho_cancelled_apartment_sales_2026.csv `apt_seq` = seoul_sokcho_apartment_rents_2026.zip `apt_seq`: 1,970 of 2,022 rows match; a value can have several rows in both files
+- seoul_bike_stations.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 2,941 of 3,253 rows match
+- seoul_visitseoul_places.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 10,883 of 11,242 rows match
+- seoul_public_wifi.zip `station_key` = station_aliases.csv `station_key` (rows with role = primary): 23,439 of 26,599 rows match
