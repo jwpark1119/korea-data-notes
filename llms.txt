@@ -86,5 +86,5 @@ Column types, units and allowed values are in catalog.json.
 - seoul_sokcho_cancelled_apartment_sales_2026.csv `apt_seq` = seoul_sokcho_apartment_sales_2026.zip `apt_seq`: 2,022 of 2,022 rows match; a value can have several rows in both files
 - seoul_sokcho_cancelled_apartment_sales_2026.csv `apt_seq` = seoul_sokcho_apartment_rents_2026.zip `apt_seq`: 1,970 of 2,022 rows match; a value can have several rows in both files
 - seoul_bike_stations.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 2,941 of 3,253 rows match
-- seoul_visitseoul_places.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 10,883 of 11,242 rows match
+- seoul_visitseoul_places.csv `station_key` = station_aliases.csv `station_key` (rows with role = primary): 10,970 of 11,242 rows match
 - seoul_public_wifi.zip `station_key` = station_aliases.csv `station_key` (rows with role = primary): 23,439 of 26,599 rows match

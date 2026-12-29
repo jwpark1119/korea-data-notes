@@ -6052,8 +6052,8 @@
     {
      "download": "https://datapottery.com/data/seoul_visitseoul_places.csv",
      "format": "text/csv",
-     "bytes": 5584090,
-     "sha256": "af9ba3001736fae17cf45667287cf1902af8c3218d57fa5862268ece3adc49a1",
+     "bytes": 5586529,
+     "sha256": "a79b9bd08a792d729ad0dc4b89c2ee0321e2d913e05f5760cead5508743c28e7",
      "rows": 11242,
      "about_en": "",
      "about_ko": "",
@@ -6255,11 +6255,17 @@
      "to_rows": "role = primary",
      "to_is_unique": true,
      "rows": 11242,
-     "rows_with_value": 10883,
-     "rows_matched": 10883
+     "rows_with_value": 10970,
+     "rows_matched": 10970
     }
    ],
    "changes": [
+    {
+     "date": "2026-12-29",
+     "file": "seoul_visitseoul_places.csv",
+     "ko": "길 안내에 역이 적혀 있는데 비어 있던 58곳(87행)에 역을 넣었습니다. 홍대입구, 서울역, 시청처럼 안내에 쓰인 이름이 역 자료와 달라 찾지 못했던 곳입니다. 6곳은 비워 두었습니다. 3곳은 안내만으로 역을 정할 수 없고, 인천공항 안내소 3곳은 서울 밖이라 역 자료에 없습니다. 다른 행은 그대로입니다.",
+     "en": "Station filled in for 58 places (87 rows) whose directions name one but where it was empty. The directions write the name in another way than the station files, e.g. Hongik University for Hongik Univ. Six places stay empty: the directions of three do not settle one station, and three are information desks at Incheon Airport, whose stations are not in our station files. No other rows changed."
+    },
     {
      "date": "2026-12-28",
      "file": "seoul_visitseoul_places.csv",
