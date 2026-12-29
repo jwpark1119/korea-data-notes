@@ -5235,8 +5235,8 @@
     {
      "download": "https://datapottery.com/data/korea_car_recalls_2012_2025.csv",
      "format": "text/csv",
-     "bytes": 5349518,
-     "sha256": "2d7a07d5b6524db61d4f34b68aa5f698aee141fd073c8daaf2104f3d30d8d168",
+     "bytes": 5665614,
+     "sha256": "7ff143959123abca9e7665fd1656036b5198043d53105860be0bac7e663ced57",
      "rows": 13560,
      "about_en": "",
      "about_ko": "",
@@ -5254,10 +5254,22 @@
        "ko": "제작자. 같은 회사의 이름이 해마다 다르게 적힌 경우가 있음"
       },
       {
+       "name": "maker_en",
+       "type": "string",
+       "en": "Maker or importer in English, added by us; only names seen on the site of the company, its manufacturer or its parent company, otherwise empty",
+       "ko": "제작사나 수입사의 영어 이름. 그 회사나 제조사 사이트에서 확인한 것만 우리가 붙였고, 확인하지 못했으면 비어 있음"
+      },
+      {
        "name": "model",
        "type": "string",
-       "en": "Model",
-       "ko": "차명"
+       "en": "Model, as in the source",
+       "ko": "차명. 원자료 그대로"
+      },
+      {
+       "name": "model_search",
+       "type": "string",
+       "en": "Model for searching: without spaces, in lower case",
+       "ko": "검색용 차명. 띄어쓰기를 없애고 영문은 소문자로 바꾼 값"
       },
       {
        "name": "built_from",
@@ -5314,6 +5326,12 @@
    "joins": [],
    "changes": [
     {
+     "date": "2026-12-29",
+     "file": "korea_car_recalls_2012_2025.csv",
+     "ko": "제작사 영어 이름(maker_en)과 검색용 차명(model_search) 열을 넣었습니다. 영어 이름은 95곳 중 회사 사이트에서 확인한 53곳, 13,047행에 있습니다. model_search는 띄어쓰기를 없애고 영문을 소문자로 바꾼 차명이라, 띄어쓰기나 대소문자만 다르게 적힌 차종 402개를 한 번에 찾을 수 있습니다. 원래 있던 열은 그대로입니다.",
+     "en": "Two columns added: the maker in English (maker_en) and the model name for searching (model_search). maker_en is filled for the 53 of 95 makers whose English name we saw on a company site, 13,047 rows. model_search is the model without spaces and in lower case, so 402 models written with different spaces or capitals can each be found at once. The other columns did not change."
+    },
+    {
      "date": "2026-12-28",
      "file": "korea_car_recalls_2012_2025.csv",
      "ko": "처음 공개했습니다. 13,560행입니다.",
@@ -5323,7 +5341,9 @@
    "region_en": "South Korea",
    "region_ko": "대한민국",
    "limits_en": [
-    "One model can be written in several ways, for example 쏘나타(DN8) and 쏘나타 (DN8), or 쏘나타(LF) and 소나타 LF. Search for part of the name and ignore spaces and capital letters, or you will miss recalls.",
+    "Search in model_search, the model name without spaces and in lower case: 쏘나타(dn8) finds both 쏘나타(DN8) and 쏘나타 (DN8). Other differences remain, for example 쏘나타(LF) and 소나타 LF, so search for part of the name, or you will miss recalls.",
+    "maker_en gives 53 of the 95 makers in English, in 13,047 of 13,560 rows. It is empty where we did not confirm an English name on a company site; the largest gap is 한불모터스 (324 rows: Peugeot, Citroën and DS).",
+    "The maker is often the importer or the parent company, not the brand: Audi is under Volkswagen Group, Lexus under Toyota, Harley-Davidson under Kiheung Motors. The model name does not always give the brand either.",
     "Nothing from 2026. Our article on 2026 recalls covers that year.",
     "Rows are not recalls: a recall of several models has several rows.",
     "Do not add up vehicles to get the number of cars: a car counts again in every recall it was part of.",
@@ -5331,7 +5351,9 @@
     "33 rows have an odd production period, marked in the column check. 6 rows have no reason. One maker can be written in several ways. Texts are in Korean."
    ],
    "limits_ko": [
-    "같은 차종도 쏘나타(DN8)와 쏘나타 (DN8), 쏘나타(LF)와 소나타 LF처럼 다르게 적혀 있습니다. 이름 일부로 찾고 띄어쓰기와 대소문자는 무시하세요. 그대로 찾으면 빠지는 리콜이 생깁니다.",
+    "차종은 model_search 열에서 찾으세요. 차명에서 띄어쓰기를 없애고 영문을 소문자로 바꾼 열이라, 쏘나타(dn8)로 찾으면 쏘나타(DN8)와 쏘나타 (DN8)가 모두 나옵니다. 쏘나타(LF)와 소나타 LF처럼 다르게 적힌 이름은 그대로 남아 있으니 이름 일부로 찾으세요. 그러지 않으면 빠지는 리콜이 생깁니다.",
+    "제작사 영어 이름(maker_en)은 95곳 중 53곳, 13,560행 중 13,047행에 있습니다. 회사 사이트에서 영어 이름을 확인하지 못한 곳은 비어 있습니다. 그중 가장 큰 곳은 푸조, 시트로엥, DS를 수입한 한불모터스(324행)입니다.",
+    "제작사는 브랜드가 아니라 수입사나 모회사인 경우가 많습니다. 아우디는 폭스바겐그룹, 렉서스는 토요타, 할리데이비슨은 기흥모터스로 적혀 있습니다. 차명에 브랜드가 없는 행도 있습니다.",
     "2026년 리콜은 없습니다. 2026년 리콜은 따로 쓴 글에 있습니다.",
     "행 수는 리콜 건수가 아닙니다. 여러 차종이 함께 리콜되면 행도 여러 개입니다.",
     "대수를 모두 더해도 차량 수가 되지 않습니다. 같은 차가 리콜될 때마다 다시 세어집니다.",
