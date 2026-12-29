@@ -395,14 +395,14 @@
     "Hanja is empty where no official source gives it.",
     "Some names were read in December 2026, others come from files of 2021 and 2024. The basis column says which.",
     "11 stations have no hanja name. Japanese names are in katakana, a few with kanji in brackets; Seongnam (석남) is in kanji only.",
-    "This file has no station_key. Look up its station name in name_ko of station_aliases.csv to get the key; a direct match on the name loses stations."
+    "Join station files on station_key, not on the station name: names are written differently from file to file, and a match on the name loses stations."
    ],
    "limits_ko": [
     "공개된 자료의 이름이며 역 간판과 비교하지는 않았습니다.",
     "공식 자료에 한자가 없는 역은 빈칸입니다.",
     "2026년 12월에 확인한 이름도 있고 2021년, 2024년 파일에서 온 이름도 있습니다. basis 열에서 구분할 수 있습니다.",
     "한자 이름이 없는 역은 11곳입니다. 일본어 이름은 가타카나이고, 몇 곳은 괄호 안에 한자가 함께 있습니다. 석남은 한자만 있습니다.",
-    "이 파일에는 station_key가 없습니다. station_aliases.csv의 name_ko에서 역 이름을 찾아 키를 얻으세요. 이름끼리 바로 연결하면 빠지는 역이 생깁니다."
+    "다른 역 파일과 이을 때는 역 이름이 아니라 station_key를 쓰세요. 파일마다 역 이름 표기가 달라서 이름으로 이으면 빠지는 역이 생깁니다."
    ],
    "sources": [
     {
@@ -647,14 +647,14 @@
     "Times after midnight are written 24:xx or 25:xx and belong to the day before.",
     "Lines other than 1 to 9 are not in the file.",
     "At stations shared with KORAIL we could not confirm that KORAIL's trains are in the source file, so a later train may exist.",
-    "This file has no station_key. Look up its station name in name_ko of station_aliases.csv to get the key; a direct match on the name loses stations."
+    "Join station files on station_key, not on the station name: names are written differently from file to file, and a match on the name loses stations."
    ],
    "limits_ko": [
     "정규 시간표입니다. 연말이나 특별한 날의 연장·변경 운행은 나오지 않습니다.",
     "자정이 지난 시각은 24:xx, 25:xx로 적었습니다. 전날 운행에 속합니다.",
     "1~9호선이 아닌 노선은 없습니다.",
     "코레일과 함께 쓰는 역은 코레일이 운행하는 열차까지 원자료에 들어 있는지 확인하지 못했습니다. 더 늦은 열차가 있을 수 있습니다.",
-    "이 파일에는 station_key가 없습니다. station_aliases.csv의 name_ko에서 역 이름을 찾아 키를 얻으세요. 이름끼리 바로 연결하면 빠지는 역이 생깁니다."
+    "다른 역 파일과 이을 때는 역 이름이 아니라 station_key를 쓰세요. 파일마다 역 이름 표기가 달라서 이름으로 이으면 빠지는 역이 생깁니다."
    ],
    "sources": [
     {
@@ -1105,14 +1105,14 @@
     "Line 9 is covered only in the part run by Seoul Metro (15 toilets). Airport Railroad, Shinbundang and Korail stations are not in the file.",
     "In the first file diaper_table is True on every row; use the second file to see which room.",
     "Closures for repair are not shown.",
-    "This file has no station_key. Look up its station name in name_ko of station_aliases.csv to get the key; a direct match on the name loses stations.",
+    "Join station files on station_key, not on the station name: names are written differently from file to file, and a match on the name loses stations.",
     "A station that is not in the file is not covered. It does not mean the station has no toilet."
    ],
    "limits_ko": [
     "9호선은 서울교통공사가 운영하는 구간만 있습니다(15곳). 공항철도, 신분당선, 코레일 역은 없습니다.",
     "첫 번째 파일의 diaper_table은 모든 행이 True입니다. 어느 화장실인지는 두 번째 파일에서 보세요.",
     "공사로 닫은 화장실은 표시되지 않습니다.",
-    "이 파일에는 station_key가 없습니다. station_aliases.csv의 name_ko에서 역 이름을 찾아 키를 얻으세요. 이름끼리 바로 연결하면 빠지는 역이 생깁니다.",
+    "다른 역 파일과 이을 때는 역 이름이 아니라 station_key를 쓰세요. 파일마다 역 이름 표기가 달라서 이름으로 이으면 빠지는 역이 생깁니다.",
     "파일에 없는 역은 자료가 다루지 않는 역입니다. 화장실이 없다는 뜻이 아닙니다."
    ],
    "sources": [
@@ -1304,8 +1304,8 @@
         "OTHER",
         "S"
        ],
-       "en": "Size code (S, M, L)",
-       "ko": "크기 코드 (S·M·L)"
+       "en": "Size code: S, M, L, or OTHER (47 lockers, size not stated)",
+       "ko": "크기 코드 (S·M·L). OTHER는 크기가 적히지 않은 보관함으로 47개"
       },
       {
        "name": "fee_krw",
@@ -1437,7 +1437,8 @@
     "fee_basis says what the fee covers. For Seoul Metro it is the first 4 hours on a weekday.",
     "Weekend fees and the charge for extra hours are not in the file.",
     "The source column still names a Seoul Metro luggage page; the column taken from that page is not in this file.",
-    "The staffed luggage flag comes from the 2026-09-01 amenity file. It marks 8 stations; two of them, Suseo and Sports Complex, were not on the operator's own page on 16 December 2026."
+    "The staffed luggage flag comes from the 2026-09-01 amenity file. It marks 8 stations; two of them, Suseo and Sports Complex, were not on the operator's own page on 16 December 2026.",
+    "Seoul Metro gives inside sizes (width × depth × height): S 50 × 30 × 60 cm, M 50 × 45 × 60 cm, L 50 × 90 × 60 cm. For the other operators we have only the size name. All 249 stations have at least one large locker, but some have only one."
    ],
    "limits_ko": [
     "지금 비어 있는지는 나오지 않습니다.",
@@ -1445,7 +1446,8 @@
     "요금이 몇 시간 기준인지는 fee_basis 열에 있습니다. 서울교통공사는 평일 첫 4시간 요금입니다.",
     "주말 요금과 추가 시간 요금은 들어 있지 않습니다.",
     "source 열에는 서울교통공사 짐 보관 안내 페이지도 적혀 있지만, 그 페이지에서 옮긴 열은 이 파일에 없습니다.",
-    "직원이 있는 짐 보관소 표시는 2026년 9월 1일 자 편의시설 파일에서 왔습니다. 8개 역에 표시가 있지만, 그중 수서역과 종합운동장역은 2026년 12월 16일 운영 기관 안내 페이지에 없었습니다."
+    "직원이 있는 짐 보관소 표시는 2026년 9월 1일 자 편의시설 파일에서 왔습니다. 8개 역에 표시가 있지만, 그중 수서역과 종합운동장역은 2026년 12월 16일 운영 기관 안내 페이지에 없었습니다.",
+    "서울교통공사 보관함의 안쪽 크기(가로×깊이×높이)는 소 50×30×60cm, 중 50×45×60cm, 대 50×90×60cm입니다. 다른 운영 기관은 크기 이름만 있습니다. 249개 역 모두 큰 보관함이 있지만 한 개뿐인 역도 있습니다."
    ],
    "sources": [
     {
@@ -3028,8 +3030,8 @@
         "unknown",
         "yes"
        ],
-       "en": "yes: hours listed. not_listed: no hours listed, may still open. unknown: the source has no such field. conflict: sources disagree",
-       "ko": "yes 시간이 등록됨, not_listed 등록 없음(쉰다는 뜻 아님), unknown 자료에 항목이 없음, conflict 자료끼리 다름"
+       "en": "yes: hours listed. not_listed: no hours listed, may still open. unknown: the source has no such field. conflict: one listing of the agency has hours, the other has none",
+       "ko": "yes 시간이 등록됨, not_listed 등록 없음(쉰다는 뜻 아님), unknown 자료에 항목이 없음, conflict 같은 기관의 두 목록 중 한쪽에만 시간이 있음"
       },
       {
        "name": "open_hol",
@@ -3040,8 +3042,8 @@
         "unknown",
         "yes"
        ],
-       "en": "yes: hours listed. not_listed: no hours listed, may still open. unknown: the source has no such field. conflict: sources disagree",
-       "ko": "yes 시간이 등록됨, not_listed 등록 없음(쉰다는 뜻 아님), unknown 자료에 항목이 없음, conflict 자료끼리 다름"
+       "en": "yes: hours listed. not_listed: no hours listed, may still open. unknown: the source has no such field. conflict: one listing of the agency has hours, the other has none",
+       "ko": "yes 시간이 등록됨, not_listed 등록 없음(쉰다는 뜻 아님), unknown 자료에 항목이 없음, conflict 같은 기관의 두 목록 중 한쪽에만 시간이 있음"
       },
       {
        "name": "after_22_days",
@@ -3215,6 +3217,12 @@
    ],
    "changes": [
     {
+     "date": "2026-12-29",
+     "file": "medical_hours_public.csv",
+     "ko": "약국 5곳에서 자정 넘어 닫는 시각 24칸을 2400을 넘는 숫자로 고쳤습니다. 예를 들어 0100은 2500이 됐습니다. 이제 다른 행과 같은 방식입니다. 상산약국(C1101626)의 일요일 마감 0200은 새벽 2시인지 오후 2시인지 알 수 없어 그대로 두고, after_22를 yes에서 unknown으로 바꾸고 메모를 넣었습니다.",
+     "en": "24 closing times after midnight at five pharmacies are now written past 2400, as in the other rows: 0100 became 2500, for example. One pharmacy (C1101626) keeps its Sunday closing time 0200, because we cannot tell whether it means 2 a.m. or 2 p.m.; its after_22 went from yes to unknown, with a note."
+    },
+    {
      "date": "2026-12-28",
      "file": "medical_hours_public.csv",
      "ko": "2026년 12월 28일 자료로 바꿨습니다. 약국 6곳이 늘어 5,705행에서 5,711행이 됐고, 19곳의 운영시간이 달라졌습니다. 국립중앙의료원 목록에서 빠진 7곳은 이제 서울시 목록의 시간을 씁니다. 5,560행에는 기관 번호(hira_id)와 연결한 근거(hira_id_basis) 열을 넣었습니다.",
@@ -3238,18 +3246,20 @@
    "limits_en": [
     "4,101 of the 5,711 rows list no holiday hours. Not listed does not mean closed.",
     "Pharmacies enter their own hours and can change them. Call before you go. In an emergency call 119.",
-    "181 rows for Sunday and 103 for holidays are marked conflict because the sources disagree.",
+    "181 rows for Sunday and 103 for holidays are marked conflict: of two listings by the same agency, one has hours for that day and the other has none. The second listing is not in this file. Our article counts only yes, not conflict. In alt_seoul_openapi, carry_suspect marks a time equal to that of the row before it in the Seoul feed, which may be a copying error.",
     "195 pharmacies have weekday and Saturday hours only.",
     "Closing times after midnight continue past 2400: 2500 is 01:00 the next day. The Sunday closing time 0200 of one pharmacy (C1101626) is kept as published: we cannot tell whether it means 2 a.m. or 2 p.m.",
-    "hira_id joins this file to our list of hospitals, clinics and pharmacies in Seoul: 5,560 of 5,711 rows. It is empty in 151 rows without a sure match, which does not mean the place has closed. The number can change in a later release."
+    "hira_id joins this file to our list of hospitals, clinics and pharmacies in Seoul: 5,560 of 5,711 rows. It is empty in 151 rows without a sure match, which does not mean the place has closed. The number can change in a later release.",
+    "For hospitals these are outpatient hours, not the hours of the emergency room. 58 of the 59 hospitals list no holiday hours; that says nothing about their emergency rooms. The one that does, 강남베드로병원, lists 00:00 to 23:59 every day and notes that an emergency physician is on duty outside outpatient hours."
    ],
    "limits_ko": [
     "5,711행 중 4,101행은 공휴일 시간이 적혀 있지 않습니다. 쉰다는 뜻은 아닙니다.",
     "약국이 직접 등록한 시간이라 바뀔 수 있습니다. 가기 전에 전화로 확인하세요. 응급 상황은 119입니다.",
-    "일요일 181행, 공휴일 103행은 자료끼리 달라서 conflict로 표시했습니다.",
+    "일요일 181행, 공휴일 103행은 conflict입니다. 같은 기관의 두 목록 중 한쪽에만 그날 시간이 있다는 뜻이며, 비교한 다른 목록은 이 파일에 없습니다. 저희 글에서는 yes만 세고 conflict는 세지 않았습니다. alt_seoul_openapi의 carry_suspect는 서울시 자료에서 바로 앞 행과 시간이 같다는 표시입니다. 잘못 복사된 값일 수 있습니다.",
     "약국 195곳은 평일과 토요일 시간만 있습니다.",
     "자정을 넘겨 닫는 시각은 2400을 넘겨 적습니다. 2500은 다음 날 01:00입니다. 상산약국(C1101626)의 일요일 마감 0200은 새벽 2시인지 오후 2시인지 알 수 없어 원자료 그대로 두었습니다.",
-    "hira_id로 서울 병원·의원·약국 명단과 연결됩니다. 5,711행 중 5,560행이 연결되고, 151행은 확실한 짝을 찾지 못해 비워 두었습니다. 문을 닫았다는 뜻은 아닙니다. 번호는 다음 자료에서 바뀔 수 있습니다."
+    "hira_id로 서울 병원·의원·약국 명단과 연결됩니다. 5,711행 중 5,560행이 연결되고, 151행은 확실한 짝을 찾지 못해 비워 두었습니다. 문을 닫았다는 뜻은 아닙니다. 번호는 다음 자료에서 바뀔 수 있습니다.",
+    "병원의 시간은 외래 진료 시간이며 응급실 운영시간이 아닙니다. 59곳 중 58곳은 공휴일 시간이 없지만, 응급실이 쉰다는 뜻은 아닙니다. 공휴일 시간이 있는 강남베드로병원은 매일 00:00~23:59로 적혀 있고, 외래 시간 외에는 응급의학과 전문의가 근무한다는 메모가 있습니다."
    ],
    "sources": [
     {
@@ -3757,14 +3767,16 @@
     "The phone number for the emergency room is the same as the main number at all 75, so it may not reach the emergency room directly.",
     "Hospital names, classes and addresses are in Korean.",
     "Distances to stations are straight lines, not walking routes. Two hospitals have no station within 1 km.",
-    "hira_id joins this file to our list of hospitals, clinics and pharmacies in Seoul: 74 of 75 rows. It is empty in 1 row without a sure match, which does not mean the place has closed. The number can change in a later release."
+    "hira_id joins this file to our list of hospitals, clinics and pharmacies in Seoul: 74 of 75 rows. It is empty in 1 row without a sure match, which does not mean the place has closed. The number can change in a later release.",
+    "This file has no opening hours. hpid joins 59 of the 75 hospitals to our hours file, which covers general hospitals only; the other 16 are not in it. The hours there are outpatient hours, not those of the emergency room."
    ],
    "limits_ko": [
     "응급 상황에서는 119에 전화하세요. 이 파일은 급할 때 갈 병원을 고르는 용도가 아닙니다.",
     "실시간 정보가 없습니다. 빈 병상, 대기 시간, 지금 환자를 받는지는 나오지 않습니다.",
     "응급실 전화번호가 75곳 모두 대표 번호와 같습니다. 응급실로 바로 연결되지 않을 수 있습니다.",
     "역까지의 거리는 직선거리이며 걷는 거리가 아닙니다. 2곳은 1km 안에 역이 없습니다.",
-    "hira_id로 서울 병원·의원·약국 명단과 연결됩니다. 75행 중 74행이 연결되고, 1행은 확실한 짝을 찾지 못해 비워 두었습니다. 문을 닫았다는 뜻은 아닙니다. 번호는 다음 자료에서 바뀔 수 있습니다."
+    "hira_id로 서울 병원·의원·약국 명단과 연결됩니다. 75행 중 74행이 연결되고, 1행은 확실한 짝을 찾지 못해 비워 두었습니다. 문을 닫았다는 뜻은 아닙니다. 번호는 다음 자료에서 바뀔 수 있습니다.",
+    "이 파일에는 운영시간이 없습니다. 75곳 중 59곳은 hpid로 운영시간 파일과 이어집니다. 그 파일의 병원은 종합병원뿐이어서 나머지 16곳은 없습니다. 거기 적힌 시간도 응급실이 아니라 외래 진료 시간입니다."
    ],
    "sources": [
     {
@@ -6185,8 +6197,8 @@
     {
      "date": "2026-12-28",
      "file": "seoul_visitseoul_places.csv",
-     "ko": "새 장소 40곳(165행)을 더해 11,077행에서 11,242행이 됐고, 빠진 곳은 없습니다. 장소 34곳은 페이지 주소, 운영시간, 메뉴, 이름 등이 달라졌습니다. 버스를 타고 가는 38곳(173행)은 station_m을 비웠습니다. 역이 아니라 버스 정류장에서 잰 거리였습니다. 1,497행은 태그 순서도 바뀌었습니다.",
-     "en": "40 new places (165 rows), 11,077 to 11,242 rows; none gone. Details such as page address, opening hours, menu or name changed for 34 places. station_m emptied for 38 places reached by bus (173 rows): the distance was measured from the bus stop, not from the station. In 1,497 rows the tags come in another order."
+     "ko": "새 장소 40곳(165행)을 더해 11,077행에서 11,242행이 됐고, 빠진 곳은 없습니다. 장소 34곳은 페이지 주소, 운영시간, 메뉴, 이름 등이 달라졌습니다. 버스를 타고 가는 38곳(173행)은 station_m을 비웠습니다. 역이 아니라 버스 정류장에서 잰 거리였습니다. 1,497행은 태그 순서도 바뀌었습니다. 안내문을 다시 읽어 비어 있던 150곳(637행)에 역을 넣고, 18곳(55행)의 역을 고쳤습니다. 18곳 중 9곳은 2호선 신촌역으로 잘못 적었던 경의중앙선 신촌역입니다. 행사장이 여러 곳인 1곳은 역을 비웠습니다.",
+     "en": "40 new places (165 rows), 11,077 to 11,242 rows; none gone. Details such as page address, opening hours, menu or name changed for 34 places. station_m emptied for 38 places reached by bus (173 rows): the distance was measured from the bus stop, not from the station. In 1,497 rows the tags come in another order. The listings were read again: a station filled in for 150 places (637 rows) that had none, and corrected for 18 places (55 rows). Nine of these 18 are at Sinchon on the Gyeongui-Jungang Line, not Sinchon on Line 2. The station is left empty for one event held at several places."
     },
     {
      "date": "2026-12-28",
