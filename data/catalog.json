@@ -3481,6 +3481,12 @@
    ],
    "changes": [
     {
+     "date": "2026-12-29",
+     "file": "seoul_hospitals_clinics_pharmacies.csv",
+     "ko": "진료과목(specialties), 전문의가 있는 과목과 인원(specialties_with_specialist), 가까운 역(station_key), 역까지의 직선거리(station_m) 열을 넣었습니다. 진료과목은 약국이 아닌 19,926곳 중 19,883곳에 있고, 나머지 43곳은 원자료에도 없습니다. 역과 거리는 모든 행에 있습니다. 원래 있던 열은 그대로입니다.",
+     "en": "Four columns added: the departments a place lists (specialties), the departments with a specialist and how many (specialties_with_specialist), the nearest station (station_key) and the straight-line distance to it (station_m). Departments are filled for 19,883 of the 19,926 places that are not pharmacies; the source has none for the other 43. Every row has a station and a distance. The other columns did not change."
+    },
+    {
      "date": "2026-12-28",
      "file": "seoul_hospitals_clinics_pharmacies.csv",
      "ko": "모든 행에 기관 번호(hira_id), 구, 동을 넣었습니다. 이 번호로 운영시간, 응급실, 새로 생긴 병원 데이터와 연결할 수 있습니다. 원자료에 번호 두 개로 실린 11곳은 다른 번호를 hira_id_other에 적었습니다.",
