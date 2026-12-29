@@ -3341,8 +3341,8 @@
     {
      "download": "https://datapottery.com/data/seoul_hospitals_clinics_pharmacies.csv",
      "format": "text/csv",
-     "bytes": 6723598,
-     "sha256": "918810a847fd897671393692a5fe05d1c598a83ffcc9ad17edc173fb22f62076",
+     "bytes": 9120795,
+     "sha256": "cf0fc670fb3a2d2301f095e8c34d789666924c84e24e878830dcd26e1ad096c9",
      "rows": 25834,
      "about_en": "",
      "about_ko": "",
@@ -3425,6 +3425,33 @@
        "type": "string",
        "en": "The other number of the 11 places that stand in the source with two numbers",
        "ko": "같은 기관에 기관 번호가 두 개인 11곳의 다른 번호"
+      },
+      {
+       "name": "specialties",
+       "type": "string",
+       "separator": "|",
+       "en": "Departments the place lists; not a sign that it has a specialist. Empty for pharmacies and for 43 other places without a department in the source",
+       "ko": "진료과목. 기관이 등록한 과목이며 전문의가 있다는 뜻은 아니다. 약국은 빈칸, 약국이 아닌 43곳은 원본에 없어 빈칸"
+      },
+      {
+       "name": "specialties_with_specialist",
+       "type": "string",
+       "separator": "|",
+       "en": "Departments with a specialist and the number of specialists (department:number)",
+       "ko": "전문의가 있는 진료과목과 전문의 수 (과목:명)"
+      },
+      {
+       "name": "station_key",
+       "type": "string",
+       "en": "Key of the nearest station, measured to the point of each line",
+       "ko": "가장 가까운 역의 키. 노선별 위치로 쟀다"
+      },
+      {
+       "name": "station_m",
+       "type": "integer",
+       "unit": "m",
+       "en": "Straight line to that station (m); at a transfer station to the nearest of its lines",
+       "ko": "그 역까지 직선거리 (m). 환승역은 가장 가까운 노선의 위치까지"
       }
      ]
     }
@@ -3438,7 +3465,20 @@
    "source_cycle_ko": "3개월마다",
    "cycle_note_en": "",
    "cycle_note_ko": "",
-   "joins": [],
+   "joins": [
+    {
+     "file": "seoul_hospitals_clinics_pharmacies.csv",
+     "column": "station_key",
+     "to_dataset": "seoul-station-keys",
+     "to_file": "station_aliases.csv",
+     "to_column": "station_key",
+     "to_rows": "role = primary",
+     "to_is_unique": true,
+     "rows": 25834,
+     "rows_with_value": 25834,
+     "rows_matched": 25834
+    }
+   ],
    "changes": [
     {
      "date": "2026-12-28",
@@ -3460,16 +3500,22 @@
     "545 places have no phone number, and 1,747 numbers have no area code, as in the source. 166 of these are nationwide numbers such as 1588, which need none.",
     "At 173 places we could not settle whether the position fits the address. 4 positions were wrong in the source and are now approximate: 팜프라자약국 (Eunpyeong-gu), 다온약국 (Gangdong-gu), 하워드마취통증의학과의원 (Seocho-gu), 온누리논현의원 (Gangnam-gu).",
     "6 places have the opening date 1900-01-01. That is probably an empty value, not a real date.",
-    "The type is the legal type, not the medical specialty. Names and addresses are in Korean.",
-    "hira_id is the institution number. It joins this file to our opening hours, emergency rooms and new clinics of 2026. The number can change in a later release. 11 places stand in the source under two numbers; they are one row here, with the other number in hira_id_other."
+    "The type is the legal type. For what a place treats, see specialties. Names, addresses and departments are in Korean.",
+    "hira_id is the institution number. It joins this file to our opening hours, emergency rooms and new clinics of 2026. The number can change in a later release. 11 places stand in the source under two numbers; they are one row here, with the other number in hira_id_other.",
+    "A listed department does not mean the place has a specialist. 4,998 places list dermatology (피부과); 680 of them have a dermatology specialist. specialties_with_specialist shows the departments with a specialist and how many. Pharmacies have no departments, and 43 other places have none in the source.",
+    "station_key is the nearest station only, and station_m is a straight line, not a walk. We measure to each line of a station, because the lines of a transfer station can be far apart. Our Wi-Fi, bike and emergency room files use one point per station, the one in station_aliases.csv. With that point, 296 places here would get another station. At 6 places that moved in 2026 the distance is measured from the new address, because the position in the source does not fit it.",
+    "407 of the 5,908 pharmacies here have no linked row in our file of opening hours. Count them as unknown, not as closed. This list is of 30 September 2026 and the hours are of 28 December 2026, so pharmacies opened in between are missing here."
    ],
    "limits_ko": [
     "운영시간은 없습니다. 약국과 종합병원 운영시간은 따로 올린 데이터에 있습니다.",
     "545곳은 전화번호가 없고, 1,747곳은 원자료에 지역번호가 없습니다. 이 중 166곳은 1588처럼 지역번호 없이 거는 전국 번호입니다.",
     "173곳은 위치와 주소가 맞는지 확인하지 못했습니다. 팜프라자약국(은평구), 다온약국(강동구), 하워드마취통증의학과의원(서초구), 온누리논현의원(강남구)은 원자료의 위치가 틀려 대략의 위치로 바꿨습니다.",
     "6곳은 개설일이 1900-01-01입니다. 실제 날짜가 아니라 빈 값으로 보입니다.",
-    "종류는 법에서 나눈 기관 종류이며 진료과목이 아닙니다.",
-    "hira_id는 기관 번호이며, 운영시간·응급실·2026년 새 병원 데이터와 이 열로 연결됩니다. 번호는 다음 자료에서 바뀔 수 있습니다. 원자료에 번호 두 개로 실린 11곳은 한 행으로 합치고, 다른 번호는 hira_id_other에 적었습니다."
+    "종류는 법에서 나눈 기관 종류입니다. 어떤 진료를 보는지는 specialties에 있습니다.",
+    "hira_id는 기관 번호이며, 운영시간·응급실·2026년 새 병원 데이터와 이 열로 연결됩니다. 번호는 다음 자료에서 바뀔 수 있습니다. 원자료에 번호 두 개로 실린 11곳은 한 행으로 합치고, 다른 번호는 hira_id_other에 적었습니다.",
+    "진료과목에 있다고 해서 그 과목 전문의가 있는 것은 아닙니다. 피부과를 적은 곳은 4,998곳이고, 그중 피부과 전문의가 있는 곳은 680곳입니다. 전문의가 있는 과목과 인원은 specialties_with_specialist에 있습니다. 약국은 진료과목이 없고, 약국이 아닌 43곳은 원자료에 없어 비어 있습니다.",
+    "station_key에는 가장 가까운 역 하나만 있고, station_m은 걷는 거리가 아니라 직선거리입니다. 환승역은 노선끼리 멀리 떨어져 있기도 해서 노선마다 따로 쟀습니다. 와이파이, 따릉이, 응급실 데이터는 station_aliases.csv의 위치로 역마다 한 지점에서 잽니다. 그렇게 재면 이 파일의 296곳은 다른 역이 나옵니다. 2026년에 옮긴 6곳은 원자료의 위치가 새 주소와 맞지 않아 새 주소에서 쟀습니다.",
+    "약국 5,908곳 중 407곳은 운영시간 파일에서 이어지는 행이 없습니다. 쉬는 곳이 아니라 모르는 곳으로 세세요. 이 명단은 2026년 9월 30일, 운영시간은 12월 28일 자료여서 그 사이에 문을 연 약국은 여기에 없습니다."
    ],
    "sources": [
     {
@@ -3494,6 +3540,18 @@
      "name_ko": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "licence_ko": "이용허락범위 제한 없음",
      "name_en": "Small Enterprise and Market Service: shops and businesses, for some building names and positions",
+     "licence_en": "no restriction on use"
+    },
+    {
+     "name": "전국도시철도역사정보표준데이터",
+     "id": "data.go.kr 15013205",
+     "url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence": "이용허락범위 제한 없음",
+     "licence_url": "https://www.data.go.kr/data/15013205/standard.do",
+     "licence_checked": "2026-12-28",
+     "name_ko": "전국도시철도역사정보표준데이터",
+     "licence_ko": "이용허락범위 제한 없음",
+     "name_en": "National standard data on urban rail stations",
      "licence_en": "no restriction on use"
     }
    ],
@@ -4039,13 +4097,15 @@
     "1,189 is not the number of new places. 815 were not on the list at the end of 2025; the other rows moved or changed registration. See status_end_2025.",
     "Places that opened or closed after September 2026 are not in the file.",
     "Pharmacies have no departments.",
-    "hira_id joins this file to our list of hospitals, clinics and pharmacies in Seoul. All 1,189 rows are in it. The number can change in a later release."
+    "hira_id joins this file to our list of hospitals, clinics and pharmacies in Seoul. All 1,189 rows are in it. The number can change in a later release.",
+    "metres_straight_line is measured to the nearest line of the station. station_aliases.csv has one point per station; with that point, 33 of the 1,189 places would get another station. Most of them are at Jamsil, where lines 2 and 8 are apart."
    ],
    "limits_ko": [
     "1,189곳이 모두 새로 생긴 곳은 아닙니다. 2025년 말 명단에 없던 곳은 815곳이고, 나머지는 옮기거나 등록이 바뀐 곳입니다. status_end_2025 열을 보세요.",
     "2026년 9월 뒤에 열거나 닫은 곳은 나오지 않습니다.",
     "약국은 진료과목이 없습니다.",
-    "hira_id로 서울 병원·의원·약국 명단과 연결됩니다. 1,189행 모두 명단에 있습니다. 번호는 다음 자료에서 바뀔 수 있습니다."
+    "hira_id로 서울 병원·의원·약국 명단과 연결됩니다. 1,189행 모두 명단에 있습니다. 번호는 다음 자료에서 바뀔 수 있습니다.",
+    "metres_straight_line은 역에서 가장 가까운 노선까지 잰 거리입니다. station_aliases.csv에는 역마다 한 지점만 있어서, 그 지점으로 재면 1,189곳 중 33곳은 다른 역이 나옵니다. 대부분 2호선과 8호선이 떨어져 있는 잠실역 근처입니다."
    ],
    "sources": [
     {
