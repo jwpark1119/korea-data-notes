@@ -117,10 +117,10 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:v
 </main>
 <script>
 {
-const T={en:{q:'Search: Gangnam, 강남, カンナム…',fi:'Toilet inside the gates',n:(a,b)=>`${a} of ${b} stations`,h:['Station','Toilets (line · gates · floor · near exit)'],in:'inside gates',out:'outside gates',ex:'exit',acc:'accessible stall'},
-ko:{q:'찾기: 강남, Gangnam, カンナム…',fi:'개찰구 안에 화장실이 있는 역',n:(a,b)=>`${b}개 역 중 ${a}개`,h:['역','화장실 (호선 · 개찰구 · 층 · 가까운 출구)'],in:'개찰구 안',out:'개찰구 밖',ex:'번 출구',acc:'장애인용 칸'},
-ja:{q:'駅名で検索：ミョンドン、カンナム、강남…',fi:'改札内にトイレがある駅',n:(a,b)=>`${b}駅中 ${a}駅を表示`,h:['駅','トイレ（路線 · 改札 · 階 · 最寄り出口）'],in:'改札内',out:'改札外',ex:'番出口',acc:'車いす対応'},
-zh:{q:'搜站名：江南、弘大、Gangnam、강남…',fi:'闸机内有厕所的站',n:(a,b)=>`共${b}个站，显示${a}个`,h:['车站','厕所（线路 · 闸机内外 · 楼层 · 最近出口）'],in:'闸机内',out:'闸机外',ex:'号出口',acc:'无障碍厕位'}};
+const T={en:{q:'Search: Gangnam, 강남, カンナム…',fi:'Toilet inside the gates',n:(a,b)=>`${a} of ${b} stations`,h:['Station','Toilets (line · gates · floor · near exit)'],in:'inside gates',out:'outside gates',ex:'exit',tp:n=>`passage to Line ${n}`,acc:'accessible stall'},
+ko:{q:'찾기: 강남, Gangnam, カンナム…',fi:'개찰구 안에 화장실이 있는 역',n:(a,b)=>`${b}개 역 중 ${a}개`,h:['역','화장실 (호선 · 개찰구 · 층 · 가까운 출구)'],in:'개찰구 안',out:'개찰구 밖',ex:'번 출구',tp:n=>`${n}호선 환승통로`,acc:'장애인용 칸'},
+ja:{q:'駅名で検索：ミョンドン、カンナム、강남…',fi:'改札内にトイレがある駅',n:(a,b)=>`${b}駅中 ${a}駅を表示`,h:['駅','トイレ（路線 · 改札 · 階 · 最寄り出口）'],in:'改札内',out:'改札外',ex:'番出口',tp:n=>`${n}号線への乗換通路`,acc:'車いす対応'},
+zh:{q:'搜站名：江南、弘大、Gangnam、강남…',fi:'闸机内有厕所的站',n:(a,b)=>`共${b}个站，显示${a}个`,h:['车站','厕所（线路 · 闸机内外 · 楼层 · 最近出口）'],in:'闸机内',out:'闸机外',ex:'号出口',tp:n=>`${n}号线换乘通道`,acc:'无障碍厕位'}};
 const COL={"1":"#0052A4","2":"#00A84D","3":"#EF7C1C","4":"#00A5DE","5":"#996CAC","6":"#CD7C2F","7":"#747F00","8":"#E6186C","9":"#BDB092"};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let L=window.__LANG||(()=>{try{return localStorage.getItem('toi_lang')||''}catch(e){return''}})()||(n=>n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en')(navigator.language||'en'),D=[],only=false;
@@ -130,7 +130,7 @@ function lang(l){L=l;try{localStorage.setItem('toi_lang',l)}catch(e){}document.d
 function draw(){const q=$('q').value.trim().toLowerCase(),t=T[L];let n=0,o='';
  for(const r of D){if(only&&!r[4].some(x=>x[1]==='in'))continue;if(q&&![...r.slice(0,4),r[5]||'',(window.__SK||{})[r[0]]||''].some(x=>String(x).toLowerCase().includes(q)))continue;n++;
   const nm=L==='ko'?`<b lang="ko">${esc(r[0])}</b><div class="sub">${esc(r[1])}</div>`:L==='ja'&&r[2]?`<b lang="ja">${esc(r[2])}</b><div class="sub"><span lang="ko">${esc(r[0])}</span> · ${esc(r[1])}</div>`:L==='zh'&&r[3]?`<b lang="zh-Hans">${esc(r[3])}</b><div class="sub"><span lang="ko">${esc(r[0])}</span> · ${esc(r[1])}</div>`:`<b>${esc(r[1])}</b><div class="sub"><span lang="ko">${esc(r[0])}</span> · <span lang="ja">${esc(r[2])}</span> · <span lang="zh-Hans">${esc(r[3])}</span></div>`;
-  o+=`<tr><td>${nm}</td><td>${[...r[4]].sort((a,b)=>(b[1]==='in')-(a[1]==='in')).map(x=>`<div><span class="ln" style="background:${COL[x[0]]||'#777'}">${esc(x[0])}</span><span class="${x[1]}">${esc(t[x[1]])}</span> ${esc(x[2])}${x[3]?` · ${L==='en'?esc(t.ex)+' '+esc(x[3]):esc(x[3])+esc(t.ex)}`:''}${x[4]?` <span class="sub">· ${esc(t.acc)}</span>`:''}</div>`).join('')}</td></tr>`}
+  o+=`<tr><td>${nm}</td><td>${[...r[4]].sort((a,b)=>(b[1]==='in')-(a[1]==='in')).map(x=>`<div><span class="ln" style="background:${COL[x[0]]||'#777'}">${esc(x[0])}</span><span class="${x[1]}">${esc(t[x[1]])}</span> ${esc(x[2])}${x[3]?` · ${/호선 환승통로$/.test(x[3])?esc(t.tp(x[3][0])):L==='en'?esc(t.ex)+' '+esc(x[3]):esc(x[3])+esc(t.ex)}`:''}${x[4]?` <span class="sub">· ${esc(t.acc)}</span>`:''}</div>`).join('')}</td></tr>`}
  $('tb').innerHTML=o;$('n').textContent=t.n(n,D.length)}
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>lang(b.dataset.set));
 $('q').addEventListener('input',draw);$('fi').onclick=()=>{only=!only;$('fi').setAttribute('aria-pressed',only);draw()};
