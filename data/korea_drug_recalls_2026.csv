@@ -1,4 +1,6 @@
 ﻿recall_command_date,approval_date,product_name,company,enforced_yn,recall_reason,kind_ours,reason_group_ours,std_cd,item_seq,active_ingredient,ingredient_basis,ingredient_code
+2026-12-29,,1.키와어린이농축가글액(세틸피리디늄염화물),(주)성원제약,N,외부 포장 기재사항 일부 미기재(제조번호 및 사용기한),oral,label,,202005749,세틸피리디늄염화물,product_name,
+2026-12-29,,24.키와고체치약,(주)성원제약,N,외부 포장 기재사항 일부 미기재(제조번호 및 사용기한),oral,label,,201803422,,,
 2026-12-24,,나눔매괴화,나눔제약주식회사,Y,관능(성상) 부적합,herbal,quality,,201905181,,,
 2026-12-24,,나눔곡기생,나눔제약주식회사,Y,관능(성상) 부적합,herbal,quality,8800610002805 8800610002812 8800610044706 8800610044713,201502016,곡기생,herb_name,
 2026-12-24,,월드유백피,주식회사 월드허브,Y,관능 (성상) 부적합,herbal,quality,8800668006404 8800668006411 8800668006428,200406872,유백피,herb_name,

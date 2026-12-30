@@ -2,7 +2,7 @@
  "name": "Seoul and Korea open data, cleaned and ready to use",
  "publisher": "Data Pottery Studio",
  "url": "https://datapottery.com/en/data/",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "datasets": [
   {
    "id": "seoul-station-keys",
@@ -4172,18 +4172,18 @@
   {
    "id": "korea-drug-recalls-2026",
    "title_en": "Medicines and related products recalled in Korea in 2026",
-   "title_ko": "2026년 의약품 회수 목록 (325건)",
-   "description_en": "One row is one recall published by the Ministry of Food and Drug Safety (MFDS): 325 recalls with orders dated from 5 January to 24 December 2026. It has the product, company, reason, whether the recall was forced, and barcodes where given. Besides medicines it includes herbal materials, masks, toothpaste and lens solutions. The active ingredient comes from files of the Health Insurance Review and Assessment Service (HIRA).",
-   "description_ko": "한 행이 식품의약품안전처가 공개한 회수 한 건입니다. 회수명령일이 2026년 1월 5일부터 12월 24일까지인 325건이 있습니다. 제품명, 업체, 사유, 강제 회수인지와 일부 바코드가 나옵니다. 약뿐 아니라 한약재, 마스크, 치약, 렌즈 관리용품도 들어 있습니다. 주성분은 건강보험심사평가원 파일에서 가져왔습니다.",
+   "title_ko": "2026년 의약품 회수 목록 (327건)",
+   "description_en": "One row is one recall published by the Ministry of Food and Drug Safety (MFDS): 327 recalls with orders dated from 5 January to 29 December 2026. It has the product, company, reason, whether the recall was forced, and barcodes where given. Besides medicines it includes herbal materials, masks, toothpaste and lens solutions. The active ingredient comes from files of the Health Insurance Review and Assessment Service (HIRA).",
+   "description_ko": "한 행이 식품의약품안전처가 공개한 회수 한 건입니다. 회수명령일이 2026년 1월 5일부터 12월 29일까지인 327건이 있습니다. 제품명, 업체, 사유, 강제 회수인지와 일부 바코드가 나옵니다. 약뿐 아니라 한약재, 마스크, 치약, 렌즈 관리용품도 들어 있습니다. 주성분은 건강보험심사평가원 파일에서 가져왔습니다.",
    "page_en": "https://datapottery.com/en/data/korea-drug-recalls-2026/",
    "page_ko": "https://datapottery.com/ko/data/korea-drug-recalls-2026/",
    "files": [
     {
      "download": "https://datapottery.com/data/korea_drug_recalls_2026.csv",
      "format": "text/csv",
-     "bytes": 89507,
-     "sha256": "48c5d054f2e145043d6a743e80ce0d7540c17e231dad00215e9b9b95a8e9a777",
-     "rows": 325,
+     "bytes": 89894,
+     "sha256": "13d4a9b22f2c16bb1d09c0bfc0e2908ecdab060ec5f1edbc66fb13b586ce5ec8",
+     "rows": 327,
      "about_en": "",
      "about_ko": "",
      "columns": [
@@ -4296,17 +4296,23 @@
      ]
     }
    ],
-   "data_date_en": "2026-12-24",
-   "data_date_ko": "2026-12-24",
-   "fetched_at": "2026-12-28",
-   "updated": "2026-12-29",
-   "fetched_last": "2026-12-28",
+   "data_date_en": "2026-12-29",
+   "data_date_ko": "2026-12-29",
+   "fetched_at": "2026-12-30",
+   "updated": "2026-12-30",
+   "fetched_last": "2026-12-30",
    "source_cycle_en": "continuous (the portal says: real time)",
    "source_cycle_ko": "수시 갱신(포털 표기: 실시간)",
-   "cycle_note_en": "Recall orders were issued on 125 days of 2026.",
-   "cycle_note_ko": "2026년에는 125일에 회수 명령이 있었습니다.",
+   "cycle_note_en": "Recall orders were issued on 126 days of 2026.",
+   "cycle_note_ko": "2026년에는 126일에 회수 명령이 있었습니다.",
    "joins": [],
    "changes": [
+    {
+     "date": "2026-12-30",
+     "file": "korea_drug_recalls_2026.csv",
+     "ko": "12월 29일에 회수 명령이 난 2건(성원제약의 치약과 가글액)을 더해 325행에서 327행이 됐습니다. 원래 있던 행은 그대로입니다.",
+     "en": "Two recalls ordered on 29 December added (a toothpaste and a mouthwash by 성원제약), 325 to 327 rows. The rows that were there did not change."
+    },
     {
      "date": "2026-12-28",
      "file": "korea_drug_recalls_2026.csv",
@@ -4324,18 +4330,18 @@
    "region_ko": "대한민국",
    "limits_en": [
     "The source has no batch numbers or expiry dates. Check the ministry's notice before judging a pack you own.",
-    "The active ingredient is what the product contains, not the reason for the recall. 246 of the 325 rows have one, including 143 of the 151 medicines. Names are spelled as in the HIRA files: mostly English for medicines, Korean for herbs.",
+    "The active ingredient is what the product contains, not the reason for the recall. 247 of the 327 rows have one, including 143 of the 151 medicines. Names are spelled as in the HIRA files: mostly English for medicines, Korean for herbs.",
     "Search for an ingredient in both English and Korean: 33 recalls list tramadol in English and one, 트라톨주, only in Korean (트라마돌염산염). An empty cell means we did not find the ingredient.",
     "Do not stop a prescribed medicine because of this list; ask a pharmacist or doctor.",
     "Texts are in Korean.",
-    "The columns kind_ours and reason_group_ours are our own grouping, not an official one. By it, 151 of the 325 are medicines."
+    "The columns kind_ours and reason_group_ours are our own grouping, not an official one. By it, 151 of the 327 are medicines."
    ],
    "limits_ko": [
     "제조번호와 유통기한은 원자료에 없습니다. 가진 약이 해당하는지는 식약처 공지에서 확인해야 합니다.",
-    "주성분은 제품에 든 성분이며 회수된 이유가 아닙니다. 325건 중 246건에 있고, 의약품은 151건 중 143건에 있습니다. 의약품은 대부분 영어, 한약재는 한국어로 적혀 있습니다.",
+    "주성분은 제품에 든 성분이며 회수된 이유가 아닙니다. 327건 중 247건에 있고, 의약품은 151건 중 143건에 있습니다. 의약품은 대부분 영어, 한약재는 한국어로 적혀 있습니다.",
     "성분은 영어와 한국어로 모두 찾으세요. 트라마돌은 33건이 영어(tramadol)로, 트라톨주 1건은 한국어(트라마돌염산염)로만 적혀 있습니다. 빈칸은 주성분을 찾지 못했다는 뜻입니다.",
     "이 목록만 보고 처방약을 끊지 마세요. 약사나 의사에게 물어보세요.",
-    "kind_ours와 reason_group_ours 열은 저희가 나눈 것이며 공식 분류가 아닙니다. 이 기준으로 의약품은 325건 중 151건입니다."
+    "kind_ours와 reason_group_ours 열은 저희가 나눈 것이며 공식 분류가 아닙니다. 이 기준으로 의약품은 327건 중 151건입니다."
    ],
    "sources": [
     {
