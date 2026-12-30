@@ -1,9 +1,9 @@
 {
  "source": "MFDS 의약품 회수·판매중지 정보, data.go.kr 15059114 (getMdcinRtrvlSleStpgelList05)",
- "file": "research/claude/r142/mfds_drug_recalls_2026.csv",
- "fetched_kst": "2026-12-24 10:42",
+ "file": "research/claude/t02/b377/2026-12-30b/korea_drug_recalls_2026.csv",
+ "fetched_kst": "2026-12-30 11:10",
  "date_basis": "recall_command_date (회수명령일자, B221)",
- "rows": 321,
+ "rows": 330,
  "by_month": {
   "2026-01": 16,
   "2026-02": 23,
@@ -14,24 +14,24 @@
   "2026-07": 16,
   "2026-08": 14,
   "2026-09": 16,
-  "2026-10": 45,
+  "2026-10": 47,
   "2026-11": 30,
-  "2026-12": 13
+  "2026-12": 20
  },
- "last_date": "2026-12-23",
+ "last_date": "2026-12-29",
  "enforced": {
-  "N": 164,
-  "Y": 157
+  "N": 166,
+  "Y": 164
  },
  "n_rows_saying_영업자": 133,
  "y_rows_saying_영업자": 0,
  "kind": {
   "medicine": 151,
-  "herbal": 86,
-  "oral": 32,
+  "herbal": 91,
+  "oral": 34,
   "mask": 19,
   "dressing": 14,
-  "lens": 11,
+  "lens": 13,
   "oxygen": 4,
   "disinfectant": 4
  },
@@ -41,15 +41,15 @@
    "Y": 14
   },
   "herbal": {
-   "Y": 86
+   "Y": 91
   },
   "oral": {
-   "N": 16,
+   "N": 18,
    "Y": 16
   },
   "mask": {
-   "N": 2,
-   "Y": 17
+   "Y": 17,
+   "N": 2
   },
   "dressing": {
    "Y": 10,
@@ -57,7 +57,7 @@
   },
   "lens": {
    "N": 5,
-   "Y": 6
+   "Y": 8
   },
   "oxygen": {
    "Y": 4
@@ -67,10 +67,10 @@
   }
  },
  "reason": {
-  "quality": 129,
-  "contaminant": 51,
+  "quality": 134,
+  "contaminant": 53,
   "nitrosamine": 51,
-  "label": 31,
+  "label": 33,
   "stability": 29,
   "foreign": 19,
   "mixup": 5,
@@ -79,18 +79,18 @@
  },
  "reason_enforced": {
   "quality": {
-   "Y": 98,
+   "Y": 103,
    "N": 31
   },
   "contaminant": {
-   "N": 3,
-   "Y": 48
+   "Y": 50,
+   "N": 3
   },
   "nitrosamine": {
    "N": 51
   },
   "label": {
-   "N": 28,
+   "N": 30,
    "Y": 3
   },
   "stability": {
@@ -108,8 +108,8 @@
    "Y": 1
   },
   "reeval": {
-   "Y": 1,
-   "N": 1
+   "N": 1,
+   "Y": 1
   }
  },
  "medicine_reason": {
@@ -124,7 +124,7 @@
   "reeval": 2
  },
  "herbal_tests": {
-  "look": 21,
+  "look": 26,
   "cadmium": 14,
   "lead": 2,
   "so2": 10,
@@ -137,8 +137,8 @@
   "mycotoxin": 1,
   "dry_loss": 1
  },
- "herbal_companies": 24,
- "herbal_names": 85,
+ "herbal_companies": 26,
+ "herbal_names": 89,
  "tramadol": {
   "rows": 34,
   "companies": 22,
@@ -159,20 +159,24 @@
   "filter": 10,
   "strap_or_shape": 7
  },
- "lens_microbe": 6,
- "companies": 141,
+ "lens_microbe": 8,
+ "companies": 143,
  "top_companies": [
+  [
+   "(주)성원제약",
+   20
+  ],
   [
    "(주)현진제약",
    19
   ],
   [
-   "(주)성원제약",
-   18
-  ],
-  [
    "미래바이오제약(주)",
    10
+  ],
+  [
+   "주식회사 케이앤제이씨",
+   9
   ],
   [
    "풍산주식회사",
@@ -181,15 +185,11 @@
   [
    "(주)엔탭허브",
    7
-  ],
-  [
-   "우리생활건강",
-   7
   ]
  ],
  "multi_product_rows": 17,
- "std_code_rows": 236,
- "std_codes": 1029,
- "approval_date_empty": 65,
- "item_seq_distinct": 303
+ "std_code_rows": 240,
+ "std_codes": 1044,
+ "approval_date_empty": 71,
+ "item_seq_distinct": 307
 }

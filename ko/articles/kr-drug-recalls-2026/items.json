@@ -1,8 +1,94 @@
 {
 "source": "식품의약품안전처 의약품 회수·판매중지 정보 (data.go.kr 15059114), rows with 회수명령일자 in 2026; kind and reason_group are text rules by AGENT DATA LAB, not official",
-"fetched_kst": "2026-12-24 10:42",
+"fetched_kst": "2026-12-30 11:10",
 "licence": "이용허락범위 제한 없음",
 "rows": [
+{
+"item_seq": "202005749",
+"date": "2026-12-29",
+"approval_date": null,
+"product": "1.키와어린이농축가글액(세틸피리디늄염화물)",
+"company": "(주)성원제약",
+"enforced": "N",
+"reason": "외부 포장 기재사항 일부 미기재(제조번호 및 사용기한)",
+"kind": "oral",
+"reason_group": "label",
+"std_codes": []
+},
+{
+"item_seq": "201803422",
+"date": "2026-12-29",
+"approval_date": null,
+"product": "24.키와고체치약",
+"company": "(주)성원제약",
+"enforced": "N",
+"reason": "외부 포장 기재사항 일부 미기재(제조번호 및 사용기한)",
+"kind": "oral",
+"reason_group": "label",
+"std_codes": []
+},
+{
+"item_seq": "201905181",
+"date": "2026-12-24",
+"approval_date": null,
+"product": "나눔매괴화",
+"company": "나눔제약주식회사",
+"enforced": "Y",
+"reason": "관능(성상) 부적합",
+"kind": "herbal",
+"reason_group": "quality",
+"std_codes": []
+},
+{
+"item_seq": "201502016",
+"date": "2026-12-24",
+"approval_date": null,
+"product": "나눔곡기생",
+"company": "나눔제약주식회사",
+"enforced": "Y",
+"reason": "관능(성상) 부적합",
+"kind": "herbal",
+"reason_group": "quality",
+"std_codes": [
+"8800610002805",
+"8800610002812",
+"8800610044706",
+"8800610044713"
+]
+},
+{
+"item_seq": "201502016",
+"date": "2026-12-24",
+"approval_date": null,
+"product": "나눔곡기생",
+"company": "나눔제약주식회사",
+"enforced": "Y",
+"reason": "관능(성상) 부적합",
+"kind": "herbal",
+"reason_group": "quality",
+"std_codes": [
+"8800610002805",
+"8800610002812",
+"8800610044706",
+"8800610044713"
+]
+},
+{
+"item_seq": "200406872",
+"date": "2026-12-24",
+"approval_date": null,
+"product": "월드유백피",
+"company": "주식회사 월드허브",
+"enforced": "Y",
+"reason": "관능 (성상) 부적합",
+"kind": "herbal",
+"reason_group": "quality",
+"std_codes": [
+"8800668006404",
+"8800668006411",
+"8800668006428"
+]
+},
 {
 "item_seq": "202105347",
 "date": "2026-12-23",
@@ -40,9 +126,26 @@
 "std_codes": []
 },
 {
+"item_seq": "200701580",
+"date": "2026-12-23",
+"approval_date": null,
+"product": "씨케이곡기생",
+"company": "씨케이(주)",
+"enforced": "Y",
+"reason": "품질부적합(성상)",
+"kind": "herbal",
+"reason_group": "quality",
+"std_codes": [
+"8800619002301",
+"8800619002318",
+"8800619002325",
+"8800619002332"
+]
+},
+{
 "item_seq": "202600607",
 "date": "2026-12-22",
-"approval_date": null,
+"approval_date": "2026-12-24",
 "product": "카나브젯정30/20/10밀리그램(피마사르탄칼륨,아토르바스타틴,에제티미브)",
 "company": "(주)보령",
 "enforced": "N",
@@ -57,7 +160,7 @@
 {
 "item_seq": "202201793",
 "date": "2026-12-18",
-"approval_date": "2026-12-23",
+"approval_date": "2026-12-24",
 "product": "좋은날황사방역마스크(KF94)(대형)(흰색,검정색,분홍색,노란색,회색,진한녹색,연한황색,진한분홍색,상아색,보라색)",
 "company": "대풍테크",
 "enforced": "Y",
@@ -449,7 +552,7 @@
 {
 "item_seq": "201403987",
 "date": "2026-11-12",
-"approval_date": "2026-12-02",
+"approval_date": "2026-12-24",
 "product": "파마레바미피드정",
 "company": "(주)한국파마",
 "enforced": "N",
@@ -850,6 +953,18 @@
 "std_codes": []
 },
 {
+"item_seq": "201310669",
+"date": "2026-10-27",
+"approval_date": "2026-11-11",
+"product": "유렌즈드롭액(폴리헥사메틸렌비구아니드염산염 액 20%)",
+"company": "주식회사 케이앤제이씨",
+"enforced": "Y",
+"reason": "총호기성미생물수",
+"kind": "lens",
+"reason_group": "contaminant",
+"std_codes": []
+},
+{
 "item_seq": "201310079",
 "date": "2026-10-27",
 "approval_date": "2026-11-11",
@@ -867,6 +982,18 @@
 "approval_date": "2026-11-11",
 "product": "드롭애니액(폴리헥사메틸렌비구아니드염산염 액 20%)",
 "company": "제이케이제약(주)",
+"enforced": "Y",
+"reason": "총호기성미생물수",
+"kind": "lens",
+"reason_group": "contaminant",
+"std_codes": []
+},
+{
+"item_seq": "201007312",
+"date": "2026-10-27",
+"approval_date": "2026-11-11",
+"product": "드롭드림아이2액(폴리헥사메틸렌비구아니드염산염 액 20%)(수출명: OASYSACTIVE)",
+"company": "주식회사 케이앤제이씨",
 "enforced": "Y",
 "reason": "총호기성미생물수",
 "kind": "lens",
