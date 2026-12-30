@@ -736,8 +736,8 @@
     {
      "download": "https://datapottery.com/data/station_toilets.csv",
      "format": "text/csv",
-     "bytes": 72255,
-     "sha256": "2059e7080d1e6f474c07f233a6a33b740d16239d9b72928fc1a2eb988de9aa11",
+     "bytes": 76069,
+     "sha256": "3cb37bc343dabcaf07f37cb96e428d2b686c496225eafe7619d6f939a31f9571",
      "rows": 317,
      "about_en": "location, hours, accessible stall",
      "about_ko": "위치·시간·장애인 칸",
@@ -886,14 +886,20 @@
        "type": "string",
        "en": "Station card name; key for joining files",
        "ko": "역 카드 이름 (다른 파일과 잇는 키)"
+      },
+      {
+       "name": "toilet_id",
+       "type": "string",
+       "en": "Our number for one toilet, the same as toilet_id in the changing-table file (not in the source)",
+       "ko": "화장실 하나를 가리키는 번호. 기저귀 교환대 파일의 toilet_id와 같음(원자료에 없는, 우리가 붙인 번호)"
       }
      ]
     },
     {
      "download": "https://datapottery.com/data/seoul_station_diaper_tables.csv",
      "format": "text/csv",
-     "bytes": 44105,
-     "sha256": "a760e43185839d0015a47810d8c296d719cfc8cb963bdd24ce5791365e5089ad",
+     "bytes": 47947,
+     "sha256": "9002f653afeb4a7a2335eac031a0cec58ab3735c9a0f804125bd22e84e0e91d1",
      "rows": 317,
      "about_en": "which room has a changing table",
      "about_ko": "기저귀 교환대가 있는 곳",
@@ -947,9 +953,9 @@
        "name": "floor",
        "type": "string",
        "values": [
-        "1",
-        "2",
-        "3",
+        "1F",
+        "2F",
+        "3F",
         "B1",
         "B2",
         "B3",
@@ -1028,6 +1034,12 @@
        "type": "string",
        "en": "Source dataset number",
        "ko": "원자료 번호"
+      },
+      {
+       "name": "toilet_id",
+       "type": "string",
+       "en": "Our number for one toilet, the same as toilet_id in station_toilets.csv",
+       "ko": "화장실 하나를 가리키는 번호. station_toilets.csv의 toilet_id와 같음(우리가 붙인 번호)"
       }
      ]
     }
@@ -1065,9 +1077,33 @@
      "rows": 317,
      "rows_with_value": 317,
      "rows_matched": 317
+    },
+    {
+     "file": "seoul_station_diaper_tables.csv",
+     "column": "toilet_id",
+     "to_dataset": "seoul-station-toilets",
+     "to_file": "station_toilets.csv",
+     "to_column": "toilet_id",
+     "to_rows": "all",
+     "to_is_unique": true,
+     "rows": 317,
+     "rows_with_value": 317,
+     "rows_matched": 317
     }
    ],
    "changes": [
+    {
+     "date": "2026-12-30",
+     "file": "seoul_station_diaper_tables.csv",
+     "ko": "seoul_station_diaper_tables.csv: 화장실 번호(toilet_id) 열을 넣었습니다. station_toilets.csv의 번호와 같습니다. 지상층은 1, 2, 3 대신 1F, 2F, 3F로 적어 두 파일의 층 표기를 맞췄습니다(28행). 층 자체나 다른 내용은 바뀌지 않았습니다.",
+     "en": "seoul_station_diaper_tables.csv: Column toilet_id added, the same number as in station_toilets.csv. Floors above ground are now written 1F, 2F and 3F instead of 1, 2 and 3, as in that file (28 rows). No toilet moved to another floor, and nothing else changed."
+    },
+    {
+     "date": "2026-12-30",
+     "file": "station_toilets.csv",
+     "ko": "station_toilets.csv: 화장실 번호(toilet_id) 열을 넣었습니다. 같은 화장실은 seoul_station_diaper_tables.csv에서도 번호가 같아서 두 파일을 바로 이을 수 있습니다. 원래 있던 열은 그대로입니다.",
+     "en": "station_toilets.csv: Column toilet_id added. The same toilet has the same number in seoul_station_diaper_tables.csv, so the two files can be joined directly. The other columns did not change."
+    },
     {
      "date": "2026-12-28",
      "file": "seoul_station_diaper_tables.csv",
@@ -1102,6 +1138,7 @@
    "region_en": "Seoul subway lines 1 to 9, South Korea",
    "region_ko": "서울 지하철 1~9호선",
    "limits_en": [
+    "The same toilet_id is the same toilet in both files, so join the two files on it. We gave these numbers; they are not in the source or on station signs.",
     "Line 9 is covered only in the part run by Seoul Metro (15 toilets). Airport Railroad, Shinbundang and Korail stations are not in the file.",
     "In the first file diaper_table is True on every row; use the second file to see which room.",
     "Closures for repair are not shown.",
@@ -1109,6 +1146,7 @@
     "A station that is not in the file is not covered. It does not mean the station has no toilet."
    ],
    "limits_ko": [
+    "두 파일을 이을 때는 toilet_id를 쓰세요. 번호가 같으면 같은 화장실입니다. 우리가 붙인 번호라 원자료와 역 안내판에는 없습니다.",
     "9호선은 서울교통공사가 운영하는 구간만 있습니다(15곳). 공항철도, 신분당선, 코레일 역은 없습니다.",
     "첫 번째 파일의 diaper_table은 모든 행이 True입니다. 어느 화장실인지는 두 번째 파일에서 보세요.",
     "공사로 닫은 화장실은 표시되지 않습니다.",
