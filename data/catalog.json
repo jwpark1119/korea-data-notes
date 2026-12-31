@@ -6161,19 +6161,19 @@
   },
   {
    "id": "seoul-visitseoul-places",
-   "title_en": "Seoul sights, restaurants and shops in five languages: 2,765 VisitSeoul places",
-   "title_ko": "서울 관광지·음식점·쇼핑 2,765곳의 5개 언어 이름과 주소",
-   "description_en": "One row is one place in one language, from VisitSeoul, the city's official travel site: 585 sights, 1,799 restaurants and 381 shopping places in 11,242 rows, fetched on 28 December 2026. The same place has the same place_id in Korean, English, Japanese, simplified and traditional Chinese.",
-   "description_ko": "서울시 공식 관광 사이트 비짓서울에 실린 장소입니다. 한 행이 장소 한 곳의 한 언어이고, 관광지 585곳, 음식점 1,799곳, 쇼핑 381곳이 11,242행에 들어 있습니다. 같은 장소는 한국어, 영어, 일본어, 중국어 간체·번체에서 place_id가 같습니다. 2026년 12월 28일에 받았습니다.",
+   "title_en": "Seoul sights, restaurants and shops in five languages: 2,776 VisitSeoul places",
+   "title_ko": "서울 관광지·음식점·쇼핑 2,776곳의 5개 언어 이름과 주소",
+   "description_en": "One row is one place in one language, from VisitSeoul, the city's official travel site: 585 sights, 1,807 restaurants and 384 shopping places in 11,264 rows, fetched on 31 December 2026. The same place has the same place_id in Korean, English, Japanese, simplified and traditional Chinese.",
+   "description_ko": "서울시 공식 관광 사이트 비짓서울에 실린 장소입니다. 한 행이 장소 한 곳의 한 언어이고, 관광지 585곳, 음식점 1,807곳, 쇼핑 384곳이 11,264행에 들어 있습니다. 같은 장소는 한국어, 영어, 일본어, 중국어 간체·번체에서 place_id가 같습니다. 2026년 12월 31일에 받았습니다.",
    "page_en": "https://datapottery.com/en/data/seoul-visitseoul-places/",
    "page_ko": "https://datapottery.com/ko/data/seoul-visitseoul-places/",
    "files": [
     {
      "download": "https://datapottery.com/data/seoul_visitseoul_places.csv",
      "format": "text/csv",
-     "bytes": 5586529,
-     "sha256": "a79b9bd08a792d729ad0dc4b89c2ee0321e2d913e05f5760cead5508743c28e7",
-     "rows": 11242,
+     "bytes": 5600328,
+     "sha256": "c074aa7307cb5bfaaba615dd49eae430be507b958ed2822160529f5ba701c987",
+     "rows": 11264,
      "about_en": "",
      "about_ko": "",
      "columns": [
@@ -6355,11 +6355,11 @@
      ]
     }
    ],
-   "data_date_en": "2026-12-28",
-   "data_date_ko": "2026-12-28",
-   "fetched_at": "2026-12-28",
+   "data_date_en": "2026-12-31",
+   "data_date_ko": "2026-12-31",
+   "fetched_at": "2026-12-31",
    "updated": "2026-12-29",
-   "fetched_last": "2026-12-28",
+   "fetched_last": "2026-12-31",
    "source_cycle_en": "on the 7th of each month",
    "source_cycle_ko": "매월 7일",
    "cycle_note_en": "The portal says the 7th of each month, but on 2026-12-28 it gave that same day as the last update, so the data probably changes more often.",
@@ -6373,9 +6373,9 @@
      "to_column": "station_key",
      "to_rows": "role = primary",
      "to_is_unique": true,
-     "rows": 11242,
-     "rows_with_value": 10970,
-     "rows_matched": 10970
+     "rows": 11264,
+     "rows_with_value": 10992,
+     "rows_matched": 10992
     }
    ],
    "changes": [
@@ -6401,21 +6401,21 @@
    "region_en": "Seoul, South Korea",
    "region_ko": "서울",
    "limits_en": [
-    "1,714 of the 2,765 places have all five languages.",
+    "1,714 of the 2,776 places have all five languages.",
     "No positions (latitude and longitude).",
-    "Only sights have opening and closing days, and not all of them. For restaurants and shops both columns are always empty: that does not mean they open every day. Some give days in the hours column. Hours are VisitSeoul's own text as of 28 December 2026; check with the place before you go.",
+    "Only sights have opening and closing days, and not all of them. For restaurants and shops both columns are always empty: that does not mean they open every day. Some give days in the hours column. Hours are VisitSeoul's own text as of 31 December 2026; check with the place before you go.",
     "station_m is the distance given in VisitSeoul's subway directions. Where the way goes by bus it is empty; station_m_basis says why.",
-    "VisitSeoul masks the phone number as *** in 2,272 rows. We removed 222 mobile numbers; the cell says [연락처 삭제].",
+    "VisitSeoul masks the phone number as *** in 2,280 rows. We removed 223 mobile numbers; the cell says [연락처 삭제].",
     "Some cells have line breaks, so open the file with a program that reads CSV properly.",
     "15 rows are outside Seoul and 8 are not settled; see the column in_seoul.",
     "Some addresses in page_url no longer open, although VisitSeoul's data still lists them."
    ],
    "limits_ko": [
-    "2,765곳 중 다섯 언어가 모두 있는 곳은 1,714곳입니다.",
+    "2,776곳 중 다섯 언어가 모두 있는 곳은 1,714곳입니다.",
     "위도와 경도는 없습니다.",
-    "운영일과 쉬는 날은 관광지에만 있고, 관광지도 일부는 비어 있습니다. 음식점과 쇼핑은 두 열이 모두 빈칸인데, 매일 연다는 뜻이 아닙니다. 요일이 이용 시간 열에 적힌 곳도 있습니다. 이용 시간은 2026년 12월 28일에 비짓서울에 적혀 있던 글 그대로이니 가기 전에 확인하세요.",
+    "운영일과 쉬는 날은 관광지에만 있고, 관광지도 일부는 비어 있습니다. 음식점과 쇼핑은 두 열이 모두 빈칸인데, 매일 연다는 뜻이 아닙니다. 요일이 이용 시간 열에 적힌 곳도 있습니다. 이용 시간은 2026년 12월 31일에 비짓서울에 적혀 있던 글 그대로이니 가기 전에 확인하세요.",
     "station_m은 비짓서울의 지하철 안내에 적힌 거리입니다. 역에서 버스를 타고 가는 곳은 비워 두었고, 이유는 station_m_basis에 있습니다.",
-    "2,272행은 비짓서울이 전화번호를 ***로 가렸습니다. 휴대전화 번호 222개는 저희가 지우고 [연락처 삭제]로 적었습니다.",
+    "2,280행은 비짓서울이 전화번호를 ***로 가렸습니다. 휴대전화 번호 223개는 저희가 지우고 [연락처 삭제]로 적었습니다.",
     "줄바꿈이 들어 있는 칸이 있습니다. CSV를 제대로 읽는 프로그램으로 여세요.",
     "15행은 서울 밖이고 8행은 확인하지 못했습니다. in_seoul 열에 표시했습니다.",
     "page_url 주소 중에는 비짓서울 자료에 남아 있지만 열리지 않는 것이 있습니다."
@@ -6615,19 +6615,19 @@
   },
   {
    "id": "seoul-public-wifi",
-   "title_en": "Free public Wi-Fi in Seoul: 26,599 access points with place and nearest station",
-   "title_ko": "서울 무료 공공와이파이 26,599대: 설치 장소와 가까운 역",
-   "description_en": "One row is one access point of the city's free public Wi-Fi, from Seoul Open Data Plaza, fetched on 28 December 2026: 13,452 indoors and 13,147 outdoors, in streets, parks, bus stops, community centers and public buildings. We added the nearest subway station.",
-   "description_ko": "한 행이 서울시 무료 공공와이파이 공유기 한 대입니다. 2026년 12월 28일에 서울 열린데이터광장에서 받았고 실내 13,452대, 실외 13,147대입니다. 거리, 공원, 버스정류소, 주민센터, 공공건물 등에 있습니다. 가까운 지하철역은 저희가 계산해 넣었습니다.",
+   "title_en": "Free public Wi-Fi in Seoul: 26,601 access points with place and nearest station",
+   "title_ko": "서울 무료 공공와이파이 26,601대: 설치 장소와 가까운 역",
+   "description_en": "One row is one access point of the city's free public Wi-Fi, from Seoul Open Data Plaza, fetched on 31 December 2026: 13,454 indoors and 13,147 outdoors, in streets, parks, bus stops, community centers and public buildings. We added the nearest subway station.",
+   "description_ko": "한 행이 서울시 무료 공공와이파이 공유기 한 대입니다. 2026년 12월 31일에 서울 열린데이터광장에서 받았고 실내 13,454대, 실외 13,147대입니다. 거리, 공원, 버스정류소, 주민센터, 공공건물 등에 있습니다. 가까운 지하철역은 저희가 계산해 넣었습니다.",
    "page_en": "https://datapottery.com/en/data/seoul-public-wifi/",
    "page_ko": "https://datapottery.com/ko/data/seoul-public-wifi/",
    "files": [
     {
      "download": "https://datapottery.com/data/seoul_public_wifi.zip",
      "format": "application/zip",
-     "bytes": 457455,
-     "sha256": "589f6b312a02b0948ab3e2dff90ff527f5f2c2b437b73b9cf932667db9373329",
-     "rows": 26599,
+     "bytes": 431736,
+     "sha256": "729eaa7d69fba1dc3c05f38618afe1506a879001867fdd6540b06bb7554c5f3c",
+     "rows": 26601,
      "about_en": "",
      "about_ko": "",
      "columns": [
@@ -6757,12 +6757,6 @@
        "ko": "역까지 거리 (m)"
       },
       {
-       "name": "raw_sha256",
-       "type": "string",
-       "en": "Hash of the raw file fetched",
-       "ko": "받은 원본 파일의 해시"
-      },
-      {
        "name": "point_check",
        "type": "string",
        "en": "Flag: the point contradicts the address",
@@ -6771,11 +6765,11 @@
      ]
     }
    ],
-   "data_date_en": "2026-12-28",
-   "data_date_ko": "2026-12-28",
-   "fetched_at": "2026-12-28",
+   "data_date_en": "2026-12-31",
+   "data_date_ko": "2026-12-31",
+   "fetched_at": "2026-12-31",
    "updated": "2026-12-29",
-   "fetched_last": "2026-12-28",
+   "fetched_last": "2026-12-31",
    "source_cycle_en": "once a week",
    "source_cycle_ko": "매주 1회",
    "cycle_note_en": "",
@@ -6789,9 +6783,9 @@
      "to_column": "station_key",
      "to_rows": "role = primary",
      "to_is_unique": true,
-     "rows": 26599,
-     "rows_with_value": 23439,
-     "rows_matched": 23439
+     "rows": 26601,
+     "rows_with_value": 23441,
+     "rows_matched": 23441
     }
    ],
    "changes": [
